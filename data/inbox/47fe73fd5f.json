@@ -1,0 +1,85 @@
+{
+  "id": "47fe73fd5f",
+  "url": "https://www.thehindu.com/news/national/kerala/attappady-infant-deaths-sfi-marches-to-minister-shamsudheens-office-at-mannarkkad/article71768546.ece",
+  "title": "Attappady infant deaths: SFI marches to Minister Shamsudheen’s office at Mannarkkad",
+  "outlet": "The Hindu",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2378,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Students Federation of India (SFI) workers marched to Kerala's General Education Minister N. Shamsudheen's office in Mannarkkad, protesting rising infant deaths in Attappady, which include 11 tribal children this year. They blamed the UDF government for failing to prevent deaths and demanded stronger intervention and Health Minister resignation.",
+    "facts": [
+      {
+        "claim": "SFI workers marched to the MLA office of General Education Minister N. Shamsudheen at Mannarkkad in Palakkad",
+        "quote": "Students Federation of India (SFI) workers marched to the MLA office of General Education Minister N. Shamsudheen at Mannarkkad in Palakkad on Wednesday"
+      },
+      {
+        "claim": "Protesters carried symbolic coffins representing tribal infants who had died in the region",
+        "quote": "protesters carrying symbolic coffins representing tribal infants who had died in the region"
+      },
+      {
+        "claim": "13 infants, including 11 from tribal communities, have died in Attappady this year (2026)",
+        "quote": "As many as 13 infants, including 11 from tribal communities, have died in Attappady this year (2026)"
+      },
+      {
+        "claim": "Nine infant deaths have been reported since April",
+        "quote": "According to Health Department data, nine infant deaths have been reported since April"
+      },
+      {
+        "claim": "The latest death was that of a three-day-old baby from Mamana hamlet near Agali",
+        "quote": "The latest death was that of a three-day-old baby from Mamana hamlet near Agali"
+      },
+      {
+        "claim": "The baby girl, born prematurely to Nisha Murukan, died while undergoing treatment at Coimbatore Medical College Hospital",
+        "quote": "The baby girl, born prematurely to Nisha Murukan, died while undergoing treatment at Coimbatore Medical College Hospital"
+      },
+      {
+        "claim": "The baby weighed 1.2 kg at birth and developed respiratory distress soon after delivery",
+        "quote": "At Taluk Tribal Speciality Hospital, Kottathara, where the baby was born, it weighed 1.2 kg at birth and developed respiratory distress soon after delivery"
+      },
+      {
+        "claim": "The baby was transferred to Coimbatore in a ventilator-equipped ambulance",
+        "quote": "After initial stabilisation, the baby was transferred to Coimbatore in a ventilator-equipped ambulance accompanied by a medical team since Government Medical College Hospital in Thrissur was more than four hours away"
+      },
+      {
+        "claim": "SFI workers blamed the UDF government for 'failing to prevent the deaths'",
+        "quote": "They blamed the United Democratic Front (UDF) government for 'failing to prevent the deaths'"
+      },
+      {
+        "claim": "SFI workers demanded stronger intervention and Health Minister resignation",
+        "quote": "They demanded stronger intervention. The protesters also demanded the resignation of Health Minister K. Muraleedharan"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The SFI protest in Attappady, Kerala, focuses on infant mortality in tribal areas, with 11 tribal children dying this year. The UDF government faces pressure to address the crisis, as the protests have been ongoing since April 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "8/10",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “They blamed the United Democratic Front (UDF) government for 'failing to prevent”",
+        "quote not in article: “They demanded stronger intervention. The protesters also demanded the resignatio”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "6d981ac993",
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/lbp-canal-ayacut-farmers-indefinite-protest-enters-second-day/article71768536.ece",
+  "title": "LBP canal ayacut farmers’ indefinite protest enters second day",
+  "outlet": "The Hindu",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1235,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Over 100 farmers in Tamil Nadu continued an indefinite protest for the second day near Mettukadai, demanding water release from Bhavanisagar dam for irrigation. They seek 15 days of water for standing crops, water for punjai cultivation from December 15, and measures to prevent illegal water theft.",
+    "facts": [
+      {
+        "claim": "More than 100 farmers continued their indefinite protest for the second day at Mettukadai, near Perundurai, on Wednesday (December 2, 2026)",
+        "quote": "More than 100 farmers continued their indefinite protest for the second day at Mettukadai, near Perundurai, on Wednesday (December 2, 2026)"
+      },
+      {
+        "claim": "The protest, led by C. Nallasamy, president of the Keel Bhavani Pasana Payananigal Nala Sangam, and M. Ravi, convenor of the Keel Bhavani Pasana Pathukappu Iyakkam in Erode, Tiruppur, and Karur districts",
+        "quote": "The protest, led by C. Nallasamy, president of the Keel Bhavani Pasana Payananigal Nala Sangam, and M. Ravi, convenor of the Keel Bhavani Pasana Pathukappu Iyakkam in Erode, Tiruppur, and Karur districts"
+      },
+      {
+        "claim": "The protesters have made arrangements to cook food at the venue and serve it to those taking part in the agitation",
+        "quote": "The protesters have made arrangements to cook food at the venue and serve it to those taking part in the agitation"
+      },
+      {
+        "claim": "The farmers are pressing for three demands: the release of water for 15 days to save standing crops in the first zone; supply of water for punjai cultivation in the second zone from December 15; and steps to prevent illegal water theft in accordance with the Cauvery Water Disputes Tribunal (CWDT) verdict",
+        "quote": "The farmers are pressing for three demands: the release of water for 15 days to save standing crops in the first zone; supply of water for punjai cultivation in the second zone from December 15; and steps to prevent illegal water theft in accordance with the Cauvery Water Disputes Tribunal (CWDT) verdict"
+      },
+      {
+        "claim": "Contending that the storage level in the Bhavanisagar dam was adequate for irrigation, the farmers urged the authorities to release water without further delay",
+        "quote": "Contending that the storage level in the Bhavanisagar dam was adequate for irrigation, the farmers urged the authorities to release water without further delay"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Farmers in Tamil Nadu are protesting over water release from Bhavanisagar dam for irrigation, demanding specific water allocations for different agricultural zones and measures to prevent illegal water theft.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “Tamil Nadu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "16ee14dc88",
+  "url": "https://www.thehindu.com/news/national/kerala/ex-keralam-minister-veena-george-attack-case-sit-report-flags-plot-by-police-under-ldf-to-frame-ksu-protesters/article71764600.ece",
+  "title": "Ex-Keralam Minister Veena George attack case: SIT report flags plot by police under LDF to ‘frame’ KSU protesters",
+  "outlet": "The Hindu",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3062,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "keralam-lpst-rankholders-2026",
+    "new_movement": null,
+    "summary": "The SIT report exonerates five KSU black-flag protesters in a case involving former Health Minister Veena George's alleged attack, accusing police of misconduct including false charges and evidence obfuscation to prevent bail.",
+    "facts": [
+      {
+        "claim": "SIT report exonerates five Kerala Students Union (KSU) black-flag protesters",
+        "quote": "The Special Investigation Team (SIT)’s report exonerating five Kerala Students Union (KSU) black-flag protesters in the case related to the alleged attack on former Health Minister Veena George at the Kannur railway station on February 25, 2026"
+      },
+      {
+        "claim": "police misconduct including obfuscation of evidence and false charges",
+        "quote": "paints a damning picture of police misconduct, including obfuscation of evidence and foisting of false charges with the intention to reduce the chances of the accused securing bail"
+      },
+      {
+        "claim": "SIT accused earlier investigating officers of wilfully overlooking evidence",
+        "quote": "The report submitted by the SIT chief, U. Preman, to the Judicial First Class Magistrate (JFMC) Court in Kannur has accused the earlier investigating officers of wilfully overlooking evidence, including surveillance footage and television news camera footage of the episode, to inculpate the KSU activists falsely"
+      },
+      {
+        "claim": "PSO recanted statement accusing KSU of attack",
+        "quote": "Ms George’s personal security officer (PSO), C. Abhilash, recanted his initial statement accusing the KSU activists of attacking the former Minister with \"unspecified weapons\", all the while exhorting their companions to \"kill her\""
+      },
+      {
+        "claim": "SIT dismissed claim of blunt force injuries on neck",
+        "quote": "The SIT also dismissed Ms George’s claim that the \"attackers\" had caused blunt force injuries on the neck, and submitted medical documents showing that she had a history of neck strain"
+      },
+      {
+        "claim": "SIT criticised police for glossing over video evidence",
+        "quote": "The SIT also criticised the police for glossing over crucial video evidence, which \"showed\" Ms George rushing towards the protesters and \"showing annoyance\" towards law enforcers and mediapersons covering the protest"
+      },
+      {
+        "claim": "KSU activists waved black flags without attempting to waylay with weapons",
+        "quote": "The SIT stressed that the KSU activists had waved black flags when Ms George entered the railway station and had not attempted to waylay her with weapons, as alleged by the police"
+      },
+      {
+        "claim": "Kerala High Court ruled black flags not illegal",
+        "quote": "The High Court observed that black flags could depict different things, depending on the context. Such displays can be a sign of protest, support or sorrow, and the symbolism is a matter of perception"
+      },
+      {
+        "claim": "Kannur Town police illegally detained protesters for nine hours",
+        "quote": "The SIT said the Kannur Town police had illegally detained the protesters for nine hours, without recording their arrest"
+      },
+      {
+        "claim": "KSU activists held in judicial custody for 16 days",
+        "quote": "The KSU activists were held in judicial custody in the Kannur jail for 16 days"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The SIT report exonerates five KSU black-flag protesters in a case involving former Health Minister Veena George's alleged attack, accusing police of misconduct including false charges to prevent bail.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

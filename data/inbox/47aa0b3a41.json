@@ -1,0 +1,54 @@
+{
+  "id": "47aa0b3a41",
+  "url": "https://www.news9live.com/india/india-bloc-mps-protest-at-makar-dwar-as-rahul-gandhi-claims-he-was-blocked-from-speaking-before-delimitation-vote-3029431",
+  "title": "INDIA bloc MPs protest at Makar Dwar as Rahul Gandhi claims he was blocked from speaking before Delimitation vote",
+  "outlet": "News9Live",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2869,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Opposition MPs from the INDIA bloc protested outside Parliament after Rahul Gandhi claimed he was blocked from speaking in the Lok Sabha before voting on delimitation legislation, alleging the government was stifling opposition during a constitutional debate.",
+    "facts": [
+      {
+        "claim": "Opposition lawmakers staged a protest outside Parliament on Tuesday evening after Leader of the Opposition Rahul Gandhi stated he was told the Lok Sabha would move directly into voting on the delimitation legislation without allowing him to deliver his speech",
+        "quote": "Opposition lawmakers staged a protest outside Parliament on Tuesday evening after Leader of the Opposition Rahul Gandhi stated he was told the Lok Sabha would move directly into voting on the delimitation legislation without allowing him to deliver his speech"
+      },
+      {
+        "claim": "Gandhi said he had been told he could not deliver his speech and that the Lok Sabha would move directly into voting",
+        "quote": "He said, \"They are telling me that I cannot make a speech and that we will go directly into voting.\""
+      },
+      {
+        "claim": "The protest followed repeated disruptions inside the Lok Sabha during the special sitting on the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026",
+        "quote": "Multiple adjournments preceded the protest"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Opposition MPs from the INDIA bloc protested outside Parliament after Rahul Gandhi claimed he was blocked from speaking in the Lok Sabha before voting on delimitation legislation, alleging the government was stifling opposition during a constitutional debate.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

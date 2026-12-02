@@ -1,0 +1,70 @@
+{
+  "id": "9ab9cdbace",
+  "url": "https://nagalandpost.com/thousands-of-idps-hold-rally-in-imphal-demanding-resettlement/",
+  "title": "Thousands of IDPs hold rally in Imphal demanding resettlement",
+  "outlet": "Nagaland Post",
+  "published": "2026-11-30",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Imphal"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4920,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Thousands of internally displaced persons in Manipur held a protest march in Imphal demanding a time-bound roadmap for safe and dignified resettlement in their native places after over three years of displacement since May 2023 conflict.",
+    "facts": [
+      {
+        "claim": "Thousands of internally displaced persons (IDPs) held a protest march in Imphal",
+        "quote": "Displaced folk in their thousands held a protest march on the streets in Imphal on Sunday, seeking a time-bound roadmap for their safe and dignified resettlement in their native places."
+      },
+      {
+        "claim": "Over 60,000 people displaced by the protracted crisis that unfolded in the state on May 3, 2023",
+        "quote": "Over 60,000 people displaced by the protracted crisis that unfolded in the state on May 3, 2023 that also claimed the lives of more than 306 people (according to government figures as on September 3, 2026)"
+      },
+      {
+        "claim": "Over 4,786 houses were burnt and 386 religious structures vandalized",
+        "quote": "over 4,786 houses were also burnt and 386 religious structures, including temples and churches were also vandalized in the violent Meitei-Kuki conflict"
+      },
+      {
+        "claim": "The rally took place on November 29, 2026",
+        "quote": "IMPHAL, NOV 29: Displaced folk in their thousands held a protest march on the streets in Imphal on Sunday"
+      },
+      {
+        "claim": "The rally started from Keishampat Junction and ended at THAU Ground, Thangmeiband",
+        "quote": "the rally organised by the Apex Committee of Meitei IDPs... kick-started from Keishampat Junction and snaked through streets in the heart of the Imphal city before culminated at THAU Ground, Thangmeiband"
+      },
+      {
+        "claim": "The committee demanded a clear, practical and time-bound roadmap for resettlement before December 22, 2026",
+        "quote": "The memorandum demanded a clear, practical and time-bound roadmap for the resettlement and rehabilitation of all IDPs before December 22, 2026"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of ongoing displacement crisis in Manipur following violent conflict between Meitei and Kuki communities starting May 3, 2023, which has left over 306 dead and thousands displaced.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “the rally organised by the Apex Committee of Meitei IDPs... kick-started from Ke”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

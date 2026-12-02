@@ -1,0 +1,74 @@
+{
+  "id": "61da48b790",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/marathi-activist-28-others-booked-for-anti-delimitation-protest-101796066781044.html",
+  "title": "Marathi activist, 28 others booked for anti-delimitation protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2092,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Police booked Deepak Pawar, president of Marathi Abhyas Kendra, and 28 others for unlawful assembly and property damage during a protest against Maharashtra's delimitation bill.",
+    "facts": [
+      {
+        "claim": "Police booked Deepak Pawar and 28 others for an unlawful assembly and alleged property damage during a Sunday protest against the delimitation bill.",
+        "quote": "Police booked Deepak Pawar and 28 others for an unlawful assembly and alleged property damage during a Sunday protest against the delimitation bill."
+      },
+      {
+        "claim": "Deepak Pawar, president of the Marathi Abhyas Kendra, and 28 others have been booked by the Shivaji Park police for gathering at Dadar on Sunday to protest the NDA government’s delimitation bill.",
+        "quote": "Deepak Pawar, president of the Marathi Abhyas Kendra, and 28 others have been booked by the Shivaji Park police for gathering at Dadar on Sunday to protest the NDA government’s delimitation bill."
+      },
+      {
+        "claim": "They have been booked for violating prohibitory orders, for unlawful assembly and causing damage to property.",
+        "quote": "They have been booked for violating prohibitory orders, for unlawful assembly and causing damage to property."
+      },
+      {
+        "claim": "Police say they had learnt via social media on November 28 that Pawar and several others had planned to stage a protest outside the Samyukta Maharashtra Dalan on Veer Savarkar Road on Sunday.",
+        "quote": "Police say they had learnt via social media on November 28 that Pawar and several others had planned to stage a protest outside the Samyukta Maharashtra Dalan on Veer Savarkar Road on Sunday."
+      },
+      {
+        "claim": "Police say they were served a preventive notice under Section 168 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) in addition to prohibitory orders under Section 37(3) of the Maharashtra Police Act, being in force from November 28 to December 12.",
+        "quote": "Police say they were served a preventive notice under Section 168 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) in addition to prohibitory orders under Section 37(3) of the Maharashtra Police Act, being in force from November 28 to December 12."
+      },
+      {
+        "claim": "Despite this, a group of 50-odd men and women gathered at the venue on Sunday evening, said a police officer.",
+        "quote": "Despite this, a group of 50-odd men and women gathered at the venue on Sunday evening, said a police officer."
+      },
+      {
+        "claim": "They raised slogans and refused to disperse even after senior officers told them that the assembly was unlawful, said the officer.",
+        "quote": "They raised slogans and refused to disperse even after senior officers told them that the assembly was unlawful, said the officer."
+      },
+      {
+        "claim": "The complaint also alleges that Deepak Pawar, who was detained at the Shivaji Park police station, struck the glass pane of the senior police inspector’s cabin with his hand, shattering it and causing damage to government property worth an estimated ₹2,000.",
+        "quote": "The complaint also alleges that Deepak Pawar, who was detained at the Shivaji Park police station, struck the glass pane of the senior police inspector’s cabin with his hand, shattering it and causing damage to government property worth an estimated ₹2,000."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest was against Maharashtra's delimitation bill, which the Marathi Abhyas Kendra claims could reduce political representation of Maharashtra and other states with controlled population growth.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

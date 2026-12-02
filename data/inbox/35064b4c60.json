@@ -1,0 +1,62 @@
+{
+  "id": "35064b4c60",
+  "url": "https://www.hindustantimes.com/india-news/mizo-students-union-suspends-hunger-strike-after-cm-pledges-reforms-in-public-service-commission-101796103532865.html",
+  "title": "Mizo Students' Union suspends hunger strike after CM pledges reforms in Public Service Commission",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2112,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Mizo Students' Union suspended its hunger strike after the Chief Minister pledged reforms to the Mizoram Public Service Commission, following meetings where he assured the student body of addressing repeated errors and delays in the commission.",
+    "facts": [
+      {
+        "claim": "Mizo Students' Union suspended its hunger strike",
+        "quote": "Mizo Students' Union has suspended its hunger strike and the plan to shut the Mizoram Public Service Commission office for alleged repeated errors, delays and administrative lapses after Chief Minister Lalduhoma assured the influential student body of taking steps for its reform."
+      },
+      {
+        "claim": "The hunger strike began on November 27",
+        "quote": "The students body launched a huger strike since November 27."
+      },
+      {
+        "claim": "Chief Minister Lalduhoma assured the student body of reforms",
+        "quote": "CM Lalduhoma assured the student leaders that the reports of the Inquiry Commission and Review Committee would be discussed with them at the earliest and that areas requiring reforms would be taken up."
+      },
+      {
+        "claim": "The meeting included student leaders and officials",
+        "quote": "The meeting was also attended by Zoram People's Movement youth president and MLA Jeje Lalpekhlua, treasurer Zosangliana Khiangte and leaders of the Joint Hnampual Students' Organisation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Mizo Students' Union has been protesting the Mizoram Public Service Commission's alleged repeated errors and delays, leading to a hunger strike that was suspended after the Chief Minister pledged reforms.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “CM Lalduhoma assured the student leaders that the reports of the Inquiry Commiss”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

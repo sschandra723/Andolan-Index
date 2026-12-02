@@ -1,0 +1,62 @@
+{
+  "id": "03358d0f8e",
+  "url": "https://www.hindustantimes.com/india-news/neha-bora-announces-protest-against-delimitation-at-delhi-s-ramlila-maidan-on-december-2-101796182289692.html",
+  "title": "Neha Bora announces protest march against delimitation from Delhi’s Ramlila Maidan to Parliament today",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Neha Bora, national president of the All India Students’ Association, announced a protest march against delimitation and special intensive revision (SIR) from Delhi’s Ramlila Maidan to Parliament today, citing allegations of MPs selling out their fight against fascism for money.",
+    "facts": [
+      {
+        "claim": "Neha Bora announced a protest march against delimitation and special intensive revision (SIR) from Delhi’s Ramlila Maidan to Parliament today",
+        "quote": "Neha Bora said the march would begin at Ramlila Maidan at 3 pm and proceed towards Parliament, where the delimitation bill is to be taken up in the Rajya Sabha."
+      },
+      {
+        "claim": "The march would begin at Ramlila Maidan at 3 pm on December 2 and proceed towards Parliament",
+        "quote": "On X, Neha Bora said the protest march would begin at Ramlila Maidan at 3 pm on December 2 and proceed towards Parliament."
+      },
+      {
+        "claim": "Bora criticised some MPs over their stand on the issue, alleging that they had compromised their fight against fascism for '90/130 crore'",
+        "quote": "Today we witnessed some MPs sell out their fight against fascism for 90/130 crore,\" Bora said."
+      },
+      {
+        "claim": "Bora targets DMK, NCP (SP) over support for bill",
+        "quote": "Those non-BJP parties that used to speak about fighting the BJP and saving democracy are today standing alongside the BJP in Parliament, making excuses for every mistake it makes,\" Bora said."
+      },
+      {
+        "claim": "Rahul Gandhi alleged ₹1,000 crore spent to buy support",
+        "quote": "Approximately ₹1000 Crores was spent, MPs were 'purchased' and stopped. The main issue is about 850 (seats),\" Gandhi told reporters."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of the broader anti-SIR movement, which opposes the Election Commission's house-to-house recheck of voter lists.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

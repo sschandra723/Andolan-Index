@@ -1,0 +1,58 @@
+{
+  "id": "193f2cb8e3",
+  "url": "https://www.greaterkashmir.com/chenab-valley/gmc-doda-doctors-suspend-work-demand-apology-from-local-aap-mla-over-alleged-misbehaviour-12859934",
+  "title": "GMC Doda doctors suspend work, demand apology from local AAP MLA over alleged misbehaviour",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3917,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Doctors at GMC Doda suspended services and announced an indefinite strike demanding apology from AAP MLA Mehraj Malik after he accused them of poor conduct during a hospital visit, with the principal alleging physical and verbal abuse.",
+    "facts": [
+      {
+        "claim": "Doctors suspended emergency and OPD services and announced an indefinite strike",
+        "quote": "The protesting doctors, including senior residents, junior residents, interns and other medical professionals, suspended emergency and OPD services and announced an indefinite strike"
+      },
+      {
+        "claim": "AAP MLA Mehraj Malik accused doctors of not being present on duty",
+        "quote": "Malik paid a surprise visit to the hospital on Tuesday and shared a post on X along with a video, alleging that, except for two to three interns, no doctors were present on duty at the hospital."
+      },
+      {
+        "claim": "Doctors alleged MLA used derogatory language and threatened to strip them naked",
+        "quote": "They alleged that he used derogatory language and threatened to strip doctors naked."
+      },
+      {
+        "claim": "Principal Dr Harleen Kaur accused MLA of throwing water bottle and showing middle finger",
+        "quote": "She alleged that the legislator \"threw a water bottle at a doctor\", used inappropriate language and \"showed a middle finger\" to doctors while leaving."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Doctors at GMC Doda suspended emergency and OPD services and announced an indefinite strike demanding apology from AAP MLA Mehraj Malik after he accused them of poor conduct during a hospital visit, with the principal alleging physical and verbal abuse.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

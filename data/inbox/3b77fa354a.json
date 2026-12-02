@@ -1,0 +1,54 @@
+{
+  "id": "3b77fa354a",
+  "url": "https://www.thehindu.com/news/cities/chennai/loop-road-fishermen-say-they-are-not-encroachers-stage-protest/article71761877.ece",
+  "title": "Loop Road fishermen say they are not encroachers, stage protest",
+  "outlet": "The Hindu",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1784,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Fishermen from nine hamlets in Chennai protested after civic workers removed fishing nets from Marina Loop Road, claiming the road is part of their villages and they cannot fish on sand without causing fish waste.",
+    "facts": [
+      {
+        "claim": "Fishermen from nine hamlets in Chennai protested after civic workers removed fishing nets from Marina Loop Road",
+        "quote": "On Friday and Saturday, when the workers of the Greater Chennai Corporation (GCC) removed encroachments from Marina Loop Road, they touched a raw nerve — they removed fishing nets — leading to a protest by men and women from nine fishing hamlets in the locality on Monday."
+      },
+      {
+        "claim": "They claimed the road is part of their villages and they cannot fish on sand without causing fish waste",
+        "quote": "How can you call us encroachers? This road is very much a part of the villages. This is where we free the fish from our nets. We cannot do that on the sands, as the fish would go to waste."
+      },
+      {
+        "claim": "They wanted small sheds for fish unloading instead of structures with polished granite",
+        "quote": "We don’t want to stand in the sun and rain unloading and vending fish. But, all the villages cannot be pushed into one market, which is what the previous government wanted. It led to a lot of arguments, which is why our women have opted to sell fish on the footpath. Small sheds where the fish can be shaken off nets would be great. We are not asking for structures with polished granite,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Fishermen in Chennai have been protesting over encroachment removals on Marina Loop Road, which they claim is part of their villages, since at least 2025.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "5cb2bb7dcd",
+  "url": "https://theprint.in/india/j-k-admin-imposes-restrictions-on-protests-rallies-without-prior-permission-for-2-months-in-doda/3116061/",
+  "title": "J-K: Admin imposes restrictions on protests, rallies without prior permission for 2 months in Doda",
+  "outlet": "ThePrint",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Mehraj Malik"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2330,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "jk-gmc-staff-2026",
+    "new_movement": null,
+    "summary": "Jammu and Kashmir authorities imposed two-month restrictions on unauthorised protests and rallies in Doda district, citing public order concerns, amid ongoing doctor strikes demanding an apology from MLA Mehraj Malik for alleged misconduct.",
+    "facts": [
+      {
+        "claim": "Jammu and Kashmir authorities imposed two-month restrictions on unauthorised protests and rallies in Doda district",
+        "quote": "Authorities in Jammu and Kashmir’s Doda district have prohibited organising protests, dharnas, demonstrations, rallies and public gatherings without prior permission for two months, citing concerns over public order and traffic movement."
+      },
+      {
+        "claim": "amid ongoing doctor strikes demanding an apology from MLA Mehraj Malik for alleged misconduct",
+        "quote": "Aam Aadmi Party’s Doda MLA Mehraj Malik is facing allegations of intimidation from doctors at Government Medical College (GMC), Doda, who have launched an indefinite strike. The development comes over a year after a senior doctor lodged a complaint accusing him of harassment and gendered threats."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Jammu and Kashmir authorities imposed two-month restrictions on unauthorised protests and rallies in Doda district, citing public order concerns, amid ongoing doctor strikes demanding an apology from MLA Mehraj Malik for alleged misconduct.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

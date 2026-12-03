@@ -1,0 +1,63 @@
+{
+  "id": "2f60a15917",
+  "url": "https://www.nationalheraldindia.com/national/uppsc-protests-pcs-2026-exam-postponement-high-court-appeal",
+  "title": "UPPSC faces 3rd day of protests as it insists on 6 Dec exam, moves HC",
+  "outlet": "National Herald",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Aspirants in Uttar Pradesh protest over UPPSC's insistence on holding PCS-2026 exams on 6 December despite court orders canceling previous results due to reservation errors.",
+    "facts": [
+      {
+        "claim": "Aspirants demand postponement of PCS-2026 prelims",
+        "quote": "Students step up protests in Prayagraj and Lucknow, demanding that the preliminary examination scheduled for 6 December be postponed."
+      },
+      {
+        "claim": "UPPSC challenges high court orders canceling PCS-2025 and APO-2025 results",
+        "quote": "UPPSC challenges the high court orders cancelling the results of the PCS-2025 and APO-2025 examinations."
+      },
+      {
+        "claim": "Court found 5,640 candidates excluded from general/unreserved category despite scoring equal to last selected candidate",
+        "quote": "The court observed that 5,640 candidates had been excluded from the general/unreserved category at the preliminary examination stage despite securing marks equal to or higher than those obtained by the last selected candidate in the unreserved category."
+      },
+      {
+        "claim": "Court quashed UPPSC's 2020 memorandum on reservation categories",
+        "quote": "The court struck down the memorandum, holding that the commission did not have the legislative competence to issue it."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "UPPSC filed a special appeal in Allahabad High Court to challenge orders canceling PCS-2025 and APO-2025 results due to reservation errors, which led to student protests demanding postponement of PCS-2026 exams.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Students step up protests in Prayagraj and Lucknow, demanding that the prelimina”",
+        "quote not in article: “UPPSC challenges the high court orders cancelling the results of the PCS-2025 an”",
+        "quote not in article: “The court observed that 5,640 candidates had been excluded from the general/unre”",
+        "quote not in article: “The court struck down the memorandum, holding that the commission did not have t”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

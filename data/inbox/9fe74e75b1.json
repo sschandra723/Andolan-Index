@@ -1,0 +1,104 @@
+{
+  "id": "9fe74e75b1",
+  "url": "https://www.thehindu.com/news/cities/Madurai/aiadmk-protests-against-deteriorating-law-and-order-price-rise/article71774369.ece",
+  "title": "AIADMK protests against ‘deteriorating law and order’, price rise",
+  "outlet": "The Hindu",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "price rise"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1555,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "tn-thiruparankundram-deepam-2026",
+    "new_movement": null,
+    "summary": "AIADMK leaders protested in Madurai district against TVK-led Tamil Nadu government over deteriorating law and order, price rises, and unfulfilled election promises.",
+    "facts": [
+      {
+        "claim": "AIADMK functionaries staged protests across Madurai district",
+        "quote": "The AIADMK functionaries, led by senior leaders, on Thursday staged protests across Madurai district against the TVK-led State government for the deteriorating law and order situation and price rise."
+      },
+      {
+        "claim": "Former Ministers Sellur K. Raju and R.B. Udhayakumar led protests at Munichalai and Uchampatti",
+        "quote": "Former Ministers Sellur K. Raju and R.B. Udhayakumar led the protests at Munichalai and Uchampatti respectively"
+      },
+      {
+        "claim": "Senior leader V.V. Rajan Chellappa led protest at Thirupparankundram",
+        "quote": "senior leader V.V. Rajan Chellappa led the protest at Thirupparankundram in the district"
+      },
+      {
+        "claim": "Hundreds of party functionaries joined the protests",
+        "quote": "Hundreds of party functionaries joined the protests."
+      },
+      {
+        "claim": "AIADMK leaders said there was a lack of safety for women in the State",
+        "quote": "The AIADMK leaders said there was a lack of safety for women in the State."
+      },
+      {
+        "claim": "Drug menace led to increase in heinous crimes such as murders, robberies, and sexual assaults",
+        "quote": "The drug menace in the State had led to an increase in heinous crimes such as murders, robberies, and sexual assaults."
+      },
+      {
+        "claim": "School and college students affected by drug menace",
+        "quote": "School and college students had been affected by the drug menace, they alleged."
+      },
+      {
+        "claim": "TVK-led government failed to fulfil election promises",
+        "quote": "They said the TVK-led State government had failed to fulfil its election promises"
+      },
+      {
+        "claim": "Prices of essential commodities rose sharply in last few months",
+        "quote": "the prices of the essential commodities had risen sharply in the last few months"
+      },
+      {
+        "claim": "Tamil Nadu suffered industrial setbacks and major companies shifting operations to neighbouring States",
+        "quote": "Tamil Nadu also suffered industrial setbacks and major companies were shifting their operations to the neighbouring States, they said."
+      },
+      {
+        "claim": "Schemes launched under AIADMK regime being renamed and reintroduced",
+        "quote": "the schemes launched under the AIADMK regime were being renamed and reintroduced"
+      },
+      {
+        "claim": "TVK-led government had not introduced new schemes for welfare of people",
+        "quote": "the TVK-led government had not introduced any new schemes for the welfare of the people"
+      },
+      {
+        "claim": "No investment plan announced for Madurai region",
+        "quote": "No investment plan had been announced for Madurai region, they said."
+      },
+      {
+        "claim": "Unannounced power cuts increasing",
+        "quote": "They said unannounced power cuts had been increasing."
+      },
+      {
+        "claim": "Farmers, particularly in delta region, being ignored by State government",
+        "quote": "Farmers, particularly in the delta region, were being ignored by the State government, the protesters added."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AIADMK leaders protested against TVK-led Tamil Nadu government over deteriorating law and order, price rises, and unfulfilled election promises.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "15/15",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

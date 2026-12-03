@@ -1,0 +1,54 @@
+{
+  "id": "278786596a",
+  "url": "https://www.thehindu.com/news/national/kerala/suspended-sfi-activists-at-sanskrit-varsity-to-approach-supreme-court-against-division-bench-ruling/article71772908.ece",
+  "title": "Suspended SFI activists at Sanskrit varsity to approach Supreme Court against Division Bench ruling",
+  "outlet": "The Hindu",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Kalady"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1177,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "sanskrit-university-kalady-2026",
+    "new_movement": null,
+    "summary": "SFI activists at Sree Sankaracharya University of Sanskrit in Kalady plan to approach the Supreme Court after a Kerala High Court Division Bench overturned a Single Bench order that revoked their suspension.",
+    "facts": [
+      {
+        "claim": "SFI activists at Sree Sankaracharya University of Sanskrit in Kalady plan to approach the Supreme Court",
+        "quote": "The suspended activists of the Students’ Federation of India (SFI) at the Sree Sankaracharya University of Sanskrit, Kalady, will approach the Supreme Court against the decision of a Division Bench of the Kerala High Court that set aside a Single Bench order revoking their suspension"
+      },
+      {
+        "claim": "a Kerala High Court Division Bench overturned a Single Bench order that revoked their suspension",
+        "quote": "the decision of a Division Bench of the Kerala High Court that set aside a Single Bench order revoking their suspension"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "SFI activists at Sree Sankaracharya University of Sanskrit in Kalady were suspended by university authorities and later had their suspension revoked by a Single Bench of the Kerala High Court, but a Division Bench of the Kerala High Court set aside that order, prompting the activists to seek Supreme Court intervention.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "name “Kerala High Court Division Bench” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -46,10 +46,15 @@ jobs:
           pr=$(gh pr list --head bot/inbox --state open --json number --jq '.[0].number // empty')
           if [ -z "$pr" ]; then echo "No open review; showing the waiting list on main."; exit 0; fi
           git fetch --no-tags --depth=1 origin bot/inbox
+          if ! files=$(bash .github/scripts/review-files.sh "$pr"); then
+            echo "::warning::Could not list the stories in pull request #$pr; showing only the waiting list on main."
+            exit 0
+          fi
           n=0
-          for f in $(gh pr diff "$pr" --name-only | grep -E '^data/inbox/[^/]+\.json$' || true); do
-            if git cat-file -e "FETCH_HEAD:$f" 2>/dev/null; then git show "FETCH_HEAD:$f" > "$f"; n=$((n + 1)); fi
-          done
+          while read -r status f; do
+            if [ -z "$f" ] || [ "$status" = removed ]; then continue; fi
+            git show "FETCH_HEAD:$f" > "$f"; n=$((n + 1))
+          done <<< "$files"
           echo "Added $n waiting stor(ies) from pull request #$pr"
           python -m andolan curate tidy
       - id: pages

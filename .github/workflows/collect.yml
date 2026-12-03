@@ -32,17 +32,23 @@ jobs:
       - name: Keep the stories already waiting in the open review
         # The review branch is rebuilt from main on every run. Bring back the stories the open pull request already
         # holds, with their drafts, so a story that has since dropped out of the news feeds is not lost.
+        # If GitHub cannot list every story in the review, this step stops the run, so the open review is never
+        # replaced by a shorter one. (Before December 2026 a failed listing was ignored, and 291 stories were lost.)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           pr=$(gh pr list --head bot/inbox --state open --json number --jq '.[0].number // empty')
           if [ -z "$pr" ]; then echo "No open review; starting from main."; exit 0; fi
           git fetch --no-tags --depth=1 origin bot/inbox
+          files=$(bash .github/scripts/review-files.sh "$pr")
           n=0
-          for f in $(gh pr diff "$pr" --name-only | grep -E '^data/inbox/[^/]+\.json$' || true); do
-            if git cat-file -e "FETCH_HEAD:$f" 2>/dev/null; then git show "FETCH_HEAD:$f" > "$f"; else rm -f "$f"; fi
+          while read -r status f old; do
+            [ -n "$f" ] || continue
+            if [ "$status" = removed ]; then rm -f "$f"; else git show "FETCH_HEAD:$f" > "$f"; fi
+            if [ "$status" = renamed ] && [ -n "$old" ]; then rm -f "$old"; fi
             n=$((n + 1))
-          done
+          done <<< "$files"
           echo "Kept $n inbox file(s) from pull request #$pr"
 
       - name: Collect candidates

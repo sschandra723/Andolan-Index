@@ -1,0 +1,50 @@
+{
+  "id": "5bb07ce3df",
+  "url": "https://www.thehindu.com/news/national/kerala/dyfi-protest-demanding-action-against-government-press-official-accused-of-rape/article71761291.ece",
+  "title": "DYFI protest demanding action against government press official accused of rape",
+  "outlet": "The Hindu",
+  "published": "2026-11-30",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 581,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Democratic Youth Federation of India staged a protest in front of the Government Press demanding action against a Deputy Superintendent accused of rape, following police booking of the official on charges of sexual exploitation.",
+    "facts": [
+      {
+        "claim": "The Democratic Youth Federation of India staged a protest in front of the Government Press",
+        "quote": "The Democratic Youth Federation of India (DYFI) on Monday staged a protest in front of the Government Press demanding stringent action against a Deputy Superintendent accused of demanding sexual favours from a woman in return for contract employment."
+      },
+      {
+        "claim": "accused of rape",
+        "quote": "They have booked the accused on charges of rape."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

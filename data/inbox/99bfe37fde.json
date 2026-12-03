@@ -1,0 +1,62 @@
+{
+  "id": "99bfe37fde",
+  "url": "https://www.theweek.in/news/india/2026/12/02/neha-bora-reelected-as-aisa-national-president-student-group-announces-march-to-parliament-against-delimitation-bill.html",
+  "title": "Neha Bora re-elected as AISA national president; group announces protest march to Parliament against delimitation bill",
+  "outlet": "The Week",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2203,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Neha Bora, re-elected AISA national president, announced a protest march against the delimitation bill and Special Intensive Revision (SIR) of electoral rolls, accusing the government of undermining democracy through these processes.",
+    "facts": [
+      {
+        "claim": "Neha Bora has been reappointed as the national president of the All India Students Association (AISA) for a second term after the 11th all-India conference held in Nagpur, Maharashtra.",
+        "quote": "Neha Bora has been reappointed as the national president of the All India Students Association (AISA) for a second term after the 11th all-India conference held in Nagpur, Maharashtra."
+      },
+      {
+        "claim": "The student party said, 'The conference re-elected Neha as All India President of AISA. She has been at the forefront of students' struggles for the past 10 years. Manish has been elected as the general secretary.'",
+        "quote": "The conference re-elected Neha as All India President of AISA. She has been at the forefront of students' struggles for the past 10 years."
+      },
+      {
+        "claim": "Bora took part in a 23-day hunger strike during the July protest and demanded the resignation of former union education minister Dharmendhra Pradhan.",
+        "quote": "Bora took part in a 23-day hunger strike during the July protest and demanded the resignation of former union education minister Dharmendhra Pradhan."
+      },
+      {
+        "claim": "A day after the Lok Sabha passed the delimitation bill, Bora called for a march to parliament on Wednesday. The march is set to begin at 3 p. Bora will lead the protest from Delhi’s Ramlila maidan at 3 pm against delimitation and he Special intensive Revision (SIR) of electoral rolls.",
+        "quote": "A day after the Lok Sabha passed the delimitation bill, Bora called for a march to parliament on Wednesday. The march is set to begin at 3 p. Bora will lead the protest from Delhi’s Ramlila maidan at 3 pm against delimitation and he Special intensive Revision (SIR) of electoral rolls."
+      },
+      {
+        "claim": "In a video message posted on X, Bora said that the government undermined democracy through the delimitation exercise and SIR. She alleged that both processes were being overseen by chief election commissioner Gyanesh Kumar.",
+        "quote": "In a video message posted on X, Bora said that the government undermined democracy through the delimitation exercise and SIR. She alleged that both processes were being overseen by chief election commissioner Gyanesh Kumar."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AISA, a student-led organization, is organizing a protest march against the delimitation bill and Special Intensive Revision (SIR) of electoral rolls, accusing the government of undermining democracy through these processes.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

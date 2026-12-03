@@ -1,0 +1,68 @@
+{
+  "id": "3e999319b0",
+  "url": "https://www.hindustantimes.com/india-news/cjp-announces-kya-bolti-keralam-event-in-kochi-on-december-6-saurav-das-ashutosh-ranka-to-attend-101796193531654.html",
+  "title": "CJP announces ‘Kya Bolti Keralam’ event in Kochi on December 6; Saurav Das, Ashutosh Ranka to attend",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": "anti-sir-2026",
+  "score": 3.0,
+  "matched": [
+    "Special Intensive Revision",
+    "=SIR",
+    "=CJP"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4603,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Cockroach Janta Party (CJP) announced a 'Kya Bolti Keralam' event in Kochi on December 6, following a previous anti-SIR protest there. The event aims to engage youth in addressing public issues as part of their nationwide campaign.",
+    "facts": [
+      {
+        "claim": "CJP announces ‘Kya Bolti Keralam’ event in Kochi on December 6",
+        "quote": "CJP announces ‘Kya Bolti Keralam’ event in Kochi on December 6; Saurav Das, Ashutosh Ranka to attend"
+      },
+      {
+        "claim": "CJP started its ‘Kya bolti hai public’ national campaign from Goa on November 22",
+        "quote": "The CJP started its ‘Kya bolti hai public’ national campaign from Goa on November 22 where a public meeting was held at Panjim Convention Centre."
+      },
+      {
+        "claim": "CJP held an anti-SIR protest in Kochi on November 7",
+        "quote": "The CJP also held an anti-Special Intensive Revision (SIR) protest in Kochi on November 7."
+      },
+      {
+        "claim": "The event will be held at Kochi's Kalamassery Town Hall over the weekend from 11 am",
+        "quote": "The event will be held at Kochi's Kalamassery Town Hall over the weekend from 11 am."
+      },
+      {
+        "claim": "CJP's co-convenor Ashutosh Ranka, Saurav Das, legal head Ratna Singh, national secretary Afreen Nawaz and south zone incharge Vijay Mallangi will be present at the event",
+        "quote": "CJP's co-convenor Ashutosh Ranka, Saurav Das, legal head Ratna Singh, national secretary Afreen Nawaz and south zone incharge Vijay Mallangi will be present at the event."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The CJP is a youth-led movement that has been conducting protests against the Special Intensive Revision (SIR) voter list recheck process, which they argue undermines democratic processes and voter rights.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

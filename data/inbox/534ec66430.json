@@ -1,0 +1,46 @@
+{
+  "id": "534ec66430",
+  "url": "https://www.indiatoday.in/india/video/dmk-mp-kanimozhi-residence-defaced-after-vandalism-in-delhi-ytvd-3052109-2026-12-02",
+  "title": "DMK MP Kanimozhi's Delhi residence defaced after opposition protests",
+  "outlet": "India Today",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1034,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Opposition protests defaced DMK MP Kanimozhi's Delhi residence with graffiti after posters targeting leaders who supported the women's reservation bill.",
+    "facts": [
+      {
+        "claim": "The residence of DMK MP Kanimozhi in Delhi was spray-painted with the words traitor and gaddar after opposition protests linked to the women's reservation bill.",
+        "quote": "The residence of DMK MP Kanimozhi in Delhi was spray-painted with the words traitor and gaddar after opposition protests linked to the women's reservation bill."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Opposition protests defaced DMK MP Kanimozhi's Delhi residence with graffiti after posters targeting leaders who supported the women's reservation bill.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "1/1",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

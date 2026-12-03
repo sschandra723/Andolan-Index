@@ -1,0 +1,52 @@
+{
+  "id": "6eac69bd97",
+  "url": "https://nagalandpost.com/cp-dimapur-bans-protests-rallies-till-dec-11/",
+  "title": "CP Dimapur bans protests, rallies till Dec 11",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2135,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Police in Dimapur banned protests and rallies until December 11, 2026, to ensure security for President Droupadi Murmu's visit and the Hornbill Festival.",
+    "facts": [
+      {
+        "claim": "Police in Dimapur banned protests and rallies until December 11, 2026",
+        "quote": "Dimapur Police Commissionerate has prohibited all forms of agitation, bandh, protest, procession, rally, dharna and unlawful assembly across Dimapur, Niuland and Chümoukedima from November 30 to December 11, 2026 in view of President of India Droupadi Murmu’s visit and the Hornbill Festival."
+      },
+      {
+        "claim": "to ensure security for President Droupadi Murmu's visit and the Hornbill Festival",
+        "quote": "In an order issued on November 30, Commissioner of Police (CP) Dimapur, James Kinghen, said the restrictions were necessary to ensure public order, safety and the smooth conduct of scheduled events amid heightened security arrangements."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Police banned protests in Dimapur to ensure security for President's visit and Hornbill Festival.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "name “President Droupadi Murmu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

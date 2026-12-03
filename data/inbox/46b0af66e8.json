@@ -1,0 +1,58 @@
+{
+  "id": "46b0af66e8",
+  "url": "https://www.hindustantimes.com/india-news/ncp-sp-delimitation-bill-live-updates-sharad-pawar-supriya-sule-rohit-pawar-centre-nda-india-bloc-parliament-lok-sabha-101796100455879.html",
+  "title": "Maharashtra Politics highlights: ATC clearance given to Congress MP Prashant Padole; yet to fly to Delhi",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress workers staged a dharna at Nagpur airport after a charter aircraft carrying MP Prashant Padole failed to receive ATC clearance, with Rahul Gandhi claiming the injured MP was being held hostage by the government despite a Supreme Court order.",
+    "facts": [
+      {
+        "claim": "Congress workers staged a dharna at Nagpur airport after a charter aircraft, carrying MP Prakash Padole, allegedly failed to receive clearance from Air Traffic Control (ATC), party leaders said on Tuesday.",
+        "quote": "Congress workers staged a dharna at Nagpur airport after a charter aircraft, carrying MP Prakash Padole, allegedly failed to receive clearance from Air Traffic Control (ATC), party leaders said on Tuesday."
+      },
+      {
+        "claim": "Rahul Gandhi claims MP Prashant Padole being kept ‘hostage’ at Nagpur airport, blames Amit Shah",
+        "quote": "Rahul Gandhi claims MP Prashant Padole being kept ‘hostage’ at Nagpur airport, blames Amit Shah"
+      },
+      {
+        "claim": "Maharashtra politics LIVE: Rahul Gandhi claims injured MP Prashant Padole not allowed to come to Delhi despite SC order",
+        "quote": "Maharashtra politics LIVE: Rahul Gandhi claims injured MP Prashant Padole not allowed to come to Delhi despite SC order"
+      },
+      {
+        "claim": "Padole suffered a head injury while travelling towards Dr Babasaheb Ambedkar International Airport in Nagpur with his brother and another person when their car hit a tree around 3.30am on Tuesday.",
+        "quote": "Padole suffered a head injury while travelling towards Dr Babasaheb Ambedkar International Airport in Nagpur with his brother and another person when their car hit a tree around 3.30am on Tuesday."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress MP Prashant Padole suffered a head injury in Nagpur and is being held at the airport despite a Supreme Court order allowing him to travel to Delhi for delimitation vote proceedings.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

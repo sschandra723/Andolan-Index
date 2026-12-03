@@ -1,0 +1,56 @@
+{
+  "id": "812ed85b6d",
+  "url": "https://www.thehindu.com/news/national/karnataka/60-organisations-plan-to-protest-near-suvarna-soudha-during-belagavi-session/article71764932.ece",
+  "title": "60 organisations plan to protest near Suvarna Soudha during Belagavi Session",
+  "outlet": "The Hindu",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2519,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "karnataka-sugarcane-2025",
+    "new_movement": null,
+    "summary": "Over 60 organisations plan to protest near Suvarna Soudha in Belagavi during the Winter Session, demanding government intervention on sugarcane pricing including Minimum Support Price and State Advised Price.",
+    "facts": [
+      {
+        "claim": "Over 60 organisations with various demands are expected to hold protest meetings near Suvarna Vidhana Soudha during the nine-day Winter Session in Belagavi",
+        "quote": "Over 60 organisations with various demands are expected to hold protest meetings near Suvarna Vidhana Soudha during the nine-day Winter Session in Belagavi."
+      },
+      {
+        "claim": "Farmer organisations are among the major groups planning the demonstrations, with three separate outfits seeking government intervention on sugarcane pricing",
+        "quote": "Farmer organisations are among the major groups planning the demonstrations, with three separate outfits seeking government intervention on sugarcane pricing."
+      },
+      {
+        "claim": "Their primary demands include fixing a suitable Minimum Support Price (MSP) and State Advised Price (SAP) for sugarcane growers across Karnataka",
+        "quote": "Their primary demands include fixing a suitable Minimum Support Price (MSP) and State Advised Price (SAP) for sugarcane growers across Karnataka."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Farmer groups in north Karnataka have previously protested over sugarcane pricing, with the state offering Rs 3,300 per tonne while farmers demanded Rs 3,500 after harvesting and transport costs.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

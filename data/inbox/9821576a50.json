@@ -1,0 +1,56 @@
+{
+  "id": "9821576a50",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/first-test-of-unity-as-farmers-firm-on-dec-2-protest-at-haryana-cm-s-residence-101796069542037.html",
+  "title": "First test of unity as farmers firm on Dec 2 protest at Haryana CM’s residence",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-01",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3696,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "karnataka-sugarcane-2025",
+    "new_movement": null,
+    "summary": "Farmers in Haryana are preparing for a December 2 protest at the chief minister's residence demanding ₹600 sugarcane price, following a government increase from ₹415 to ₹430 per quintal this year.",
+    "facts": [
+      {
+        "claim": "Farmers in Haryana are preparing for a December 2 protest at the chief minister's residence",
+        "quote": "farmers will begin the month with their scheduled gherao of the chief minister’s residence in Kurukshetra on December 2"
+      },
+      {
+        "claim": "Farmers demand ₹600 sugarcane price",
+        "quote": "If cane prices are not increased by ₹600 per quintal, hundreds of farmers will march to Kurukshetra on December 2"
+      },
+      {
+        "claim": "Government increased sugarcane price from ₹415 to ₹430 per quintal this year",
+        "quote": "The government increased the SAP of sugarcane from ₹415 last year to ₹430 per quintal this year"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Farmers in Haryana have formed a unified protest group after previously divided factions joined hands to demand higher sugarcane prices.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

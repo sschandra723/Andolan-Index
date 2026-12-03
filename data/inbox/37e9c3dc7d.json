@@ -1,0 +1,58 @@
+{
+  "id": "37e9c3dc7d",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/advocates-launch-relay-hunger-strike-in-ongole-against-night-courts-proposal/article71761834.ece",
+  "title": "Advocates launch relay hunger strike in Ongole against ‘Night Courts’ proposal",
+  "outlet": "The Hindu",
+  "published": "2026-11-30",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "relay hunger strike"
+  ],
+  "alternatives": [
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1284,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Ongole Bar Association launched a relay hunger strike against the proposal to establish Night (Evening) Courts, following a state-level meeting where 100 delegates from 13 districts resolved to continue the agitation until the High Court withdraws the proposal.",
+    "facts": [
+      {
+        "claim": "The Ongole Bar Association launched a relay hunger strike in front of the District Court Complex",
+        "quote": "They started a relay hunger strike in front of the District Court Complex."
+      },
+      {
+        "claim": "The agitation follows the State-level emergency meeting of advocates held on November 28 at the Bezwada Bar Association Hall, where presidents, secretaries, and representatives from 13 districts – totaling around 100 delegates – participated alongside Bar Council members",
+        "quote": "They started a relay hunger strike in front of the District Court Complex. The agitation follows the State-level emergency meeting of advocates held on November 28 at the Bezwada Bar Association Hall, where presidents, secretaries, and representatives from 13 districts – totaling around 100 delegates – participated alongside Bar Council members."
+      },
+      {
+        "claim": "The State-level meeting unanimously resolved not to halt the agitation until the High Court completely withdraws the Night Courts proposal",
+        "quote": "The State-level meeting unanimously resolved not to halt the agitation until the High Court completely withdraws the Night Courts proposal."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Ongole Bar Association is protesting against the proposal to establish Night (Evening) Courts, which they argue will compromise the health, safety, and lives of advocates without reducing case pendency.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "57ab142f73",
+  "url": "https://www.hindustantimes.com/india-news/manipur-bjp-workers-booked-for-assaulting-woman-asp-2-policemen-during-protest-101796210271542.html",
+  "title": "Manipur BJP workers booked for assaulting woman ASP, 2 policemen during protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Manipur"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3943,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Manipur police booked BJP workers for assaulting a woman police officer and two sub-inspectors during a protest in Imphal over delimitation and women's bills. Police suspended four officers for failing to prevent Congress protesters from staging a demonstration.",
+    "facts": [
+      {
+        "claim": "police booked BJP workers for assaulting a woman police officer and two sub-inspectors",
+        "quote": "A case has been registered against those BJP workers for assaulting on-duty police personnel"
+      },
+      {
+        "claim": "police suspended four officers for failing to prevent Congress protesters from staging a demonstration",
+        "quote": "Meanwhile, four police personnel were suspended for reportedly failing to prevent Congress protesters from staging a demonstration in front of the BJP office"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP workers and Congress protesters clashed in Imphal over delimitation and women's bills, leading to police interventions and suspensions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

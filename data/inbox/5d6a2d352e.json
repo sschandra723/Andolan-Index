@@ -1,0 +1,62 @@
+{
+  "id": "5d6a2d352e",
+  "url": "https://www.greaterkashmir.com/world/israeli-opposition-leader-on-the-verge-of-forming-new-government-12859642",
+  "title": "Israeli opposition leader on the verge of forming new government",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-02",
+  "collected": "2026-12-02",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3200,
+    "fetch_note": null,
+    "drafted": "2026-12-02",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Israeli opposition leader Gadi Eisenkot is close to forming a new government to replace Netanyahu but faces challenges in securing a majority, with possible partnerships with Arab-led parties or ultra-Orthodox groups.",
+    "facts": [
+      {
+        "claim": "Eisenkot appeared on the verge of forming a new government",
+        "quote": "Israeli opposition leader Gadi Eisenkot appeared on the verge of forming a new government on Wednesday and unseating Benjamin Netanyahu, Israel's longest-serving prime minister."
+      },
+      {
+        "claim": "Eisenkot has reached agreements with all the party leaders in the opposition bloc",
+        "quote": "Eisenkot said Tuesday that he had reached agreements with all the party leaders in the opposition bloc, a mix of centre-right and more liberal politicians who ran on the promise to oust Netanyahu, to present a government to Israel's parliament for a vote."
+      },
+      {
+        "claim": "Eisenkot's bloc has 48 seats out of 120",
+        "quote": "Eisenkot's bloc has just 48 seats out of 120, and he's working behind closed doors to win over enough parties outside his bloc to hold a majority and form a government."
+      },
+      {
+        "claim": "Arab-led parties won 19 seats",
+        "quote": "His most direct route to a majority would be to partner with Arab-led parties, which, propelled by historic voter turnout among Israel's Palestinian citizens, won 19 seats."
+      },
+      {
+        "claim": "Eisenkot signed a coalition agreement with former Prime Minister Naftali Bennett's party",
+        "quote": "On Tuesday, Eisenkot signed a coalition agreement with former Prime Minister Naftali Bennett's party."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

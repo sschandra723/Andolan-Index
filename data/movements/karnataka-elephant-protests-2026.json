@@ -1,0 +1,63 @@
+{
+  "id": "karnataka-elephant-protests-2026",
+  "name": "Protests over elephant attacks and Operation Gaja in Hassan and Chikkamagaluru",
+  "short_name": "Hassan–Chikkamagaluru elephant protests",
+  "keywords": [
+    "elephant",
+    "elephants",
+    "Operation Gaja",
+    "Belur",
+    "Mudigere"
+  ],
+  "cause": "Environment",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Belur (Hassan district); Mudigere and N.R. Pura (Chikkamagaluru district)",
+  "locations": [
+    {
+      "name": "Belur",
+      "lat": 13.165,
+      "lon": 75.865
+    },
+    {
+      "name": "Mudigere",
+      "lat": 13.136,
+      "lon": 75.64
+    }
+  ],
+  "started": "2026-11-16",
+  "about": "People in Karnataka's Hassan and Chikkamagaluru districts have protested since mid-November over deaths and crop damage caused by wild elephants. Hundreds protested in Belur after two people were killed in three days, and farmers in N.R. Pura held a bandh after a farmer was killed. In Chikkamagaluru, residents, the BJP and the JD(S) opposed Operation Gaja, the Forest Department's plan to move 56 elephants from Hassan's coffee estates to Bhadra; Mudigere MLA Nayana Motamma submitted her resignation in protest, and the plan has stalled.",
+  "demands": "Protection from elephant attacks in Hassan and Chikkamagaluru; no relocation of Hassan's elephants under Operation Gaja.",
+  "context": {
+    "question": "Why are people in Hassan and Chikkamagaluru protesting over elephants?",
+    "short": "Deaths in elephant attacks set off protests in Belur and N.R. Pura in November, while residents and legislators in Chikkamagaluru opposed Operation Gaja, a plan to move 56 elephants from Hassan's coffee estates to Bhadra.",
+    "explainer": [
+      "Hundreds protested in Belur on 16 November after two people were killed by elephants within three days in Belur taluk, demanding that the Forest Minister visit, and farmers' organisations held a bandh in N.R. Pura after a farmer was killed (The Hindu).",
+      "The Forest Department's Operation Gaja aims to move 56 elephants from Hassan's coffee estates to Bhadra. Residents of Mudigere taluk observed a bandh against it on 25 November, BJP and JD(S) workers protested at Kadabagere, and Congress MLA Nayana Motamma of Mudigere submitted her resignation; the plan has stalled (The Hindu, ThePrint, Hindustan Times).",
+      "Villagers in both districts say elephants still roam and damage crops, and were awaiting a meeting called by Forest Minister Ramalinga Reddy in Bengaluru (The Hindu)."
+    ],
+    "impact": [
+      "People in Hassan report deaths and crop losses from wild elephants, while residents of Chikkamagaluru oppose having Hassan's elephants moved to Bhadra (The Hindu, Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Karnataka elephant attack: Protesters want Forest Minister to visit Belur after two deaths in three days (The Hindu, 16 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/elephant-attack-protesters-want-forest-minister-visit-belur-after-two-deaths-in-three-days/article71707406.ece"
+      },
+      {
+        "title": "Operation Gaja in Karnataka: People protest in Mudigere, observe bandh (The Hindu, 25 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/operation-gaja-in-karnataka-people-protest-in-mudigere-observe-bandh/article71741344.ece"
+      },
+      {
+        "title": "Karnataka Congress MLA submits resignation over elephant relocation row, 2 others threaten to quit (ThePrint, 24 November 2026)",
+        "url": "https://theprint.in/india/karnataka-congress-mla-submits-resignation-over-elephant-relocation-row-2-others-threaten-to-quit/3107106/"
+      },
+      {
+        "title": "Driven out of forests, 56 displaced elephants run into politics in Karnataka (Hindustan Times, 26 November 2026)",
+        "url": "https://www.hindustantimes.com/india-news/driven-out-of-forests-56-displaced-elephants-run-into-politics-in-karnataka-101795711595250.html"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

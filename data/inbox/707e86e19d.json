@@ -1,0 +1,58 @@
+{
+  "id": "707e86e19d",
+  "url": "https://www.thehindu.com/news/national/kerala/land-rights-collective-to-stage-day-and-night-protest-against-proposed-land-reforms-20-in-thiruvananthapuram/article71757953.ece",
+  "title": "Land rights collective to stage day-and-night protest against proposed ‘Land Reforms 2.0’ in Thiruvananthapuram",
+  "outlet": "The Hindu",
+  "published": "2026-11-29",
+  "collected": "2026-11-29",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1038,
+    "fetch_note": null,
+    "drafted": "2026-11-29",
+    "is_protest_in_india": true,
+    "movement": "keralam-lpst-rankholders-2026",
+    "new_movement": null,
+    "summary": "A land rights collective plans a day-and-night protest in Thiruvananthapuram demanding the state government halt its proposed 'Land Reforms 2.0' initiative, which activists claim is facilitating corporate ownership of plantation land at the expense of landless people.",
+    "facts": [
+      {
+        "claim": "Bhoo Avakasha Vikasana Samithi, a coalition of various groups advocating land rights, will organise a day-and-night protest in front of the Secretariat in Thiruvananthapuram, demanding that the State government shelve its proposed ‘Land Reforms 2.0’ initiative.",
+        "quote": "Bhoo Avakasha Vikasana Samithi, a coalition of various groups advocating land rights, will organise a day-and-night protest in front of the Secretariat in Thiruvananthapuram, demanding that the State government shelve its proposed ‘Land Reforms 2.0’ initiative."
+      },
+      {
+        "claim": "The protest will begin at 11 a.m. on Monday (November 30) and continue until December 1.",
+        "quote": "The protest will begin at 11 a.m. on Monday (November 30) and continue until December 1."
+      },
+      {
+        "claim": "In a statement issued here on Sunday (November 29), social activist and Bhoo Avakasha Vikasana Samithi chairperson M. Geethanandan alleged that the Congress-led United Democratic Front (UDF) government was making a concerted effort to legitimise existing illegal landholdings and facilitate the transfer of plantation land to corporate ownership, instead of taking over the land and handing it over to landless people.",
+        "quote": "In a statement issued here on Sunday (November 29), social activist and Bhoo Avakasha Vikasana Samithi chairperson M. Geethanandan alleged that the Congress-led United Democratic Front (UDF) government was making a concerted effort to legitimise existing illegal landholdings and facilitate the transfer of plantation land to corporate ownership, instead of taking over the land and handing it over to landless people."
+      },
+      {
+        "claim": "Mr. Geethanandan, who is also the general convener of the Ambedkarite Democratic Front (ADF), an umbrella organisation of over 50 outfits, said the government’s “anti-people” move was undermining the progress made by Keralam.",
+        "quote": "Mr. Geethanandan, who is also the general convener of the Ambedkarite Democratic Front (ADF), an umbrella organisation of over 50 outfits, said the government’s “anti-people” move was undermining the progress made by Keralam."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of ongoing land rights activism in Kerala, where the state government has proposed reforms that activists claim benefit corporate interests over landless communities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

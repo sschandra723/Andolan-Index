@@ -1,0 +1,56 @@
+{
+  "id": "attappady-infant-deaths-2026",
+  "name": "Protests over infant deaths in Attappady",
+  "short_name": "Attappady infant deaths protests",
+  "keywords": [
+    "Attappady",
+    "infant death",
+    "infant deaths"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Keralam"
+  ],
+  "places": "Attappady and Mannarkkad, Palakkad district",
+  "locations": [
+    {
+      "name": "Attappady",
+      "lat": 11.08,
+      "lon": 76.58
+    },
+    {
+      "name": "Mannarkkad",
+      "lat": 10.993,
+      "lon": 76.461
+    }
+  ],
+  "started": "2026-11",
+  "about": "Infant deaths among the tribal community of Attappady, in Keralam's Palakkad district, have led to protests against the UDF government. Opposition Leader Pinarayi Vijayan alleged in November that healthcare in Attappady had collapsed within six months of UDF rule and sought ₹5 lakh for each infant death. After another infant death, the DYFI and CPI(M) protested on 30 November, and the SFI marched to General Education Minister N. Shamsudheen's MLA office at Mannarkkad on 2 December.",
+  "demands": "Better healthcare for Attappady's tribal community and ₹5 lakh in compensation for each infant death.",
+  "context": {
+    "question": "Why are there protests over infant deaths in Attappady?",
+    "short": "Repeated infant deaths among Attappady's tribal community have led to protests by the DYFI, CPI(M) and SFI, and the opposition says healthcare there has collapsed under the UDF government.",
+    "explainer": [
+      "Opposition Leader Pinarayi Vijayan alleged on 18 November that the healthcare system in Attappady had collapsed within six months of UDF rule, and sought ₹5 lakh for each infant death (The Hindu).",
+      "After another infant death in the tribal community was reported, the DYFI and CPI(M) protested on 30 November, and SFI workers marched to the Mannarkkad MLA office of General Education Minister N. Shamsudheen on 2 December (Hindustan Times, The Hindu)."
+    ],
+    "impact": [
+      "Pinarayi Vijayan wants ₹5 lakh paid for each infant death (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Pinarayi flags healthcare crisis in Attappady, seeks ₹5 lakh for each infant death (The Hindu, 18 November 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/pinarayi-flags-healthcare-crisis-in-attappady-seeks-5-lakh-for-each-infant-death/article71716428.ece"
+      },
+      {
+        "title": "Another infant death in Keralam’s Attappady leads to protests by DYFI, CPI(M) (Hindustan Times, 30 November 2026)",
+        "url": "https://www.hindustantimes.com/cities/others/another-infant-death-in-keralam-s-attappady-leads-to-protests-by-dyfi-cpim-101796038012906.html"
+      },
+      {
+        "title": "Attappady infant deaths: SFI marches to Minister Shamsudheen’s office at Mannarkkad (The Hindu, 2 December 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/attappady-infant-deaths-sfi-marches-to-minister-shamsudheens-office-at-mannarkkad/article71768546.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

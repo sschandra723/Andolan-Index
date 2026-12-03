@@ -1,0 +1,47 @@
+{
+  "id": "obc-caste-census-2026",
+  "name": "OBC groups' protest over caste counting in Census 2027",
+  "short_name": "OBC caste census protest",
+  "keywords": [
+    "caste census",
+    "Census 2027",
+    "open-column",
+    "All India Caste Census Coordination Committee"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Delhi"
+  ],
+  "places": "Ramlila Maidan, New Delhi",
+  "locations": [
+    {
+      "name": "Ramlila Maidan, New Delhi",
+      "lat": 28.6385,
+      "lon": 77.231
+    }
+  ],
+  "started": "2026-11-28",
+  "about": "OBC associations from across the country, called by the All India Caste Census Coordination Committee, protested at Ramlila Maidan in New Delhi on 28 November against the method chosen for recording caste in Census 2027. They want a drop-down list of all castes instead of the open-column method, and resolved to boycott the census until the government changes it.",
+  "demands": "A drop-down list of all castes in Census 2027 instead of the open-column method.",
+  "context": {
+    "question": "Why are OBC groups threatening to boycott Census 2027?",
+    "short": "OBC associations protested at Ramlila Maidan on 28 November against Census 2027's open-column method of recording caste, demanding a drop-down list of all castes, and resolved to boycott the census until it changes.",
+    "explainer": [
+      "The All India Caste Census Coordination Committee called OBC associations from across the country to Ramlila Maidan on 28 November, demanding that Census 2027 record caste through a drop-down list of all castes rather than an open column, and invited leaders such as YSR Congress president Y.S. Jagan Mohan Reddy. At the protest the associations resolved to boycott the census until the government changes the method (The Hindu, Times Now)."
+    ],
+    "impact": [
+      "The associations say they will boycott Census 2027 until the method of counting castes changes (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "OBC associations call for protest at Ramlila Maidan demanding drop-down for all castes in 2027 Census (The Hindu, 12 November 2026)",
+        "url": "https://www.thehindu.com/news/national/obc-associations-call-for-protest-at-ramlila-maidan-demanding-drop-down-for-all-castes-in-2027-census/article71694662.ece"
+      },
+      {
+        "title": "OBC associations stage protest, to boycott Census 2027 until Government changes caste count method (The Hindu, 28 November 2026)",
+        "url": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

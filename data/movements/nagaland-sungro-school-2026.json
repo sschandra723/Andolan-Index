@@ -1,0 +1,55 @@
+{
+  "id": "nagaland-sungro-school-2026",
+  "name": "Students' agitation over the teacher shortage at GHSS Sungro",
+  "short_name": "GHSS Sungro agitation",
+  "keywords": [
+    "Sungro",
+    "=LMRSU",
+    "Lotha Middle Range Students' Union"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Nagaland"
+  ],
+  "places": "Sungro range, Wokha district",
+  "locations": [
+    {
+      "name": "Wokha",
+      "lat": 26.1,
+      "lon": 94.26
+    }
+  ],
+  "started": "2026-11-02",
+  "about": "Students, village councils and civil society groups of the Sungro range in Nagaland's Wokha district began an agitation on 2 November over an acute shortage of teachers at Government Higher Secondary School (GHSS) Sungro. The Lotha Middle Range Students' Union (LMRSU) resumed it on 9 November, closing 32 government higher secondary schools and an SDEO office; the Department of School Education posted a stopgap political science teacher, and the union paused the agitation on 11 November, warning of a fresh stir.",
+  "demands": "Enough teachers posted at GHSS Sungro.",
+  "context": {
+    "question": "Why did students in Nagaland's Wokha district shut schools?",
+    "short": "Students and village bodies of the Sungro range agitated in November over an acute shortage of teachers at GHSS Sungro, closing 32 government schools before pausing the stir when a stopgap teacher was posted.",
+    "explainer": [
+      "Students, village councils and civil society organisations under the Sungro range launched an agitation on 2 November over the shortage of teaching staff at GHSS Sungro. The Lotha Middle Range Students' Union resumed it as phase II on 9 November, closing 32 government higher secondary schools and an SDEO office (Nagaland Post).",
+      "The Department of School Education decided to post a postgraduate political science teacher at the school as a stopgap, and the LMRSU paused the agitation, warning of a fresh stir (Nagaland Post)."
+    ],
+    "impact": [
+      "The phase-II agitation closed 32 government higher secondary schools and an SDEO office; the department responded by posting a stopgap teacher (Nagaland Post)."
+    ],
+    "sources": [
+      {
+        "title": "GHSS Sungro students stir over teacher shortage (Nagaland Post, 3 November 2026)",
+        "url": "https://nagalandpost.com/ghss-sungro-students-stir-over-teacher-shortage/"
+      },
+      {
+        "title": "LMRSU agitation: 32 Govt HSS, SDEO office closed (Nagaland Post, 10 November 2026)",
+        "url": "https://nagalandpost.com/lmrsu-agitation-32-govt-hss-sdeo-office-closed/"
+      },
+      {
+        "title": "DoSE approves stopgap teacher for GHSS Sungro (Nagaland Post, 10 November 2026)",
+        "url": "https://nagalandpost.com/dose-approves-stopgap-teacher-for-ghss-sungro/"
+      },
+      {
+        "title": "LMRSU pauses phase-II agitation, warns of fresh stir (Nagaland Post, 11 November 2026)",
+        "url": "https://nagalandpost.com/lmrsu-pauses-phase-ii-agitation-warns-of-fresh-stir/"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

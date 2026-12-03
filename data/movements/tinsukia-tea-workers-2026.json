@@ -1,0 +1,62 @@
+{
+  "id": "tinsukia-tea-workers-2026",
+  "name": "Tinsukia tea workers' protests over land rights, wages and safety",
+  "short_name": "Tinsukia tea workers' protests",
+  "keywords": [
+    "tea workers",
+    "tea garden workers",
+    "=ATTSA",
+    "Talup",
+    "Baghjan Tea Estate"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Assam"
+  ],
+  "places": "Doomdooma and Talap, Tinsukia district",
+  "locations": [
+    {
+      "name": "Doomdooma",
+      "lat": 27.56,
+      "lon": 95.56
+    },
+    {
+      "name": "Tinsukia",
+      "lat": 27.49,
+      "lon": 95.36
+    }
+  ],
+  "started": "2026-11-11",
+  "about": "Tea garden workers in Assam's Tinsukia district have protested since 11 November for residential land rights, Scheduled Tribe status and higher wages, at the Baghjan Tea Estate and in an ATTSA sit-in outside the Deputy Commissioner's office. After a 45-year-old worker died in a roller machine at the Talup Tea Estate factory on 20 November, the ATTSA began a sit-in at Talap demanding stronger safety measures in tea factories.",
+  "demands": "Residential land rights and Scheduled Tribe status for tea workers; a wage rise; stronger safety measures in tea factories.",
+  "context": {
+    "question": "Why are tea workers protesting in Assam's Tinsukia district?",
+    "short": "Tea workers in Tinsukia have protested since 11 November for land rights, ST status and higher wages, and, after a worker died in a factory machine on 20 November, for safer tea factories.",
+    "explainer": [
+      "Hundreds of tea garden workers, many of them women, protested outside the factory gate of the Baghjan Tea Estate on 11 November for land rights and a wage rise, and the ATTSA held a sit-in outside the Deputy Commissioner's office on 18 November for land rights, ST status and higher wages (Northeast Now).",
+      "On 20 November a 45-year-old worker died after being trapped in a roller machine at the Talup Tea Estate factory, setting off protests. A sit-in at Talap demanding stronger workplace safety in tea factories was in its seventh day on 27 November (Northeast Now)."
+    ],
+    "impact": [
+      "A worker died after being trapped in a roller machine at the Talup Tea Estate factory (Northeast Now)."
+    ],
+    "sources": [
+      {
+        "title": "Assam: Tea workers stage protest in Tinsukia demanding land rights and wage hike (Northeast Now, 11 November 2026)",
+        "url": "https://nenow.in/north-east-news/assam/assam-tea-workers-stage-protest-in-tinsukia-demanding-land-rights-and-wage-hike.html"
+      },
+      {
+        "title": "Assam: ATTSA stages sit-in demanding land rights, ST status, wage hike in Tinsukia (Northeast Now, 18 November 2026)",
+        "url": "https://nenow.in/north-east-news/assam/assam-attsa-stages-sit-in-demanding-land-rights-st-status-wage-hike-in-tinsukia.html"
+      },
+      {
+        "title": "Assam: Tea worker dies in Tinsukia factory machine accident; protests erupt (Northeast Now, 20 November 2026)",
+        "url": "https://nenow.in/north-east-news/assam/assam-tea-worker-dies-in-tinsukia-factory-machine-accident-protests-erupt.html"
+      },
+      {
+        "title": "Assam: ATTSA protest enters seventh day over alleged tea factory safety lapses (Northeast Now, 27 November 2026)",
+        "url": "https://nenow.in/north-east-news/assam/assam-attsa-protest-enters-seventh-day-over-alleged-tea-factory-safety-lapses.html"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

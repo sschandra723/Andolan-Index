@@ -1,0 +1,48 @@
+{
+  "id": "up-lawyers-protection-act-2026",
+  "name": "Lucknow lawyers' protest for an Advocates Protection Act",
+  "short_name": "UP lawyers' protest",
+  "keywords": [
+    "Advocates Protection Act"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "places": "Near the Vidhan Sabha, Lucknow",
+  "locations": [
+    {
+      "name": "Vidhan Sabha, Lucknow",
+      "lat": 26.8433,
+      "lon": 80.9461
+    }
+  ],
+  "started": "2026-11-14",
+  "about": "Hundreds of lawyers marched in Lucknow on 14 November demanding that Uttar Pradesh bring in an Advocates Protection Act, among other demands. They breached several police barricades, held a sit-in near the Assembly gate and warned of a massive agitation if their demands were not met within 15 days.",
+  "demands": "An Advocates Protection Act for Uttar Pradesh, among other demands.",
+  "context": {
+    "question": "What are Uttar Pradesh's lawyers demanding?",
+    "short": "Hundreds of lawyers marched in Lucknow on 14 November for an Advocates Protection Act, breaching police barricades and warning of a bigger agitation if their demands were not met within 15 days.",
+    "explainer": [
+      "Hundreds of lawyers took to the streets of Lucknow on 14 November demanding the immediate implementation of an Advocates Protection Act in Uttar Pradesh. They breached several police barricades and held a sit-in near the Assembly gate, warning of a massive agitation if their demands were not met within 15 days (Free Press Journal, Hindustan Times, India Today)."
+    ],
+    "impact": [
+      "The lawyers gave the government 15 days to meet their demands (Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Lawyers in Lucknow protest for Advocates Protection Act and other demands (India Today, 14 November 2026)",
+        "url": "https://www.indiatoday.in/india/video/lawyers-protest-in-lucknow-demanding-advocates-protection-act-implementation-ytvd-3038808-2026-11-14"
+      },
+      {
+        "title": "Lawyers protest in Lucknow over Advocates Protection Act, other demands (Hindustan Times, 14 November 2026)",
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/lawyers-protest-in-lucknow-over-advocates-protection-act-other-demands-101794664875239.html"
+      },
+      {
+        "title": "UP Lawyers Demand Advocates Protection Act, Breach Multiple Police Barricades During Lucknow Protest | Video (Free Press Journal, 14 November 2026)",
+        "url": "https://www.freepressjournal.in/india/up-lawyers-demand-advocates-protection-act-breach-multiple-police-barricades-during-lucknow-protest-video"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

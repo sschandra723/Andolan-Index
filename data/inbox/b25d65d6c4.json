@@ -1,0 +1,50 @@
+{
+  "id": "b25d65d6c4",
+  "url": "https://www.thehindu.com/news/cities/Kochi/cusat-employees-call-off-protest/article71761663.ece",
+  "title": "Cusat employees call off protest",
+  "outlet": "The Hindu",
+  "published": "2026-11-30",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 815,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kerala High Court quashed suspension of four Cochin University employees, ending their 19-day hunger strike protest.",
+    "facts": [
+      {
+        "claim": "The indefinite protest by Cochin University Employees’ Association (CUEA) against the suspension of four officials of Cochin University of Science and Technology (Cusat) was called off on Monday (November 30, 2026) after the Kerala High Court reportedly quashed their suspension.",
+        "quote": "The indefinite protest by Cochin University Employees’ Association (CUEA) against the suspension of four officials of Cochin University of Science and Technology (Cusat) was called off on Monday (November 30, 2026) after the Kerala High Court reportedly quashed their suspension."
+      },
+      {
+        "claim": "Employees had also observed a 19-day hunger strike to press the demand.",
+        "quote": "Employees had also observed a 19-day hunger strike to press the demand."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kerala High Court quashed suspension of four Cochin University employees, ending their 19-day hunger strike protest.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

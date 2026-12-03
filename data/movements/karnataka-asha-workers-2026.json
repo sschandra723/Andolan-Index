@@ -1,0 +1,61 @@
+{
+  "id": "karnataka-asha-workers-2026",
+  "name": "Karnataka ASHA workers' protest for higher pay",
+  "short_name": "Karnataka ASHA workers' protest",
+  "aliases": [
+    "ASHA workers' strike, Bengaluru"
+  ],
+  "keywords": [
+    "ASHA",
+    "ASHAs",
+    "Accredited Social Health Activist",
+    "honorarium"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Freedom Park, Bengaluru",
+  "locations": [
+    {
+      "name": "Freedom Park, Bengaluru",
+      "lat": 12.9766,
+      "lon": 77.5806
+    }
+  ],
+  "started": "2026-11-17",
+  "ended": "2026-11-29",
+  "about": "Thousands of Accredited Social Health Activists (ASHAs), under the Karnataka Rajya Samyuktha ASHA Karyakarteyara Sangha, protested day and night at Freedom Park in Bengaluru from 17 November, demanding a monthly honorarium of Rs 15,000. They rejected the government's assurances in two rounds of talks, and 17 workers were hospitalised by the sixth day. Chief Minister D.K. Shivakumar announced a Rs 2,000 rise from 1 January 2027, and the workers called off the 13-day agitation on 29 November after his office gave a written assurance.",
+  "demands": "A monthly honorarium of Rs 15,000 for ASHA workers.",
+  "context": {
+    "question": "Why did ASHA workers camp at Bengaluru's Freedom Park?",
+    "short": "Thousands of ASHA workers protested day and night at Freedom Park in Bengaluru for 13 days from 17 November, seeking Rs 15,000 a month. They ended the protest on 29 November after a written assurance of a Rs 2,000 rise.",
+    "explainer": [
+      "ASHA workers began an indefinite day-and-night protest at Freedom Park on 17 November, demanding a monthly honorarium of Rs 15,000. They rejected the Health Minister's assurance and the outcome of a second round of talks, and 17 were hospitalised by the sixth day (The Hindu, Deccan Herald).",
+      "Chief Minister D.K. Shivakumar spoke to them by video call from Japan and later said they could not 'blackmail' the government, and Agriculture Minister P.M. Narendra Swamy was criticised for saying the government could not give them 'necklaces'. AIDSO students protested in Dharwad, Mysuru, Kalaburagi and Vijayanagara districts in their support (The Hindu, Hindustan Times, ThePrint).",
+      "On 28 November Shivakumar announced a Rs 2,000 rise in the monthly honorarium from 1 January 2027. The workers stayed until his office gave a written assurance, and called off the 13-day agitation on 29 November (ThePrint, The Hindu)."
+    ],
+    "impact": [
+      "The government will raise the monthly honorarium by Rs 2,000 from 1 January 2027; the workers had sought Rs 15,000 a month (ThePrint, Deccan Herald)."
+    ],
+    "sources": [
+      {
+        "title": "ASHA workers launch indefinite protest; refuse to withdraw despite Health Minister’s assurance (The Hindu, 17 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/asha-workers-launch-indefinite-protest-refuse-to-withdraw-despite-health-ministers-assurance/article71712945.ece"
+      },
+      {
+        "title": "Rain or shine, ASHAs continue their protest seeking better pay (The Hindu, 25 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/bangalore/rain-or-shine-asha-workers-continue-their-protest-seeking-better-pay/article71742548.ece"
+      },
+      {
+        "title": "ASHA workers to continue protest despite K’taka govt announcing Rs 2,000 hike in monthly honorarium (ThePrint, 28 November 2026)",
+        "url": "https://theprint.in/india/asha-workers-to-continue-protest-despite-ktaka-govt-announcing-rs-2000-hike-in-monthly-honorarium/3112081/"
+      },
+      {
+        "title": "ASHA workers in Karnataka call off 13-day agitation after written assurance on honorarium hike (The Hindu, 29 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/bangalore/asha-workers-in-karnataka-call-off-13-day-agitation-after-written-assurance-on-honorarium-hike/article71757456.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

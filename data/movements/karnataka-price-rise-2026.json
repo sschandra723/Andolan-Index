@@ -1,0 +1,62 @@
+{
+  "id": "karnataka-price-rise-2026",
+  "name": "BJP and JD(S) protests against Karnataka's price hikes",
+  "short_name": "Karnataka price-rise protests",
+  "keywords": [
+    "price hike",
+    "price rise",
+    "milk price",
+    "bus fare",
+    "KSRTC fare"
+  ],
+  "cause": "Other",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Freedom Park, Bengaluru; Mysuru; Mandya; Yadgir",
+  "locations": [
+    {
+      "name": "Freedom Park, Bengaluru",
+      "lat": 12.9766,
+      "lon": 77.5806
+    },
+    {
+      "name": "Mysuru",
+      "lat": 12.2958,
+      "lon": 76.6394
+    }
+  ],
+  "started": "2026-11-11",
+  "about": "Karnataka's opposition BJP has protested since 11 November against the Congress government's price hikes, including for milk and KSRTC bus fares, starting at Freedom Park in Bengaluru under state president B.Y. Vijayendra and the opposition leaders in both Houses. Protests followed in Mysuru and Mandya, and the JD(S) held a motorcycle rally in Yadgir.",
+  "demands": "Roll back the increases in the prices of milk, bus fares and other goods and services.",
+  "context": {
+    "question": "Why are opposition parties protesting price rises in Karnataka?",
+    "short": "The BJP and the JD(S) have protested since 11 November against the Congress government's increases in milk prices, bus fares and other charges, with rallies in Bengaluru, Mysuru, Mandya and Yadgir.",
+    "explainer": [
+      "The BJP protested at Freedom Park in Bengaluru on 11 November against increases in the prices of goods and services, including milk, led by state president B.Y. Vijayendra, Assembly opposition leader R. Ashoka and Council opposition leader Chalavadi Narayanaswamy, and warned of a statewide campaign (The Hindu, Deccan Herald, Times of India).",
+      "JD(S) activists took out a motorcycle rally in Yadgir against the milk price and bus fare increases, and the BJP protested in Mandya and in several Assembly constituencies in Mysuru (The Hindu, Deccan Herald)."
+    ],
+    "impact": [
+      "The BJP accuses the Congress government of increasing the financial burden on ordinary people (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Price rise: BJP stages protest in Bengaluru; warns of Statewide campaign (The Hindu, 11 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/price-rise-in-karnataka-bjp-stages-protest-in-bengaluru-warns-of-statewide-campaign-if-hike-not-rolled-back/article71689469.ece"
+      },
+      {
+        "title": "BJP protests against Congress govt's recent price hikes in Karnataka (Deccan Herald, 11 November 2026)",
+        "url": "https://www.deccanherald.com/india/karnataka/bjp-protests-against-congress-govts-recent-price-hikes-in-karnataka-4214586"
+      },
+      {
+        "title": "JD(S) takes out bike rally in protest against milk price, bus fare hike (The Hindu, 12 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/jds-takes-out-bike-rally-in-protest-against-milk-price-bus-fare-hike/article71693535.ece"
+      },
+      {
+        "title": "Price rise, KSRTC fare hike trigger BJP protests in Mysuru (The Hindu, 25 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/price-rise-ksrtc-fare-hike-trigger-bjp-protests-in-mysuru/article71743324.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "jageshwar-sculptures-2026",
+  "name": "Protest against moving Jageshwar's sculptures to Delhi",
+  "short_name": "Jageshwar sculptures protest",
+  "keywords": [
+    "Jageshwar",
+    "Yuge Yugeen Bharat"
+  ],
+  "cause": "Other",
+  "states": [
+    "Uttarakhand"
+  ],
+  "places": "Jageshwar Museum, Almora district",
+  "locations": [
+    {
+      "name": "Jageshwar",
+      "lat": 29.638,
+      "lon": 79.855
+    }
+  ],
+  "started": "2026-11-28",
+  "about": "Villagers in Uttarakhand's Almora district protested on 28 November when a committee of the Archaeological Survey of India arrived at Jageshwar to assess ancient sculptures proposed for display at the 'Yuge Yugeen Bharat' museum in Delhi, and threatened an indefinite sit-in at the Jageshwar Museum if more than 274 sculptures were moved. The protests halted the assessment, and officials said no relocation is planned for now.",
+  "demands": "Keep Jageshwar's ancient sculptures in Jageshwar.",
+  "context": {
+    "question": "Why did villagers protest at Jageshwar?",
+    "short": "Villagers in Almora district protested on 28 November when an ASI team came to assess Jageshwar's ancient sculptures for a museum in Delhi. The protests halted the assessment, and officials say no move is planned now.",
+    "explainer": [
+      "An ASI committee arrived at Jageshwar in Almora district on 28 November for a preliminary assessment of sculptures proposed for display at the 'Yuge Yugeen Bharat' museum in Delhi. Villagers protested and threatened an indefinite sit-in outside the Jageshwar Museum if more than 274 ancient sculptures were moved (CNBCTV18, National Herald, The Hindu).",
+      "The protests halted the assessment, and officials said no shifting was planned (CNBCTV18, The Hindu)."
+    ],
+    "impact": [
+      "The ASI committee's assessment was halted, and officials say no relocation is planned now (CNBCTV18, The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Locals in Uttarakhand oppose relocation of Jageshwar’s ancient sculptures to Delhi; officials says no shifting planned (The Hindu, 28 November 2026)",
+        "url": "https://www.thehindu.com/news/national/uttarakhand/locals-in-uttarakhand-oppose-relocation-of-jageshwars-ancient-sculptures-to-delhi-officials-says-no-shifting-planned/article71755343.ece"
+      },
+      {
+        "title": "Protests halt ASI panel's assessment of Jageshwar sculptures for Delhi museum; no relocation now (CNBCTV18, 28 November 2026)",
+        "url": "https://www.cnbctv18.com/india/protests-halt-asi-panels-assessment-of-jageshwar-sculptures-for-delhi-museum-no-relocation-now-20043679.htm"
+      },
+      {
+        "title": "Almora villagers threaten indefinite protest over plan to move Jageshwar sculptures (National Herald, 28 November 2026)",
+        "url": "https://www.nationalheraldindia.com/national/almora-villagers-threaten-indefinite-protest-over-plan-to-move-jageshwar-sculptures"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

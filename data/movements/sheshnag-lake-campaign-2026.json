@@ -1,0 +1,56 @@
+{
+  "id": "sheshnag-lake-campaign-2026",
+  "name": "Campaign against road works near Sheshnag Lake",
+  "short_name": "Save Sheshnag campaign",
+  "keywords": [
+    "Sheshnag",
+    "Amarnath route",
+    "Amarnath Yatra track"
+  ],
+  "cause": "Environment",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "places": "Sheshnag Lake on the Amarnath route; Shankaracharya Hill, Srinagar",
+  "locations": [
+    {
+      "name": "Sheshnag Lake",
+      "lat": 34.093,
+      "lon": 75.496
+    },
+    {
+      "name": "Shankaracharya Hill, Srinagar",
+      "lat": 34.0767,
+      "lon": 74.84
+    }
+  ],
+  "started": "2026-11",
+  "about": "A public campaign in Kashmir opposes the use of heavy machinery to widen the Amarnath Yatra route near Sheshnag Lake, at about 3,590 metres. It has included a peaceful protest on Srinagar's Shankaracharya Hill and an online petition with more than 4,300 signatures. PDP chief Mehbooba Mufti, Peoples Conference president Sajad Lone and Dr Karan Singh have raised the alarm, while the J&K BJP accuses critics of 'selective environmental activism'.",
+  "demands": "Stop heavy machinery work near Sheshnag Lake and subject the Amarnath route widening to scientific scrutiny.",
+  "context": {
+    "question": "Why are Kashmiris campaigning to save Sheshnag Lake?",
+    "short": "Residents, activists and politicians in Kashmir oppose the use of heavy machinery to widen the Amarnath route near Sheshnag Lake, with a protest on Shankaracharya Hill and an online petition of more than 4,300 signatures.",
+    "explainer": [
+      "Heavy machinery is being used to widen the Amarnath Yatra route near Sheshnag Lake, at 3,590 metres. A growing public campaign against it has included a peaceful protest on Srinagar's Shankaracharya Hill, planned trail runs and an online petition with more than 4,300 signatures (Kashmir Observer, Greater Kashmir).",
+      "PDP chief Mehbooba Mufti protested against the machinery, Peoples Conference president Sajad Lone called the works an ecological disaster, and Dr Karan Singh said they threaten the fragile Himalayas. The J&K BJP accused critics of politicising the track widening (Greater Kashmir)."
+    ],
+    "impact": [
+      "Critics such as Sajad Lone call the construction near the lake an ecological disaster; the BJP says critics are politicising the yatra track widening (Greater Kashmir)."
+    ],
+    "sources": [
+      {
+        "title": "Sheshnag in Danger? Kashmir Rallies to Save Alpine Lake (Kashmir Observer, 24 November 2026)",
+        "url": "https://kashmirobserver.net/2026/11/24/sheshnag-in-danger-kashmir-rallies-to-save-alpine-lake/"
+      },
+      {
+        "title": "Sajad Lone urges scientific scrutiny of Sheshnag works, warns against NC-PDP blame game (Greater Kashmir, 25 November 2026)",
+        "url": "https://www.greaterkashmir.com/jammu-kashmir/sajad-lone-urges-scientific-scrutiny-of-sheshnag-works-warns-against-nc-pdp-blame-game-12839936"
+      },
+      {
+        "title": "J&K BJP slams ‘selective environmental activism’ (Greater Kashmir, 25 November 2026)",
+        "url": "https://www.greaterkashmir.com/jammu/jk-bjp-slams-selective-environmental-activism-12838991"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

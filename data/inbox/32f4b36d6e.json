@@ -1,0 +1,122 @@
+{
+  "id": "32f4b36d6e",
+  "url": "https://hyderabadmail.com/telangana-anm-candidates-protest-mhsrb-recruitment-results/",
+  "title": "Telangana ANM candidates stage indefinite protest over delayed MPHA (F) recruitment results",
+  "outlet": "hyderabadmail",
+  "published": "2026-11-30",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2373,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "up-nhm-staff-2026",
+    "new_movement": null,
+    "summary": "ANM candidates in Telangana began an indefinite protest demanding the release of delayed MPHA (F) recruitment results from the State Medical and Health Services Recruitment Board, backed by the All India Trade Union Congress.",
+    "facts": [
+      {
+        "claim": "ANM candidates began an indefinite protest outside the Telangana State Medical and Health Services Recruitment Board office in Koti",
+        "quote": "HYDERABAD: ANM candidates began an indefinite protest outside the Telangana State Medical and Health Services Recruitment Board office in Koti on Monday."
+      },
+      {
+        "claim": "They want the board to release results and complete hiring for Multi-Purpose Health Assistant (Female) posts",
+        "quote": "They want the board to release results and complete hiring for Multi-Purpose Health Assistant (Female) posts."
+      },
+      {
+        "claim": "Backed by the All India Trade Union Congress, the candidates said they would stay until the board published the final merit list and issued appointment orders",
+        "quote": "Backed by the All India Trade Union Congress, the candidates said they would stay until the board published the final merit list and issued appointment orders."
+      },
+      {
+        "claim": "AITUC State General Secretary M. Narasimha opened the protest",
+        "quote": "AITUC State General Secretary M. Narasimha opened the protest."
+      },
+      {
+        "claim": "State Vice-President Thota Ramanjaneyulu led the meeting",
+        "quote": "State Vice-President Thota Ramanjaneyulu led the meeting."
+      },
+      {
+        "claim": "Narasimha said the MHSRB issued a notice on July 27, 2023, for the MPHA (F) posts",
+        "quote": "Narasimha said the MHSRB issued a notice on July 27, 2023, for the MPHA (F) posts."
+      },
+      {
+        "claim": "He criticized the board for the delay. He said the final merit list had not been released, even though three years had passed since the notice and two years since the exam",
+        "quote": "He criticized the board for the delay. He said the final merit list had not been released, even though three years had passed since the notice and two years since the exam."
+      },
+      {
+        "claim": "Narasimha said the delay was harming thousands of job seekers who are waiting for work",
+        "quote": "Narasimha said the delay was harming thousands of job seekers who are waiting for work."
+      },
+      {
+        "claim": "In response, candidates have held nearly 22 peaceful protests at the board office under AITUC’s leadership since 2023",
+        "quote": "In response, candidates have held nearly 22 peaceful protests at the board office under AITUC’s leadership since 2023."
+      },
+      {
+        "claim": "Despite these protests, he said, officials had not changed their approach",
+        "quote": "Despite these protests, he said, officials had not changed their approach."
+      },
+      {
+        "claim": "Narasimha asked why officials had not released the final list. He said State Health Minister Damodara Raja Narasimha had promised that the results would come out and hiring would soon be complete",
+        "quote": "Narasimha asked why officials had not released the final list. He said State Health Minister Damodara Raja Narasimha had promised that the results would come out and hiring would soon be complete."
+      },
+      {
+        "claim": "Narasimha urged the government and the minister to step in and direct the board to act",
+        "quote": "Narasimha urged the government and the minister to step in and direct the board to act."
+      },
+      {
+        "claim": "Thota Ramanjaneyulu said ANMs provide vital health care in rural areas",
+        "quote": "Thota Ramanjaneyulu said ANMs provide vital health care in rural areas."
+      },
+      {
+        "claim": "For that reason, he said, delaying their appointments was unacceptable, especially when health services lacked staff",
+        "quote": "For that reason, he said, delaying their appointments was unacceptable, especially when health services lacked staff."
+      },
+      {
+        "claim": "He added that the protest would continue until the board released the final list and issued appointment orders",
+        "quote": "He added that the protest would continue until the board released the final list and issued appointment orders."
+      },
+      {
+        "claim": "Narasimha warned that candidates would step up their protest if the board did not release the final list soon",
+        "quote": "Narasimha warned that candidates would step up their protest if the board did not release the final list soon."
+      },
+      {
+        "claim": "He said they had faced three years of stress",
+        "quote": "He said they had faced three years of stress."
+      },
+      {
+        "claim": "As a result, they would bring Auxiliary Nurse Midwife(ANM) candidates from across the state into the protest",
+        "quote": "As a result, they would bring Auxiliary Nurse Midwife(ANM) candidates from across the state into the protest."
+      },
+      {
+        "claim": "M.S. Murthy, State President of the Telangana Medical Employees Union, and Boddupalli Kishan, AITUC Hyderabad District President, also spoke",
+        "quote": "M.S. Murthy, State President of the Telangana Medical Employees Union, and Boddupalli Kishan, AITUC Hyderabad District President, also spoke."
+      },
+      {
+        "claim": "Among the other participants were Bhoini Shyamala, State General Secretary of the Telangana State ANMs Association, State Secretaries Ashwini and Girija Reddy; and Vice-Presidents Gopamma, Kavitha, Radha, Shirisha, Shobharani, and Srilatha",
+        "quote": "Among the other participants were Bhoini Shyamala, State General Secretary of the Telangana State ANMs Association, State Secretaries Ashwini and Girija Reddy; and Vice-Presidents Gopamma, Kavitha, Radha, Shirisha, Shobharani, and Srilatha."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "ANM candidates in Telangana have been protesting for over three years since the MHSRB issued a notice for MPHA (F) posts in July 2023, demanding the release of recruitment results and completion of hiring.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "20/20",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

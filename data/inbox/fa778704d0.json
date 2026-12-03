@@ -1,0 +1,62 @@
+{
+  "id": "fa778704d0",
+  "url": "https://www.thehindu.com/news/national/karnataka/bjp-leaders-and-yuva-morcha-workers-stage-protest-in-front-of-kuvempu-university/article71761392.ece",
+  "title": "BJP leaders and Yuva Morcha workers stage protest in front of Kuvempu University",
+  "outlet": "The Hindu",
+  "published": "2026-11-30",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 916,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BJP Yuva Morcha members protested at Kuvempu University in Bhadravathi, alleging digital evaluation irregularities and delayed marks cards for BEd students.",
+    "facts": [
+      {
+        "claim": "BJP Yuva Morcha members staged a protest in front of Kuvempu University at Shankarghatta in Bhadravathi taluk on Monday (November 30)",
+        "quote": "Members of the BJP Yuva Morcha staged a protest in front of Kuvempu University at Shankarghatta in Bhadravathi taluk on Monday (November 30), alleging irregularities in the digital evaluation of answer scripts, delay in issuing marks cards and other issues."
+      },
+      {
+        "claim": "Led by legislator Araga Jnanendra and Dhananjay Sarji, district president of the BJP Yuva Morcha, party workers raised slogans against the university and demanded action against those responsible for the irregularities",
+        "quote": "Led by legislator Araga Jnanendra and Dhananjay Sarji, district president of the BJP Yuva Morcha, party workers raised slogans against the university and demanded action against those responsible for the irregularities."
+      },
+      {
+        "claim": "They alleged that the digital evaluation had many loopholes and that erratic evaluation had altered the scores of many students",
+        "quote": "They alleged that the digital evaluation had many loopholes and that erratic evaluation had altered the scores of many students."
+      },
+      {
+        "claim": "They also pointed to the delay in issuing marks cards to BEd students and alleged wrong entries on the UUCMS (University and College Management System), which left many students worried",
+        "quote": "They also pointed to the delay in issuing marks cards to BEd students and alleged wrong entries on the UUCMS (University and College Management System), which left many students worried."
+      },
+      {
+        "claim": "The protesters submitted a memorandum to Vice-Chancellor Sharath Ananthamurthy",
+        "quote": "The protesters submitted a memorandum to Vice-Chancellor Sharath Ananthamurthy."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP Yuva Morcha is a youth wing of the BJP that has been involved in various protests, including the one at Kuvempu University in Bhadravathi, Karnataka.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

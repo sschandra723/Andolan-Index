@@ -1,0 +1,68 @@
+{
+  "id": "f24f7d9981",
+  "url": "https://www.thehindu.com/news/national/karnataka/kumta-chalo-today-in-protest-against-hubballi-ankola-rail-project/article71757698.ece",
+  "title": "Kumta Chalo today in protest against Hubballi-Ankola rail project",
+  "outlet": "The Hindu",
+  "published": "2026-11-29",
+  "collected": "2026-11-29",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2506,
+    "fetch_note": null,
+    "drafted": "2026-11-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Akk Foundation Trust plans a Hubballi to Kumta Chalo protest to oppose the Hubballi-Ankola railway project, citing environmental and social impacts on Western Ghats ecosystems and farmer livelihoods.",
+    "facts": [
+      {
+        "claim": "Akk Foundation Trust will organise a Hubballi to Kumta Chalo programme on Monday to oppose the proposed Hubballi-Ankola railway project citing its potential impact on the Western Ghats, wildlife and the livelihood of farmers in the region.",
+        "quote": "The Akk Foundation Trust will organise a Hubballi to Kumta Chalo programme on Monday to oppose the proposed Hubballi-Ankola railway project citing its potential impact on the Western Ghats, wildlife and the livelihood of farmers in the region."
+      },
+      {
+        "claim": "The programme will include a signature campaign seeking the withdrawal of the project and an end to the land acquisition process.",
+        "quote": "The programme will include a signature campaign seeking the withdrawal of the project and an end to the land acquisition process."
+      },
+      {
+        "claim": "Mr. Arakeri said that the proposed railway line will pass through the ecologically sensitive Sharavathi Lion-tailed Macaque Sanctuary in the Western Ghats.",
+        "quote": "Mr. Arakeri said that the proposed railway line will pass through the ecologically sensitive Sharavathi Lion-tailed Macaque Sanctuary in the Western Ghats."
+      },
+      {
+        "claim": "He expressed concern that the project can affect the habitat of the endangered lion-tailed macaque as well as tigers, bears, Indian gaurs, wild dogs and the Great Indian Hornbill.",
+        "quote": "He expressed concern that the project can affect the habitat of the endangered lion-tailed macaque as well as tigers, bears, Indian gaurs, wild dogs and the Great Indian Hornbill."
+      },
+      {
+        "claim": "Citing the presence of rare plant and animal species in the region, he said that the construction of railway tracks, tunnels and other infrastructure will result in the felling of trees, fragmentation of forests and loss of wildlife habitats.",
+        "quote": "Citing the presence of rare plant and animal species in the region, he said that the construction of railway tracks, tunnels and other infrastructure will result in the felling of trees, fragmentation of forests and loss of wildlife habitats."
+      },
+      {
+        "claim": "He also expressed concern over the impact of land acquisition on agricultural land, plantations and the livelihoods of residents of villages in Hubballi, Kalghatgi, Yellapur and Ankola taluks.",
+        "quote": "He also expressed concern over the impact of land acquisition on agricultural land, plantations and the livelihoods of residents of villages in Hubballi, Kalghatgi, Yellapur and Ankola taluks."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Akk Foundation Trust opposes multiple infrastructure projects in the Western Ghats, including railway lines and hydroelectric projects, citing environmental risks and impacts on local communities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

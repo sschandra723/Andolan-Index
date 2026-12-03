@@ -1,0 +1,86 @@
+{
+  "id": "22cde94c96",
+  "url": "https://theshillongtimes.com/2026/11/30/buses-return-to-roads-stir-alive/",
+  "title": "Buses return to roads; stir alive",
+  "outlet": "The Shillong Times",
+  "published": "2026-11-30",
+  "collected": "2026-11-30",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2092,
+    "fetch_note": null,
+    "drafted": "2026-11-30",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "The Khasi Hills Bazar Bus Association (KHBBA) resumed bus services after temporarily suspending its agitation, but the dispute over relocating their parking area remains unresolved as they warn of stronger protests if the government interferes.",
+    "facts": [
+      {
+        "claim": "Bus services operated by the Khasi Hills Bazar Bus Association (KHBBA) will resume after the association temporarily suspended its agitation",
+        "quote": "Bus services operated by the Khasi Hills Bazar Bus Association (KHBBA) will resume after the association temporarily suspended its agitation"
+      },
+      {
+        "claim": "KHBBA general secretary Kyrshan Rynjah said on Saturday that the decision was taken to allow drivers to earn their livelihood and support their families ahead of the Christmas season",
+        "quote": "KHBBA general secretary Kyrshan Rynjah said on Saturday that the decision was taken to allow drivers to earn their livelihood and support their families ahead of the Christmas season"
+      },
+      {
+        "claim": "The move follows the state government’s decision to extend the deadline for street vendors operating in Motphran, GS Road and Iewmawlong to continue their businesses until the end of 2026",
+        "quote": "The move follows the state government’s decision to extend the deadline for street vendors operating in Motphran, GS Road and Iewmawlong to continue their businesses until the end of 2026"
+      },
+      {
+        "claim": "Rynjah stressed that the resumption of bus services should not be interpreted as a withdrawal of the agitation or a surrender before the government",
+        "quote": "Rynjah stressed that the resumption of bus services should not be interpreted as a withdrawal of the agitation or a surrender before the government"
+      },
+      {
+        "claim": "He cautioned the government against taking advantage of the association’s decision to resume operations and attempting to forcibly take over its existing parking area",
+        "quote": "He cautioned the government against taking advantage of the association’s decision to resume operations and attempting to forcibly take over its existing parking area"
+      },
+      {
+        "claim": "Rynjah said the association would continue to station buses at the designated parking site and maintain a round-the-clock presence to protect the area",
+        "quote": "Rynjah said the association would continue to station buses at the designated parking site and maintain a round-the-clock presence to protect the area"
+      },
+      {
+        "claim": "He warned that any interference with the association’s operations would trigger an intensified agitation",
+        "quote": "He warned that any interference with the association’s operations would trigger an intensified agitation"
+      },
+      {
+        "claim": "The KHBBA general secretary also said the government had yet to invite the association for talks to resolve the dispute",
+        "quote": "The KHBBA general secretary also said the government had yet to invite the association for talks to resolve the dispute"
+      },
+      {
+        "claim": "The association has formed a joint action committee (JAC), bringing together street vendors, the Jaintia Tourist Maxicab Association and other stakeholders to oppose the proposed relocation of buses from the existing parking area",
+        "quote": "The association has formed a joint action committee (JAC), bringing together street vendors, the Jaintia Tourist Maxicab Association and other stakeholders to oppose the proposed relocation of buses from the existing parking area"
+      },
+      {
+        "claim": "Meghalaya & Greater Shillong Progressive Hawkers and Street Vendors Association (MGSPHSVA) president Lin Marbaniang said street vendors had not agreed to the government’s decision to allot an alternative site for their businesses",
+        "quote": "Meghalaya & Greater Shillong Progressive Hawkers and Street Vendors Association (MGSPHSVA) president Lin Marbaniang said street vendors had not agreed to the government’s decision to allot an alternative site for their businesses"
+      },
+      {
+        "claim": "She maintained that the vendors were yet to accept the proposed relocation, indicating that the government’s extension of their deadline had done little to resolve the underlying dispute",
+        "quote": "She maintained that the vendors were yet to accept the proposed relocation, indicating that the government’s extension of their deadline had done little to resolve the underlying dispute"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Khasi Hills Bazar Bus Association (KHBBA) has resumed bus services after temporarily suspending its agitation, but the dispute over relocating their parking area remains unresolved as they warn of stronger protests if the government interferes.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "11/11",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

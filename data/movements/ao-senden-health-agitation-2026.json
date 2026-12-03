@@ -1,0 +1,46 @@
+{
+  "id": "ao-senden-health-agitation-2026",
+  "name": "Ao Senden's agitation over health department postings in Mokokchung",
+  "short_name": "Ao Senden health agitation",
+  "keywords": [
+    "Ao Senden",
+    "Mokokchung"
+  ],
+  "cause": "Other",
+  "states": [
+    "Nagaland"
+  ],
+  "places": "Chief Medical Officer's office, Mokokchung",
+  "locations": [
+    {
+      "name": "Mokokchung",
+      "lat": 26.322,
+      "lon": 94.513
+    }
+  ],
+  "started": "2026-10-21",
+  "ended": "2026-11-14",
+  "about": "Ao organisations, led by the Ao Senden, kept the Chief Medical Officer's office in Mokokchung closed from 21 October in an agitation over transfers and postings in the health department, allowing a three-day break in early November for child immunisation. The Ao Senden called off the agitation in mid-November after the Directorate of Health and Family Welfare met all its demands.",
+  "demands": "Action by the Directorate of Health and Family Welfare on transfers and postings in Mokokchung.",
+  "context": {
+    "question": "Why did Ao bodies shut the health office in Mokokchung?",
+    "short": "Ao organisations kept the Chief Medical Officer's office in Mokokchung closed from 21 October over health department transfers and postings, and called off the agitation in mid-November once their demands were met.",
+    "explainer": [
+      "Ao organisations closed the Chief Medical Officer's office in Mokokchung from 21 October over transfers and postings in the health department. They relaxed the closure for three days in early November so that child immunisation and medication could go ahead, and the Ao Senden called off the agitation after the Directorate of Health and Family Welfare met all its demands (Nagaland Post)."
+    ],
+    "impact": [
+      "The closure was relaxed for three days so that child immunisation and medication could go ahead (Nagaland Post)."
+    ],
+    "sources": [
+      {
+        "title": "Ao bodies relax ongoingagitation for three days (Nagaland Post, 4 November 2026)",
+        "url": "https://nagalandpost.com/ao-bodies-relax-ongoingagitation-for-three-days/"
+      },
+      {
+        "title": "Ao Senden calls off agitation after demands fulfilled (Nagaland Post, 14 November 2026)",
+        "url": "https://nagalandpost.com/ao-senden-calls-off-agitation-after-demands-fulfilled/"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

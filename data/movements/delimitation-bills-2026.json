@@ -1,0 +1,79 @@
+{
+  "id": "delimitation-bills-2026",
+  "name": "Protests against the delimitation and women's reservation bills",
+  "short_name": "Delimitation Bill protests",
+  "aliases": [
+    "Anti-delimitation protests",
+    "Delimitation Bill protest"
+  ],
+  "keywords": [
+    "delimitation",
+    "Delimitation Bill",
+    "132nd Amendment",
+    "Makar Dwar"
+  ],
+  "cause": "Elections",
+  "states": [
+    "Delhi",
+    "Maharashtra",
+    "Tamil Nadu",
+    "West Bengal",
+    "Andhra Pradesh"
+  ],
+  "places": "Parliament and Jantar Mantar, New Delhi; Dadar, Mumbai; Chennai; Kolkata",
+  "locations": [
+    {
+      "name": "Parliament House, New Delhi",
+      "lat": 28.6172,
+      "lon": 77.2082
+    },
+    {
+      "name": "Dadar, Mumbai",
+      "lat": 19.0178,
+      "lon": 72.8478
+    }
+  ],
+  "started": "2026-11-29",
+  "about": "The Centre introduced the Constitution (132nd Amendment) Bill and the Delimitation Bill in the Lok Sabha on 30 November 2026. The package would expand the Lok Sabha by 50%, to as many as 850 seats, redraw constituencies and bring in 33% reservation for women. Opposition MPs protested inside and outside Parliament as the Lok Sabha passed the bill on 1 December, and the Youth Congress, NSUI, AISA, Left parties and Marathi groups protested in Delhi, Mumbai, Chennai and Kolkata. The government says the exercise is needed to put women's reservation into effect and will not dilute SC and ST representation.",
+  "demands": "Withdrawal of the delimitation bills; women's groups want the 33% quota for women brought in at once, without waiting for delimitation.",
+  "context": {
+    "question": "Why are opposition groups protesting against the delimitation bills?",
+    "short": "The Centre's bills to expand the Lok Sabha to as many as 850 seats, redraw constituencies and bring in 33% reservation for women passed the Lok Sabha on 1 December amid opposition protests in Parliament and on the streets.",
+    "explainer": [
+      "The Constitution (132nd Amendment) Bill and the Delimitation Bill, introduced in the Lok Sabha on 30 November, would raise the House's maximum strength from 543 to 850, with up to 815 members from states and 35 from Union Territories, redraw constituencies and bring in 33% reservation for women in Parliament and state Assemblies (Kashmir Observer, Greater Kashmir, The Hindu).",
+      "Opposition MPs protested in the House and at Parliament's Makar Dwar. Leader of the Opposition Rahul Gandhi said he was told the House would go straight to the vote without his speech, and RJD MPs tore copies of the bill. The Lok Sabha passed it on 1 December with the DMK backing it (News9Live, Hindustan Times, Outlook India, The Hindu).",
+      "Outside Parliament, Mumbai Police detained Marathi Abhyas Kendra president Deepak Pawar and 28 others at Dadar on 29 November; about 100 women protested on Sansad Marg on 30 November against tying the women's quota to delimitation; NSUI marched to Jantar Mantar; and Youth Congress workers protested in Delhi, Chennai and Kolkata and wrote 'traitor' at DMK MP Kanimozhi's Delhi home. Police detained AISA president Neha Bora and others on a march to Parliament on 2 December (The Hindu, Deccan Herald, Outlook India, Scroll.in)."
+    ],
+    "impact": [
+      "The government says delimitation is needed to put women's reservation into effect, and Home Minister Amit Shah rejected concerns that it would dilute SC and ST representation (The Hindu). NSUI says it could change how states are represented (Deccan Herald).",
+      "Women's groups that protested on 30 November want the 33% quota now, not after delimitation (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Lok Sabha special session proceedings begin amid opposition protests (Greater Kashmir, 1 December 2026)",
+        "url": "https://www.greaterkashmir.com/national/lok-sabha-special-session-proceedings-begin-amid-opposition-protests-12854795"
+      },
+      {
+        "title": "Government tables delimitation Bill amid protests in Lok Sabha (The Hindu, 1 December 2026)",
+        "url": "https://www.thehindu.com/news/national/government-tables-delimitation-bill-amid-protests-in-lok-sabha/article71762245.ece"
+      },
+      {
+        "title": "29 activists held over attempt to protest against Delimitation Bill in Dadar; Marathi Abhyas Kendra chief injured (The Hindu, 30 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/mumbai/29-activists-held-over-attempt-to-protest-against-delimitation-bill-in-dadar-marathi-abhyas-kendra-chief-injured/article71758525.ece"
+      },
+      {
+        "title": "Women protest in Delhi against linking 33% reservation to delimitation, demand immediate quota (The Hindu, 30 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/Delhi/women-protest-in-delhi-against-linking-33-reservation-to-delimitation-demand-immediate-quota/article71760952.ece"
+      },
+      {
+        "title": "Indian Youth Congress protest against DMK’s Kanimozhi outside her Delhi residence (The Hindu, 2 December 2026)",
+        "url": "https://www.thehindu.com/news/national/indian-youth-congress-protest-against-dmks-kanimozhi-outside-her-delhi-residence/article71768873.ece"
+      },
+      {
+        "title": "NSUI holds protest march against delimitation in Delhi, demands withdrawal of bill (Deccan Herald, 1 December 2026)",
+        "url": "https://www.deccanherald.com/india/nsui-holds-protest-march-against-delimitation-in-delhi-demands-withdrawal-of-bill-4237614"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

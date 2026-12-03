@@ -1,0 +1,72 @@
+{
+  "id": "jk-gmc-staff-2026",
+  "name": "Strike by non-gazetted staff of J&K's five new medical colleges",
+  "short_name": "J&K new medical colleges staff strike",
+  "aliases": [
+    "GMC non-gazetted employees' strike"
+  ],
+  "keywords": [
+    "non-gazetted",
+    "recruitment rules",
+    "service rules",
+    "GMC Rajouri",
+    "GMC Kathua",
+    "GMC Doda",
+    "GMC Handwara"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "places": "GMC Rajouri, GMC Doda, GMC Kathua, GMC Handwara and GMC Baramulla",
+  "locations": [
+    {
+      "name": "GMC Rajouri",
+      "lat": 33.377,
+      "lon": 74.309
+    },
+    {
+      "name": "GMC Kathua",
+      "lat": 32.386,
+      "lon": 75.517
+    },
+    {
+      "name": "GMC Doda",
+      "lat": 33.145,
+      "lon": 75.548
+    }
+  ],
+  "started": "2026-11-16",
+  "about": "Non-gazetted employees of five medical colleges Jammu and Kashmir set up about seven years ago (Rajouri, Doda, Kathua, Handwara and Baramulla) resumed an indefinite strike on 16 November, the third this year, demanding that their service recruitment rules be finalised and notified. Around 3,000 employees protested; in Kathua and Rajouri they stopped the cavalcades of Health Minister Sakina Itoo and Chief Secretary Sajjan Singh Yadav, and women staff at GMC Rajouri began a hunger strike. The Chief Secretary promised the rules within a month, but the strike continued.",
+  "demands": "Finalisation and notification of service recruitment rules for the five new medical colleges, with a defined service structure, promotions, designations and seniority.",
+  "context": {
+    "question": "Why are staff at J&K's new medical colleges on strike?",
+    "short": "Non-gazetted employees of the five medical colleges J&K set up about seven years ago have been on strike since 16 November, demanding the service recruitment rules they have waited for. The Chief Secretary has promised them within a month.",
+    "explainer": [
+      "Non-gazetted employees of the five newly established government medical colleges resumed their indefinite strike on 16 November, the third this year, over the government's failure to finalise their service recruitment rules. Around 3,000 employees protested, and paramedics in Kathua briefly stopped Health Minister Sakina Itoo's cavalcade (Greater Kashmir, Kashmir Life).",
+      "On 24 November employees at GMC Rajouri stopped Chief Secretary Sajjan Singh Yadav's cavalcade; he told them the rules would be notified within a month. The strike continued, and women employees at GMC Rajouri, some with their children, joined a chain hunger strike (Greater Kashmir, Kashmir Life)."
+    ],
+    "impact": [
+      "PDP president Mehbooba Mufti says the employees have been denied a clear service structure, career progression and benefits for nearly seven years (Hindustan Times). The strike severely affected healthcare services at the colleges (Greater Kashmir)."
+    ],
+    "sources": [
+      {
+        "title": "Non-gazetted staff of five new GMCs resume indefinite strike over delay in recruitment rules (Greater Kashmir, 16 November 2026)",
+        "url": "https://www.greaterkashmir.com/pir-panjal/non-gazetted-staff-of-five-new-gmcs-resume-indefinite-strike-over-delay-in-recruitment-rules-12814293"
+      },
+      {
+        "title": "Protesting GMC Rajouri employees stop Chief Secretary’s cavalcade over recruitment rules notification (Greater Kashmir, 24 November 2026)",
+        "url": "https://www.greaterkashmir.com/jammu-kashmir/protesting-gmc-rajouri-employees-stop-chief-secretarys-cavalcade-over-recruitment-rules-notification-12837187"
+      },
+      {
+        "title": "Recruitment Rules To be Notified Within Month, Chief Secretary Tells GMC Staff (Kashmir Life, 24 November 2026)",
+        "url": "https://kashmirlife.net/recruitment-rules-to-be-notified-within-month-chief-secretary-tells-gmc-staff-462609/"
+      },
+      {
+        "title": "Despite CS’ assurance, non-gazetted employees of 5 new GMCs continue strike across J&K (Greater Kashmir, 26 November 2026)",
+        "url": "https://www.greaterkashmir.com/pir-panjal/despite-cs-assurance-non-gazetted-employees-of-5-new-gmcs-continue-strike-across-jk-12841906"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

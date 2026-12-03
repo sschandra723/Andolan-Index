@@ -1,0 +1,46 @@
+{
+  "id": "madurai-disability-allowance-2026",
+  "name": "Disabled people's protest for a higher allowance in Madurai",
+  "short_name": "Madurai disability allowance protest",
+  "keywords": [
+    "differently abled",
+    "=TARATDAC",
+    "monthly assistance"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "places": "Madurai Collectorate",
+  "locations": [
+    {
+      "name": "Madurai",
+      "lat": 9.9252,
+      "lon": 78.1198
+    }
+  ],
+  "started": "2026-12-01",
+  "about": "Hundreds of disabled people laid siege to the Madurai Collectorate and blocked the road on 1 December, demanding that their monthly government allowance be raised to ₹6,000 at once. Disability rights activists, including leaders of TARATDAC and the National Platform for the Rights of the Disabled, condemned what they called the Madurai City Police's harsh treatment of the protesters.",
+  "demands": "Raise the monthly government allowance for disabled people to ₹6,000.",
+  "context": {
+    "question": "Why did disabled people besiege the Madurai Collectorate?",
+    "short": "Hundreds of disabled people besieged the Madurai Collectorate on 1 December demanding a monthly allowance of ₹6,000, and activists condemned the police's treatment of them.",
+    "explainer": [
+      "Hundreds of disabled people laid siege to the Madurai Collectorate and staged a road blockade on 1 December, demanding an immediate rise in their monthly government allowance to ₹6,000. Disability rights leaders, among them S. Namburajan of TARATDAC and the National Platform for the Rights of the Disabled, condemned what they called the Madurai City Police's harsh treatment of the protesters (The Hindu)."
+    ],
+    "impact": [
+      "Protesters want the monthly allowance raised to ₹6,000 (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Differently abled persons stage protest at Madurai Collectorate seeking hike in monthly assistance (The Hindu, 1 December 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/differently-abled-persons-stage-protest-at-madurai-collectorate-seeking-hike-in-monthly-assistance/article71765053.ece"
+      },
+      {
+        "title": "Activists condemn ‘harsh’ treatment of differently abled protesters by Madurai City Police (The Hindu, 2 December 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/activists-condemn-harsh-treatment-of-differently-abled-protesters-by-madurai-city-police/article71768375.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

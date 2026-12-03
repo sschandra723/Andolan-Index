@@ -1,0 +1,78 @@
+{
+  "id": "jk-doctors-stipend-2026",
+  "name": "J&K resident doctors' strike over stipends",
+  "short_name": "J&K doctors' stipend strike",
+  "aliases": [
+    "J&K PG doctors' strike",
+    "Resident doctors' stipend protest"
+  ],
+  "keywords": [
+    "resident doctors",
+    "PG doctors",
+    "senior resident",
+    "stipend",
+    "paramedical interns",
+    "Allied and Healthcare"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "places": "Government Medical Colleges in Srinagar, Jammu, Baramulla and other districts",
+  "locations": [
+    {
+      "name": "GMC Srinagar",
+      "lat": 34.0866,
+      "lon": 74.798
+    },
+    {
+      "name": "GMC Jammu",
+      "lat": 32.73,
+      "lon": 74.865
+    },
+    {
+      "name": "GMC Baramulla",
+      "lat": 34.198,
+      "lon": 74.3636
+    }
+  ],
+  "started": "2026-11-18",
+  "ended": "2026-11-30",
+  "about": "Postgraduate and senior resident doctors at Jammu and Kashmir's government medical colleges protested from 18 November and struck indefinitely from 20 November, demanding higher stipends, parity with other states and with SKIMS and AIIMS, maternity leave benefits and the Seventh Pay Commission. They boycotted OPDs and elective surgeries, and the stir spread to district hospitals. Health Minister Sakina Itoo promised to examine their demands, and the doctors called off the strike on 30 November. Allied and healthcare science interns also struck for a monthly stipend.",
+  "demands": "Higher stipends, with parity with other states and with SKIMS and AIIMS; maternity leave benefits; the Seventh Pay Commission; a monthly stipend for allied and healthcare science interns.",
+  "context": {
+    "question": "Why did resident doctors in Jammu and Kashmir go on strike?",
+    "short": "Postgraduate and senior resident doctors at J&K's government medical colleges struck from 20 November for higher stipends and parity with other states, boycotting OPDs and elective surgeries, until they called off the strike on 30 November.",
+    "explainer": [
+      "Postgraduate and senior resident doctors at GMC Jammu began protesting on 18 November and those at GMC Srinagar the next day, demanding a stipend hike and parity with their counterparts in other states and Union Territories. From 20 November they were on indefinite strike, boycotting routine duties, OPDs and elective surgeries, and the stir spread to other medical colleges and district hospitals (Greater Kashmir, Kashmir Observer, Kashmir Life).",
+      "Health and Medical Education Minister Sakina Itoo met the doctors at GMC Srinagar on 23 November and said their demand would be examined on priority, while GMC Baramulla barred PG students and senior residents from joining strikes. After a meeting with the Finance Department the doctors waited for a government order, and they called off the strike on 30 November (Greater Kashmir, Kashmir Life, Kashmir Observer).",
+      "Students of B.Sc Allied and Healthcare Sciences, formerly B.Sc Paramedical, protested at medical colleges across the territory from 27 November for a monthly stipend like other interns (Greater Kashmir, Kashmir Life)."
+    ],
+    "impact": [
+      "OPDs and elective surgeries at the medical colleges were disrupted during the strike (Kashmir Life). The PDP and the Apni Party backed the doctors' demands (Greater Kashmir)."
+    ],
+    "sources": [
+      {
+        "title": "Sakina Itoo meets protesting doctors at GMC Srinagar, assures examination of demands (Greater Kashmir, 23 November 2026)",
+        "url": "https://www.greaterkashmir.com/kashmir/sakina-itoo-meets-protesting-doctors-at-gmc-srinagar-assures-examination-of-demands-12833955"
+      },
+      {
+        "title": "PG Doctors, Senior Residents Intensify Strike Over Stipend Parity in Jammu Kashmir (Kashmir Life, 21 November 2026)",
+        "url": "https://kashmirlife.net/pg-doctors-senior-residents-intensify-strike-over-stipend-parity-in-jammu-kashmir-462171/"
+      },
+      {
+        "title": "Resident Doctors’ Stir In Kashmir Spreads To District Hospitals (Kashmir Observer, 24 November 2026)",
+        "url": "https://kashmirobserver.net/2026/11/24/resident-doctors-stir-in-kashmir-spreads-to-district-hospitals/"
+      },
+      {
+        "title": "Doctors call off strike across J&K medical colleges (Greater Kashmir, 1 December 2026)",
+        "url": "https://www.greaterkashmir.com/kashmir/doctors-call-off-strike-across-jk-medical-colleges-12854802"
+      },
+      {
+        "title": "Allied and healthcare students stage protests across J&K GMCs, demand resolution of long-pending stipend issue (Greater Kashmir, 27 November 2026)",
+        "url": "https://www.greaterkashmir.com/jammu-kashmir/allied-and-healthcare-students-stage-protests-across-jk-gmcs-demand-resolution-of-long-pending-stipend-issue-12845158"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

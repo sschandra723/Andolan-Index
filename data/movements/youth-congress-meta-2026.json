@@ -1,0 +1,79 @@
+{
+  "id": "youth-congress-meta-2026",
+  "name": "Youth Congress protests against Meta over account restrictions",
+  "short_name": "Youth Congress vs Meta",
+  "aliases": [
+    "IYC protest against Meta",
+    "Youth Congress Meta protest"
+  ],
+  "keywords": [
+    "Meta",
+    "Instagram accounts",
+    "Indian Youth Congress",
+    "Youth Congress",
+    "=IYC"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Telangana",
+    "Maharashtra",
+    "Haryana",
+    "Delhi"
+  ],
+  "places": "Meta's offices in Hyderabad, Mumbai's Bandra-Kurla Complex and Gurugram",
+  "locations": [
+    {
+      "name": "Meta office, Hyderabad",
+      "lat": 17.43,
+      "lon": 78.38
+    },
+    {
+      "name": "Bandra-Kurla Complex, Mumbai",
+      "lat": 19.066,
+      "lon": 72.868
+    },
+    {
+      "name": "Meta office, Gurugram",
+      "lat": 28.4595,
+      "lon": 77.0266
+    }
+  ],
+  "started": "2026-11-20",
+  "about": "The Indian Youth Congress, the Congress party's youth wing, has protested outside Meta's offices in Hyderabad, Mumbai and Gurugram since 20 November, saying the company removed or restricted Instagram accounts and posts of its members and other government critics. Police detained protesters in Hyderabad and used water cannon in Gurugram on 28 November. Meta officials met Congress leaders on 24 November, and a suit against Meta has been filed in the Delhi High Court. The government says it orders content taken down only when it breaks the law or threatens public safety or national security.",
+  "demands": "Restore the accounts and posts Meta has removed or restricted, including those taken down on government orders, and explain how its algorithms restrict posts.",
+  "context": {
+    "question": "Why is the Youth Congress protesting outside Meta's offices?",
+    "short": "Since 20 November the Congress youth wing has protested outside Meta's offices in Hyderabad, Mumbai and Gurugram, saying the company removed or restricted its members' Instagram accounts and posts. Police used water cannon in Gurugram on 28 November.",
+    "explainer": [
+      "The Indian Youth Congress says Meta removed or restricted Instagram accounts and posts of its members and leaders; the Congress says posts of more than 54 lakh young people were removed or restricted over six months. Two accounts were restored after the first protests on 20 November (Mint, The Guardian, Times of India).",
+      "Youth Congress workers protested at Meta's offices in Hyderabad, Mumbai's Bandra-Kurla Complex and Gurugram, clashing with police and security guards. Police detained 21 of them in Hyderabad, where the BJP and BRS accused them of vandalising the office. The IYC gave Meta a seven-day ultimatum, and on 28 November Haryana Police used water cannon on protesters led by IYC president Uday Bhanu Chib in Gurugram (Al Jazeera, The Hindu, Times of India).",
+      "Meta officials met Congress leaders in Delhi on 24 November and raised concerns about their staff and offices being targeted, and a suit against Meta was filed in the Delhi High Court on 25 November (Hindustan Times, Al Jazeera)."
+    ],
+    "impact": [
+      "The government says it orders content taken down only when it breaks local laws or could harm public safety or national security (The Star). The Youth Congress wants the accounts restored and Meta to explain how its algorithms restrict posts (CNBCTV18)."
+    ],
+    "sources": [
+      {
+        "title": "India’s opposition stages protests against Meta over account removals (Al Jazeera, 21 November 2026)",
+        "url": "https://www.aljazeera.com/news/2026/11/21/indias-opposition-stages-protests-against-meta-over-account-removals?traffic_source=rss"
+      },
+      {
+        "title": "Meta offices in Gurugram, Hyderabad, Mumbai see protests from Congress's youth wing: Here's why (Mint, 21 November 2026)",
+        "url": "https://www.livemint.com/news/india/meta-offices-in-gurugram-hyderabad-mumbai-see-protests-from-congresss-youth-wing-heres-why-11795254533372.html"
+      },
+      {
+        "title": "Youth Congress workers detained over protest against Meta for blocking social media accounts (The Hindu, 21 November 2026)",
+        "url": "https://www.thehindu.com/news/national/telangana/youth-congress-workers-detained-over-protest-against-meta/article71727431.ece"
+      },
+      {
+        "title": "Meta officials meet Congress leaders after protests over restrictions on party’s social media accounts (Hindustan Times, 25 November 2026)",
+        "url": "https://www.hindustantimes.com/india-news/meta-officials-meets-congress-leaders-after-protests-over-restrictions-on-party-s-social-media-accounts-101795621094193.html"
+      },
+      {
+        "title": "Police use water cannon on Congress workers protesting outside Meta office (Times of India, 28 November 2026)",
+        "url": "https://timesofindia.indiatimes.com/india/police-use-water-cannon-on-congress-workers-protesting-outside-meta-office/articleshow/136247015.cms"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

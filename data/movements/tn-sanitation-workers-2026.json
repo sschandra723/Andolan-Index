@@ -1,0 +1,66 @@
+{
+  "id": "tn-sanitation-workers-2026",
+  "name": "Tamil Nadu sanitation workers' protests against contract labour",
+  "short_name": "TN sanitation workers' protests",
+  "keywords": [
+    "sanitary workers",
+    "sanitation workers",
+    "conservancy workers",
+    "Uzhaipor Urimai Iyakkam"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "places": "Dindigul, Coimbatore and Ramanathapuram",
+  "locations": [
+    {
+      "name": "Dindigul",
+      "lat": 10.3673,
+      "lon": 77.9803
+    },
+    {
+      "name": "Coimbatore",
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    {
+      "name": "Ramanathapuram",
+      "lat": 9.3639,
+      "lon": 78.8395
+    }
+  ],
+  "started": "2026-11-09",
+  "about": "Sanitation and conservancy workers in several Tamil Nadu towns protested in November against contract employment and the outsourcing of conservancy work, and for regular jobs and higher wages. Contract sanitation workers in Coimbatore ended a two-day indefinite protest on 11 November on an assurance of time-bound action; the Uzhaipor Urimai Iyakkam demanded the withdrawal of two government orders allowing outsourcing in urban local bodies; sanitary workers in Dindigul began an indefinite strike on 18 November; and AITUC-affiliated workers demonstrated in Ramanathapuram.",
+  "demands": "Abolition of the contract system and regularisation of service; withdrawal of the government orders that allow conservancy work to be outsourced; higher wages and better working conditions.",
+  "context": {
+    "question": "Why are sanitation workers protesting across Tamil Nadu?",
+    "short": "Sanitation workers in Coimbatore, Dindigul, Ramanathapuram and elsewhere protested in November against contract employment and the outsourcing of conservancy work, seeking regular jobs and higher wages.",
+    "explainer": [
+      "Contract sanitation workers of the Coimbatore City Municipal Corporation halted an indefinite protest for higher wages and regularisation on 11 November, two days after it began, accepting an assurance of time-bound action. The same day the Uzhaipor Urimai Iyakkam renewed its protest demanding the withdrawal of two government orders that facilitate outsourcing conservancy work in urban local bodies (The Hindu).",
+      "Sanitary workers in Dindigul began an indefinite strike on 18 November over a 10-point charter of demands that includes abolishing the contract system, and municipal sanitary workers affiliated to the AITUC demonstrated in Ramanathapuram for regularisation, revised daily wages and better working conditions (The Hindu)."
+    ],
+    "impact": [
+      "The workers want an end to the contract system in sanitation work (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Sanitary workers stage sit-in protest in Dindigul (The Hindu, 18 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/sanitary-workers-stage-sit-in-protest-in-dindigul/article71717144.ece"
+      },
+      {
+        "title": "Contract sanitation workers in Coimbatore halt indefinite protest seeking higher wages, service regularisation (The Hindu, 11 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/contract-sanitation-workers-in-coimbatore-halt-indefinite-protest-seeking-higher-wages-service-regularisation/article71690857.ece"
+      },
+      {
+        "title": "Sanitary workers protest in Ramanathapuram pressing for regularisation (The Hindu, 21 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/sanitary-workers-protest-in-ramanathapuram-pressing-for-regularisation/article71728397.ece"
+      },
+      {
+        "title": "Conservancy workers renew protest against outsourcing of work (The Hindu, 11 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/chennai/conservancy-workers-renew-protest-against-outsourcing-of-work/article71690366.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

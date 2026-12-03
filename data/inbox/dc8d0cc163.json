@@ -1,0 +1,66 @@
+{
+  "id": "dc8d0cc163",
+  "url": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-ubt-congress-join-protest-rally-against-adani-led-dharavi-redevelopment-project/article71755664.ece",
+  "title": "Shiv Sena (UBT), Congress join protest rally against Adani-led Dharavi redevelopment project",
+  "outlet": "The Hindu",
+  "published": "2026-11-29",
+  "collected": "2026-11-29",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3445,
+    "fetch_note": null,
+    "drafted": "2026-11-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Opposition parties and Dharavi Bachao Andolan staged a rally opposing Adani-led Dharavi redevelopment project, demanding in-situ rehabilitation and halting relocations outside Dharavi.",
+    "facts": [
+      {
+        "claim": "Opposition parties and the Dharavi Bachao Andolan (DBA) on Saturday (November 28, 2026) staged a rally “Dhadak Morcha” opposing the Dharavi Redevelopment Project led by Adani Group.",
+        "quote": "Opposition parties and the Dharavi Bachao Andolan (DBA) on Saturday (November 28, 2026) staged a rally “Dhadak Morcha” opposing the Dharavi Redevelopment Project led by Adani Group."
+      },
+      {
+        "claim": "The project has so far given no clarity about the rehabilitation of Dharavi’s poor, small entrepreneurs and traditional industries.",
+        "quote": "The project has so far given no clarity about the rehabilitation of Dharavi’s poor, small entrepreneurs and traditional industries."
+      },
+      {
+        "claim": "Shiv Sena (UBT) MP Anil Desai said that the project has begun to remove original residents and small entrepreneurs and hand this open land over to industrialists.",
+        "quote": "Moreover, since Chief Minister Devendra Fadnavis has announced that Dharavi will become a “Business Development Hub,” it is clear that efforts have begun to remove the original residents and small entrepreneurs and hand this open land over to industrialists,"
+      },
+      {
+        "claim": "The Opposition has demanded that all structures in Dharavi —including homes, shops, factories, and places of worship —be declared eligible for rehabilitation within the area itself, seeking a house in exchange for every existing home and shop.",
+        "quote": "The Opposition has demanded that all structures in Dharavi —including homes, shops, factories, and places of worship —be declared eligible for rehabilitation within the area itself, seeking a house in exchange for every existing home and shop."
+      },
+      {
+        "claim": "Shiv Sena (UBT) Worli MLA Aaditya Thackeray criticised the Adani group and the BJP-led government of colluding to throw out the residents of Dharavi.",
+        "quote": "Shiv Sena (UBT) Worli MLA Aaditya Thackeray criticised the Adani group and the BJP-led government of colluding to throw out the residents of Dharavi."
+      },
+      {
+        "claim": "The redevelopment project is the fourth attempt by the Maharashtra government in the last 18 years to build Asia’s largest slum cluster which is home to close to 58,000 families and has around 12,000 commercial establishments.",
+        "quote": "The redevelopment project is the fourth attempt by the Maharashtra government in the last 18 years to build Asia’s largest slum cluster which is home to close to 58,000 families and has around 12,000 commercial establishments."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Opposition parties and Dharavi Bachao Andolan staged a rally opposing Adani-led Dharavi redevelopment project, demanding in-situ rehabilitation and halting relocations outside Dharavi.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

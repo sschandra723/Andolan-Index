@@ -1,0 +1,56 @@
+{
+  "id": "c8fd3ee102",
+  "url": "https://theprint.in/india/cong-protests-over-relocation-of-vegetable-market-in-indore-party-to-meet-civic-chief-on-sat/3111441/",
+  "title": "Cong protests over relocation of vegetable market in Indore; party to meet civic chief on Sat",
+  "outlet": "ThePrint",
+  "published": "2026-11-27",
+  "collected": "2026-11-28",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "100 metre"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1270,
+    "fetch_note": null,
+    "drafted": "2026-11-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress held a protest in Indore against relocating a vegetable market, claiming it harmed poor vendors' livelihoods; police stopped the march near Footi Kothi Square.",
+    "facts": [
+      {
+        "claim": "Congress held a protest in Indore against relocating a vegetable market",
+        "quote": "The Congress on Friday held a protest against the relocation of a vegetable market in Madhya Pradesh’s Indore."
+      },
+      {
+        "claim": "police stopped the march near Footi Kothi Square",
+        "quote": "The protesters, led by MP Congress president Jitu Patwari, marched towards Footi Kothi Square but were stopped by police about 100 metres from the busy intersection."
+      },
+      {
+        "claim": "Congress claimed the relocation harmed poor vendors' livelihoods",
+        "quote": "He claimed the relocation had adversely affected the livelihoods of poor vegetable vendors."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

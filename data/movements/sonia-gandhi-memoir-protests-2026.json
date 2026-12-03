@@ -1,0 +1,57 @@
+{
+  "id": "sonia-gandhi-memoir-protests-2026",
+  "name": "Protests over Sonia Gandhi's memoir",
+  "short_name": "Sonia Gandhi memoir protests",
+  "keywords": [
+    "Belonging: A Journey of Love",
+    "Sonia Gandhi's book",
+    "Sonia Gandhi's memoir",
+    "Shaina"
+  ],
+  "cause": "Other",
+  "states": [
+    "Maharashtra"
+  ],
+  "places": "Mumbai and Latur",
+  "locations": [
+    {
+      "name": "Sena Bhavan, Dadar",
+      "lat": 19.023,
+      "lon": 72.841
+    },
+    {
+      "name": "Latur",
+      "lat": 18.4088,
+      "lon": 76.5604
+    }
+  ],
+  "started": "2026-11-18",
+  "about": "On 18 November Shiv Sena leaders, including Shaina NC, tore copies of Sonia Gandhi's memoir 'Belonging: A Journey of Love' at a press conference, objecting to its references to V.D. Savarkar and demanding that the publisher withdraw two pages and the book be banned in Maharashtra. One of the papers torn carried a photograph of Bal Thackeray. Congress workers protested in Latur against the tearing, and Shiv Sena (UBT) workers gathered outside Sena Bhavan in Dadar demanding an FIR against Shaina NC.",
+  "demands": "Shiv Sena: withdrawal of two pages on Savarkar and a ban on the book in Maharashtra. Shiv Sena (UBT): an FIR against Shaina NC.",
+  "context": {
+    "question": "Why are Maharashtra's parties protesting over Sonia Gandhi's memoir?",
+    "short": "Shiv Sena leaders tore copies of Sonia Gandhi's memoir on 18 November over its references to Savarkar; one torn page carried Bal Thackeray's photograph, setting off counter-protests by the Congress and Shiv Sena (UBT).",
+    "explainer": [
+      "Shiv Sena leaders, including Shaina NC, tore copies of 'Belonging: A Journey of Love' at a press conference on 18 November against Sonia Gandhi's remarks on Savarkar, demanding that the publisher withdraw two pages and that the book be banned in Maharashtra. A paper carrying Bal Thackeray's photograph was torn by mistake (The Hindu, The Tribune).",
+      "Congress workers protested in Latur against the tearing of the book, and hundreds of Shiv Sena (UBT) supporters gathered outside Sena Bhavan in Dadar the next day, demanding an FIR against Shaina NC (ThePrint, Deccan Herald, Times of India)."
+    ],
+    "impact": [
+      "The Shiv Sena wants two pages withdrawn and the book banned in Maharashtra (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Shiv Sena members tear pages of Sonia Gandhi’s book over Savarkar references, seek ban in Maharashtra (The Hindu, 18 November 2026)",
+        "url": "https://www.thehindu.com/news/national/maharashtra/eknath-shinde-tears-sonia-gandhis-book-over-savarkar-references-seeks-ban-in-maharashtra/article71717132.ece"
+      },
+      {
+        "title": "Row erupts after Sena leader mistakenly tears paper with Bal Thackeray photo at Sonia book protest (The Tribune, 18 November 2026)",
+        "url": "https://www.tribuneindia.com/news/india/row-erupts-after-sena-leader-mistakenly-tears-paper-with-bal-thackeray-photo-at-sonia-book-protest/"
+      },
+      {
+        "title": "Sena (UBT) workers protest against Shaina NC for tearing paper with Bal Thackeray’s photo (Deccan Herald, 19 November 2026)",
+        "url": "https://www.deccanherald.com/india/maharashtra/sena-ubt-workers-protest-against-shaina-nc-for-tearing-paper-with-bal-thackerays-photo-4223784"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

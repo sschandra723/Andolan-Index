@@ -1,0 +1,45 @@
+{
+  "id": "gmc-doda-doctors-2026",
+  "name": "GMC Doda doctors' strike over an MLA's alleged misbehaviour",
+  "short_name": "GMC Doda doctors' strike",
+  "keywords": [
+    "GMC Doda",
+    "Mehraj Malik"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "places": "Government Medical College, Doda",
+  "locations": [
+    {
+      "name": "GMC Doda",
+      "lat": 33.145,
+      "lon": 75.548
+    }
+  ],
+  "started": "2026-12-02",
+  "about": "Doctors at the Government Medical College in Doda, including senior and junior residents and interns, suspended emergency and OPD services on 2 December and announced an indefinite strike, accusing local AAP MLA Mehraj Malik of misbehaving with medical staff and demanding a public apology. Malik had made a surprise visit to the hospital the day before and posted a video alleging that only two or three interns were on duty.",
+  "demands": "A public apology from MLA Mehraj Malik.",
+  "context": {
+    "question": "Why did doctors at GMC Doda stop work?",
+    "short": "Doctors at GMC Doda suspended emergency and OPD services on 2 December and announced an indefinite strike, demanding an apology from AAP MLA Mehraj Malik, who they say misbehaved with staff.",
+    "explainer": [
+      "On 1 December MLA Mehraj Malik made a surprise visit to GMC Doda and posted a video on X alleging that apart from two or three interns no doctors were on duty. The next day senior residents, junior residents, interns and other staff protested, suspended emergency and OPD services and announced an indefinite strike until he apologises (Greater Kashmir, Kashmir Observer)."
+    ],
+    "impact": [
+      "Emergency and OPD services at the college were suspended (Kashmir Observer, Greater Kashmir)."
+    ],
+    "sources": [
+      {
+        "title": "GMC Doda Doctors Suspend Work Over Alleged Misbehaviour by Local MLA (Kashmir Observer, 2 December 2026)",
+        "url": "https://kashmirobserver.net/2026/12/02/gmc-doda-doctors-suspend-work-over-alleged-misbehaviour-by-local-mla/"
+      },
+      {
+        "title": "GMC Doda doctors suspend work, demand apology from local AAP MLA over alleged misbehaviour (Greater Kashmir, 2 December 2026)",
+        "url": "https://www.greaterkashmir.com/chenab-valley/gmc-doda-doctors-suspend-work-demand-apology-from-local-aap-mla-over-alleged-misbehaviour-12859934"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

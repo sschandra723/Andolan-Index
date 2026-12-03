@@ -1,0 +1,67 @@
+{
+  "id": "basava-mantapa-book-2026",
+  "name": "Protests against the book 'Basava Mantapa'",
+  "short_name": "Basava Mantapa book protests",
+  "keywords": [
+    "Basava Mantapa",
+    "Ravi Hanj",
+    "Hanjagimath",
+    "Basavanna",
+    "Sharanas"
+  ],
+  "cause": "Other",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Bidar, Belagavi, Vijayapura, Mysuru and Hubballi",
+  "locations": [
+    {
+      "name": "Belagavi",
+      "lat": 15.8497,
+      "lon": 74.4977
+    },
+    {
+      "name": "Mysuru",
+      "lat": 12.2958,
+      "lon": 76.6394
+    },
+    {
+      "name": "Hubballi",
+      "lat": 15.3647,
+      "lon": 75.124
+    }
+  ],
+  "started": "2026-11-19",
+  "about": "Lingayat and other organisations in Karnataka have protested since 19 November against 'Basava Mantapa', a Kannada book by Ravi Hanj (Ravi Hanjagimath) that they say insults the 12th-century social reformer Basavanna and other Sharanas and distorts his teachings. Protests were held in Bidar, Belagavi, Vijayapura, Mysuru and Hubballi, and Hanj was detained at Kochi airport on 21 November while trying to leave the country. The Karnataka State Dalit Sangharsha Samiti called a statewide protest on 3 December demanding the arrest of Hanj and others associated with the book.",
+  "demands": "Legal action against author Ravi Hanj and others associated with 'Basava Mantapa'.",
+  "context": {
+    "question": "Why are Lingayat groups protesting against a book on Basavanna?",
+    "short": "Lingayat and other groups across Karnataka have protested since 19 November against 'Basava Mantapa', a Kannada book they say insults Basavanna and distorts his teachings. Its author, Ravi Hanj, was detained at Kochi airport on 21 November.",
+    "explainer": [
+      "Pro-Basava organisations held a flash protest in Bidar on 19 November against the Kannada book 'Basava Mantapa' by Ravi Hanj, which they say misrepresents the 12th-century reformer Basavanna and other Sharanas. The Jagatika Lingayat Mahasabha and other Lingayat groups protested in Belagavi and Vijayapura the next day, and people gathered at Basaveshwara Circle in Mysuru (Deccan Herald, The Hindu).",
+      "Hanj was detained at Kochi International Airport on 21 November while trying to leave the country, as Karnataka cracked down on the book. Protests continued in Hubballi, and the Karnataka State Dalit Sangharsha Samiti called a statewide protest on 3 December demanding the arrest of Hanj and others associated with the book (ThePrint, The Hindu)."
+    ],
+    "impact": [
+      "Protesters say the book distorts Basavanna's teachings and insults the Sharanas (The Hindu, Deccan Herald)."
+    ],
+    "sources": [
+      {
+        "title": "Basava supporters erupt in protest against author Ravi Hanj (Deccan Herald, 19 November 2026)",
+        "url": "https://www.deccanherald.com/india/karnataka/basava-supporters-erupt-in-protest-against-author-ravi-hanj-4224657"
+      },
+      {
+        "title": "Members of various Lingayat organisations take out protests against author Ravi Hanjagimath (The Hindu, 20 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/members-of-various-lingayat-organisations-take-out-protests-against-author-ravi-hanjagimath/article71725515.ece"
+      },
+      {
+        "title": "Author Ravi Hanj arrested as Karnataka cracks down on book that ‘distorts’ Basavanna’s teachings (ThePrint, 21 November 2026)",
+        "url": "https://theprint.in/politics/karnataka-govt-confiscating-book-on-basavanna-as-author-ravi-hanjs-remarks-spark-public-outrage/3104926/"
+      },
+      {
+        "title": "Protest over Basava Mantapa on December 3, DSS claims book by Ravi Hanj distorts teachings of Basaveshwara (The Hindu, 1 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/protest-over-basava-mantapa-by-dss-on-december-3-book-on-basaveshwara-ravi-hanj/article71761463.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

@@ -43,9 +43,10 @@ jobs:
           git fetch --no-tags --depth=1 origin bot/inbox
           files=$(bash .github/scripts/review-files.sh "$pr")
           n=0
-          while read -r status f; do
+          while read -r status f old; do
             [ -n "$f" ] || continue
             if [ "$status" = removed ]; then rm -f "$f"; else git show "FETCH_HEAD:$f" > "$f"; fi
+            if [ "$status" = renamed ] && [ -n "$old" ]; then rm -f "$old"; fi
             n=$((n + 1))
           done <<< "$files"
           echo "Kept $n inbox file(s) from pull request #$pr"

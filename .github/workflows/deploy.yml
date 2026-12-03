@@ -51,8 +51,9 @@ jobs:
             exit 0
           fi
           n=0
-          while read -r status f; do
+          while read -r status f old; do
             if [ -z "$f" ] || [ "$status" = removed ]; then continue; fi
+            if [ "$status" = renamed ] && [ -n "$old" ]; then rm -f "$old"; fi
             git show "FETCH_HEAD:$f" > "$f"; n=$((n + 1))
           done <<< "$files"
           echo "Added $n waiting stor(ies) from pull request #$pr"

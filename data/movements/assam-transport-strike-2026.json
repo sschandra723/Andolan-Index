@@ -1,0 +1,51 @@
+{
+  "id": "assam-transport-strike-2026",
+  "name": "Assam transport operators' strike",
+  "short_name": "Assam transport strike",
+  "keywords": [
+    "chakka bandh",
+    "All Assam Motor Transport Association",
+    "transport strike"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Assam"
+  ],
+  "places": "Across Assam",
+  "locations": [
+    {
+      "name": "Guwahati",
+      "lat": 26.1445,
+      "lon": 91.7362
+    }
+  ],
+  "started": "2026-11-20",
+  "about": "Assam's transport owners' and workers' associations held a 48-hour statewide chakka bandh from 20 to 22 November against rising operating costs and unresolved demands. The All Assam Motor Transport Association and other private transport bodies then called an indefinite strike of commercial transport from 26 November, but withdrew it the next day after the Transport Department agreed to one of their six demands, giving the government until 11 December to meet the rest.",
+  "demands": "Relief from rising operating costs and action on the six demands put to the Transport Department.",
+  "context": {
+    "question": "Why did Assam's transport operators strike?",
+    "short": "Transport owners and workers in Assam held a 48-hour chakka bandh from 20 November over rising operating costs, then an indefinite strike from 26 November that they suspended a day later, giving the government until 11 December.",
+    "explainer": [
+      "Transport owners' and workers' associations held a 48-hour statewide chakka bandh from 20 to 22 November over rising operating costs and unresolved demands (The Sentinel).",
+      "The All Assam Motor Transport Association and other private transport groups began an indefinite strike of commercial transport on 26 November, and withdrew it on 27 November after the Transport Department agreed to one of their six demands, giving the government until 11 December to meet the rest (The Sentinel, Northeast Now)."
+    ],
+    "impact": [
+      "The Transport Department has agreed to one of the association's six demands; the operators have given it until 11 December on the rest (Northeast Now)."
+    ],
+    "sources": [
+      {
+        "title": "Assam Chakka Bandh From November 20: 48-Hour Statewide Transport Strike Announced (The Sentinel, 19 November 2026)",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-chakka-bandh-from-november-20-48-hour-statewide-transport-strike-announced"
+      },
+      {
+        "title": "Transport bodies call indefinite strike from today across Assam (The Sentinel, 26 November 2026)",
+        "url": "https://www.sentinelassam.com/cities/guwahati-city/transport-bodies-call-indefinite-strike-from-today-across-assam"
+      },
+      {
+        "title": "Assam: Transport association withdraws statewide strike, gives government until December 11 to meet demands (Northeast Now, 27 November 2026)",
+        "url": "https://nenow.in/north-east-news/assam/assam-transport-association-withdraws-statewide-strike-gives-government-until-december-11-to-meet-demands.html"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

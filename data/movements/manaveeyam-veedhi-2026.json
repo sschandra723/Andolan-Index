@@ -1,0 +1,44 @@
+{
+  "id": "manaveeyam-veedhi-2026",
+  "name": "Cultural activists' protest over Manaveeyam Veedhi restrictions",
+  "short_name": "Manaveeyam Veedhi protest",
+  "keywords": [
+    "Manaveeyam Veedhi"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Keralam"
+  ],
+  "places": "Manaveeyam Veedhi and the Corporation office, Thiruvananthapuram",
+  "locations": [
+    {
+      "name": "Manaveeyam Veedhi, Thiruvananthapuram",
+      "lat": 8.51,
+      "lon": 76.96
+    }
+  ],
+  "started": "2026-11",
+  "about": "Manaveeyam Veedhi, Thiruvananthapuram's cultural corridor, is at the centre of a political battle between the BJP, which leads the city corporation, and the CPI(M). Cultural activists protested at the corporation in November after it denied permission for a cultural programme featuring singer Pushpavathy, and again on 2 December against restrictions on the street.",
+  "demands": "Lift the restrictions on cultural events at Manaveeyam Veedhi.",
+  "context": {
+    "question": "Why are cultural activists protesting over Manaveeyam Veedhi?",
+    "short": "Cultural activists in Thiruvananthapuram have protested against the BJP-led corporation's restrictions on Manaveeyam Veedhi, the city's cultural corridor, after it denied permission for a programme by singer Pushpavathy.",
+    "explainer": [
+      "Manaveeyam Veedhi, the cultural corridor of Thiruvananthapuram, is caught in a political battle between the BJP and the CPI(M). After the BJP-led corporation denied permission for a cultural programme there featuring singer Pushpavathy, cultural activists protested at the corporation office, and they protested again on 2 December against restrictions on the street (The Hindu)."
+    ],
+    "impact": [
+      "The corporation denied permission for a cultural programme featuring singer Pushpavathy (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Why Manaveeyam Veedhi is at the centre of a political battle between BJP, CPI(M) in Keralam capital (The Hindu, 9 November 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/why-manaveeyam-veedhi-is-at-the-centre-of-a-political-battle-between-bjp-cpim-in-keralam-capital/article71670739.ece"
+      },
+      {
+        "title": "Cultural activists protest at Thiruvananthapuram Corporation over denial of permission to Manaveeyam Veedhi event (The Hindu, 16 November 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/cultural-activists-protest-at-thiruvananthapuram-corporation-over-denial-of-permission-to-manaveeyam-veedhi-event/article71708740.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

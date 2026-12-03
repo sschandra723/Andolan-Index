@@ -1,0 +1,74 @@
+{
+  "id": "auto-taxi-drivers-2026",
+  "name": "Auto and taxi drivers' protests over fares and bike taxis",
+  "short_name": "Auto and taxi drivers' protests",
+  "keywords": [
+    "bike taxi",
+    "bike-taxi",
+    "auto and taxi",
+    "auto-taxi",
+    "Rapido"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Delhi",
+    "Karnataka",
+    "Maharashtra"
+  ],
+  "places": "Ramlila Maidan, Delhi; Bengaluru; Thane",
+  "locations": [
+    {
+      "name": "Ramlila Maidan, New Delhi",
+      "lat": 28.6385,
+      "lon": 77.231
+    },
+    {
+      "name": "Shanthinagar, Bengaluru",
+      "lat": 12.958,
+      "lon": 77.597
+    },
+    {
+      "name": "Thane",
+      "lat": 19.2183,
+      "lon": 72.9781
+    }
+  ],
+  "started": "2026-11-19",
+  "about": "Auto-rickshaw and taxi drivers' unions have protested in several states for higher fares and against bike-taxi services. On 19 November transport workers from across India, under the Bharatiya Private Transport Mazdoor Mahasangh affiliated to the Bharatiya Mazdoor Sangh, rallied at Delhi's Ramlila Maidan for fare revision, a ban on private bike taxis and a review of the EV policy. In Karnataka, taxi unions' protests led the state to halt registrations of a low-fare cab company, and unions plan to besiege the Transport Department on 8 December; in Maharashtra a union sought a statewide ban on unauthorised bike taxis after a young woman died in Thane.",
+  "demands": "Higher auto and taxi fares; a ban on private bike-taxi services, or their suspension until guidelines are framed; a review of the EV policy.",
+  "context": {
+    "question": "Why are auto and taxi drivers protesting against bike taxis?",
+    "short": "Auto and taxi unions rallied at Delhi's Ramlila Maidan on 19 November for higher fares and a ban on bike taxis, and unions in Karnataka and Maharashtra are pressing their governments to stop bike-taxi services.",
+    "explainer": [
+      "Transport workers from across India, under the BMS-affiliated Bharatiya Private Transport Mazdoor Mahasangh, gathered at Delhi's Ramlila Maidan on 19 November to demand higher auto and taxi fares, a ban on private bike-taxi services and a review of the EV policy; cab fares across the NCR spiked that morning (Hindustan Times, CNBCTV18, The New Indian Express).",
+      "In Karnataka, protests by taxi unions led the state to halt registrations of Green SM cabs, which planned to charge Rs 8 a kilometre. The Federation of Karnataka State Private Transport Associations protested on 30 November for bike taxis to be suspended until guidelines are framed, and twenty unions announced a siege of the Transport Department's offices in Shanthinagar on 8 December (Deccan Herald, The Hindu).",
+      "In Maharashtra the Maharashtra Kamgar Sabha demanded a statewide ban on unauthorised bike taxis after an 18-year-old woman died in an accident involving a Rapido bike taxi in Thane (Hindustan Times)."
+    ],
+    "impact": [
+      "Cab fares across the NCR spiked on the morning of the Delhi protest (The New Indian Express)."
+    ],
+    "sources": [
+      {
+        "title": "Auto, taxi drivers to protest at Delhi's Ramlila Maidan today over fare revision, EV policy, bike-taxi services (Hindustan Times, 19 November 2026)",
+        "url": "https://www.hindustantimes.com/india-news/auto-taxi-drivers-to-protest-at-delhis-ramlila-maidan-today-over-fare-revision-ev-policy-and-bike-taxi-services-101795062077623.html"
+      },
+      {
+        "title": "Auto, taxi drivers to protest in Delhi today, demand fare hike and ban on bike-taxi apps (CNBCTV18, 19 November 2026)",
+        "url": "https://www.cnbctv18.com/india/auto-taxi-drivers-to-protest-in-delhi-today-demand-fare-hike-and-ban-on-bike-taxi-apps-20037508.htm"
+      },
+      {
+        "title": "Auto, taxi unions to protest bike taxis at Bengaluru Transport Department HQ (Deccan Herald, 27 November 2026)",
+        "url": "https://www.deccanherald.com/india/karnataka/bengaluru/auto-taxi-unions-to-protest-bike-taxis-at-bengaluru-transport-department-hq-4232866"
+      },
+      {
+        "title": "Federation private transport associations urges officials to withdraw bike taxi services, warns of protests from December 13 (The Hindu, 30 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/federation-of-private-transport-associations-urges-officials-to-withdraw-bike-taxi-services-warns-of-protests-from-december-13/article71761299.ece"
+      },
+      {
+        "title": "Ban illegal bike-taxis, union demands after Thane woman’s death (Hindustan Times, 1 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/noida-news/ban-illegal-bike-taxis-union-demands-after-thane-woman-s-death-101796064080430.html"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

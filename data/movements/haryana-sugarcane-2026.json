@@ -1,0 +1,71 @@
+{
+  "id": "haryana-sugarcane-2026",
+  "name": "Haryana sugarcane farmers' agitation for a higher cane price",
+  "short_name": "Haryana sugarcane agitation",
+  "aliases": [
+    "Haryana cane farmers' protest"
+  ],
+  "keywords": [
+    "sugarcane",
+    "cane price",
+    "state advised price",
+    "=SAP",
+    "Saraswati Sugar Mill",
+    "BKU (Charuni)"
+  ],
+  "cause": "Agriculture",
+  "states": [
+    "Haryana"
+  ],
+  "places": "Saraswati Sugar Mill, Yamunanagar; Kurukshetra; Kaithal",
+  "locations": [
+    {
+      "name": "Yamunanagar",
+      "lat": 30.129,
+      "lon": 77.2674
+    },
+    {
+      "name": "Kurukshetra",
+      "lat": 29.9695,
+      "lon": 76.8783
+    }
+  ],
+  "started": "2026-11",
+  "about": "Sugarcane farmers in Haryana have protested since mid-November against what they call a meagre rise in the state advised price, to ₹430 a quintal this season, and are demanding ₹600. The Bharatiya Kisan Union (Charuni) began an indefinite sit-in at the Saraswati Sugar Mill in Yamunanagar, BKU (Tikait) decided on a sit-in outside Agriculture Minister Shyam Singh Rana's house, and farmer leaders of different groups met jointly for the first time since the 2020–21 agitation. The stir spread to several districts and delayed the crushing season; farmers planned to gherao Chief Minister Nayab Singh Saini's residence in Kurukshetra on 2 December.",
+  "demands": "A sugarcane price of ₹600 a quintal; better prices for bajra.",
+  "context": {
+    "question": "Why are Haryana's sugarcane farmers protesting?",
+    "short": "Haryana's cane growers have protested since mid-November against this season's price of ₹430 a quintal, demanding ₹600. Sit-ins at a Yamunanagar mill and outside the agriculture minister's home have spread to several districts and delayed crushing.",
+    "explainer": [
+      "The Haryana government raised the state advised price of sugarcane by ₹15 this season, to ₹430 a quintal; farmers call the rise meagre and demand ₹600. Punjab has since set ₹431, the highest in the country (The Hindu, Hindustan Times).",
+      "Farmers of the Bharatiya Kisan Union (Charuni) began an indefinite sit-in at the Saraswati Sugar Mill in Yamunanagar in mid-November and threatened to stop cane supplies, and BKU (Tikait) decided on a permanent sit-in outside Agriculture Minister Shyam Singh Rana's residence. Farmer leaders of different groups then met jointly at Kaithal for the first time since the 2020–21 agitation, and the stir spread to several districts, disrupting the start of crushing (Hindustan Times, The Tribune).",
+      "The agriculture minister called the prices satisfactory, saying Chief Minister Nayab Singh Saini had given ₹430 this season and ₹450 for the next. Farmer groups called a gherao of the Chief Minister's residence in Kurukshetra on 2 December, and Congress leader Bhupinder Singh Hooda backed the ₹600 demand (Hindustan Times, The Hindu)."
+    ],
+    "impact": [
+      "Growers have threatened to stop cane supplies to mills, and the agitation has disrupted the start of the crushing season (ChiniMandi, Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Seeking hike in sugarcane SAP, farmers begin indefinite protest at Yamunanagar sugar mill (Hindustan Times, 16 November 2026)",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/seeking-hike-in-sugarcane-sap-farmers-begin-indefinite-protest-at-yamunanagar-sugar-mill-101794771216750.html"
+      },
+      {
+        "title": "BKU (Tikait) to begin indefinite dharna outside Haryana Agriculture Minister’s house over sugarcane price (The Tribune, 19 November 2026)",
+        "url": "https://www.tribuneindia.com/news/haryana/bku-tikait-to-begin-indefinite-dharna-outside-haryana-agriculture-ministers-house-over-sugarcane-price/"
+      },
+      {
+        "title": "Sugarcane stir spreads to several Haryana districts (Hindustan Times, 25 November 2026)",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/sugarcane-stir-spreads-to-several-haryana-districts-101795549358638.html"
+      },
+      {
+        "title": "Farmers’ organisations call for protest on December 2 seeking better crop price (The Hindu, 25 November 2026)",
+        "url": "https://www.thehindu.com/news/national/haryana/farmers-organisations-call-for-protest-on-december-2-seeking-better-crop-price/article71739311.ece"
+      },
+      {
+        "title": "First test of unity as farmers firm on Dec 2 protest at Haryana CM’s residence (Hindustan Times, 1 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/first-test-of-unity-as-farmers-firm-on-dec-2-protest-at-haryana-cm-s-residence-101796069542037.html"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "theni-custodial-death-2026",
+  "name": "Protest over a Theni truck driver's death in police custody",
+  "short_name": "Theni truck driver custodial death",
+  "keywords": [
+    "Balakrishnan",
+    "Chekkanoorani",
+    "custodial death"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "places": "Madurai",
+  "locations": [
+    {
+      "name": "Madurai",
+      "lat": 9.9252,
+      "lon": 78.1198
+    }
+  ],
+  "started": "2026-11-15",
+  "ended": "2026-11-18",
+  "about": "Truck driver R. Balakrishnan of Theni district died in police custody at the Chekkanoorani station in Madurai district on 14 November. His family and relatives refused to receive his body after the post-mortem, alleging police torture, and protested for two days demanding justice before accepting it on 18 November.",
+  "demands": "Justice for R. Balakrishnan, who his family says was tortured in police custody.",
+  "context": {
+    "question": "What happened to truck driver R. Balakrishnan?",
+    "short": "Theni truck driver R. Balakrishnan died in custody at Chekkanoorani police station on 14 November. His family alleged torture, refused his body and protested in Madurai for two days before accepting it.",
+    "explainer": [
+      "Truck driver R. Balakrishnan died in police custody at the Chekkanoorani station on 14 November. His family and relatives refused to receive his body even after the post-mortem, alleging police torture, and protested for two days demanding justice, before accepting the body on 18 November and taking it to their native place in Theni district (The Hindu)."
+    ],
+    "impact": [
+      "The family alleges that Balakrishnan was tortured by police (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Custodial death of truck driver: family members refuse to receive body, alleging police torture (The Hindu, 15 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/custodial-death-of-truck-driver-family-members-refuse-to-receive-body-alleging-police-torture/article71705029.ece"
+      },
+      {
+        "title": "Custodial death case: Family accepts Theni truck driver’s body after two days of protest in Madurai (The Hindu, 18 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/custodial-death-case-family-accepts-theni-truck-drivers-body-after-two-days-of-protest-in-madurai/article71716924.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

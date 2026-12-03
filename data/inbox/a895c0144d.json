@@ -1,0 +1,85 @@
+{
+  "id": "a895c0144d",
+  "url": "https://www.hindustantimes.com/india-news/sc-stays-contentious-goa-township-project-marking-win-for-protesting-activists-101795892774710.html",
+  "title": "SC stays contentious Goa township project, marking win for protesting activists",
+  "outlet": "Hindustan Times",
+  "published": "2026-11-29",
+  "collected": "2026-11-29",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4600,
+    "fetch_note": null,
+    "drafted": "2026-11-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Supreme Court granted a stay on a 130-acre township project in Carapur village, Goa, following a petition that alleged licenses were granted despite a prior status quo order.",
+    "facts": [
+      {
+        "claim": "The Supreme Court has granted a stay on a contentious 130-acre township project being executed at Carapur village in north Goa via an interim order",
+        "quote": "The Supreme Court has granted a stay on a contentious 130-acre township project being executed at Carapur village in north Goa via an interim order, following a petition that was filed alleging that licenses were granted for the project despite an earlier order of the Supreme Court ordering status quo"
+      },
+      {
+        "claim": "The Supreme Court has granted a stay on a contentious 130-acre township project being executed at Carapur village in north Goa via an interim order, following a petition that was filed alleging that licenses were granted for the project despite an earlier order of the Supreme Court ordering status quo",
+        "quote": "The Supreme Court has granted a stay on a contentious 130-acre township project being executed at Carapur village in north Goa via an interim order, following a petition that was filed alleging that licenses were granted for the project despite an earlier order of the Supreme Court ordering status quo."
+      },
+      {
+        "claim": "Petitioner Pravinsingh Shedgaonkar, along with the Goa Foundation’s Claude Alvares told reporters that the stay was granted ‘ex-parte’ with the matter scheduled to be heard in January",
+        "quote": "Petitioner Pravinsingh Shedgaonkar, along with the Goa Foundation’s Claude Alvares told reporters that the stay was granted ‘ex-parte’ with the matter scheduled to be heard in January."
+      },
+      {
+        "claim": "The Supreme Court today passed an order staying the technical clearances granted by the Town and Country Planning Department and construction licences for erection of four initial buildings connected with the House of Abhinandan Lodha’s ‘One Goa’ project at Carapur",
+        "quote": "The Supreme Court today passed an order staying the technical clearances granted by the Town and Country Planning Department and construction licences for erection of four initial buildings connected with the House of Abhinandan Lodha’s ‘One Goa’ project at Carapur."
+      },
+      {
+        "claim": "The order passed by a bench of Justices Vikram Nath and Apresh Kumar Singh said: ‘... parties shall maintain status quo with regard to construction and it is further provided that the operation of the Technical Clearance Orders… and the construction licences… shall remain stayed.’",
+        "quote": "The order passed by a bench of Justices Vikram Nath and Apresh Kumar Singh said: ‘... parties shall maintain status quo with regard to construction and it is further provided that the operation of the Technical Clearance Orders… and the construction licences… shall remain stayed.’"
+      },
+      {
+        "claim": "A separate contempt petition has been filed against Goa’s chief town planner Vertiga Dagur and Town Planner Shivprasad Murari for granting the licences despite the status quo order passed in July 2025",
+        "quote": "A separate contempt petition has been filed against Goa’s chief town planner Vertiga Dagur and Town Planner Shivprasad Murari for granting the licences despite the status quo order passed in July 2025."
+      },
+      {
+        "claim": "The Goa Town and Country Planning Department granted technical clearance and consequently the local village panchayat had issued construction licenses for the construction of four initial structures at the site",
+        "quote": "The Goa Town and Country Planning Department granted technical clearance and consequently the local village panchayat had issued construction licenses for the construction of four initial structures at the site."
+      },
+      {
+        "claim": "The Bombay High Court at Goa in March last year had struck down the Goa Town and Country Planning (Alteration/Modification in the Regional Plan for Rectification of Inconsistent/Inadvertent Zoning Proposals) Rules, 2023, as well as read down the parent provision -- section 17(2) of the Goa Town and Country Planning Act",
+        "quote": "The Bombay High Court at Goa in March last year had struck down the Goa Town and Country Planning (Alteration/Modification in the Regional Plan for Rectification of Inconsistent/Inadvertent Zoning Proposals) Rules, 2023, as well as read down the parent provision -- section 17(2) of the Goa Town and Country Planning Act."
+      },
+      {
+        "claim": "Locals of the Carapur village where the project was scheduled to be built protested for more than five months and relented only after the village panchayat ordered a stay",
+        "quote": "Locals of the Carapur village where the project was scheduled to be built protested for more than five months and relented only after the village panchayat ordered a stay."
+      },
+      {
+        "claim": "When the Goa government filed an appeal, the Supreme Court of India in September last year, while declining to stay the high court’s order, had ordered that a status quo be maintained on all plots that were ‘converted’ and opened up for construction using the struckdown provision",
+        "quote": "When the Goa government filed an appeal, the Supreme Court of India in September last year, while declining to stay the high court’s order, had ordered that a status quo be maintained on all plots that were ‘converted’ and opened up for construction using the struckdown provision."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court's stay on the project follows a long-standing protest by Carapur villagers against the township development, which had been halted after a village panchayat order and a prior status quo order from the Supreme Court.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "8/10",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The order passed by a bench of Justices Vikram Nath and Apresh Kumar Singh said:”",
+        "quote not in article: “The Bombay High Court at Goa in March last year had struck down the Goa Town and”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

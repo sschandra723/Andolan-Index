@@ -1,0 +1,62 @@
+{
+  "id": "karnataka-school-mergers-2026",
+  "name": "Protests against school mergers and the school adoption scheme in Karnataka",
+  "short_name": "Karnataka school merger protests",
+  "keywords": [
+    "magnet school",
+    "Karnataka Public School",
+    "school adoption",
+    "school merger",
+    "merger of schools"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Bengaluru; Arasikere (Hassan district); Belagavi",
+  "locations": [
+    {
+      "name": "Bengaluru",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    {
+      "name": "Arasikere",
+      "lat": 13.315,
+      "lon": 76.257
+    }
+  ],
+  "started": "2026-11-22",
+  "about": "Residents, student groups and Kannada organisations in Karnataka have protested since late November against merging village schools into Karnataka Public Schools under the 'magnet school' model, which critics say will close smaller schools, and against a government school adoption scheme. Residents of K. Gollarahatti in Hassan district protested the merger of their village school, AIDSO protested against the magnet school scheme and an ADB agreement, Kannada groups in Belagavi opposed closures, and a forum began an indefinite protest in Bengaluru against the adoption scheme.",
+  "demands": "Withdraw the school adoption scheme; stop merging and closing village schools under the magnet school model; implement the Right to Education Act in full.",
+  "context": {
+    "question": "Why are people protesting against school mergers in Karnataka?",
+    "short": "Residents, student groups and Kannada organisations oppose merging village schools into Karnataka Public Schools under the 'magnet school' model, and a forum has begun an indefinite protest in Bengaluru against a school adoption scheme.",
+    "explainer": [
+      "Residents of K. Gollarahatti in Arasikere taluk protested on 22 November against the decision to merge their village's government lower primary school with a Karnataka Public School, and Kannada organisations in Belagavi opposed the closure of rural schools under the magnet model (The Hindu).",
+      "AIDSO led a protest against the magnet school scheme and an ADB agreement, and a government schools forum began an indefinite protest in Bengaluru demanding that the school adoption scheme be withdrawn and the Right to Education Act implemented in full (The Hindu)."
+    ],
+    "impact": [
+      "AIDSO says the remaining 45,326 schools will eventually be closed in the name of merger (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Residents stage protest opposing merger of village school with Karnataka Public School in Hassan (The Hindu, 22 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/residents-stage-protest-opposing-merger-of-village-school-with-karnataka-public-school-in-hassan/article71731648.ece"
+      },
+      {
+        "title": "AIDSO leads protest against magnet school scheme, ADB agreement (The Hindu, 24 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/aidso-leads-protest-against-magnet-school-scheme-adb-agreement/article71738009.ece"
+      },
+      {
+        "title": "Kannada organisations oppose merger of rural schools (The Hindu, 26 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/kannada-organisations-oppose-merger-of-rural-schools/article71747091.ece"
+      },
+      {
+        "title": "Forum to launch indefinite strike against school adoption scheme in Karnataka (The Hindu, 25 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/forum-to-launch-indefinite-strike-against-school-adoption-scheme-in-karnataka/article71743087.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "745e31faf6",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/auto-drivers-stage-protest-seeking-financial-aid/article71754352.ece",
+  "title": "Auto drivers stage protest seeking financial aid",
+  "outlet": "The Hindu",
+  "published": "2026-11-29",
+  "collected": "2026-11-29",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1653,
+    "fetch_note": null,
+    "drafted": "2026-11-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Auto drivers in Vijayawada staged a protest demanding ₹20,000 annual financial aid, including 2024 arrears, after the government failed to implement the promised ₹15,000 annual 'Auto Drivers' Sevalo' scheme from 2024 to 2026.",
+    "facts": [
+      {
+        "claim": "Auto drivers staged a demonstration at Dharna Chowk in Vijayawada on Saturday, November 28, demanding that the government fulfil its pre-election promises.",
+        "quote": "Autorickshaw drivers staged a demonstration at Dharna Chowk in Vijayawada on Saturday, November 28, demanding that the government fulfil its pre-election promises."
+      },
+      {
+        "claim": "The TDP-led NDA government had promised financial assistance of ₹15,000 a year to auto drivers under the ‘Auto Drivers’ Sevalo’ scheme.",
+        "quote": "Members of the Pragatisheela Auto Workers’ Union, affiliated with the Indian Federation of Trade Unions (IFTU), said the TDP-led NDA government had promised financial assistance of ₹15,000 a year to auto drivers under the ‘Auto Drivers’ Sevalo’ scheme."
+      },
+      {
+        "claim": "The scheme was not implemented in 2024, and 2026 is also nearing its end.",
+        "quote": "However, the assistance was disbursed only in 2025, that too after several demonstrations. The scheme was not implemented in 2024, and 2026 is also nearing its end,"
+      },
+      {
+        "claim": "The government should immediately provide ₹20,000 to every eligible auto driver, including the arrears due for 2024.",
+        "quote": "He said the government should immediately provide ₹20,000 to every eligible auto driver, including the arrears due for 2024, he demanded."
+      },
+      {
+        "claim": "The government had also failed to honour its other promises, including the establishment of a welfare board for auto workers, withdrawal of Government Order No. 21, and extending loans of up to ₹4 lakh for purchasing autorickshaws.",
+        "quote": "IFTU State president K. Polari alleged that the government had also failed to honour its other promises, including the establishment of a welfare board for auto workers, withdrawal of Government Order No. 21, which provides for imposing penalties on auto drivers, and extending loans of up to ₹4 lakh for purchasing autorickshaws."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Auto drivers in Vijayawada are demanding financial aid after the government failed to implement the promised 'Auto Drivers' Sevalo' scheme from 2024 to 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He said the government should immediately provide ₹20,000 to every eligible auto”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

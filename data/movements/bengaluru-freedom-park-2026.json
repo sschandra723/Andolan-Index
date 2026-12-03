@@ -1,0 +1,51 @@
+{
+  "id": "bengaluru-freedom-park-2026",
+  "name": "Campaign against confining Bengaluru's protests to Freedom Park",
+  "short_name": "Freedom Park protest rule",
+  "keywords": [
+    "Freedom Park",
+    "right to protest",
+    "Maurya Circle"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Freedom Park and Maurya Circle, Bengaluru",
+  "locations": [
+    {
+      "name": "Freedom Park, Bengaluru",
+      "lat": 12.9766,
+      "lon": 77.5806
+    }
+  ],
+  "started": "2026-11-21",
+  "about": "Activists and organisations in Bengaluru are campaigning against a 2021 licensing order that confines protests in the city to Freedom Park. A study released in November said the rule has turned a constitutionally guaranteed right into a matter of permission, and the city's new police commissioner said the Home Minister had asked police to reconsider it. On 28 November police detained more than 200 protesters who tried to march from Maurya Circle towards the Vidhana Soudha.",
+  "demands": "Scrap the 2021 order that restricts protests in Bengaluru to Freedom Park.",
+  "context": {
+    "question": "Why are Bengaluru's activists fighting the Freedom Park rule?",
+    "short": "A 2021 order confines protests in Bengaluru to Freedom Park. Activists want it scrapped, police say the government has asked them to reconsider it, and more than 200 marchers were detained on 28 November.",
+    "explainer": [
+      "A study on confining protests to Freedom Park says the 2021 Licensing Order has in effect turned a constitutionally guaranteed right into a matter of permission. Bengaluru's new Chief Commissioner of Police said the Home Minister had asked police to reconsider the restriction, though no decision had been made (The Hindu).",
+      "On 28 November police detained more than 200 protesters who tried to march from Maurya Circle towards the Vidhana Soudha to demand that the restriction be scrapped (The Hindu)."
+    ],
+    "impact": [
+      "Campaigners say the order turns a constitutionally guaranteed right into something that needs permission (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Report documents impact of restrictions on the right to protest in Bengaluru (The Hindu, 21 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/report-documents-impact-of-restrictions-on-the-right-to-protest-in-bengaluru/article71728501.ece"
+      },
+      {
+        "title": "Government has asked us to reconsider restricting all protests to Freedom Park, says Bengaluru’s new Chief Commissioner of Police (The Hindu, 22 November 2026)",
+        "url": "https://www.thehindu.com/news/cities/bangalore/government-has-asked-us-to-reconsider-restricting-all-protests-to-freedom-park-says-bengalurus-new-chief-commissioner-of-police/article71728696.ece"
+      },
+      {
+        "title": "Right to protest: Many detained as demand grows to scrap Freedom Park restriction in Bengaluru (The Hindu, 28 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/right-to-protest-many-detained-as-demand-grows-to-scrap-freedom-park-restriction-in-bengaluru/article71754679.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

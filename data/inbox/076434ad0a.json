@@ -1,0 +1,54 @@
+{
+  "id": "076434ad0a",
+  "url": "https://www.hindustantimes.com/cities/dehradun-news/dehradun-village-residents-protest-over-noise-pollution-at-hotel-allege-official-inaction-101795964538232.html",
+  "title": "Dehradun village residents protest over noise pollution at hotel, allege official inaction",
+  "outlet": "Hindustan Times",
+  "published": "2026-11-29",
+  "collected": "2026-11-29",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2440,
+    "fetch_note": null,
+    "drafted": "2026-11-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Dehradun village residents protested outside a hotel over noise pollution, claiming officials ignored their complaints for over a year despite repeated requests to the DM, municipal commissioner, and pollution control board.",
+    "facts": [
+      {
+        "claim": "Dehradun village residents protested outside a hotel over noise pollution",
+        "quote": "Dehradun village residents protest over noise pollution at hotel, allege official inaction"
+      },
+      {
+        "claim": "Residents claimed no visible action took place after writing to authorities",
+        "quote": "They claimed that no visible action took place and parties continued with loud music played past midnight and firecrackers burst till late at night."
+      },
+      {
+        "claim": "Residents demanded immediate enforcement of night-time noise limits and a halt to unannounced fireworks",
+        "quote": "Residents demanded immediate enforcement of night-time noise limits at the hotel and a halt to unannounced fireworks near residential areas."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Residents of Malsi village in Dehradun have been suffering from noise pollution from a hotel for over a year, leading to health issues and a sit-in protest demanding action from authorities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

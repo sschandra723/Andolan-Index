@@ -1,0 +1,48 @@
+{
+  "id": "kolkata-medical-college-2026",
+  "name": "Junior doctors' protest at Kolkata Medical College",
+  "short_name": "Kolkata Medical College protest",
+  "keywords": [
+    "Kolkata Medical College",
+    "junior doctors",
+    "=WBJDF",
+    "show-cause notices"
+  ],
+  "cause": "Rights",
+  "states": [
+    "West Bengal"
+  ],
+  "places": "Medical College and Hospital, Kolkata",
+  "locations": [
+    {
+      "name": "Medical College, Kolkata",
+      "lat": 22.5735,
+      "lon": 88.363
+    }
+  ],
+  "started": "2026-11-18",
+  "about": "Junior doctors at Kolkata's Medical College and Hospital have protested since 18 November, demanding the withdrawal of show-cause notices served on eight junior doctors for criticising the government's decision on shifting people injured in a stampede at the Chorbagan Durga Puja pandal. They gheraoed the principal, and the West Bengal Junior Doctors' Front said the college came under attack from outsiders.",
+  "demands": "Withdrawal of the show-cause notices served on eight junior doctors.",
+  "context": {
+    "question": "Why are junior doctors protesting at Kolkata Medical College?",
+    "short": "Junior doctors at Kolkata Medical College have protested since 18 November against show-cause notices served on eight colleagues who criticised a government decision about people injured in a Durga Puja pandal stampede.",
+    "explainer": [
+      "Eight junior doctors at the Kolkata Medical College and Hospital were served show-cause notices on 17 November for criticising the government's decision on shifting people injured in the stampede at the Chorbagan Durga Puja pandal. Junior doctors demonstrated on the campus the next day, demanding that the notices be withdrawn (Hindustan Times).",
+      "Protesters gheraoed the principal, and members of the West Bengal Junior Doctors' Front sent out an SOS saying the college was under attack, as outsiders attacked protesting students. On 27 November medical interns appeared before Kolkata Police, joined on a march by other students (The Hindu)."
+    ],
+    "impact": [
+      "The notices were served for criticising a government decision (Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Junior docs stage protest at Kolkata Medical College, demand withdrawal of show-cause notices (Hindustan Times, 19 November 2026)",
+        "url": "https://www.hindustantimes.com/cities/kolkata-news/junior-docs-stage-protest-at-kolkata-medical-college-demand-withdrawal-of-show-cause-notices-101795027912077.html"
+      },
+      {
+        "title": "Kolkata Medical College tense as junior doctors gherao principal; outsiders attack protesting students (The Hindu, 19 November 2026)",
+        "url": "https://www.thehindu.com/news/national/west-bengal/kolkata-medical-college-tense-as-junior-doctors-gherao-principal-outsiders-attack-protesting-students/article71718707.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

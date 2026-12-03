@@ -1,0 +1,58 @@
+{
+  "id": "sanskrit-university-kalady-2026",
+  "name": "Students' protest at Sree Sankaracharya University of Sanskrit, Kalady",
+  "short_name": "Kalady Sanskrit university protest",
+  "keywords": [
+    "Sree Sankaracharya University of Sanskrit",
+    "=SSUS",
+    "Sanskrit University",
+    "Kalady",
+    "Ciza Thomas"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Keralam"
+  ],
+  "places": "Sree Sankaracharya University of Sanskrit, Kalady",
+  "locations": [
+    {
+      "name": "Kalady",
+      "lat": 10.1667,
+      "lon": 76.4417
+    }
+  ],
+  "started": "2026-11",
+  "about": "Students at the Sree Sankaracharya University of Sanskrit in Kalady, led by suspended SFI activists, protested against the suspension of 16 students in a row over a complaint that SFI activists had staged a 'mock funeral' of Vice-Chancellor Ciza Thomas, and against the university's demand for an apology. The CPI(M) and Opposition Leader Pinarayi Vijayan backed them, alleging a conspiracy by former Governor Rajendra Arlekar and the Vice-Chancellor. The Kerala High Court quashed the suspensions in November.",
+  "demands": "Revoke the suspension of the 16 students and let them write their exams; drop the demand for an apology.",
+  "context": {
+    "question": "Why are students protesting at the Sanskrit university in Kalady?",
+    "short": "Students at the Sree Sankaracharya University of Sanskrit protested the suspension of 16 SFI activists in a row over an alleged 'mock funeral' of the Vice-Chancellor. The Kerala High Court quashed the suspensions in November.",
+    "explainer": [
+      "Sixteen students of the Sree Sankaracharya University of Sanskrit at Kalady were suspended in a row over a complaint that SFI activists had staged a 'mock funeral' of Vice-Chancellor Ciza Thomas. The suspended students held a relay fast on the main campus, and the university demanded an apology from them (The Hindu).",
+      "CPI(M) state secretary M.V. Govindan backed the agitation, and Opposition Leader Pinarayi Vijayan visited the students, alleging that former Governor Rajendra Arlekar and the Vice-Chancellor had conspired over a false complaint. The Kerala High Court asked the university why it persisted with the apology demand, and later quashed the suspensions (The Hindu, ThePrint).",
+      "In late November a roadside shop owned by the father of a student active in the protest was allegedly set on fire by unidentified people (The Hindu)."
+    ],
+    "impact": [
+      "The High Court's order quashed the suspension of 16 students (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Sanskrit University suspension row: Govindan backs stir, says it should go on till suspended students write exams (The Hindu, 8 November 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/sanskrit-university-suspension-row-govindan-backs-stir-says-it-should-go-on-till-suspended-students-write-exams/article71680767.ece"
+      },
+      {
+        "title": "Sanskrit varsity ‘mock funeral’ row: Pinarayi Vijayan alleges conspiracy by ex-Governor Arlekar, V-C against SFI activists (The Hindu, 13 November 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-mock-funeral-row-pinarayi-vijayan-alleges-conspiracy-by-ex-governor-arlekar-v-c-against-sfi-activists/article71696898.ece"
+      },
+      {
+        "title": "CPI(M) hails Kerala High Court relief to protesting Sanskrit University students as a slap in the face to the VC and UDF government (The Hindu, 23 November 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/cpim-hails-kerala-high-court-relief-to-protesting-sanskrit-university-students-as-a-slap-in-the-face-to-the-vc-and-udf-government/article71734120.ece"
+      },
+      {
+        "title": "Shop owned by father of student protester at Keralam’s Sanskrit university gutted (The Hindu, 29 November 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/shop-owned-by-father-of-student-protester-at-keralams-kalady-university-gutted/article71757298.ece"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

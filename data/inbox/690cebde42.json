@@ -1,0 +1,50 @@
+{
+  "id": "690cebde42",
+  "url": "https://www.deccanherald.com/india/karnataka/hindu-outfits-protest-move-to-lift-cow-slaughter-ban-4236990",
+  "title": "Hindu outfits protest move to lift cow slaughter ban",
+  "outlet": "Deccan Herald",
+  "published": "2026-11-30",
+  "collected": "2026-12-01",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2672,
+    "fetch_note": null,
+    "drafted": "2026-12-01",
+    "is_protest_in_india": true,
+    "movement": "karnataka-sugarcane-2025",
+    "new_movement": null,
+    "summary": "Hindu organisations in Belagavi protested against Karnataka government's reported plan to lift cow slaughter ban, demanding retention of the Anti-Conversion Act.",
+    "facts": [
+      {
+        "claim": "Hindu organisations in Belagavi protested against Karnataka government's reported plan to lift cow slaughter ban",
+        "quote": "People participate in a rally organised by Nagarik Hitarakshan Samiti in Belagavi on Monday to oppose the state government’s move to withdraw the ban on cow slaughter."
+      },
+      {
+        "claim": "demanding retention of the Anti-Conversion Act",
+        "quote": "The protesters also demanded that the government retain the Karnataka Protection of Right to Freedom of Religion Act, commonly known as the Anti-Conversion Act."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

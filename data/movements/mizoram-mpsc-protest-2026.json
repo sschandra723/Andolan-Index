@@ -1,0 +1,53 @@
+{
+  "id": "mizoram-mpsc-protest-2026",
+  "name": "Mizo Students' Union protest over the Mizoram Public Service Commission",
+  "short_name": "MSU protest over Mizoram PSC",
+  "keywords": [
+    "Mizo Students' Union",
+    "=MSU",
+    "Mizoram Public Service Commission",
+    "=MPSC",
+    "Lalramnghaka"
+  ],
+  "cause": "Exams",
+  "states": [
+    "Mizoram"
+  ],
+  "places": "Aizawl",
+  "locations": [
+    {
+      "name": "Aizawl",
+      "lat": 23.7271,
+      "lon": 92.7176
+    }
+  ],
+  "started": "2026-11-23",
+  "about": "Mizo Students' Union president Laldinsanga began a hunger strike on 23 November demanding the resignation of Mizoram Public Service Commission chairman R. Lalramnghaka over alleged repeated errors, delays and administrative lapses in recruitment. The union called a rally in Aizawl on 30 November and planned to shut the commission's office, but suspended the hunger strike after the Chief Minister pledged reforms to the commission.",
+  "demands": "Resignation of MPSC chairman R. Lalramnghaka; reform of the Mizoram Public Service Commission's recruitment process.",
+  "context": {
+    "question": "Why did Mizoram's student union go on hunger strike?",
+    "short": "Mizo Students' Union president Laldinsanga went on hunger strike on 23 November demanding the MPSC chairman's resignation over repeated errors and delays in recruitment. The union suspended it after the Chief Minister pledged reforms.",
+    "explainer": [
+      "Mizo Students' Union president Laldinsanga began a hunger strike on 23 November demanding the resignation of Mizoram Public Service Commission chairman R. Lalramnghaka. The union accuses the commission of repeated errors, delays and administrative lapses; EastMojo counts at least 24 corrigenda issued by the commission (Hindustan Times, EastMojo).",
+      "The MSU called a rally in Aizawl on 30 November and planned to shut the commission's office, but suspended the hunger strike and the shutdown after the Chief Minister pledged reforms to the commission (Northeast Now, Hindustan Times)."
+    ],
+    "impact": [
+      "The Chief Minister has pledged reforms to the Public Service Commission (Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "MPSC recruitment row: MSU president's hunger strike enters third day (Hindustan Times, 25 November 2026)",
+        "url": "https://www.hindustantimes.com/cities/others/mpsc-recruitment-row-msu-president-s-hunger-strike-enters-third-day-101795602360086.html"
+      },
+      {
+        "title": "Why is a student body on hunger strike over Mizoram’s recruitment system? (EastMojo, 30 November 2026)",
+        "url": "https://eastmojo.com/premium/2026/11/30/why-is-a-student-body-on-hunger-strike-over-mizorams-recruitment-system/"
+      },
+      {
+        "title": "Mizo Students' Union suspends hunger strike after CM pledges reforms in Public Service Commission (Hindustan Times, 1 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/mizo-students-union-suspends-hunger-strike-after-cm-pledges-reforms-in-public-service-commission-101796103532865.html"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "jkssb-exam-protests-2026",
+  "name": "Job aspirants' protests over J&K recruitment exams",
+  "short_name": "JKSSB exam protests",
+  "aliases": [
+    "JKSSB FAA exam protest",
+    "J&K recruitment scam protest"
+  ],
+  "keywords": [
+    "JKSSB",
+    "Services Selection Board",
+    "Finance Accounts Assistant",
+    "=FAA",
+    "sub-inspector exam",
+    "=PSI",
+    "Ruhullah"
+  ],
+  "cause": "Exams",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "places": "Sher-e-Kashmir Park, Srinagar; Jammu; Ramban",
+  "locations": [
+    {
+      "name": "Sher-e-Kashmir Park, Srinagar",
+      "lat": 34.0726,
+      "lon": 74.816
+    },
+    {
+      "name": "Jammu",
+      "lat": 32.7266,
+      "lon": 74.857
+    },
+    {
+      "name": "Ramban",
+      "lat": 33.242,
+      "lon": 75.238
+    }
+  ],
+  "started": "2026-11-20",
+  "about": "Job aspirants in Jammu and Kashmir have protested since 20 November, after police uncovered an electronic cheating racket in the Jammu and Kashmir Services Selection Board's Finance Accounts Assistant (FAA) exam held on 15 November. Students began an indefinite strike at Sher-e-Kashmir Park in Srinagar on 21 November, joined by former MP Aga Syed Ruhullah Mehdi, and aspirants in Jammu and Ramban demanded a fresh exam and the postponement of the police sub-inspector (PSI) exam. The JKSSB calls the cheating an isolated attempt that did not compromise the exam.",
+  "demands": "A thorough investigation of the FAA exam cheating racket and a fresh FAA exam; postponement of the police sub-inspector exam; release of detained protesters.",
+  "context": {
+    "question": "Why are job aspirants in J&K protesting against the selection board?",
+    "short": "Aspirants have protested in Srinagar, Jammu and Ramban since police found an electronic cheating racket in the JKSSB's 15 November accounts assistant exam. They want an inquiry, a fresh exam and the police sub-inspector exam postponed.",
+    "explainer": [
+      "Police uncovered an electronic cheating racket linked to the Jammu and Kashmir Services Selection Board's Finance Accounts Assistant exam held on 15 November. Aspirants protested in Jammu on 20 November demanding a fresh exam, and on 21 November students began an indefinite strike at Sher-e-Kashmir Park in Srinagar, where former MP Aga Syed Ruhullah Mehdi joined them (Kashmir Life, India Today, The Hindu, Kashmir Observer).",
+      "PDP leaders Mehbooba Mufti and Iltija Mufti alleged a recruitment mafia and sought a transparent investigation and the postponement of the police sub-inspector exam. The government said the guilty would not be spared, and the JKSSB called the cheating an isolated attempt that did not compromise the exam and announced extra safeguards (Greater Kashmir).",
+      "Protests spread to Ramban, and the board's X handle was reported suspended. The JKSSB went ahead with preparations for the PSI exam on 29 November, and on the night of 27 November police in Jammu detained protesters demanding its postponement, among them a social activist (Greater Kashmir, The Hindu, Kashmir Observer)."
+    ],
+    "impact": [
+      "Aga Syed Ruhullah Mehdi says compromising the recruitment process denies deserving candidates their rightful opportunities; the JKSSB says the exam process was not compromised (Kashmir Life, Greater Kashmir)."
+    ],
+    "sources": [
+      {
+        "title": "Job aspirants protest after electronic cheating racket uncovered in Jammu and Kashmir recruitment exam (India Today, 21 November 2026)",
+        "url": "https://www.indiatoday.in/india/video/electronic-cheating-racket-busted-in-jammu-and-kashmir-recruitment-test-sparks-protests-ytvd-3044182-2026-11-21"
+      },
+      {
+        "title": "Amid cold wave, students’ indefinite strike against J&K recruitment board scam gathers steam (The Hindu, 22 November 2026)",
+        "url": "https://www.thehindu.com/news/national/amid-cold-wave-students-indefinite-strike-against-jk-recruitment-board-scam-gathers-steam/article71729167.ece"
+      },
+      {
+        "title": "JKSSB defends exam integrity after cheating bid, announces additional safeguards (Greater Kashmir, 22 November 2026)",
+        "url": "https://www.greaterkashmir.com/jammu-kashmir/jkssb-defends-exam-integrity-after-cheating-bid-announces-additional-safeguards-12831537"
+      },
+      {
+        "title": "Police Detain Social Activist, Protesters During PSI Exam Stir in Jammu (Kashmir Observer, 28 November 2026)",
+        "url": "https://kashmirobserver.net/2026/11/28/police-detain-social-activist-protesters-during-psi-exam-stir-in-jammu/"
+      },
+      {
+        "title": "FAA Aspirants Protest in Jammu, Demand Fresh Examination After Cheating Racket Exposed (Kashmir Life, 20 November 2026)",
+        "url": "https://kashmirlife.net/faa-aspirants-protest-in-jammu-demand-fresh-examination-after-cheating-racket-exposed-462018/"
+      }
+    ],
+    "updated": "2026-12-03"
+  }
+}

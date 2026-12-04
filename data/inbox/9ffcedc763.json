@@ -1,0 +1,65 @@
+{
+  "id": "9ffcedc763",
+  "url": "https://www.newindianexpress.com/india/2026/Dec/03/youth-congress-protests-outside-ncp-sp-chief-pawars-delhi-residence-for-backing-womens-quota-linked-bills",
+  "title": "Youth Congress protests outside NCP (SP) chief Pawar's Delhi residence for backing women's quota-linked bills",
+  "outlet": "The New Indian Express",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": "youth-congress-meta-2026",
+  "score": 2.0,
+  "matched": [
+    "Indian Youth Congress",
+    "Youth Congress"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1967,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "youth-congress-meta-2026",
+    "new_movement": null,
+    "summary": "The Indian Youth Congress protested outside NCP (SP) chief Sharad Pawar's Delhi residence, accusing him of supporting women's quota-linked delimitation bills that they claim undermine democracy.",
+    "facts": [
+      {
+        "claim": "The Indian Youth Congress staged a protest outside the Delhi residence of NCP (SP) chief Sharad Pawar",
+        "quote": "The Indian Youth Congress on Thursday staged a protest outside the Delhi residence of NCP (SP) chief Sharad Pawar, raising slogans against him over his daughter and Lok Sabha MP Supriya Sule's support for the women's quota-linked delimitation bills."
+      },
+      {
+        "claim": "The protesters accused Pawar of supporting women's quota-linked delimitation bills",
+        "quote": "raising slogans against him over his daughter and Lok Sabha MP Supriya Sule's support for the women's quota-linked delimitation bills"
+      },
+      {
+        "claim": "The protest was part of the IYC campaign against opposition MPs who backed the legislation",
+        "quote": "The workers gathered outside Pawar's official residence on Janpath Road in the latest escalation of the IYC campaign against opposition MPs who backed the legislation."
+      },
+      {
+        "claim": "The protesters used the term 'gaddar' (traitor) to label Pawar",
+        "quote": "Holding posters with the word 'gaddar' (traitor) written on them, the protesters raised slogans against the NCP (SP) chief."
+      },
+      {
+        "claim": "The IYC accused the opposition of compromising democratic framework",
+        "quote": "The IYC has been targeting opposition MPs who supported the bills, accusing them of compromising the interests of their states and the country's democratic framework."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The IYC is targeting opposition MPs who supported women's quota-linked delimitation bills, which have caused tensions between Congress and NCP (SP) over legislative backing.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

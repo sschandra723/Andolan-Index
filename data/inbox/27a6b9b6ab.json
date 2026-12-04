@@ -1,0 +1,70 @@
+{
+  "id": "27a6b9b6ab",
+  "url": "https://www.thehindu.com/news/cities/Madurai/aiadmk-holds-protest-in-thoothukudi-row-over-denial-of-permission-to-kanniyakumari-east-unit/article71773929.ece",
+  "title": "AIADMK holds protest in Thoothukudi; row over denial of permission to Kanniyakumari East unit",
+  "outlet": "The Hindu",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1418,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "AIADMK held protests in Thoothukudi and Kanniyakumari districts against TVK government over law and order, inflation, and Tamil Nadu's rights in Mekedatu dam issue, with organizers claiming police denied permission for Kanniyakumari protest due to St. Xavier's Cathedral feast.",
+    "facts": [
+      {
+        "claim": "AIADMK staged a protest in Thoothukudi on Thursday",
+        "quote": "The AIADMK staged a protest in Thoothukudi on Thursday, condemning the TVK government over deterioration of the law and order situation in the state, inflation and various public issues."
+      },
+      {
+        "claim": "The protest was organised as part of the party’s State-wide agitation",
+        "quote": "The protest held in Thoothukudi was organised as part of the party’s State-wide agitation."
+      },
+      {
+        "claim": "Thoothukudi AIADMK south district secretary and former Minister S. P. Shanmuganathan led the protest in Thoothukudi",
+        "quote": "Thoothukudi AIADMK south district secretary and former Minister S. P. Shanmuganathan led the protest in Thoothukudi."
+      },
+      {
+        "claim": "Protestors raised slogans against TVK government urging safety of women, control of rising prices, law and order, and Tamil Nadu’s rights in Mekedatu dam issue",
+        "quote": "The protestors raised slogans against the TVK government urging it to ensure the safety of women, control rising prices, maintain law and order and safeguard Tamil Nadu’s rights in the Mekedatu dam issue, among other demands."
+      },
+      {
+        "claim": "In Kanniyakumari district, the party’s protest was held in Thucklay and organised by Kanniyakumari West District AIADMK",
+        "quote": "In Kanniyakumari district, the party’s protest was held in Thucklay and organised by Kanniyakumari West District AIADMK."
+      },
+      {
+        "claim": "Former district secretary Ashokan alleged that current Kanniyakumari AIADMK East district secretary Thalavai Sundaram was reluctant to organise protest due to St. Xavier’s Cathedral feast",
+        "quote": "However, in a video posted on social media, former district secretary Ashokan alleged that the current Kanniyakumari AIADMK East district secretary Thalavai Sundaram was reluctant to organise the protest against TVK and had cited the annual feast at St. Xavier’s Cathedral in Kottar as the reason for not receiving permission."
+      },
+      {
+        "claim": "Thalavai Sundaram clarified police denied permission due to St. Xavier’s Cathedral feast and asked party to reschedule",
+        "quote": "Speaking to The Hindu, Mr. Thalavai Sundaram clarified that the district police had denied permission due to the St. Xavier’s Cathedral feast in Kottar and had asked the party to organise it a couple of days later."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

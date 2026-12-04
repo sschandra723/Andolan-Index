@@ -1,0 +1,58 @@
+{
+  "id": "0e2de78101",
+  "url": "https://www.thehindu.com/news/national/karnataka/ban-orders-in-aurad-after-protest-over-former-gp-chiefs-murder/article71773108.ece",
+  "title": "Ban orders in Aurad after protest over former GP chief’s murder",
+  "outlet": "The Hindu",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1043,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Authorities imposed two-day prohibitory orders in Aurad town after protests turned tense following the murder of former Gram Panchayat president Deepak Patil.",
+    "facts": [
+      {
+        "claim": "Authorities imposed two-day prohibitory orders in Aurad town",
+        "quote": "Protests by residents condemning the murder of the former Gram Panchayat president Deepak Patil, who was killed on Wednesdsay, turned tense in Aurad on Thursday prompting the authorities to impose prohibitory orders in the town for two days."
+      },
+      {
+        "claim": "The orders were issued under Section 163 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) 2023",
+        "quote": "Aurad Tahsildar and Taluk Executive Magistrate Mahesh Patil issued the prohibitory orders under Section 163 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) 2023 to maintain peace and public order."
+      },
+      {
+        "claim": "The restrictions will remain in force across Aurad town limits till 6 a.m. on Saturday",
+        "quote": "The restrictions will remain in force across Aurad town limits till 6 a.m. on Saturday."
+      },
+      {
+        "claim": "The precautionary measure was taken based on reports from officials and information from the Police Department",
+        "quote": "The Tahsildar said that the precautionary measure has been taken based on reports from officials and information from the Police Department, indicating a possible threat to public peace and law and order."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protests over the murder of former Gram Panchayat president Deepak Patil led to authorities imposing two-day prohibitory orders in Aurad town.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

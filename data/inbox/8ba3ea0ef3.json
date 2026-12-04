@@ -1,0 +1,59 @@
+{
+  "id": "8ba3ea0ef3",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-farmers-begin-dharna-in-kurukshetra-for-600-per-quintal-sugarcane-price-101796239769288.html",
+  "title": "Haryana: Farmers begin dharna in Kurukshetra for ₹600 per quintal sugarcane price",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "haryana-sugarcane-2026",
+    "karnataka-sugarcane-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2696,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Haryana farmers began a dharna in Kurukshetra demanding ₹600 per quintal sugarcane price after the government increased the advised price to ₹430 for the current season, with protests threatening to block National Highway 44 on December 10 if talks with the chief minister fail.",
+    "facts": [
+      {
+        "claim": "Haryana farmers began a dharna in Kurukshetra demanding ₹600 per quintal sugarcane price",
+        "quote": "Demanding a sugarcane price of ₹600 per quintal, farmers began a dharna in Kurukshetra after authorities stopped them from marching towards chief minister Nayab Singh Saini’s local residence on Wednesday."
+      },
+      {
+        "claim": "The government increased the state advised price from ₹415 per quintal in 2025-26 to ₹430 for the current season",
+        "quote": "Last month, the government increased the state advised price (SAP) from ₹415 per quintal in 2025-26 to ₹430 for the current season and announced a further increase of ₹20 per quintal for 2027-28, taking it to ₹450 per quintal."
+      },
+      {
+        "claim": "Farmers warned they would block National Highway 44 on December 10 if talks with the chief minister fail",
+        "quote": "The protesters warned they would block the National Highway 44 (GT Road) on December 10 if the talks failed."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Haryana farmers have been protesting since mid-November against the current sugarcane price of ₹430 a quintal, demanding ₹600, with the government having increased the advised price from ₹415 in the previous season.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

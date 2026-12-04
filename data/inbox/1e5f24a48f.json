@@ -1,0 +1,60 @@
+{
+  "id": "1e5f24a48f",
+  "url": "https://www.sentinelassam.com/north-east-india-news/mizoram-news/tlabung-protest-demands-bro-takeover-of-indo-bangladesh-border-road",
+  "title": "Tlabung Protest Demands BRO Takeover of Indo-Bangladesh Border Road",
+  "outlet": "The Sentinel",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3224,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "mizoram-mpsc-protest-2026",
+    "new_movement": null,
+    "summary": "Residents and civil society groups in Tlabung, Mizoram staged a protest demanding CPWD withdraw from the Indo-Bangladesh Border Road and transfer maintenance to BRO, citing deteriorating conditions affecting 37 villages and 70,000 people.",
+    "facts": [
+      {
+        "claim": "Residents and civil society organizations in Tlabung, Mizoram staged a demonstration on Thursday, demanding the immediate withdrawal of the Central Public Works Department (CPWD) from the Indo-Bangladesh Border Road and urging the Border Roads Organisation (BRO) to take over its maintenance and development.",
+        "quote": "Residents and civil society organizations in Tlabung, Mizoram staged a demonstration on Thursday, demanding the immediate withdrawal of the Central Public Works Department (CPWD) from the Indo-Bangladesh Border Road and urging the Border Roads Organisation (BRO) to take over its maintenance and development."
+      },
+      {
+        "claim": "The 55-km Tlabung–Chottapansury stretch is an important transportation corridor for border communities. The road serves more than 37 villages with a combined population of over 70,000 people and connects more than 40 Border Security Force (BSF) Border Out Posts (BOPs).",
+        "quote": "The 55-km Tlabung–Chottapansury stretch is an important transportation corridor for border communities. The road serves more than 37 villages with a combined population of over 70,000 people and connects more than 40 Border Security Force (BSF) Border Out Posts (BOPs)."
+      },
+      {
+        "claim": "The organizations pointed out that the road has not undergone major structural reconstruction since 2001.",
+        "quote": "The organizations pointed out that the road has not undergone major structural reconstruction since 2001."
+      },
+      {
+        "claim": "The organizations also demanded that the ₹294 lakh (₹2.94 crore) sanctioned for ordinary repairs be utilized entirely for restoring damaged sections of the road.",
+        "quote": "The organizations also demanded that the ₹294 lakh (₹2.94 crore) sanctioned for ordinary repairs be utilized entirely for restoring damaged sections of the road."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Residents and civil society groups in Tlabung, Mizoram staged a protest demanding CPWD withdraw from the Indo-Bangladesh Border Road and transfer maintenance to BRO, citing deteriorating conditions affecting 37 villages and 70,000 people.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Residents and civil society organizations in Tlabung, Mizoram staged a demonstra”"
+      ]
+    },
+    "importance": 35,
+    "importance_reason": "2 outlets in the last 48 hours; coverage up from 1 to 4 reports this week."
+  }
+}

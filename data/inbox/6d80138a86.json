@@ -1,0 +1,54 @@
+{
+  "id": "6d80138a86",
+  "url": "https://nagalandpost.com/anefwa-to-launch-phase-wise-protest-from-dec-7/",
+  "title": "ANEFWA to launch phase-wise protest from Dec 7",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-03",
+  "collected": "2026-12-03",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1265,
+    "fetch_note": null,
+    "drafted": "2026-12-03",
+    "is_protest_in_india": true,
+    "movement": "nagaland-sungro-school-2026",
+    "new_movement": null,
+    "summary": "ANEFWA announced a phase-wise protest starting December 7, 2026, over pending demands, claiming the state government has not taken action despite repeated representations.",
+    "facts": [
+      {
+        "claim": "ANEFWA announced a phase-wise protest starting December 7, 2026",
+        "quote": "All Nagaland Electricity Field Workers Association (ANEFWA) has announced a phase-wise agitation from December 7, 2026 over its pending demands, alleging that the state government has failed to take positive action despite repeated representations."
+      },
+      {
+        "claim": "ANEFWA claims the state government has not taken action despite repeated representations",
+        "quote": "the association said it had raised its demands through several earlier representations but had received no favourable response."
+      },
+      {
+        "claim": "ANEFWA says protest is a democratic right and will continue until demands are met",
+        "quote": "The association said it would begin the phase-wise agitation from December 7, 2026, if the government failed to consider and address all its demands. It also asserted that protest was a democratic right and that the agitation would continue until its demands were met."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "ANEFWA is the All Nagaland Electricity Field Workers Association, which has been protesting for electricity field workers' demands.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "0cb33e9e34",
+  "url": "https://www.thehindu.com/news/cities/Visakhapatnam/protesters-hurl-slippers-at-yelamanchili-mlas-convoy-over-mpp-post/article71778342.ece",
+  "title": "Protesters hurl slippers at Yelamanchili MLA's convoy over MPP post",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 890,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protesters allegedly hurled slippers and water bottles at Yelamanchili MLA's convoy in Anakapalli district, intercepting his vehicle over disputes with the Rambilli Mandal Parishad President post.",
+    "facts": [
+      {
+        "claim": "Protesters allegedly hurled slippers and water bottles at Yelamanchili MLA's convoy",
+        "quote": "Tensions erupted in Rambilli mandal of Anakapalli district when slippers and water bottles were allegedly hurled at Yelamanchili MLA Sundarapu Vijay Kumar's convoy by a group of protesters on Friday."
+      },
+      {
+        "claim": "They intercepted the MLA's vehicle, forcing him to return without entering the village",
+        "quote": "They intercepted the MLA's vehicle, forcing him to return without entering the village, when he was heading to take part in a development programme."
+      },
+      {
+        "claim": "The protesters were allegedly local TDP supporters",
+        "quote": "The protesters, allegedly local TDP supporters, hurled slippers over an issue with the Rambilli Mandal Parishad President (MPP) post."
+      },
+      {
+        "claim": "The MPP post had been allocated to the TDP as part of the alliance agreement",
+        "quote": "Reacting to the incident, the JSP MLA said the MPP post had been allocated to the TDP as part of the alliance agreement and that he had no role in the election."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

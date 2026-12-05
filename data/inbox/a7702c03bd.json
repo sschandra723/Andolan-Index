@@ -8,5 +8,55 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3515,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Pramod Muthalik, founder of Sri Rama Sene, warned the government that a statewide agitation would be launched by Hindu organisations if Anjanadri Hill, a site of religious significance, was not handed over to Vidyadasa Baba, who was evicted in 2018. He demanded transparency on the hill's management and financials, alleging court orders were violated.",
+    "facts": [
+      {
+        "claim": "Pramod Muthalik warned the government that a massive statewide agitation would be launched under the leadership of Hindu organisations if Anjanadri Hill was not handed over to Vidyadasa Baba",
+        "quote": "KOPPAL: Sri Rama Sene founder Pramod Muthalik warned the government that a massive statewide agitation would be launched under the leadership of Hindu organisations if Anjanadri Hill, which holds mythological and historical significance, was not handed over to Vidyadasa Baba."
+      },
+      {
+        "claim": "Anjanadri Hill is believed to be the birthplace of Lord Hanuman",
+        "quote": "Anjanadri Hill is believed to be the birthplace of Lord Hanuman."
+      },
+      {
+        "claim": "Vidyadasa Baba was evicted from Anjanadri in 2018",
+        "quote": "Vidyadasa Baba was evicted from Anjanadri in 2018."
+      },
+      {
+        "claim": "Muthalik demanded transparency on the hill's management and financials",
+        "quote": "He demanded that the administration make public complete details regarding the management of Anjanadri Hill, accounts of the money collected in the hundi and details of development works."
+      },
+      {
+        "claim": "The government claims to have spent Rs 220 crore on the development of Anjanadri Hill",
+        "quote": "The government claims to have spent Rs 220 crore on the development of Anjanadri Hill."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Hindu organisations plan to launch a statewide agitation if Anjanadri Hill is not handed over to Vidyadasa Baba, who was evicted in 2018, demanding transparency on the hill's management and financials.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

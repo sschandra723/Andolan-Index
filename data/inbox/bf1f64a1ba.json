@@ -8,5 +8,51 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1457,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal and Dalit communities organised a day-and-night protest demanding rollback of the Congress-led UDF government's Land Reforms 2.0 proposal, which they claim benefits corporations over landless communities.",
+    "facts": [
+      {
+        "claim": "Tribal and Dalit communities organised a day-and-night protest",
+        "quote": "Organisations representing tribal and Dalit communities, under the umbrella of the ‘Bhoo Avakasa Vikasana Samithi,’ on Monday opened a day-and-night protest in front of the government secretariat here demanding a rollback of the Land Reforms 2.0 proposal of the Congress-led UDF government."
+      },
+      {
+        "claim": "They claim the Land Reforms 2.0 proposal benefits corporations over landless communities",
+        "quote": "The proposed reforms would only serve corporate interests and facilitate the transfer of plantation land to corporates, they said."
+      },
+      {
+        "claim": "The protest will conclude on Tuesday",
+        "quote": "The agitation will conclude on Tuesday."
+      },
+      {
+        "claim": "The government's Land Reforms 2.0 proposal was announced in June 2026",
+        "quote": "Presenting the 2026-27 Revised Budget in June, Chief Minister V.D. Satheesan had announced the government’s plan to implement ‘Land Reforms 2.0’ for reviewing land laws for addressing structural challenges in freeing up land for industrial projects."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal and Dalit communities in Kerala are protesting against the UDF government's Land Reforms 2.0, which they argue will transfer plantation land to corporates and neglect landless communities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

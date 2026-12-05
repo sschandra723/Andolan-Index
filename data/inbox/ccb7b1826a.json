@@ -1,0 +1,55 @@
+{
+  "id": "ccb7b1826a",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-farmers-reject-up-cane-price-hike-continue-dharna-in-kurukshetra-101796326048515.html",
+  "title": "Haryana farmers reject UP cane price hike, continue dharna in Kurukshetra",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "haryana-sugarcane-2026",
+    "karnataka-price-rise-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2689,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Haryana farmers continue a sit-in protest in Kurukshetra against Uttar Pradesh's sugarcane price hike, rejecting a ₹50 increase announced by the state government.",
+    "facts": [
+      {
+        "claim": "Haryana farmers continue a sit-in protest in Kurukshetra against Uttar Pradesh's sugarcane price hike",
+        "quote": "A day after the farmers under the banner of Haryana Sanjha Sangharsh Morcha reached Haryana chief minister Nayab Singh Saini’s Kurukshetra residence to protest against the sugarcane prices, a permanent sit-in continues at the site."
+      },
+      {
+        "claim": "rejecting a ₹50 increase announced by the state government",
+        "quote": "They also rejected the hike of ₹50 in sugarcane prices announced in neighbouring Uttar Pradesh."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Haryana farmers have been protesting since mid-November against this season's sugarcane price of ₹430 a quintal, demanding ₹600. The protest has escalated after Uttar Pradesh raised its sugarcane price to ₹450 per quintal, which Haryana farmers consider unjust given rising costs and the retail price of sugar.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

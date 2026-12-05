@@ -8,5 +8,55 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1421,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A religious text from Oswald Chambers on faith and spiritual strength, quoted in the Nagaland Post on 2026-12-03.",
+    "facts": [
+      {
+        "claim": "A religious text from Oswald Chambers on faith and spiritual strength",
+        "quote": "And my speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power. — 1 Corinthians 2:4"
+      },
+      {
+        "claim": "The text emphasizes reliance on God's redemptive power over human knowledge",
+        "quote": "If in preaching the Gospel you substitute your clear knowledge of the way of salvation for confidence in the power of the Gospel, you hinder people getting to Reality."
+      },
+      {
+        "claim": "The text states that faith rooted in God's reality is unshakable",
+        "quote": "When once you are rooted in Reality, nothing can shake you."
+      },
+      {
+        "claim": "The text calls for personal contact with Jesus Christ as the basis of sanctification",
+        "quote": "When once you get into personal contact with Jesus Christ, you will never be moved again."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "number 03 in the summary does not appear in the article",
+        "number 12 in the summary does not appear in the article",
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

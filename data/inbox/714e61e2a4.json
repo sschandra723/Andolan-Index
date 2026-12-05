@@ -1,0 +1,58 @@
+{
+  "id": "714e61e2a4",
+  "url": "https://theprint.in/india/ex-officer-joins-as-pcs-aspirants-stir-enters-third-day-in-prayagraj-police-clamp-prohibitory-orders/3117174/",
+  "title": "Ex-officer joins as PCS aspirants’ stir enters third day in Prayagraj; police clamp prohibitory orders",
+  "outlet": "ThePrint",
+  "published": "2026-12-03",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4465,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Aspirants in Prayagraj protest for cancellation of December 6 PCS-2026 exam until UP Public Service Commission clarifies reservation rules, as police impose prohibitory orders until January 10, 2027.",
+    "facts": [
+      {
+        "claim": "Aspirants protest for cancellation of December 6 PCS-2026 exam",
+        "quote": "Former PCS officer Alankar Agnihotri joined a protest here by aspirants for cancellation of the December 6 Provincial Civil Service-2026 preliminary examination as the agitation entered its third day on Thursday."
+      },
+      {
+        "claim": "Police imposed prohibitory orders from December 1, 2026 to January 10, 2027",
+        "quote": "Police have also imposed prohibitory orders in Prayagraj from December 1, 2026, to January 10, 2027, in view of a possibility of law and order disturbances."
+      },
+      {
+        "claim": "Aspirants uncertain about future due to UPPSC appeal against Allahabad High Court order",
+        "quote": "The students are uncertain about their future because the commission has filed an appeal against the single-judge bench’s decision. This means that the commission itself is not clear about the rules under which it will conduct the selection process,"
+      },
+      {
+        "claim": "UPPSC filed appeals challenging single-judge bench orders quashing PCS-2025 and PCS-2024 results",
+        "quote": "The UPPSC on Thursday filed appeals before the Allahabad High Court challenging single-judge bench orders quashing the preliminary examination results of the Assistant Prosecution Officer (APO)-2025 and Provincial Civil Services (PCS)-2025 recruitment examinations."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "UPPSC has filed appeals against Allahabad High Court orders quashing PCS-2024 and PCS-2025 results, leading to aspirants' protests demanding cancellation of PCS-2026 exam until reservation rules are clarified.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

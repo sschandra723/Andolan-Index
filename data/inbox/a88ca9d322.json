@@ -1,0 +1,62 @@
+{
+  "id": "a88ca9d322",
+  "url": "https://nenow.in/north-east-news/assam/assam-taklong-beel-development-plan-triggers-protest-villagers-demand-buridehing-erosion-control.html",
+  "title": "Assam: Taklong Beel development plan triggers protest; villagers demand Buridehing erosion control",
+  "outlet": "Northeast Now",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2310,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Assam villagers protest against Taklong Beel development project, demanding immediate erosion control measures for Buridehing river before starting fish pond construction.",
+    "facts": [
+      {
+        "claim": "Assam villagers protest against Taklong Beel development project",
+        "quote": "Doomdooma: A proposed Assam government project to clear vegetation from Taklong Beel and develop fish ponds to increase fish production has faced opposition from residents of Kumchai Gaon Panchayat under the 83rd Margherita Legislative Assembly constituency in Tinsukia district."
+      },
+      {
+        "claim": "villagers want government to take urgent steps to control riverbank erosion along Buridehing",
+        "quote": "The villagers want the government to take urgent steps to control riverbank erosion along the Buridehing before starting the project."
+      },
+      {
+        "claim": "Residents fear removing vegetation from wetland could increase monsoon flooding risk",
+        "quote": "Residents fear that removing vegetation from the wetland and constructing fish ponds could affect its natural water-retention capacity and drainage system. They believe this could increase the risk of flooding in Taklong and neighbouring villages during the monsoon, especially when the Buridehing’s water level rises."
+      },
+      {
+        "claim": "Buridehing has caused severe erosion threatening multiple villages",
+        "quote": "The Buridehing has caused severe erosion for years, threatening Taklong, Madhupur, Amritgaon, Bisagaon, Kuhiyarbari, Kumchai and Hawai Pathar villages."
+      },
+      {
+        "claim": "Protesters demand installation of geo-bags and erosion control measures before project starts",
+        "quote": "They demanded the installation of geo-bags and other scientifically sound measures to prevent riverbank erosion before work begins on clearing vegetation from Taklong Beel or constructing fish ponds."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Villagers in Assam's Tinsukia district are opposing a government project to develop Taklong Beel wetland into fish ponds, citing risks of increased flooding and erosion from the Buridehing river.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

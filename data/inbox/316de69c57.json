@@ -1,0 +1,50 @@
+{
+  "id": "316de69c57",
+  "url": "https://eastmojo.com/assam/2026/12/04/akhil-gogoi-assam-land-revenue-hike/",
+  "title": "Akhil Gogoi slams Assam land revenue hike, vows statewide stir",
+  "outlet": "EastMojo",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2927,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Akhil Gogoi, Sivasagar MLA and Raijor Dal president, alleged Assam's land revenue hike would harm ordinary citizens and indigenous communities, vowing a statewide protest against the policy.",
+    "facts": [
+      {
+        "claim": "Akhil Gogoi, Sivasagar MLA and Raijor Dal president, alleged Assam's land revenue hike would harm ordinary citizens and indigenous communities",
+        "quote": "Raijor Dal president and Sivasagar MLA Akhil Gogoi has alleged that a steep increase in Assam’s land revenue rates will hurt ordinary citizens, indigenous communities and small businesses"
+      },
+      {
+        "claim": "vowing a statewide protest against the policy",
+        "quote": "announced a statewide protest against the move"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

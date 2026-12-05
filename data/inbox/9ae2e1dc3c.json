@@ -1,0 +1,62 @@
+{
+  "id": "9ae2e1dc3c",
+  "url": "https://nagalandpost.com/uproar-in-rajya-sabha-over-rijijus-remarks-against-kapil-sibal/",
+  "title": "Uproar in Rajya Sabha over Rijiju’s remarks against Kapil Sibal",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4963,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Rajya Sabha members protested after Parliamentary Affairs Minister Kiren Rijiju made personal attacks against MP Kapil Sibal, with opposition demanding an apology and accusing the minister of unparliamentary remarks.",
+    "facts": [
+      {
+        "claim": "Rajya Sabha witnessed noisy scenes after Parliamentary Affairs Minister Kiren Rijiju made uncharitable remarks against senior MP Kapil Sibal",
+        "quote": "The Rajya Sabha witnessed noisy scenes on Thursday after Parliamentary Affairs Minister Kiren Rijiju made uncharitable remarks against senior MP Kapil Sibal, triggering strong protests from opposition members who demanded an apology and accused the minister of making an unparliamentary personal attack."
+      },
+      {
+        "claim": "Rijiju called Sibal a 'nakli aadmi' (very fake person)",
+        "quote": "Yeh aadmi… yeh bahut nakli aadmi hai (This is a very fake person)"
+      },
+      {
+        "claim": "Opposition MPs staged a walkout and demanded an apology from the minister",
+        "quote": "Opposition MPs also staged a walkout over the issue and later returned to the House."
+      },
+      {
+        "claim": "Leader of the Opposition Mallikarjun Kharge invoked Rule 238 of the Rajya Sabha’s Rules of Procedure",
+        "quote": "Leader of the Opposition Mallikarjun Kharge invoked Rule 238 of the Rajya Sabha’s Rules of Procedure, which prohibits members from making personal charges against other members while speaking."
+      },
+      {
+        "claim": "Rijiju's remarks triggered an immediate uproar with Opposition MPs demanding an apology",
+        "quote": "His remarks triggered an immediate uproar, with Opposition MPs rising from their seats and demanding that the minister apologise."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Opposition MPs in Rajya Sabha protested against Parliamentary Affairs Minister Kiren Rijiju's personal attacks on MP Kapil Sibal, demanding an apology and accusing the minister of unparliamentary remarks.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

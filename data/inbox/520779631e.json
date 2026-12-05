@@ -1,0 +1,68 @@
+{
+  "id": "520779631e",
+  "url": "https://theprint.in/india/delhi-iyc-protests-outside-rjd-mp-misa-bhartis-residence-over-delimitation-bill-support/3117900/",
+  "title": "Delhi: IYC protests outside RJD MP Misa Bharti’s residence over delimitation bill support",
+  "outlet": "The Print",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": "youth-congress-meta-2026",
+  "score": 3.0,
+  "matched": [
+    "Indian Youth Congress",
+    "Youth Congress",
+    "=IYC"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1924,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "The Indian Youth Congress protested outside RJD MP Misa Bharti's Delhi residence, accusing her of betraying the Opposition by supporting the delimitation bill in the Lok Sabha and accepting money for her vote.",
+    "facts": [
+      {
+        "claim": "Indian Youth Congress staged a protest outside the Delhi residence of RJD MP Misa Bharti",
+        "quote": "The Indian Youth Congress on Friday staged a protest outside the Delhi residence of RJD MP Misa Bharti, questioning her support for the delimitation bill in the Lok Sabha."
+      },
+      {
+        "claim": "The protest was led by Delhi Pradesh Youth Congress president Akshay Lakra",
+        "quote": "Led by Delhi Pradesh Youth Congress president Akshay Lakra, the protesters held posters and raised slogans against Bharti, demanding an explanation from the Rashtriya Janata Dal (RJD) over its MPs voting in favour of the legislation."
+      },
+      {
+        "claim": "Lakra accused Bharti of accepting crores of rupees for supporting the delimitation bill",
+        "quote": "Addressing the protesters, Lakra accused Bharti of betraying the Opposition and accepting money in exchange for supporting the Bills."
+      },
+      {
+        "claim": "The protest came amid growing tensions within the opposition over the delimitation-linked legislation",
+        "quote": "The protest came amid growing tensions within the opposition over the delimitation-linked legislation, after RJD MPs, including Bharti, Abhay Kushwaha and Surendra Prasad Yadav, voted in favour of the Bills in the Lok Sabha."
+      },
+      {
+        "claim": "The Congress has questioned the RJD’s stand on the delimitation bill",
+        "quote": "The Congress has questioned the RJD’s stand, with the IYC stepping up protests against opposition MPs whose parties supported the legislation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Indian Youth Congress is protesting opposition MPs who supported the delimitation bill in the Lok Sabha, accusing them of accepting money for their votes.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 60,
+    "importance_reason": "6 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
+}

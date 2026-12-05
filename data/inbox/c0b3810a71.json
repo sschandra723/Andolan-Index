@@ -8,5 +8,49 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1239,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "karnataka-school-mergers-2026",
+    "new_movement": null,
+    "summary": "A Karnataka BJP member staged a dharna in Belagavi Legislative Council over the state minister's request for 15-20 days to answer questions about temple land encroachment and priest reservation.",
+    "facts": [
+      {
+        "claim": "Karnataka BJP member staged a dharna in Belagavi Legislative Council",
+        "quote": "a BJP member staged a dharna opposing a Minister’s request for more time to reply"
+      },
+      {
+        "claim": "Karnataka minister requested 15-20 days to reply",
+        "quote": "the Minister said 15 to 20 days"
+      },
+      {
+        "claim": "The minister was seeking time beyond Legislative Council session end date",
+        "quote": "The session in Belagavi is scheduled to end on December 11, so the Minister was seeking time beyond its duration."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Belagavi Legislative Council” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

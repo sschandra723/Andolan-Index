@@ -1,0 +1,66 @@
+{
+  "id": "6cec03f491",
+  "url": "https://www.thehindu.com/news/cities/Delhi/delhi-police-book-13-student-activists-over-delimitation-protest-release-them-after-midnight/article71775956.ece",
+  "title": "Delhi Police book 13 student activists over delimitation protest, release them after midnight",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2472,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Delhi Police booked 13 student activists for protesting against the Centre's delimitation legislation at Press Club of India, releasing them after midnight.",
+    "facts": [
+      {
+        "claim": "Delhi Police booked 13 student activists for protesting against the Centre's delimitation legislation at Press Club of India",
+        "quote": "At least 13 student activists, including three women, were booked by the Delhi Police for staging a protest against the Centre’s delimitation legislation at the Press Club of India on Thursday (December 3, 2026) evening."
+      },
+      {
+        "claim": "They were released around 1 a.m. on Friday (December 4, 2026)",
+        "quote": "They were released around 1 a.m. on Friday (December 4, 2026), after being taken to Jaffarpur Kalan police station in south-west Delhi, more than 40 km from the site of the protest."
+      },
+      {
+        "claim": "The protesters were allegedly made to sign notices under Section 35(3) of the Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+        "quote": "They were allegedly made to sign notices under Section 35(3) of the Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023, directing them to appear before the police for investigation."
+      },
+      {
+        "claim": "They were booked under Section 223(a) (disobeying an official government or police order) of the Bharatiya Nyaya Sanhita (BNS)",
+        "quote": "They were booked under Section 223(a) (disobeying an official government or police order) of the Bharatiya Nyaya Sanhita (BNS), while some were also named in connection with damage to public property."
+      },
+      {
+        "claim": "Around 35-40 people participated in the demonstration, of whom at least 13 were detained",
+        "quote": "Around 35-40 people participated in the demonstration, of whom at least 13 were detained."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Delhi Police booked 13 student activists for protesting against the Centre's delimitation legislation at Press Club of India, releasing them after midnight.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “They were allegedly made to sign notices under Section 35(3) of the Bharatiya Na”"
+      ]
+    },
+    "importance": 60,
+    "importance_reason": "10 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "6f0ff183a0",
+  "url": "https://www.hindustantimes.com/cities/others/folk-singer-neha-singh-rathore-joins-uppsc-protest-101796412426194.html",
+  "title": "Folk singer Neha Singh Rathore joins UPPSC protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1772,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Folk singer Neha Singh Rathore joined Uttar Pradesh Public Service Commission (UPPSC) protests by singing songs and poetry to support PCS aspirants demanding better conditions.",
+    "facts": [
+      {
+        "claim": "Folk singer Neha Singh Rathore joined UPPSC protest",
+        "quote": "Folk singer Neha Singh Rathore joins UPPSC protest"
+      },
+      {
+        "claim": "Standing at the microphone, Rathore sang popular songs, including ‘UP mein Ka Ba’ and ‘Kisi ki bapauti Hindustan nahi hai’",
+        "quote": "Standing at the microphone, Rathore sang popular songs, including ‘UP mein Ka Ba’ and ‘Kisi ki bapauti Hindustan nahi hai’"
+      },
+      {
+        "claim": "Bhojpuri folk singer, composer and political satirist Neha Singh Rathore reached the Uttar Pradesh Public Service Commission (UPPSC) headquarters on Friday evening to extend support to protesting PCS aspirants, energising the agitation with songs and poetry highlighting the country’s shared cultural heritage and freedom struggle.",
+        "quote": "Bhojpuri folk singer, composer and political satirist Neha Singh Rathore reached the Uttar Pradesh Public Service Commission (UPPSC) headquarters on Friday evening to extend support to protesting PCS aspirants, energising the agitation with songs and poetry highlighting the country’s shared cultural heritage and freedom struggle."
+      },
+      {
+        "claim": "Standing at the microphone, Rathore sang popular songs, including ‘UP mein Ka Ba’ and ‘Kisi ki bapauti Hindustan nahi hai’, along with verses recalling the contribution of freedom fighters such as Shah Nawaz Khan of the Azad Hind Fauj, revolutionary poet Hasrat Mohani, who coined the slogan ‘Inquilab Zindabad’, and Ashfaqulla Khan.",
+        "quote": "Standing at the microphone, Rathore sang popular songs, including ‘UP mein Ka Ba’ and ‘Kisi ki bapauti Hindustan nahi hai’, along with verses recalling the contribution of freedom fighters such as Shah Nawaz Khan of the Azad Hind Fauj, revolutionary poet Hasrat Mohani, who coined the slogan ‘Inquilab Zindabad’, and Ashfaqulla Khan."
+      },
+      {
+        "claim": "Leaders of various political parties continued visiting the protest site to express solidarity with the aspirants.",
+        "quote": "Leaders of various political parties continued visiting the protest site to express solidarity with the aspirants."
+      },
+      {
+        "claim": "Ratna Singh, head of legal affairs and spokesperson of the Cockroach Janata Party (CJP), also visited the protest site to express solidarity with the aspirants. CJP workers accompanied her.",
+        "quote": "Ratna Singh, head of legal affairs and spokesperson of the Cockroach Janata Party (CJP), also visited the protest site to express solidarity with the aspirants. CJP workers accompanied her."
+      },
+      {
+        "claim": "Samajwadi Party leader and former Allahabad University Students’ Union president Avneesh Kumar Yadav, along with Lohia Vahini national general secretary Raghavendra Yadav, joined the protesters and raised slogans.",
+        "quote": "Samajwadi Party leader and former Allahabad University Students’ Union president Avneesh Kumar Yadav, along with Lohia Vahini national general secretary Raghavendra Yadav, joined the protesters and raised slogans."
+      },
+      {
+        "claim": "AISA general secretary Manish Kumar also extended support to the agitation, alleging irregularities in reservation implementation in various recruitments.",
+        "quote": "AISA general secretary Manish Kumar also extended support to the agitation, alleging irregularities in reservation implementation in various recruitments."
+      },
+      {
+        "claim": "Congress trans-Ganga district president Ashfaq Ahmed reached the site with fruits and water for the protesters. Congress state senior vice-president Devendra Nishad also met the protesters and assured them of the party’s support.",
+        "quote": "Congress trans-Ganga district president Ashfaq Ahmed reached the site with fruits and water for the protesters. Congress state senior vice-president Devendra Nishad also met the protesters and assured them of the party’s support."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Folk singer Neha Singh Rathore joined UPPSC protests by singing songs and poetry to support PCS aspirants demanding better conditions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

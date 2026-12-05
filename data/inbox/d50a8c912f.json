@@ -1,0 +1,79 @@
+{
+  "id": "d50a8c912f",
+  "url": "https://www.greaterkashmir.com/education/institution-not-identified-by-its-infrastructure-achievements-but-ability-to-inspire-generations-comm-secy-hed-12864449",
+  "title": "Institution not identified by its infrastructure, achievements but ability to inspire generations: Comm Secy HED",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=UGC"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5296,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Commissioner Secretary of Higher Education Department Ram Niwas Sharma stated that a university's true identity lies in inspiring generations, not just infrastructure or achievements, emphasizing critical thinking and innovation over degrees for the job market.",
+    "facts": [
+      {
+        "claim": "a university is not identified merely by its infrastructure or achievements but by its ability to inspire generations to think, understand and move forward",
+        "quote": "a university is not identified merely by its infrastructure or achievements but by its ability to inspire generations to think, understand and move forward"
+      },
+      {
+        "claim": "Kashmir University's contribution to the intellectual and academic identity of Jammu and Kashmir was significant",
+        "quote": "Kashmir University's (KU's) contribution to the intellectual and academic identity of Jammu and Kashmir was significant"
+      },
+      {
+        "claim": "The university's greatest achievement lay in the generations it had educated and inspired",
+        "quote": "its greatest achievement lay in the generations it had educated and inspired"
+      },
+      {
+        "claim": "degree alone was no longer sufficient to meet the demands of the rapidly changing job market",
+        "quote": "degree alone was no longer sufficient to meet the demands of the rapidly changing job market"
+      },
+      {
+        "claim": "The world needs people who can think independently, question intelligently, innovate fearlessly and adapt continuously",
+        "quote": "The world needs people who can think independently, question intelligently, innovate fearlessly and adapt continuously"
+      },
+      {
+        "claim": "Students should not limit their aspirations to securing government or private jobs but work towards becoming employment generators",
+        "quote": "Students should not limit their aspirations to securing government or private jobs but work towards becoming employment generators"
+      },
+      {
+        "claim": "Kashmir University was established in 1948 as the University of Jammu and Kashmir and bifurcated into the universities of Kashmir and Jammu in 1969",
+        "quote": "the institution, established in 1948 as the University of Jammu and Kashmir and bifurcated into the universities of Kashmir and Jammu in 1969"
+      },
+      {
+        "claim": "Kashmir University has NAAC A++ accreditation, continued presence among the country's top 50 universities and Category-I status by the University Grants Commission (UGC)",
+        "quote": "the institution, established in 1948 as the University of Jammu and Kashmir and bifurcated into the universities of Kashmir and Jammu in 1969, had evolved into one of the foremost centres of higher learning in the region. He said the university's NAAC A++ accreditation, continued presence among the country's top 50 universities and the conferment of Category-I status by the University Grants Commission (UGC) reflected its academic excellence and institutional strength."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kashmir University's Foundation Day event highlighted its role in education and research, with Commissioner Secretary Sharma emphasizing the need for students to develop critical thinking and innovation beyond traditional academic pursuits.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Students should not limit their aspirations to securing government or private jo”",
+        "name “Commissioner Secretary of Higher Education Department Ram Niwas Sharma” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

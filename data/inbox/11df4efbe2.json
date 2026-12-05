@@ -1,0 +1,73 @@
+{
+  "id": "11df4efbe2",
+  "url": "https://timesofindia.indiatimes.com/city/patna/youth-congress-protests-against-4-bihar-mps-over-cross-voting/articleshow/136427796.cms",
+  "title": "Youth Congress protests against 4 Bihar MPs over cross-voting",
+  "outlet": "The Times of India",
+  "published": "2026-12-03",
+  "collected": "2026-12-04",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [
+    "youth-congress-meta-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1510,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "youth-congress-meta-2026",
+    "new_movement": null,
+    "summary": "Bihar Youth Congress workers protested at Patna's Income-tax roundabout, accusing four INDIA bloc MPs of cross-voting for the delimitation bill and calling them traitors, with one MP having previously received Congress support in 2024.",
+    "facts": [
+      {
+        "claim": "Bihar Youth Congress workers staged a protest at Patna's Income-tax roundabout",
+        "quote": "Bihar Youth Congress workers on Thursday staged a protest at the Income-tax roundabout here"
+      },
+      {
+        "claim": "accusing four INDIA bloc MPs of cross-voting in favour of the delimitation Bill in the Lok Sabha",
+        "quote": "accusing them of cross-voting in favour of the delimitation Bill in the Lok Sabha on Wednesday"
+      },
+      {
+        "claim": "called them 'gaddars (traitors)'",
+        "quote": "called them “gaddars (traitors)\""
+      },
+      {
+        "claim": "alleging that their votes helped the Narendra Modi govt",
+        "quote": "alleging that their votes helped the Narendra Modi govt"
+      },
+      {
+        "claim": "The four MPs named were RJD's Misa Bharti from Patliputra, Abhay Kumar Kushwaha from Aurangabad and Surendra Prasad Yadav from Jehanabad, besides Independent MP Rajesh Ranjan alias Pappu Yadav from Purnia",
+        "quote": "The four MPs named by the protesters were RJD’s Misa Bharti from Patliputra, Abhay Kumar Kushwaha from Aurangabad and Surendra Prasad Yadav from Jehanabad, besides Independent MP Rajesh Ranjan alias Pappu Yadav from Purnia"
+      },
+      {
+        "claim": "Pappu Yadav had received Congress support during the 2024 Lok Sabha election from Purnia and subsequently aligned himself with the party",
+        "quote": "Pappu Yadav, who had received Congress support during the 2024 Lok Sabha election from Purnia and subsequently aligned himself with the party"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Bihar Youth Congress accused four INDIA bloc MPs of cross-voting for delimitation bill, with one MP having previously received Congress support in 2024.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The four MPs named by the protesters were RJD’s Misa Bharti from Patliputra, Abh”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

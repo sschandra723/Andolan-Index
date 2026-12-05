@@ -1,0 +1,63 @@
+{
+  "id": "e917d012d0",
+  "url": "https://nenow.in/north-east-news/meghalaya/meghalaya-women-wage-battle-to-save-lum-shyllong-shillongs-water-lifeline.html",
+  "title": "Meghalaya: Women wage battle to save Lum Shyllong, Shillong’s water lifeline",
+  "outlet": "Northeast Now",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": "shillong-ropeway-2026",
+  "score": 2.0,
+  "matched": [
+    "ropeway",
+    "Shillong Peak"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "Women-led protesters in Meghalaya demand scrapping or relocating the Rs 151-crore Shillong Peak Ropeway Project, fearing it threatens water sources and forest cover. The project, which requires felling hundreds of trees, has sparked ecological concerns despite government assurances of safety and environmental compliance.",
+    "facts": [
+      {
+        "claim": "Women-led agitation against the proposed Shillong Peak Ropeway Project",
+        "quote": "A women-led agitation against the proposed Shillong Peak Ropeway Project has gained momentum across Meghalaya, with protesters demanding that the Rs 151-crore project at Lum Shyllong be scrapped or relocated, fearing construction could damage forest cover, catchment areas, and vital water sources that supply Shillong."
+      },
+      {
+        "claim": "Project costs Rs 151-crore",
+        "quote": "protesters demanding that the Rs 151-crore project at Lum Shyllong be scrapped or relocated"
+      },
+      {
+        "claim": "Project involves felling hundreds of trees",
+        "quote": "Mawlong claimed that more than 500 trees had already been felled"
+      },
+      {
+        "claim": "Project requires 211.5 kilolitres of water daily",
+        "quote": "The detailed project report estimates that the two terminals will require 211.5 kilolitres of water daily during the operational phase"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Women in Meghalaya are protesting the Shillong Peak Ropeway Project, which they claim threatens water security and forest cover, despite government assurances of environmental compliance.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Mawlong claimed that more than 500 trees had already been felled”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

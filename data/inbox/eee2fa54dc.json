@@ -8,5 +8,51 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3211,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "madurai-disability-allowance-2026",
+    "new_movement": null,
+    "summary": "Teachers at Madurai Kamaraj University College protested over salary delays and poor campus conditions, demanding the principal's removal.",
+    "facts": [
+      {
+        "claim": "Teachers staged a protest demanding immediate dismissal of the college principal",
+        "quote": "Teachers of Madurai Kamaraj University College on Alagar Kovil Road staged a protest here on Wednesday, demanding the immediate dismissal of the college principal over alleged administrative incompetence, persistent salary delays, and lack of basic amenities on campus."
+      },
+      {
+        "claim": "The college is funded entirely through student tuition fees",
+        "quote": "Consequently, the salaries of its entire workforce comprising 22 permanent staff, 86 consolidated-pay teaching faculty, and 14 non-teaching staff are funded entirely through student tuition fees."
+      },
+      {
+        "claim": "Faculty members report monthly salary delays and unpaid wages for hourly staff",
+        "quote": "The monthly salaries for all faculty members are routinely delayed, while hourly-wage staff have gone unpaid for the past three months, facing protracted delays in receiving their dues."
+      },
+      {
+        "claim": "The college has faced financial crisis for years with pay structures drawing objections since 2006",
+        "quote": "Nineteen of the permanent staff draw salaries and pensions on a par with government college professors— a pay structure that has repeatedly drawn objections from the audit department since 2006."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Madurai Kamaraj University College, established in 1994, operates without government funding and relies on student tuition fees, leading to financial strain and staff grievances.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "Coverage up from 0 to 2 reports this week."
+  }
 }

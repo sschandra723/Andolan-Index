@@ -13,5 +13,53 @@
   "alternatives": [
     "haryana-sugarcane-2026",
     "karnataka-sugarcane-2025"
-  ]
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 406,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Haryana sugarcane farmers held a dharna near the Chief Minister's residence in Kurukshetra demanding ₹600 per quintal for sugarcane after the government raised the price to ₹430 per quintal.",
+    "facts": [
+      {
+        "claim": "Farmers demanding ₹600 per quintal for sugarcane began a dharna in Kurukshetra after being stopped from marching to CM Nayab Singh Saini's residence.",
+        "quote": "Farmers demanding ₹600 per quintal for sugarcane began a dharna in Kurukshetra after being stopped from marching to CM Nayab Singh Saini's residence."
+      },
+      {
+        "claim": "The DC promised a meeting with the CM on December 7.",
+        "quote": "The DC promised a meeting with the CM on December 7."
+      },
+      {
+        "claim": "Protesters warned they would block NH-44 on December 10 if demands remain unmet.",
+        "quote": "Protesters warned they would block NH-44 on December 10 if demands remain unmet."
+      },
+      {
+        "claim": "The government had recently raised SAP to ₹430 per quintal.",
+        "quote": "The government had recently raised SAP to ₹430 per quintal."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Haryana sugarcane farmers have been protesting since mid-November against this season's price of ₹430 a quintal, demanding ₹600. Sit-ins at a Yamunanagar mill and outside the agriculture minister's home have spread to several districts.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Chief Minister” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
 }

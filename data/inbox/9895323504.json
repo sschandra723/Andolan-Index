@@ -1,0 +1,56 @@
+{
+  "id": "9895323504",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/work-hit-as-powercom-employees-go-on-two-day-mass-casual-leave-101796326969579.html",
+  "title": "Work hit as Powercom employees go on two-day mass casual leave",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1933,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Punjab State Power Corporation employees went on two-day mass casual leave, disrupting offices across the state, demanding implementation of a July 26 agreement on pay scales, pensions, and arrears.",
+    "facts": [
+      {
+        "claim": "Punjab State Power Corporation employees went on two-day mass casual leave",
+        "quote": "Employees of Punjab State Power Corporation Limited (PSPCL) stayed away from work on Thursday as part of a two-day mass casual leave agitation, disrupting functioning in several PSPCL and PSTCL offices across the state."
+      },
+      {
+        "claim": "disrupting functioning in several PSPCL and PSTCL offices across the state",
+        "quote": "disrupting functioning in several PSPCL and PSTCL offices across the state."
+      },
+      {
+        "claim": "demanding implementation of a July 26 agreement on pay scales, pensions, and arrears",
+        "quote": "they said. During their previous meeting, the state government has agreed to implement the revised pay scales for newly recruited employees, restoration of the old pension scheme, clearance of pending DA and other arrears, a uniform 2.59 multiplication factor for pensioners and withdrawal of the ₹200 development tax"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “they said. During their previous meeting, the state government has agreed to imp”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

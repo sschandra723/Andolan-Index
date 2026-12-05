@@ -1,0 +1,70 @@
+{
+  "id": "722adb55de",
+  "url": "https://www.greaterkashmir.com/national/navy-showcases-combat-prowess-maritime-capabilities-at-kochi-12867768",
+  "title": "Navy showcases combat prowess, maritime capabilities at Kochi",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2283,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian Navy held an Operational Demonstration at Kochi's Ernakulam Wharf on December 3 to showcase combat readiness and maritime capabilities during Navy Day 2026 celebrations.",
+    "facts": [
+      {
+        "claim": "The Indian Navy held an Operational Demonstration at Kochi's Ernakulam Wharf on December 3",
+        "quote": "New Delhi, Dec 4: The Indian Navy showcased its combat capabilities, operational preparedness and maritime strength through a spectacular Operational Demonstration (Op Demo) at Ernakulam Wharf in Kochi on December 3 as part of Navy Day 2026 celebrations."
+      },
+      {
+        "claim": "Chief of the Naval Staff Admiral Krishna Swaminathan was the chief guest at the event",
+        "quote": "Chief of the Naval Staff Admiral Krishna Swaminathan was the chief guest at the event, which highlighted the Navy’s ability to conduct a wide range of maritime operations and safeguard India’s maritime interests."
+      },
+      {
+        "claim": "The demonstration featured naval warships and aircraft operations",
+        "quote": "The demonstration featured a series of operations by naval warships and aircraft, highlighting the Navy’s combat readiness and operational excellence."
+      },
+      {
+        "claim": "The display included flypasts by helicopters and Dornier aircraft",
+        "quote": "The display of naval air power included flypasts and aerial demonstrations by MH-60R, ALH, Sea King and Chetak helicopters, along with Dornier aircraft."
+      },
+      {
+        "claim": "The event showcased rapid deployment of Marine Commandos and VBSS procedures",
+        "quote": "The event also featured the rapid deployment of Marine Commandos, Visit, Board, Search and Seizure (VBSS) procedures, search and rescue operations, slithering demonstrations, watermanship activities and manoeuvres by Fast Interceptor Craft (FIC)."
+      },
+      {
+        "claim": "Admiral Swaminathan described the Indian Navy as a combat-ready, multi-dimensional and technologically advanced maritime force",
+        "quote": "Addressing the gathering, Admiral Swaminathan described the Indian Navy as a combat-ready, multi-dimensional and technologically advanced maritime force."
+      },
+      {
+        "claim": "The Navy Day theme for 2026 was 'Surakshit Sagar, Samridh Bharat – Indian Navy: Strengthening National Growth'",
+        "quote": "He said this year’s Navy Day theme, ‘Surakshit Sagar, Samridh Bharat – Indian Navy: Strengthening National Growth’, reflected the Navy’s commitment to India’s journey towards Viksit Bharat 2047."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

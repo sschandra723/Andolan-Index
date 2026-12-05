@@ -1,0 +1,56 @@
+{
+  "id": "6888e6a276",
+  "url": "https://timesofindia.indiatimes.com/india/supreme-court-declines-to-take-up-plea-for-st-status-to-meiteis/articleshow/136467537.cms",
+  "title": "Supreme Court declines to take up plea for ST status to Meiteis",
+  "outlet": "Times of India",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Manipur"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2183,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Supreme Court declined to hear Meitei tribe's plea for ST status, directing Parliament and Manipur government to resolve the sensitive tribal status issue that triggered ethnic violence in May 2023.",
+    "facts": [
+      {
+        "claim": "Supreme Court declined to hear Meitei tribe's plea for ST status",
+        "quote": "Supreme Court Friday said that it is for Parliament and Manipur govt to decide on Meitei community’s demand for ST status"
+      },
+      {
+        "claim": "The issue triggered ethnic violence in May 2023",
+        "quote": "which had evoked strong protests from the Kuki community and led to violent ethnic clashes in May 2023"
+      },
+      {
+        "claim": "The court directed Parliament and Manipur government to resolve the issue",
+        "quote": "These issues are not judicially manageable and are for Parliament, state legislature and govts to decide."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Supreme Court ruled that tribal status disputes involving ethnic communities require legislative action rather than judicial intervention, following violent clashes in Manipur in May 2023 that displaced thousands.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "1 outlet in the last 48 hours; coverage up from 0 to 1 reports this week."
+  }
+}

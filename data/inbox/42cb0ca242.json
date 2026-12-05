@@ -1,0 +1,66 @@
+{
+  "id": "42cb0ca242",
+  "url": "https://nagalandpost.com/kisama-visitors-drawn-to-unique-big-bang-exhibit/",
+  "title": "Kisama visitors drawn to unique ‘Big Bang’ exhibit",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1122,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "nagaland-sungro-school-2026",
+    "new_movement": null,
+    "summary": "Nagaland's Hornbill Festival features a new 'Big Bang' exhibit at Kisama that uses acoustic blasts to scare wildlife away from crops without harming animals, aiming to reduce human-wildlife conflict.",
+    "facts": [
+      {
+        "claim": "the 'Big Bang' attraction made its debut at the Naga Heritage Village, Kisama, for the first time at the Hornbill Festival",
+        "quote": "For the first time at the Hornbill Festival, the “Big Bang” attraction made its debut at the Naga Heritage Village, Kisama, drawing the attention of visitors with its loud and distinctive sound demonstrations."
+      },
+      {
+        "claim": "the device generates a controlled acoustic blast through a reaction between calcium carbide and water, without the use of gunpowder or projectiles",
+        "quote": "According to DIPR report, the device generates a controlled acoustic blast through a reaction between calcium carbide and water, without the use of gunpowder or projectiles."
+      },
+      {
+        "claim": "the innovation aims to provide farmers with a humane and non-lethal method of protecting crops from wild animals and birds by scaring them away without causing harm",
+        "quote": "Beyond serving as a festival attraction, the innovation aims to provide farmers with a humane and non-lethal method of protecting crops from wild animals and birds by scaring them away without causing harm."
+      },
+      {
+        "claim": "the initiative seeks to help reduce human-wildlife conflict, a recurring challenge faced by farming communities across the region",
+        "quote": "The initiative seeks to help reduce human-wildlife conflict, a recurring challenge faced by farming communities across the region."
+      },
+      {
+        "claim": "the demonstration highlighted an alternative approach to safeguarding agricultural livelihoods while minimising harm to wildlife, combining practical utility with awareness on sustainable crop protection methods",
+        "quote": "The demonstration highlighted an alternative approach to safeguarding agricultural livelihoods while minimising harm to wildlife, combining practical utility with awareness on sustainable crop protection methods."
+      },
+      {
+        "claim": "Visitors at the festival expressed curiosity about the device, which has emerged as one of the unique attractions at this year’s Hornbill Festival extension activities at Kisama",
+        "quote": "Visitors at the festival expressed curiosity about the device, which has emerged as one of the unique attractions at this year’s Hornbill Festival extension activities at Kisama."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The 'Big Bang' exhibit uses acoustic technology to address human-wildlife conflict in Nagaland's farming communities, offering a non-lethal solution to protect crops.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

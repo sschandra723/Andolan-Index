@@ -1,0 +1,62 @@
+{
+  "id": "b891849d1a",
+  "url": "https://www.sentinelassam.com/north-east-india-news/tripura-news/tripura-lawyers-protest-outside-high-court-demand-removal-of-gomati-district-judge",
+  "title": "Tripura Lawyers Protest Outside High Court, Demand Removal of Gomati District Judge",
+  "outlet": "The Sentinel",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 858,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Lawyers from Gomati District Court protested outside Tripura High Court demanding early hearing and removal of District Judge Rabi Dahiya after alleging frequent misconduct and abuse.",
+    "facts": [
+      {
+        "claim": "lawyers staged demonstration outside Tripura High Court",
+        "quote": "A large number of lawyers from the Gomati District Court staged a demonstration outside the Tripura High court on Thursday, demanding an early hearing of a case they had filed against District Judge Rabi Dahiya."
+      },
+      {
+        "claim": "lawyers demanded immediate removal of District Judge Rabi Dahiya",
+        "quote": "They also demanded his immediate removal."
+      },
+      {
+        "claim": "lawyers boycotted Dahiya's court for weeks",
+        "quote": "The lawyers had been boycotting Dahiya's court for several weeks, alleging that he frequently misbehaved with them, used abusive language and insulted them without reason."
+      },
+      {
+        "claim": "lawyers claimed years of practice without such behaviour",
+        "quote": "They said many of them had practised at the court for years without experiencing such behaviour."
+      },
+      {
+        "claim": "Senior advocate Purusuttam Roy Barman mentioned case pending for long time",
+        "quote": "Senior Tripura High Court advocate Purusuttam Roy Barman said the case filed by the lawyers had remained pending before the High Court for a long time."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Lawyers from Gomati District Court have been protesting against District Judge Rabi Dahiya's alleged misconduct for several weeks, demanding his removal and an early hearing of their case.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

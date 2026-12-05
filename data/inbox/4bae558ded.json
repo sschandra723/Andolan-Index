@@ -1,0 +1,52 @@
+{
+  "id": "4bae558ded",
+  "url": "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-5-december-2026-delhi-aqi-tejashwi-yadav-rjd-delimitation-telangana-bengal-weather-lowest-temperature-10992459/",
+  "title": "India news Live Updates, 5 December 2026: Arunachal Congress protests against BJP over delimitation exercise",
+  "outlet": "The Indian Express",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": "delhi-clean-air-2025",
+  "score": 2.0,
+  "matched": [
+    "smog",
+    "=AQI"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Protests against the Centre's delimitation bills that expanded the Lok Sabha to 850 seats and redrawn constituencies have continued in Delhi and other cities.",
+    "facts": [
+      {
+        "claim": "delimitation bills",
+        "quote": "The Centre's bills to expand the Lok Sabha to as many as 850 seats, redraw constituencies and bring in 33% reservation for women passed the Lok Sabha on 1 December amid opposition protests in Parliament and on the street"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The delimitation bills passed the Lok Sabha on 1 December with opposition protests continuing in Parliament and on the street.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 60,
+    "importance_reason": "10 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
+}

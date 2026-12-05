@@ -13,5 +13,61 @@
     "=LAB",
     "=KDA"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2688,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Leh Apex Body suspended its indefinite dharna ahead of Hill Council polls, citing Ladakh New Year and the upcoming polls on December 4. Candidates in four districts of erstwhile Leh have backed LAB and KDA demands in their affidavits.",
+    "facts": [
+      {
+        "claim": "LAB suspended its indefinite dharna ahead of Hill Council polls",
+        "quote": "the Leh Apex Body (LAB) has announced the suspension of its indefinite dharna, offering a breather to the Ladakh administration"
+      },
+      {
+        "claim": "LAB suspended dharna for Ladakh New Year (Losar) and Hill Council polls",
+        "quote": "Talking to TNIE, LAB chairman Chering Dorjay said the organisation is suspending the dharna from tomorrow in view of Ladakh New Year (Losar) and hill council polls on December 4"
+      },
+      {
+        "claim": "LAB has been holding dharna since November 12",
+        "quote": "Since November 12, LAB has been holding dharna at NDS memorial park, Leh to press for deferment of hill council polls in mid of harsh winter on December 4"
+      },
+      {
+        "claim": "LAB demands include deferment of hill council polls, resumption of Ladakh-MHA talks, release of judicial inquiry report, and rollback of new liquor policy",
+        "quote": "LAB has been holding dharna at NDS memorial park, Leh to press for deferment of hill council polls in mid of harsh winter on December 4, press for resumption of Ladakh-MHA talks, release of judicial inquiry report into September 24, 2025 violence in Leh and complete rollback of new liquor policy"
+      },
+      {
+        "claim": "Candidates in four districts of erstwhile Leh have submitted affidits supporting LAB and KDA demands",
+        "quote": "All the Congress candidates from the four districts and 24 independent candidates have submitted affidivits to us"
+      },
+      {
+        "claim": "Hill Council polls will be held on December 4",
+        "quote": "polling will be held on December 4 and counting of votes will be held on December 6"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The LAB suspended its indefinite dharna ahead of Hill Council polls, with candidates in four districts of erstwhile Leh backing LAB and KDA demands in their affidavits for constitutional safeguards under Article 371 and UT-level elected body for Ladakh.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “All the Congress candidates from the four districts and 24 independent candidate”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "fb92ee4f0b",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/ajay-rai-writes-to-cm-demands-review-of-pcs-2026-prelim-exam-101796394297888.html",
+  "title": "Ajay Rai writes to CM, demands review of PCS-2026 prelim exam",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2446,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Ajay Rai, Uttar Pradesh Congress election management committee chair, wrote to CM Yogi Adityanath demanding a review of PCS-2026 preliminary exam rules to address reservation and merit disputes amid student protests.",
+    "facts": [
+      {
+        "claim": "Ajay Rai wrote to CM Yogi Adityanath",
+        "quote": "Ajay Rai, chairperson of the Uttar Pradesh Congress election management committee and party’s former state chief, wrote to chief minister Yogi Adityanath on Friday, demanding an immediate high-level review regarding the PCS-2026 preliminary examination."
+      },
+      {
+        "claim": "The PCS-2026 preliminary exam is scheduled for December 6",
+        "quote": "The Uttar Pradesh Public Service Commission has announced that the preliminary examination for PCS-2026 is scheduled on December 6."
+      },
+      {
+        "claim": "Students are protesting before UPPSC in Prayagraj",
+        "quote": "Competitive examination aspirants in the state, who are currently staging a sit-in protest before the Uttar Pradesh Public Service Commission (UPPSC) in Prayagraj need immediate attention."
+      },
+      {
+        "claim": "Students demand clarification on reservation, merit and selection process",
+        "quote": "The demand of the candidates currently protesting before the Commission is that the rules governing reservation, merit, and the selection process be clarified before the examination takes place, so as to prevent any further disputes from arising in the future."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Students are protesting before UPPSC in Prayagraj over unclear rules for PCS-2026 exam, demanding clarification on reservation and merit before December 6 exam.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The demand of the candidates currently protesting before the Commission is that ”"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "6 outlets in the last 48 hours."
+  }
+}

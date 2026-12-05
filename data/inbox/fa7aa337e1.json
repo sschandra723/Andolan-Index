@@ -1,0 +1,58 @@
+{
+  "id": "fa7aa337e1",
+  "url": "https://www.hindustantimes.com/india-news/starlink-pushes-back-on-india-myths-says-it-met-all-security-conditions-101796382658374.html",
+  "title": "Starlink claims it has fulfilled all the security conditions for India launch",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5795,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Starlink claims it has met all Indian security requirements for launching commercial services in India, stating it passed audits with over 30 government officials and will only serve users with Indian KYC-verified accounts.",
+    "facts": [
+      {
+        "claim": "Starlink claims it has fulfilled all the security conditions set by the Indian government",
+        "quote": "Starlink said it demonstrated its compliance to more than 30 representatives from India’s security and telecom technical agencies on October 30-31, 2025"
+      },
+      {
+        "claim": "Starlink will only serve users with Indian KYC-verified accounts",
+        "quote": "Once commercial service begins, terminals will get service only if they are linked to Indian accounts that have passed Know Your Customer (KYC) checks."
+      },
+      {
+        "claim": "Indian user data is stored only in India and not sent outside",
+        "quote": "On data localisation, Starlink said Indian user data is stored only at its facilities in India and is not sent outside the country, including to the facilities of SpaceX, its parent company, in the US."
+      },
+      {
+        "claim": "Starlink has dedicated Indian employees to prevent unauthorised use",
+        "quote": "The company said it has dedicated Indian employees who work with security agencies to prevent unauthorised use and to support investigations."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

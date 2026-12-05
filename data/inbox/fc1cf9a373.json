@@ -1,0 +1,66 @@
+{
+  "id": "fc1cf9a373",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/karbi-alliance-protests-clause-in-mos-reserving-mac-seats-for-kukis",
+  "title": "Karbi Alliance Protests Clause in MoS Reserving MAC Seats for Kukis",
+  "outlet": "The Sentinel",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1135,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Karbi Indigenous Homeland and Protection Alliance (KIHPA) organised a protest rally in Diphu, Karbi Anglong, opposing Clause 5.1(a) of the Memorandum of Settlement that reserves two MAC seats exclusively for Kuki communities, claiming it harms Karbi interests.",
+    "facts": [
+      {
+        "claim": "KIHPA organised a protest rally in Diphu, Karbi Anglong",
+        "quote": "A large protest rally-cum-memorandum submission programme was held on Thursday at the Govt. Boys HS School playground in Diphu, Karbi Anglong, organised by the Karbi Indigenous Homeland and Protection Alliance (KIHPA)."
+      },
+      {
+        "claim": "The protest opposed Clause 5.1(a) of the Memorandum of Settlement",
+        "quote": "The demonstration was staged in strong opposition to Clause 5.1 (a) of the Memorandum of Settlement (MoS) signed between certain Kuki groups and the Government of Assam."
+      },
+      {
+        "claim": "The MoS was signed on March 15, 2026",
+        "quote": "The MoS, inked on March 15, 2026, between the United Kukigram Democratic Army (UKDA), Kuki Revolutionary Army (KRA), Kuki Liberation Organisation (KLO), Kuki Liberation Army (KLA), and the Government of Assam,"
+      },
+      {
+        "claim": "The MoS proposes reservation of two MAC seats exclusively for Kuki communities",
+        "quote": "proposes the reservation of two Member of Autonomous Council (MAC) seats exclusively for the Kuki community."
+      },
+      {
+        "claim": "KIHPA described the provision as detrimental to Karbi interests",
+        "quote": "KIHPA has voiced firm opposition to this provision, describing it as detrimental to the interests of the indigenous Karbi people."
+      },
+      {
+        "claim": "Karbi Students & Youth Council and other organisations supported the protest",
+        "quote": "The Karbi Students & Youth Council (KSYC) and several other organisations extended their solidarity and support to the protest programme organised by KIHPA."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Karbi Indigenous Homeland and Protection Alliance (KIHPA) opposes the reservation of MAC seats for Kuki communities in the Memorandum of Settlement, which they claim harms Karbi interests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "8a1c05a33f",
+  "url": "https://www.greaterkashmir.com/sports/skuast-k-felicitates-sports-fest-winners-rugby-coaching-camp-participants-at-shuhama-12867461",
+  "title": "SKUAST-K felicitates sports fest winners, rugby coaching camp participants at Shuhama",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2571,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "SKUAST-K held a prize distribution ceremony for the Vice-Chancellor's Sports Fest 2026 and Rugby Coaching Camp 2026 participants at Shuhama campus, with faculty members and officials congratulating organizers and highlighting sports initiatives.",
+    "facts": [
+      {
+        "claim": "SKUAST-K held a prize distribution ceremony for the Vice-Chancellor's Sports Fest 2026 and Rugby Coaching Camp 2026 participants at Shuhama campus",
+        "quote": "Shuhama, Dec 4: The Faculty of Veterinary Sciences & Animal Husbandry (FVSc & AH), Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir (SKUAST-K), organised the prize distribution ceremony of the Vice-Chancellor’s Sports Fest 2026 and felicitated participants of the seven-day Rugby Coaching Camp 2026 at its Shuhama campus."
+      },
+      {
+        "claim": "Prof. Javeed Ahmad Mugloo, Dean Students’ Welfare, SKUAST-K, was the Chief Guest",
+        "quote": "As per a statement issued, Prof. Javeed Ahmad Mugloo, Dean Students’ Welfare, SKUAST-K, was the Chief Guest, while Haroon Ahmad Bhat, Director Finance, SKUAST-K, attended as the Guest of Honour."
+      },
+      {
+        "claim": "Haroon Ahmad Bhat, Director Finance, SKUAST-K, attended as the Guest of Honour",
+        "quote": "As per a statement issued, Prof. Javeed Ahmad Mugloo, Dean Students’ Welfare, SKUAST-K, was the Chief Guest, while Haroon Ahmad Bhat, Director Finance, SKUAST-K, attended as the Guest of Honour."
+      },
+      {
+        "claim": "Prof. Mugloo appreciated the enthusiasm and participation of students in sporting activities",
+        "quote": "Addressing the gathering, Prof. Mugloo appreciated the enthusiasm and participation of students in sporting activities."
+      },
+      {
+        "claim": "Haroon Ahmad Bhat appreciated the faculty’s initiatives and assured the University's support in strengthening sports infrastructure",
+        "quote": "Haroon Ahmad Bhat appreciated the faculty’s initiatives and assured the University's support in strengthening sports infrastructure at Shuhama."
+      },
+      {
+        "claim": "Prof. Riaz A. Shah, Dean, FVSc & AH, congratulated Dr. Ajaz Ahmad Qureshi, Organising Secretary of the Sports Committee and Rugby Coaching Camp",
+        "quote": "Prof. Riaz A. Shah, Dean, FVSc & AH, congratulated Dr. Ajaz Ahmad Qureshi, Organising Secretary of the Sports Committee and Rugby Coaching Camp, and the organising committee for successfully conducting the events."
+      },
+      {
+        "claim": "Prizes and certificates were distributed among the winning and runner-up teams",
+        "quote": "Prizes and certificates were distributed among the winning and runner-up teams."
+      },
+      {
+        "claim": "Student convenors and members of the Sports Committee were also felicitated for their contributions to organising the events",
+        "quote": "Student convenors and members of the Sports Committee were also felicitated for their contributions to organising the events."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

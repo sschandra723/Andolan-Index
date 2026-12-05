@@ -1,0 +1,51 @@
+{
+  "id": "18d0ffba4a",
+  "url": "https://indianexpress.com/article/entertainment/bollywood/imran-khans-cryptic-post-after-he-was-asked-to-leave-india-i-took-that-feeling-made-something-10991550/",
+  "title": "Imran Khan’s cryptic post after he was asked to leave India: ‘I took that feeling, made something’",
+  "outlet": "The Indian Express",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=CJP"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Imran Khan, former Pakistani Prime Minister, made a cryptic social media post after being asked to leave India, stating he took the feeling and created something. The post sparked discussions about his presence in India.",
+    "facts": [
+      {
+        "claim": "Imran Khan made a cryptic social media post after being asked to leave India",
+        "quote": "Imran Khan’s cryptic post after he was asked to leave India: ‘I took that feeling, made something’"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

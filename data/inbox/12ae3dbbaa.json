@@ -1,0 +1,60 @@
+{
+  "id": "12ae3dbbaa",
+  "url": "https://www.thehindu.com/news/national/telangana/youth-congress-workers-protest-at-telangana-bhavan-brs-mps-residences/article71776339.ece",
+  "title": "Youth Congress workers protest at Telangana Bhavan, BRS MPs’ residences",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Youth Congress"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 805,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "youth-congress-meta-2026",
+    "new_movement": null,
+    "summary": "Youth Congress workers protested at Telangana Bhavan and BRS MPs' residences, accusing the BRS of supporting the BJP on delimitation and mortgaging MPs to the BJP for ₹150 crore.",
+    "facts": [
+      {
+        "claim": "Youth Congress workers staged protests at Telangana Bhavan and BRS MPs' residences",
+        "quote": "Youth Congress workers on Friday staged protests at Telangana Bhavan, the headquarters of the Bharat Rashtra Samithi (BRS), and the residences of its Rajya Sabha members Vaddiraju Ravichandra and Parthasarathi Reddy"
+      },
+      {
+        "claim": "They accused the BRS of supporting the BJP on delimitation",
+        "quote": "accusing the party of supporting the BJP on the issue of delimitation"
+      },
+      {
+        "claim": "They alleged that its MPs had voted in favour of delimitation in return for political considerations",
+        "quote": "alleged that its MPs had voted in favour of delimitation in return for political considerations"
+      },
+      {
+        "claim": "They accused the BRS of mortgaging each of its MPs to the BJP for ₹150 crore",
+        "quote": "The Youth Congress leaders alleged that the BRS had mortgaged each of its MPs to the BJP for ₹150 crore"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Youth Congress workers protested at Telangana Bhavan and BRS MPs' residences, accusing the BRS of supporting the BJP on delimitation and mortgaging MPs to the BJP for ₹150 crore.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "6 outlets in the last 48 hours."
+  }
+}

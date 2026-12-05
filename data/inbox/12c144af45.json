@@ -1,0 +1,58 @@
+{
+  "id": "12c144af45",
+  "url": "https://www.hindustantimes.com/cities/noida-news/noida-workers-protest-sc-directs-up-to-produce-akriti-chaudhary-under-escort-at-exam-centre-101796456087516.html",
+  "title": "Noida workers' protest: SC directs UP to produce Akriti Chaudhary under escort at exam centre",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2598,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "The Supreme Court ordered Uttar Pradesh to escort student Akriti Chaudhary to her law exam centre after she was arrested during the Noida workers' protest in April, following a high court quashing of her detention under the National Security Act.",
+    "facts": [
+      {
+        "claim": "The Supreme Court ordered Uttar Pradesh to escort student Akriti Chaudhary to her law exam centre after she was arrested during the Noida workers' protest in April",
+        "quote": "The Supreme Court has directed the Uttar Pradesh government to ensure that student Akriti Chaudhary, arrested in connection with the Noida workers' protest in April, is escorted to the examination centre for her law paper."
+      },
+      {
+        "claim": "The high court quashed her detention under the National Security Act",
+        "quote": "On September 2, the Allahabad High Court quashed the detention of Chaudhary, a 25-year-old Delhi University history graduate, who was taken into custody under the National Security Act in connection with the Noida workers' protest in April."
+      },
+      {
+        "claim": "The court found the detention was based on a story 'concocted' by the state",
+        "quote": "Allowing Chaudhary's habeas corpus petition challenging her arrest, the high court found that the detention was based on a story 'concocted' by the state and directed her immediate release if her arrest was not warranted in any other case."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court quashed the detention of student Akriti Chaudhary under the National Security Act in connection with the Noida workers' protest, but she remains in jail for other cases.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Allowing Chaudhary's habeas corpus petition challenging her arrest, the high cou”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

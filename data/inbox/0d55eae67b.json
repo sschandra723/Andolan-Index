@@ -1,0 +1,73 @@
+{
+  "id": "0d55eae67b",
+  "url": "https://www.greaterkashmir.com/opinion/through-a-foreign-lens-12867699",
+  "title": "Through a foreign lens",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026",
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5598,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Foreign observers assessed that Prime Minister Modi's political control remains strong after passing constitutional amendments increasing women's reserved seats and triggering delimitation exercises, which they view as reinforcing his long-term hold on Indian politics.",
+    "facts": [
+      {
+        "claim": "Prime Minister Narendra Modi's control of the Indian political scene remains intact",
+        "quote": "The first obvious conclusion would be that Prime Minister Narendra Modi’s control of the Indian political scene remains intact and great."
+      },
+      {
+        "claim": "The passage of the Women’s Reservation Bill for the Lok Sabha, the State Assemblies as well as the Union Territories with elected assemblies, the 50% increase in seats in all these legislative bodies",
+        "quote": "The passage of the Women’s Reservation Bill for the Lok Sabha, the State Assemblies as well as the Union Territories with elected assemblies, the 50% increase in seats in all these legislative bodies"
+      },
+      {
+        "claim": "Foreign observers would have seen that the Gen Z demonstrations which led to the resignation of Dharmendra Pradhan only made him go quietly into top gear to dispel the notion that he was losing his grip over Indian politics",
+        "quote": "All the foreign observers would have seen that the Gen Z demonstrations which led to the resignation of Dharmendra Pradhan only made him go quietly into top gear to dispel the notion that he was losing his grip over Indian politics."
+      },
+      {
+        "claim": "The 2029 elections are still about two and a half years away",
+        "quote": "The 2029 elections are still about two and a half years away."
+      },
+      {
+        "claim": "Foreign powers and multinational companies’ boards would not be interested in the delimitation exercise for the redrawing of constituencies",
+        "quote": "Foreign powers and multinational companies’ boards would not be interested in the delimitation exercise for the redrawing of constituencies."
+      },
+      {
+        "claim": "Many foreign missions in India would be asking themselves if Leader of the Opposition Rahul Gandhi has the political instinct and ability to turn things around",
+        "quote": "Many foreign missions in India would be asking themselves the question if Leader of the Opposition Rahul Gandhi has the political instinct and ability to turn things around?"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Foreign observers assessed Modi's political control remains strong after passing constitutional amendments increasing women's reserved seats and triggering delimitation exercises, which they view as reinforcing his long-term hold on Indian politics.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": [
+        "name “Prime Minister Modi” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 60,
+    "importance_reason": "7 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
+}

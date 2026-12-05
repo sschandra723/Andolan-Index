@@ -1,0 +1,60 @@
+{
+  "id": "2483e5317e",
+  "url": "https://theshillongtimes.com/2026/12/05/vpp-set-to-join-anti-ropeway-agitation/",
+  "title": "VPP set to join anti-ropeway agitation",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": "shillong-ropeway-2026",
+  "score": 4.0,
+  "matched": [
+    "Anti-ropeway agitation",
+    "ropeway",
+    "Shillong Peak"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2452,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "The Voice of the People Party (VPP) announced it would join the agitation against the Shillong Peak Ropeway project, citing concerns over potential impacts on local water sources and the environment. VPP president Ardent Miller Basaiawmoit identified nine water sources near the proposed terminals and warned that large-scale excavation could disrupt underground water channels.",
+    "facts": [
+      {
+        "claim": "The Voice of the People Party decided to join the agitation against the Shillong Peak Ropeway project",
+        "quote": "The agitation against the Shillong Peak Ropeway project is set to get a massive boost with the Voice of the People Party deciding to join the growing chorus of voices against the project."
+      },
+      {
+        "claim": "VPP president Ardent Miller Basaiawmoit identified nine water sources near the proposed terminals",
+        "quote": "After a three-hour inspection of Lum Shyllong forest with Mawlai MLA Brightstarwell Marbaniang, MDCs, party leaders, JAC members and residents, he said nine water sources had been identified in the area, including Umshnong, which lies just over 400 metres from the proposed upper and lower terminals."
+      },
+      {
+        "claim": "VPP president warned that large-scale excavation could interfere with underground water channels",
+        "quote": "He warned that large-scale excavation could interfere with underground water channels, springs and natural drainage, affecting areas that depend on the forest."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The VPP joined the existing agitation led by the JAC, which includes women protesters concerned about environmental and water impacts of the Shillong Peak Ropeway project, which costs Rs 151 crore.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He warned that large-scale excavation could interfere with underground water cha”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

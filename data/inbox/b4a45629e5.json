@@ -1,0 +1,70 @@
+{
+  "id": "b4a45629e5",
+  "url": "https://www.thehindu.com/news/national/karnataka/ministers-remark-triggers-dharna-by-jds-members/article71776905.ece",
+  "title": "Minister’s remark triggers dharna by JD(S) members",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1235,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "obc-caste-census-2026",
+    "new_movement": null,
+    "summary": "Water Resources Minister N. Cheluvarayaswamy's remark about JD(S) member T.A. Sharavana during a legislative debate triggered a dharna by JD(S) members in the Legislative Council.",
+    "facts": [
+      {
+        "claim": "Water Resources Minister N. Cheluvarayaswamy's remark about JD(S) member T.A. Sharavana during a legislative debate",
+        "quote": "A remark by Water Resources Minister N. Cheluvarayaswamy about JD(S) member T.A. Sharavana led to a heated debate and a dharna by JD(S) members in the Legislative Council on Friday."
+      },
+      {
+        "claim": "the government had earmarked ₹3,000 crore for land acquisition and that the amount would be spent",
+        "quote": "He said the government had earmarked ₹3,000 crore for land acquisition and that the amount would be spent."
+      },
+      {
+        "claim": "Dissatisfied with the reply, Mr. Pujar complained of inordinate delay in releasing compensation for land acquired for the project",
+        "quote": "Dissatisfied with the reply, Mr. Pujar complained of inordinate delay in releasing compensation for land acquired for the project"
+      },
+      {
+        "claim": "the Congress would not return to power and that it would be the BJP’s turn to rule",
+        "quote": "and remarked that the Congress would not return to power and that it would be the BJP’s turn to rule."
+      },
+      {
+        "claim": "Chairman Salim Ahmed ordered the word be expunged from the record",
+        "quote": "Chairman Salim Ahmed ordered the word be expunged from the record."
+      },
+      {
+        "claim": "Mr. Sharavana entered the Well of the House and began a dharna, supported by other JD(S) members",
+        "quote": "Mr. Sharavana entered the Well of the House and began a dharna, supported by other JD(S) members."
+      },
+      {
+        "claim": "The matter was resolved after Mr. Cheluvarayaswamy said he had made the remark in a friendly spirit",
+        "quote": "The matter was resolved after Mr. Cheluvarayaswamy said he had made the remark in a friendly spirit."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest involves JD(S) members in the Legislative Council over a ministerial remark about a party member, leading to a dharna.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

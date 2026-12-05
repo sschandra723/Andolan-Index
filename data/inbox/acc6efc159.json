@@ -1,0 +1,58 @@
+{
+  "id": "acc6efc159",
+  "url": "https://www.thehindu.com/news/national/kerala/international-naval-sailing-championship-to-begin-at-ezhimala-in-kannur-on-december-7/article71776622.ece",
+  "title": "International naval sailing championship to begin at Ezhimala in Kannur on December 7",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2233,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian Naval Academy in Ezhimala, Kannur will host the 15th Admiral’s Cup sailing championship from December 7 to 12, 2026, bringing together naval officer trainees from over 35 countries for competition and cultural exchange.",
+    "facts": [
+      {
+        "claim": "The Indian Naval Academy (INA) at Ezhimala in Kannur will host the 15th edition of the Admiral’s Cup, an international sailing championship, from December 7, 2026, to 12, 2026",
+        "quote": "The Indian Naval Academy (INA) at Ezhimala in Kannur will host the 15th edition of the Admiral’s Cup, an international sailing championship, from December 7, 2026, to 12, 2026"
+      },
+      {
+        "claim": "The six-day event will provide an opportunity for young naval officers to demonstrate their sailing skills while fostering professional ties and cultural exchanges among participating countries",
+        "quote": "The six-day event will provide an opportunity for young naval officers to demonstrate their sailing skills while fostering professional ties and cultural exchanges among participating countries"
+      },
+      {
+        "claim": "The previous edition of the championship saw participation from more than 35 countries",
+        "quote": "The previous edition of the championship saw participation from more than 35 countries"
+      },
+      {
+        "claim": "The competitors will race in single-handed ILCA 6 class dinghies, formerly known as Laser Radial boats",
+        "quote": "The competitors will race in single-handed ILCA 6 class dinghies, formerly known as Laser Radial boats"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

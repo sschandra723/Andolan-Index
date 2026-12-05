@@ -1,0 +1,82 @@
+{
+  "id": "8ac7e1f1ad",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/cpi-leads-nationwide-jail-bharo-agitation-demanding-democratic-reforms-and-social-justice",
+  "title": "CPI Leads Nationwide Jail Bharo Agitation Demanding Democratic Reforms and Social Justice",
+  "outlet": "The Sentinel",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 745,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI led nationwide Jail Bharo agitation demanding democratic reforms and social justice, including rejecting the Delimitation Bill, removing the Chief Election Commissioner, withdrawing the SIR exercise, finalizing NRC, controlling prices, holding elections via ballot papers, granting land pattas, and employment for youth.",
+    "facts": [
+      {
+        "claim": "CPI led nationwide Jail Bharo agitation",
+        "quote": "Under the slogan 'Change Must Happen,' the CPI on Thursday organised a Jail Bharo agitation in Nagaon, along with similar protests across the country."
+      },
+      {
+        "claim": "demands include rejection of the Delimitation Bill",
+        "quote": "the rejection of the Delimitation Bill to protect democracy"
+      },
+      {
+        "claim": "demands include removal of Chief Election Commissioner",
+        "quote": "the removal of Chief Election Commissioner Gyanesh Kumar"
+      },
+      {
+        "claim": "demands include withdrawal of the SIR exercise",
+        "quote": "withdrawal of the SIR exercise"
+      },
+      {
+        "claim": "demands include finalisation and early publication of the NRC",
+        "quote": "finalisation and early publication of the NRC"
+      },
+      {
+        "claim": "demands include control of rising prices of essential commodities",
+        "quote": "control of rising prices of essential commodities"
+      },
+      {
+        "claim": "demands include holding elections through ballot papers",
+        "quote": "holding elections through ballot papers"
+      },
+      {
+        "claim": "demands include granting land pattas to people occupying land after proper surveys",
+        "quote": "granting land pattas to people occupying land after proper surveys"
+      },
+      {
+        "claim": "demands include ensuring employment opportunities for unemployed youth",
+        "quote": "ensuring employment opportunities for unemployed youth"
+      },
+      {
+        "claim": "demands include delivering justice to the tenant farmers of Mikír Bamuni",
+        "quote": "delivering justice to the tenant farmers of Mikír Bamuni"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The CPI-led Jail Bharo agitation is part of a broader movement demanding democratic reforms and social justice, with specific demands targeting electoral processes, land rights, and economic policies.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

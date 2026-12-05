@@ -1,0 +1,68 @@
+{
+  "id": "7ae12aecd3",
+  "url": "https://www.indiatoday.in/india/story/aisas-broom-protest-students-clean-filthy-toilets-at-jharkhand-university-to-flag-neglect-3054366-2026-12-05",
+  "title": "AISA's broom protest: Students clean toilets at Jharkhand varsity over poor hygiene",
+  "outlet": "India Today",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jharkhand"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2796,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-108-ambulance-2026",
+    "new_movement": null,
+    "summary": "AISA students at Binod Bihari Mahto Koylanchal University in Jharkhand cleaned toilets themselves to highlight poor sanitation, demanding daily cleaning, running water, doors, locks, separate female toilets, and contractual sanitation workers.",
+    "facts": [
+      {
+        "claim": "AISA students cleaned toilets at BBMKU in Jharkhand's Dhanbad",
+        "quote": "AISA students cleaned toilets at BBMKU after repeated sanitation complaints allegedly went unaddressed."
+      },
+      {
+        "claim": "The protest highlighted concerns over student dignity, health and inadequate campus facilities",
+        "quote": "The protest highlighted concerns over student dignity, health and inadequate campus facilities."
+      },
+      {
+        "claim": "Students claimed toilets were in deplorable condition with some lacking water and doors, others not cleaned for months",
+        "quote": "Students claimed that toilets in several colleges and departments under the university were in a deplorable condition, with some lacking water and doors, while others had not been cleaned for months."
+      },
+      {
+        "claim": "Female students were particularly affected and warned of disease exposure",
+        "quote": "They said female students were particularly affected and warned that unhygienic conditions could expose students to diseases."
+      },
+      {
+        "claim": "AISA demanded daily cleaning, running water, doors, locks, separate female toilets, and contractual sanitation workers",
+        "quote": "AISA has called for daily cleaning of toilets across the university and its affiliated colleges, along with basic facilities such as running water, doors, lighting and locks."
+      },
+      {
+        "claim": "AISA also demanded payment of Rs 523 minimum daily wage to sanitation workers and timely salary disbursement",
+        "quote": "Other demands include payment of the government-mandated minimum daily wage of Rs 523 to sanitation workers and timely disbursal of their salaries."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AISA students at Binod Bihari Mahto Koylanchal University in Jharkhand are demanding better sanitation facilities after repeated complaints to the university administration went unaddressed.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

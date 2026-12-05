@@ -1,0 +1,124 @@
+{
+  "id": "bd5f5c628f",
+  "url": "https://www.greaterkashmir.com/opinion/what-234-water-samples-reveal-about-groundwater-quality-in-kashmir-12864442",
+  "title": "What 234 Water Samples Reveal About Groundwater Quality in Kashmir",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Meta"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A study published in Scientific Reports analyzed 234 groundwater and spring samples across Kashmir's Upper Jhelum River Basin between 2019 and 2021, revealing significant variability in water quality and trace metal concentrations among different aquifers and water sources.",
+    "facts": [
+      {
+        "claim": "234 groundwater and spring-water samples",
+        "quote": "Between 2019 and 2021, we analysed 234 groundwater and spring-water samples from urban, suburban and rural settings."
+      },
+      {
+        "claim": "51 shallow-groundwater samples",
+        "quote": "The dataset comprised 51 shallow-groundwater samples, 103 deep-groundwater samples and 80 spring-water samples."
+      },
+      {
+        "claim": "103 deep-groundwater samples",
+        "quote": "The dataset comprised 51 shallow-groundwater samples, 103 deep-groundwater samples and 80 spring-water samples."
+      },
+      {
+        "claim": "80 spring-water samples",
+        "quote": "The dataset comprised 51 shallow-groundwater samples, 103 deep-groundwater samples and 80 spring-water samples."
+      },
+      {
+        "claim": "12 trace metal(loid)s",
+        "quote": "Twelve trace metal(loid)s were investigated: manganese, chromium, iron, cobalt, nickel, copper, zinc, arsenic, cadmium, lead, barium and aluminium."
+      },
+      {
+        "claim": "Maximum arsenic concentrations reached 77 µg/L in shallow groundwater",
+        "quote": "Maximum arsenic concentrations reached 77 micrograms per litre (µg/L) in shallow groundwater, 147 µg/L in deep groundwater and 30 µg/L in springs."
+      },
+      {
+        "claim": "Maximum arsenic concentrations reached 147 µg/L in deep groundwater",
+        "quote": "Maximum arsenic concentrations reached 77 micrograms per litre (µg/L) in shallow groundwater, 147 µg/L in deep groundwater and 30 µg/L in springs."
+      },
+      {
+        "claim": "Maximum arsenic concentrations reached 30 µg/L in springs",
+        "quote": "Maximum arsenic concentrations reached 77 micrograms per litre (µg/L) in shallow groundwater, 147 µg/L in deep groundwater and 30 µg/L in springs."
+      },
+      {
+        "claim": "Maximum chromium concentrations reached 2,970 µg/L in shallow groundwater",
+        "quote": "Maximum chromium concentrations reached 2,970 µg/L in shallow groundwater and 4,334 µg/L in deep groundwater, while the maximum measured in springs was 2.4 µg/L."
+      },
+      {
+        "claim": "Maximum chromium concentrations reached 4,334 µg/L in deep groundwater",
+        "quote": "Maximum chromium concentrations reached 2,970 µg/L in shallow groundwater and 4,334 µg/L in deep groundwater, while the maximum measured in springs was 2.4 µg/L."
+      },
+      {
+        "claim": "Maximum chromium concentrations reached 2.4 µg/L in springs",
+        "quote": "Maximum chromium concentrations reached 2,970 µg/L in shallow groundwater and 4,334 µg/L in deep groundwater, while the maximum measured in springs was 2.4 µg/L."
+      },
+      {
+        "claim": "Arsenic exceedances occurred in 22.5% of shallow-groundwater samples",
+        "quote": "Arsenic exceedances occurred in 22.5% of shallow-groundwater samples, 15.2% of deep-groundwater samples and 11.1% of spring samples."
+      },
+      {
+        "claim": "Arsenic exceedances occurred in 15.2% of deep-groundwater samples",
+        "quote": "Arsenic exceedances occurred in 22.5% of shallow-groundwater samples, 15.2% of deep-groundwater samples and 11.1% of spring samples."
+      },
+      {
+        "claim": "Arsenic exceedances occurred in 11.1% of spring samples",
+        "quote": "Arsenic exceedances occurred in 22.5% of shallow-groundwater samples, 15.2% of deep-groundwater samples and 11.1% of spring samples."
+      },
+      {
+        "claim": "Iron exceedances occurred in 30% of shallow groundwater",
+        "quote": "For iron, the corresponding exceedance frequencies were 30%, 11.9% and 15.8%."
+      },
+      {
+        "claim": "Iron exceedances occurred in 11.9% of deep groundwater",
+        "quote": "For iron, the corresponding exceedance frequencies were 30%, 11.9% and 15.8%."
+      },
+      {
+        "claim": "Iron exceedances occurred in 15.8% of spring samples",
+        "quote": "For iron, the corresponding exceedance frequencies were 30%, 11.9% and 15.8%."
+      },
+      {
+        "claim": "Manganese exceedances occurred in 20% of shallow groundwater",
+        "quote": "Manganese exceedances occurred in 20% of shallow groundwater, 4.3% of deep groundwater and 1.5% of spring samples."
+      },
+      {
+        "claim": "Manganese exceedances occurred in 4.3% of deep groundwater",
+        "quote": "Manganese exceedances occurred in 20% of shallow groundwater, 4.3% of deep groundwater and 1.5% of spring samples."
+      },
+      {
+        "claim": "Manganese exceedances occurred in 1.5% of spring samples",
+        "quote": "Manganese exceedances occurred in 20% of shallow groundwater, 4.3% of deep groundwater and 1.5% of spring samples."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The study highlights the need for targeted groundwater monitoring in Kashmir due to significant variability in water quality across different aquifers and water sources.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "20/20",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

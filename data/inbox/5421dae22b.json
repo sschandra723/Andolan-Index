@@ -1,0 +1,50 @@
+{
+  "id": "5421dae22b",
+  "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+  "title": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "RBI raised repo rate by 50 basis points to 6% amid inflation concerns, with analysts warning of increased borrowing costs for households and businesses.",
+    "facts": [
+      {
+        "claim": "RBI raised repo rate by 50 basis points to 6%",
+        "quote": "The Reserve Bank of India on Friday (December 4, 2026) raised the key benchmark policy repo rate by 50 basis points to 6% in a bid to tame rising inflation, hovering above its upper tolerance level triggered by geopolitical uncertainties."
+      },
+      {
+        "claim": "Analysts warn of increased borrowing costs for households and businesses",
+        "quote": "The RBI’s decision to raise the repo rate by 50 basis points to 6% could increase borrowing costs for consumers, adding to the pressure on household budgets, said Sarbvir Singh, Joint Group CEO of PB Fintech."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "efbc8873be",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-hc-refuses-to-stay-uppscs-pcs-2026-preliminary-exam/article71776051.ece",
+  "title": "Allahabad HC refuses to stay UPPSC's PCS-2026 preliminary exam",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2460,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Allahabad High Court refused to stay UPPSC's PCS-2026 preliminary exam amid student protests over recruitment clause.",
+    "facts": [
+      {
+        "claim": "Allahabad High Court refused to stay UPPSC's PCS-2026 preliminary exam",
+        "quote": "The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026, scheduled for December 6."
+      },
+      {
+        "claim": "Student protests over recruitment clause",
+        "quote": "The decision came amid protests by hundreds of students in Prayagraj over the recruitment process."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The court quashed an Office Memorandum from 2003 that formed the basis of a disputed recruitment clause, but the exam proceeds as scheduled.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "6 outlets in the last 48 hours."
+  }
+}

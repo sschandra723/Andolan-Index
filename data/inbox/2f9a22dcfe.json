@@ -1,0 +1,67 @@
+{
+  "id": "2f9a22dcfe",
+  "url": "https://nagalandpost.com/youth-congress-protests-outside-pawars-house-in-delhi/",
+  "title": "Youth Congress protests outside Pawar’s house in Delhi",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [
+    "youth-congress-meta-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1968,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "youth-congress-meta-2026",
+    "new_movement": null,
+    "summary": "The Indian Youth Congress protested outside NCP (SP) chief Sharad Pawar's Delhi residence, accusing him of supporting women's quota-linked delimitation bills that opponents claim undermine democracy.",
+    "facts": [
+      {
+        "claim": "Indian Youth Congress staged protest outside NCP (SP) chief Sharad Pawar's residence",
+        "quote": "The Indian Youth Congress on Thursday staged a protest outside the Delhi residence of NCP (SP) chief Sharad Pawar"
+      },
+      {
+        "claim": "Protesters raised slogans against Pawar over his daughter Supriya Sule's support for women's quota-linked delimitation bills",
+        "quote": "raising slogans against him over his daughter Supriya Sule’s support for the women’s quota-linked delimitation bills in the Lok Sabha"
+      },
+      {
+        "claim": "Protesters used posters with 'gaddar' (traitor) written on them",
+        "quote": "Holding posters with the word ‘gaddar’ (traitor) written on them"
+      },
+      {
+        "claim": "Congress youth wing described the action as expressing public anger over 'butchering of democracy in broad daylight'",
+        "quote": "its workers gathered outside Pawar’s residence to express public anger over what it described as the “butchering of democracy in broad daylight” under his watch and direction"
+      },
+      {
+        "claim": "The protest was part of IYC's campaign against opposition MPs who backed the legislation",
+        "quote": "The IYC has been targeting opposition MPs who supported the bills, accusing them of compromising the interests of their states and the country’s democratic framework"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Indian Youth Congress is protesting opposition MPs who supported women's quota-linked delimitation bills, which the opposition claims undermine democracy.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

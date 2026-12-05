@@ -11,5 +11,50 @@
     "delimitation",
     "Delimitation Bill"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3153,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "The Dravida Munnetra Kazhagam (DMK) reversed its opposition to delimitation bills after previously blocking them from gaining two-thirds parliamentary majority in April 2026, despite earlier protests against the bills as 'conspiracy and black law'.",
+    "facts": [
+      {
+        "claim": "DMK blocked delimitation bills from gaining two-thirds parliamentary majority in April 2026",
+        "quote": "In April, when constitutional amendment bills were tabled in Parliament, the DMK was one of those who opposed them and ensured that legislation did not get the required two-thirds majority."
+      },
+      {
+        "claim": "DMK previously called delimitation bills 'conspiracy and black law'",
+        "quote": "On April 16, 2026, Mr. Stalin, who was on the verge of completing his five-year term as Chief Minister, burnt a copy of the Delimitation Bills in the western district of Namakkal as part of the statewide protest hours before the Bills were tabled in Parliament, calling them a 'conspiracy and black law'."
+      },
+      {
+        "claim": "DMK had previously opposed delimitation bills as adversely hitting southern states",
+        "quote": "the DMK has been virulent in its opposition to the position of the BJP on the issue of delimitation too, arguing that the exercise would adversely hit southern States."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The DMK previously blocked delimitation bills from gaining two-thirds parliamentary majority in April 2026 but reversed its stance, indicating a shift in its position on the delimitation bills that could affect Tamil Nadu's representation in the Lok Sabha.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "1/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “On April 16, 2026, Mr. Stalin, who was on the verge of completing his five-year ”",
+        "quote not in article: “the DMK has been virulent in its opposition to the position of the BJP on the is”"
+      ]
+    },
+    "importance": 60,
+    "importance_reason": "8 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
 }

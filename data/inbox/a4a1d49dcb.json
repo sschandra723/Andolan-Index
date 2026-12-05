@@ -11,5 +11,67 @@
     "delimitation",
     "Delimitation Bill"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1774,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Activist Ulka Mahajan returned an award by NCP-SP's Yashwantrao Chavan Centre to protest the party's support for the delimitation bill, calling it a move to end democracy with the BJP.",
+    "facts": [
+      {
+        "claim": "Activist Ulka Mahajan returned an award by Sharad Pawar-led social-cultural organisation Yashwantrao Chavan Centre in protest against the Nationalist Congress Party – Sharadchandra Pawar (NCP-SP)’s decision to support the delimitation bill",
+        "quote": "Activist Ulka Mahajan on Thursday returned an award by Sharad Pawar-led social-cultural organisation Yashwantrao Chavan Centre in protest against the Nationalist Congress Party – Sharadchandra Pawar (NCP-SP)’s decision to support the delimitation bill"
+      },
+      {
+        "claim": "Mahajan accused Sharad Pawar and his party of helping the BJP to end democracy in the country",
+        "quote": "Activist Ulka Mahajan accused Sharad Pawar and his party of helping the BJP to end democracy in the country"
+      },
+      {
+        "claim": "Mahajan said she and her associates are returning the award and the prize money in protest against Pawar and NCP-SP working president Supriya Sule’s decision",
+        "quote": "Mahajan said she and her associates are returning the award and the prize money in protest against Pawar and NCP-SP working president Supriya Sule’s decision"
+      },
+      {
+        "claim": "Mahajan said she accepted the award because Sharad Pawar supported the rights of women and tribals",
+        "quote": "She added that she accepted the award because Sharad Pawar supported the rights of women and tribals"
+      },
+      {
+        "claim": "Mahajan, who works for the rights of people in rural and tribal areas of Maharashtra, was given Yashaswini Puraskar in 2025",
+        "quote": "Mahajan, who works for the rights of people in rural and tribal areas of Maharashtra, was given Yashaswini Puraskar in 2025"
+      },
+      {
+        "claim": "Litterateur Pradnya Pawar resigned as a Yashwantrao Chavan Centre trustee in protest of the Pawar-Sule decision to back the bill",
+        "quote": "Litterateur Pradnya Pawar resigned as a Yashwantrao Chavan Centre trustee in protest of the Pawar-Sule decision to back the bill"
+      },
+      {
+        "claim": "Two authors also returned the organisation’s fellowships",
+        "quote": "Two authors also returned the organisation’s fellowships"
+      },
+      {
+        "claim": "Maharashtra legislator Rohit Pawar quit all NCP-SP posts in protest against its support for the delimitation bill",
+        "quote": "Maharashtra legislator Rohit Pawar quit all NCP-SP posts in protest against its support for the delimitation bill"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Activist Ulka Mahajan returned an award by NCP-SP's Yashwantrao Chavan Centre to protest the party's support for the delimitation bill, calling it a move to end democracy with the BJP.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 60,
+    "importance_reason": "10 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
 }

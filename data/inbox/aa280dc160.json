@@ -10,5 +10,51 @@
   "matched": [
     "price hike"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1126,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI workers blocked a road outside Hingoli Collectorate demanding farm loan waivers, price relief, and drought assistance for farmers and common people.",
+    "facts": [
+      {
+        "claim": "CPI workers staged a protest and blocked a road outside the Hingoli Collectorate",
+        "quote": "Communist Party of India (CPI) workers staged a protest and blocked a road outside the Hingoli Collectorate on Thursday"
+      },
+      {
+        "claim": "They demanded a complete farm loan waiver, fresh crop loans without conditions, drought assistance of Rs 1 lakh per hectare and compensation for crop losses under insurance schemes",
+        "quote": "They demanded a complete farm loan waiver, fresh crop loans without conditions, drought assistance of Rs 1 lakh per hectare and compensation for crop losses under insurance schemes"
+      },
+      {
+        "claim": "A legal guarantee for minimum support prices in line with the Swaminathan Commission’s recommendations, incentive grants for farmers who regularly repay their loans, measures to tackle possible water and fodder shortages and release of pending rural employment scheme payments were among their other major demands",
+        "quote": "A legal guarantee for minimum support prices in line with the Swaminathan Commission’s recommendations, incentive grants for farmers who regularly repay their loans, measures to tackle possible water and fodder shortages and release of pending rural employment scheme payments were among their other major demands"
+      },
+      {
+        "claim": "CPI workers submitted a memorandum addressed to the President of India to the district administration, seeking her intervention on these issues",
+        "quote": "CPI workers submitted a memorandum addressed to the President of India to the district administration, seeking her intervention on these issues"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI workers in Hingoli blocked a road outside the Hingoli Collectorate demanding farm loan waivers, price relief, and drought assistance for farmers and common people.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

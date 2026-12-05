@@ -1,0 +1,52 @@
+{
+  "id": "abb0fa8b22",
+  "url": "https://theprint.in/india/traitor-row-dmk-stages-flash-protest-cong-holds-swift-counter-agitation/3115943/",
+  "title": "‘Traitor’ row: DMK stages flash protest, Cong holds swift counter-agitation",
+  "outlet": "ThePrint",
+  "published": "2026-12-02",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Chennai"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3255,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "DMK staged a protest condemning Congress for calling party leader Kanimozhi a 'traitor' over support for delimitation bills, while Congress held a counter-protest near Chennai's Congress office.",
+    "facts": [
+      {
+        "claim": "DMK staged a protest condemning Congress for calling party leader Kanimozhi a 'traitor' over support for delimitation bills",
+        "quote": "Chennai, Dec 2 (PTI) Hitting back at the Congress, the DMK on Wednesday staged a protest in front of the TNCC headquarters here to condemn it for dubbing party leader Kanimozhi as a \"traitor\" for supporting the Delimitation Bill and the grand old party swiftly held a counter-agitation leading to tense moments for a while."
+      },
+      {
+        "claim": "Congress held a counter-protest near Chennai's Congress office",
+        "quote": "Tense moments prevailed for a brief time as Congress workers also quickly gathered there and staged a protest, and slammed the DMK and its leaders as traitors."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "8c84c1f14c",
+  "url": "https://www.indianewsnetwork.com/en/india-gazette-report-political-reactions-delimitation-bill-protests-20261205",
+  "title": "India Gazette Report: Political Reactions to Delimitation Bill Protests",
+  "outlet": "India News Network",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 4.0,
+  "matched": [
+    "Delimitation Bill protest",
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 831,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "India Gazette reported that minister Kiren Rijiju criticized the opposition Congress party for protests against the delimitation bill, calling them a lack of belief in democracy.",
+    "facts": [
+      {
+        "claim": "India Gazette published a report on Thursday concerning political reactions to protests against allies regarding the delimitation bill",
+        "quote": "India Gazette published a report on Thursday concerning political reactions to protests against allies regarding the delimitation bill."
+      },
+      {
+        "claim": "The report covers statements made by Kiren Rijiju, a minister in the Indian government, who criticised the opposition Congress party over the protests",
+        "quote": "The report covers statements made by Kiren Rijiju, a minister in the Indian government, who criticised the opposition Congress party over the protests."
+      },
+      {
+        "claim": "Rijiju stated that the protests reflected a lack of belief in democracy",
+        "quote": "Rijiju stated that the protests reflected a lack of belief in democracy."
+      },
+      {
+        "claim": "The India Gazette article detailed the minister's strong words against the Congress party, framing the protests as an obstacle to legislative progress",
+        "quote": "The India Gazette article detailed the minister's strong words against the Congress party, framing the protests as an obstacle to legislative progress."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The delimitation bill protests involve opposition to the Centre's bills to expand the Lok Sabha to as many as 850 seats, redraw constituencies and bring in 33% reservation for women, which passed the Lok Sabha on 1 December amid opposition protests in Parliament and on the street.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 60,
+    "importance_reason": "12 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
+}

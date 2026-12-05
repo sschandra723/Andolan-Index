@@ -1,0 +1,70 @@
+{
+  "id": "f4c43d6ae9",
+  "url": "https://timesofindia.indiatimes.com/city/hubballi/cpi-stages-jail-bharo-agitation/articleshow/136428644.cms",
+  "title": "CPI stages Jail Bharo agitation",
+  "outlet": "The Times of India",
+  "published": "2026-12-03",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1212,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI workers in Davanagere staged a Jail Bharo agitation against the Centre's alleged anti-people policies, demanding protection of democracy and the Constitution. Police detained protesters and released them later.",
+    "facts": [
+      {
+        "claim": "CPI workers staged a Jail Bharo agitation in Davanagere on Thursday against the Centre’s alleged anti-people policies and sought protection of democracy and the Constitution",
+        "quote": "Davanagere: Communist Party of India (CPI) workers staged a Jail Bharo agitation in Davanagere on Thursday against the Centre’s alleged anti-people policies and sought protection of democracy and the Constitution."
+      },
+      {
+        "claim": "CPI district committee organised the protest following a call from the party’s national council",
+        "quote": "CPI district committee organised the protest following a call from the party’s national council."
+      },
+      {
+        "claim": "The agitation began with a march from Pampapathi Bhavan on Ashoka Road to the post office near Jayadeva Circle, where workers staged a sit-in and raised slogans against the Union govt.",
+        "quote": "The agitation began with a march from Pampapathi Bhavan on Ashoka Road to the post office near Jayadeva Circle, where workers staged a sit-in and raised slogans against the Union govt."
+      },
+      {
+        "claim": "Police detained the protesters, took them to Badavane police station and released them later",
+        "quote": "Police detained the protesters, took them to Badavane police station and released them later."
+      },
+      {
+        "claim": "Addressing the protesters, CPI district committee joint secretary Avaragere Chandru accused BJP-led Union govt of pursuing policies that undermined democratic and constitutional values and harmed the interests of workers, farmers, labourers, students and youth",
+        "quote": "Addressing the protesters, CPI district committee joint secretary Avaragere Chandru accused BJP-led Union govt of pursuing policies that undermined democratic and constitutional values and harmed the interests of workers, farmers, labourers, students and youth."
+      },
+      {
+        "claim": "He alleged that the Centre was trying to consolidate political power by splitting opposition parties despite lacking a clear majority in Parliament",
+        "quote": "He alleged that the Centre was trying to consolidate political power by splitting opposition parties despite lacking a clear majority in Parliament."
+      },
+      {
+        "claim": "He also claimed that the proposal to double the number of parliamentary seats in the name of implementing women’s reservation was intended to serve political interests and would undermine democratic principles",
+        "quote": "He also claimed that the proposal to double the number of parliamentary seats in the name of implementing women’s reservation was intended to serve political interests and would undermine democratic principles."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI workers in Davanagere staged a Jail Bharo agitation against the Centre's alleged anti-people policies, demanding protection of democracy and the Constitution.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

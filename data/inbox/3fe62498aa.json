@@ -1,0 +1,56 @@
+{
+  "id": "3fe62498aa",
+  "url": "https://nagalandpost.com/india-bloc-stunned/",
+  "title": "INDIA Bloc Stunned",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4377,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "The BJP revised the delimitation bill to expand the Lok Sabha from 543 to over 800 seats after the INDIA Bloc failed to pass the original amendment, securing a 363-166 vote in December 2026.",
+    "facts": [
+      {
+        "claim": "The BJP revised the delimitation bill to expand the Lok Sabha from 543 to over 800 seats",
+        "quote": "the BJP revised the delimitation proposal and promised a uniform 50 per cent expansion of parliamentary seats across all states, increasing the Lok Sabha from 543 to more than 800 members"
+      },
+      {
+        "claim": "The INDIA Bloc failed to pass the original amendment",
+        "quote": "The NDA had suffered a setback on April 17, 2026, when the INDIA Bloc defeated the Constitution (131st Amendment) Bill by 298 votes to 230"
+      },
+      {
+        "claim": "The BJP secured a 363-166 vote in December 2026",
+        "quote": "BJP returned on December 1 with a revised Constitution (132nd Amendment) Bill and secured a surprising 363-166 victory"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The BJP's revised delimitation bill aims to expand the Lok Sabha to over 800 seats while retaining the 1971 Census for inter-state seat shares until 2051, addressing southern states' concerns.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 60,
+    "importance_reason": "10 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
+}

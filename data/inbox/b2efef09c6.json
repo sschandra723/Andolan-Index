@@ -10,5 +10,57 @@
   "matched": [
     "farmers"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1924,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "karnataka-sugarcane-2025",
+    "new_movement": null,
+    "summary": "Shivamogga farmers ended their protest after district officials and Karnataka's School Education Minister assured a meeting on December 3 to discuss water release to canals.",
+    "facts": [
+      {
+        "claim": "Shivamogga farmers called off protest",
+        "quote": "Farmers who blocked roads in Shivamogga on November 30 demanding release of water to the canals called off their protest late in the evening after the district administration and Karnataka’s Minister for School Education, who is also in charge of the district, assured them that a meeting of the Irrigation Consultative Committee of the Bhadra reservoir would be convened on December 3 to discuss their demand."
+      },
+      {
+        "claim": "Protest began at 11 a.m. with farmers blocking traffic",
+        "quote": "The protest began at 11 a.m. with farmers blocking traffic at all major junctions, leaving passengers and motorists stranded on roads for hours."
+      },
+      {
+        "claim": "Schoolchildren affected",
+        "quote": "Schoolchildren were among those affected causing anxiety among parents and teachers."
+      },
+      {
+        "claim": "Farmers injured by police",
+        "quote": "Earlier, the situation turned tense when a policeman allegedly assaulted a couple of farmers, leaving one of them seriously injured."
+      },
+      {
+        "claim": "Deputy Commissioner and Superintendent of Police assured action",
+        "quote": "They relented only after Deputy Commissioner Prakash G.T. Nittali and Superintendent of Police B. Nikhil assured action against the official responsible for the assault."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Farmers in Shivamogga blocked roads on November 30 demanding water release to canals, leading to a protest that ended after assurances of a meeting on December 3.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “School Education Minister” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

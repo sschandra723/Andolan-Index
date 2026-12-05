@@ -8,5 +8,143 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5306,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Karbi organisations protested in Assam's Karbi Anglong district against a peace agreement clause reserving Kuki seats in the autonomous council, citing lack of consultation and constitutional concerns.",
+    "facts": [
+      {
+        "claim": "Karbi organisations staged a mass protest in Diphu in Assam’s Karbi Anglong district on Thursday, December 3, opposing a provision in the peace agreement signed between the Assam government and three Kuki armed groups that proposes reserving at least two seats in the Karbi Anglong Autonomous Council (KAAC) for the Kuki community.",
+        "quote": "Guwahati: Karbi organisations staged a mass protest in Diphu in Assam’s Karbi Anglong district on Thursday, December 3, opposing a provision in the peace agreement signed between the Assam government and three Kuki armed groups that proposes reserving at least two seats in the Karbi Anglong Autonomous Council (KAAC) for the Kuki community."
+      },
+      {
+        "claim": "The protest, organised by the Karbi Indigenous Homeland Protection Alliance (KIHPA), centred on concerns over indigenous political representation, land rights and the constitutional authority of the autonomous council under the Sixth Schedule.",
+        "quote": "The protest, organised by the Karbi Indigenous Homeland Protection Alliance (KIHPA), centred on concerns over indigenous political representation, land rights and the constitutional authority of the autonomous council under the Sixth Schedule."
+      },
+      {
+        "claim": "The alliance has demanded the withdrawal of the disputed provision, alleging that the agreement was finalised without adequate consultation with the KAAC and could undermine the constitutional safeguards enjoyed by indigenous communities.",
+        "quote": "The alliance has demanded the withdrawal of the disputed provision, alleging that the agreement was finalised without adequate consultation with the KAAC and could undermine the constitutional safeguards enjoyed by indigenous communities."
+      },
+      {
+        "claim": "The main point of contention is Clause 5.1(a) of the Memorandum of Settlement (MoS), which envisages the creation of at least two Member of Autonomous Council (MAC) seats exclusively for the Kuki community in the KAAC.",
+        "quote": "The main point of contention is Clause 5.1(a) of the Memorandum of Settlement (MoS), which envisages the creation of at least two Member of Autonomous Council (MAC) seats exclusively for the Kuki community in the KAAC."
+      },
+      {
+        "claim": "The tripartite agreement was signed in Guwahati on March 15, 2026, between the Assam government and three Kuki armed groups – the United Kukigam Defence Army (UKDA), Kuki Revolutionary Army (KRA) and Kuki Liberation Organisation/Kuki Liberation Army (KLO/KLA).",
+        "quote": "The tripartite agreement was signed in Guwahati on March 15, 2026, between the Assam government and three Kuki armed groups – the United Kukigam Defence Army (UKDA), Kuki Revolutionary Army (KRA) and Kuki Liberation Organisation/Kuki Liberation Army (KLO/KLA)."
+      },
+      {
+        "claim": "KIHPA had announced the mobilisation on November 26, describing the agreement as detrimental to the interests of indigenous communities and questioning the process through which its provisions were finalised.",
+        "quote": "KIHPA had announced the mobilisation on November 26, describing the agreement as detrimental to the interests of indigenous communities and questioning the process through which its provisions were finalised."
+      },
+      {
+        "claim": "The protest follows the unanimous rejection of Clause 5.1(a) by the 13th KAAC at its 31st Executive Committee meeting on November 26.",
+        "quote": "The protest follows the unanimous rejection of Clause 5.1(a) by the 13th KAAC at its 31st Executive Committee meeting on November 26."
+      },
+      {
+        "claim": "Through Resolution No. 9, the Executive Committee recorded four major objections to the provision.",
+        "quote": "Through Resolution No. 9, the Executive Committee recorded four major objections to the provision."
+      },
+      {
+        "claim": "The council argued that the existing Sixth Schedule framework does not provide for the reservation of autonomous council seats for any specific tribe or community.",
+        "quote": "The council argued that the existing Sixth Schedule framework does not provide for the reservation of autonomous council seats for any specific tribe or community."
+      },
+      {
+        "claim": "It also stated that the Assam government had not held formal consultations with the KAAC before finalising the agreement, leaving the council’s views out of the process.",
+        "quote": "It also stated that the Assam government had not held formal consultations with the KAAC before finalising the agreement, leaving the council’s views out of the process."
+      },
+      {
+        "claim": "The Executive Committee further expressed concern over the absence of reliable mechanisms to document migration by Kukis from neighbouring states and Myanmar.",
+        "quote": "The Executive Committee further expressed concern over the absence of reliable mechanisms to document migration by Kukis from neighbouring states and Myanmar."
+      },
+      {
+        "claim": "It cautioned that uncontrolled migration could alter the demographic composition of areas administered by the KAAC and affect the political, social and economic rights of indigenous hill communities.",
+        "quote": "It cautioned that uncontrolled migration could alter the demographic composition of areas administered by the KAAC and affect the political, social and economic rights of indigenous hill communities."
+      },
+      {
+        "claim": "The council also made it clear that it would not accept decisions or agreements affecting its jurisdiction unless it was consulted or made a party to the process.",
+        "quote": "The council also made it clear that it would not accept decisions or agreements affecting its jurisdiction unless it was consulted or made a party to the process."
+      },
+      {
+        "claim": "The resolution, signed by KAAC Principal Secretary Dilip Terang, directs that the council’s objections be formally conveyed to the Assam government, seeking a review of the agreement and removal of Clause 5.1(a).",
+        "quote": "The resolution, signed by KAAC Principal Secretary Dilip Terang, directs that the council’s objections be formally conveyed to the Assam government, seeking a review of the agreement and removal of Clause 5.1(a)."
+      },
+      {
+        "claim": "Amid the growing disagreement, the Kuki National Assembly (KNA), also known as the Kuki Inpi of Karbi Anglong, appealed for restraint ahead of the protest.",
+        "quote": "Amid the growing disagreement, the Kuki National Assembly (KNA), also known as the Kuki Inpi of Karbi Anglong, appealed for restraint ahead of the protest."
+      },
+      {
+        "claim": "In a statement issued on December 2, KNA General Secretary Lensem Dimgel acknowledged the constitutional right to peaceful democratic protest but objected to portraying the proposed Kuki Welfare and Development Council (KWDC) and Hmar Welfare and Development Council (HWDC) as threats to other indigenous communities.",
+        "quote": "In a statement issued on December 2, KNA General Secretary Lensem Dimgel acknowledged the constitutional right to peaceful democratic protest but objected to portraying the proposed Kuki Welfare and Development Council (KWDC) and Hmar Welfare and Development Council (HWDC) as threats to other indigenous communities."
+      },
+      {
+        "claim": "The organisation maintained that the proposed councils were intended to address the developmental needs, welfare and aspirations of the Kuki and Hmar communities.",
+        "quote": "The organisation maintained that the proposed councils were intended to address the developmental needs, welfare and aspirations of the Kuki and Hmar communities."
+      },
+      {
+        "claim": "It urged protest organisers, community leaders and civil society groups to avoid provocative statements and actions that could create fear or hostility among communities.",
+        "quote": "It urged protest organisers, community leaders and civil society groups to avoid provocative statements and actions that could create fear or hostility among communities."
+      },
+      {
+        "claim": "The KNA also called on the administration to take preventive measures to safeguard lives and property and maintain public order.",
+        "quote": "The KNA also called on the administration to take preventive measures to safeguard lives and property and maintain public order."
+      },
+      {
+        "claim": "The statement, however, did not specifically address the KAAC’s rejection of the proposed Kuki-exclusive seats.",
+        "quote": "The statement, however, did not specifically address the KAAC’s rejection of the proposed Kuki-exclusive seats."
+      },
+      {
+        "claim": "The dispute has intensified amid competing demands from Karbi and Kuki organisations over the implementation of the March 15 settlement.",
+        "quote": "The dispute has intensified amid competing demands from Karbi and Kuki organisations over the implementation of the March 15 settlement."
+      },
+      {
+        "claim": "On November 27, Kuki civil society organisations staged a demonstration in Diphu, demanding that the government expedite implementation of the agreement and fulfil its commitments to the community.",
+        "quote": "On November 27, Kuki civil society organisations staged a demonstration in Diphu, demanding that the government expedite implementation of the agreement and fulfil its commitments to the community."
+      },
+      {
+        "claim": "The settlement also envisages the establishment of a Kuki Welfare and Development Council and measures for the rehabilitation of families displaced by ethnic violence.",
+        "quote": "The settlement also envisages the establishment of a Kuki Welfare and Development Council and measures for the rehabilitation of families displaced by ethnic violence."
+      },
+      {
+        "claim": "While Kuki organisations have pressed for the implementation of the agreement, Karbi groups have opposed provisions they consider detrimental to indigenous rights and the autonomy of the KAAC.",
+        "quote": "While Kuki organisations have pressed for the implementation of the agreement, Karbi groups have opposed provisions they consider detrimental to indigenous rights and the autonomy of the KAAC."
+      },
+      {
+        "claim": "The disagreement has now developed into an institutional dispute involving the autonomous council, indigenous organisations and the Assam government.",
+        "quote": "The disagreement has now developed into an institutional dispute involving the autonomous council, indigenous organisations and the Assam government."
+      },
+      {
+        "claim": "At the centre of the controversy is the relationship between peace agreements negotiated by the state government and the authority of autonomous councils administering tribal areas under the Sixth Schedule.",
+        "quote": "At the centre of the controversy is the relationship between peace agreements negotiated by the state government and the authority of autonomous councils administering tribal areas under the Sixth Schedule."
+      },
+      {
+        "claim": "The Assam government’s response to the KAAC’s demand for the removal of Clause 5.1(a) has not yet been established.",
+        "quote": "The Assam government’s response to the KAAC’s demand for the removal of Clause 5.1(a) has not yet been established."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of a broader dispute over the implementation of a peace agreement between the Assam government and Kuki armed groups, focusing on indigenous political representation and autonomy under the Sixth Schedule.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "27/27",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
 }

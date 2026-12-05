@@ -8,5 +8,57 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 771,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "nagaland-sungro-school-2026",
+    "new_movement": null,
+    "summary": "CTAN suspended its planned protest in Kohima on November 30 due to President Murmu's visit, with a deadline for government action by December 2.",
+    "facts": [
+      {
+        "claim": "CTAN suspended its proposed peaceful democratic agitation",
+        "quote": "The Combined Technical Association of Nagaland (CTAN) has temporarily suspended its proposed peaceful democratic agitation"
+      },
+      {
+        "claim": "scheduled to be held at the Nagaland Civil Secretariat, Kohima, on November 30",
+        "quote": "which was scheduled to be held at the Nagaland Civil Secretariat, Kohima, on November 30"
+      },
+      {
+        "claim": "in view of the visit of President of India, Droupadi Murmu, to Nagaland",
+        "quote": "in view of the visit of President of India, Droupadi Murmu, to Nagaland"
+      },
+      {
+        "claim": "CTAN has deferred till December 2",
+        "quote": "the agitation had been deferred till December 2"
+      },
+      {
+        "claim": "CTAN warned of resuming agitation from December 3",
+        "quote": "they warned that CTAN would be compelled to resume its democratic agitation in full force from December 3 onwards, irrespective of any prohibitory orders imposed"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CTAN, a technical association in Nagaland, suspended its protest for President Murmu's visit, with a deadline for government action by December 2.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “President Murmu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
 }

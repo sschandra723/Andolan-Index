@@ -1,0 +1,50 @@
+{
+  "id": "e012801752",
+  "url": "https://scroll.in/latest/1097540/allahabad-hc-refuses-to-stay-up-civil-service-exam-amid-protests-over-reservation-rules",
+  "title": "Allahabad HC refuses to stay UP civil service exam amid protests over reservation rules",
+  "outlet": "Scroll.in",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2223,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Allahabad High Court refused to stay Uttar Pradesh Public Service Commission's 2026 civil services exam amid protests by aspirants over reservation rules in recruitment.",
+    "facts": [
+      {
+        "claim": "Allahabad High Court refused to stay Uttar Pradesh Public Service Commission's 2026 civil services exam",
+        "quote": "The Allahabad High Court on Friday refused to stay or defer the Uttar Pradesh Public Service Commission’s Provincial Civil Services preliminary examination scheduled for Sunday"
+      },
+      {
+        "claim": "protests by civil service aspirants over reservation rules",
+        "quote": "The decision came amid protests by civil service aspirants over the application of reservation rules in recruitment examinations."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

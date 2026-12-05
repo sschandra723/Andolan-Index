@@ -8,5 +8,63 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2039,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "karnataka-price-rise-2026",
+    "new_movement": null,
+    "summary": "JD(S) leaders protested near Mysuru Development Authority office, claiming white-topping of roads was done unscientifically without shifting underground utilities, costing ₹9 crore per km versus ₹2-2.5 crore in rural areas.",
+    "facts": [
+      {
+        "claim": "JD(S) leaders staged protest near Mysuru Development Authority office",
+        "quote": "JD(S) leaders and workers staged a protest near a traffic signal close to the Mysuru Development Authority (MDA) office in the city on Tuesday"
+      },
+      {
+        "claim": "Former Minister S.R. Mahesh led the protest",
+        "quote": "Led by former Minister S.R. Mahesh, the protesters briefly blocked the road near the MDA signal to register their protest against the alleged poor quality of the work."
+      },
+      {
+        "claim": "White-topping of 45 km of roads in Mysuru was done after government approval",
+        "quote": "White-topping of about 45 km of selected roads in Mysuru was taken up after the government approved the project a few months ago, during former Chief Minister Siddaramaiah’s tenure."
+      },
+      {
+        "claim": "The project costs ₹9 crore per km versus ₹2-2.5 crore in rural areas",
+        "quote": "He said the white-topping was costing the exchequer nearly ₹9 crore per km, while similar road works in rural areas were being executed at ₹2 crore to ₹2.5 crore per km."
+      },
+      {
+        "claim": "Contractor rushed work without shifting utilities",
+        "quote": "He also alleged that the contractor was rushing through the work to raise bills without bothering to shift existing utilities."
+      },
+      {
+        "claim": "Water pipelines and electricity lines not shifted",
+        "quote": "Claiming that water pipelines and electricity lines had not been shifted, Mr. Mahesh alleged that concrete was being laid over manholes without completing the underground drainage works."
+      },
+      {
+        "claim": "Mysuru Deputy Commissioner had directed suspension of works",
+        "quote": "He recalled that Mysuru Deputy Commissioner G. Lakshmikanth Reddy had directed the authorities a few months ago to suspend the white-topping works until the utilities were shifted."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "JD(S) has been protesting against road works in Mysuru since November, demanding better quality and cost-effective execution of white-topping projects.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

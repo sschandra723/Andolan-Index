@@ -1,0 +1,95 @@
+{
+  "id": "fd2c237a16",
+  "url": "https://scroll.in/latest/1097539/noida-workers-protest-sc-allows-jailed-activist-akriti-chaudhary-to-take-exams-under-police-escort",
+  "title": "Noida workers’ protest: SC allows jailed activist Akriti Chaudhary to take exams under police escort",
+  "outlet": "Scroll.in",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2150,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "The Supreme Court ordered Uttar Pradesh to allow jailed activist Akriti Chaudhary to take Delhi University law exams under police escort, despite her detention since April for Noida workers' protests.",
+    "facts": [
+      {
+        "claim": "The Supreme Court directed the Uttar Pradesh government to ensure activist Akriti Chaudhary, detained for almost eight months in connection with the Noida workers' protest in April, is allowed to appear for her Delhi University law examinations under police escort",
+        "quote": "The Supreme Court on Friday directed the Uttar Pradesh government to ensure that activist Akriti Chaudhary, who has been in jail for almost eight months in connection with the workers’ protest in Noida in April, is allowed to appear for her Delhi University law examinations, beginning Monday, under police escort, Live Law reported."
+      },
+      {
+        "claim": "Chaudhary had sought interim bail to appear for her examinations",
+        "quote": "Chaudhary had sought interim bail to appear for her examinations."
+      },
+      {
+        "claim": "She had been detained on April 11, two days before the protest in Noida turned violent",
+        "quote": "She had been detained on April 11, two days before the protest in Noida turned violent, her family stated."
+      },
+      {
+        "claim": "In May, the Uttar Pradesh Police invoked the National Security Act against her while she was in custody",
+        "quote": "In May, the Uttar Pradesh Police invoked the National Security Act against her while she was in custody."
+      },
+      {
+        "claim": "The Act allows for long periods of detention without trial up to a year",
+        "quote": "The Act allows for long periods of detention without trial up to a year."
+      },
+      {
+        "claim": "On September 2, the Allahabad High Court quashed her detention under the Act",
+        "quote": "On September 2, the Allahabad High Court quashed her detention under the Act."
+      },
+      {
+        "claim": "The Supreme Court briefly stayed the High Court’s order on September 23, but withdrew the stay the following day",
+        "quote": "However, the Supreme Court briefly stayed the High Court’s order on September 23, it withdrew the stay the following day."
+      },
+      {
+        "claim": "Chaudhary remained in jail because she has been named in several first information reports in connection with the protest",
+        "quote": "However, Chaudhary remained in jail because she has been named in several first information reports in connection with the protest."
+      },
+      {
+        "claim": "On April 13, about 40,000 to 45,000 workers from several industrial units had gathered in parts of the city to press long-standing demands that their salaries be increased",
+        "quote": "On April 13, about 40,000 to 45,000 workers from several industrial units had gathered in parts of the city to press long-standing demands that their salaries be increased."
+      },
+      {
+        "claim": "The protests came amid increasing gas prices because of the supply disruption caused by the war in West Asia",
+        "quote": "The protests came amid increasing gas prices because of the supply disruption caused by the war in West Asia."
+      },
+      {
+        "claim": "On April 14, more than 350 persons had been arrested in connection with the violence",
+        "quote": "On April 14, more than 350 persons had been arrested in connection with the violence."
+      },
+      {
+        "claim": "In its order, the High Court had said that the district magistrate had detained Chaudhary only to 'set an example out of the petitioner and deter others from exercising their right to freedom of speech and expression in public spaces in support of the labourers'",
+        "quote": "In its order, the High Court had said that the district magistrate had detained Chaudhary only to 'set an example out of the petitioner and deter others from exercising their right to freedom of speech and expression in public spaces in support of the labourers'."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court allowed jailed activist Akriti Chaudhary to take law exams under police escort, despite her detention since April for Noida workers' protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/12",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “However, the Supreme Court briefly stayed the High Court’s order on September 23”",
+        "quote not in article: “In its order, the High Court had said that the district magistrate had detained ”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

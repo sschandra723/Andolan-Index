@@ -1,0 +1,80 @@
+{
+  "id": "26a0958d77",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/left-congress-stage-black-flag-protest-against-modis-visit-in-vijayawada/article71776676.ece",
+  "title": "Left, Congress stage black-flag protest against Modi’s visit in Vijayawada",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2041,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Left and Congress groups staged a black-flag protest in Vijayawada against Modi's visit, accusing Andhra Pradesh Chief Minister Naidu of using public funds for Modi-aligned programs and criticizing the Centre's handling of women's reservation and federalism.",
+    "facts": [
+      {
+        "claim": "Left parties, the Congress, people’s organisations and secular and democratic forces staged a protest with black flags at Ambedkar Smriti Vanam in Vijayawada on Friday",
+        "quote": "Left parties, the Congress, people’s organisations and secular and democratic forces staged a protest with black flags at Ambedkar Smriti Vanam in Vijayawada on Friday"
+      },
+      {
+        "claim": "Leaders, including V. Srinivasa Rao, G. Eswaraiah and Vadde Sobhanadreeswara Rao, alleged that Chief Minister N. Chandrababu Naidu was spending public money on the proposed ‘Nari Shakti Harathi’ programme in Tirupati to demonstrate his loyalty to Mr. Modi and safeguard his government",
+        "quote": "Leaders, including V. Srinivasa Rao, G. Eswaraiah and Vadde Sobhanadreeswara Rao, alleged that Chief Minister N. Chandrababu Naidu was spending public money on the proposed ‘Nari Shakti Harathi’ programme in Tirupati to demonstrate his loyalty to Mr. Modi and safeguard his government"
+      },
+      {
+        "claim": "They questioned the claims made by Mr. Modi, Mr. Naidu and YSRCP president Y.S. Jagan Mohan Reddy on the Women’s Reservation Bill, pointing out that Parliament had passed it in 2023",
+        "quote": "They questioned the claims made by Mr. Modi, Mr. Naidu and YSRCP president Y.S. Jagan Mohan Reddy on the Women’s Reservation Bill, pointing out that Parliament had passed it in 2023"
+      },
+      {
+        "claim": "They alleged that the BJP-led NDA government had subsequently delayed its implementation",
+        "quote": "They alleged that the BJP-led NDA government had subsequently delayed its implementation"
+      },
+      {
+        "claim": "They also criticised the TDP, Jana Sena Party and YSRCP for supporting legislation that, they said, failed to adequately safeguard the interests of States, particularly those in southern India",
+        "quote": "They also criticised the TDP, Jana Sena Party and YSRCP for supporting legislation that, they said, failed to adequately safeguard the interests of States, particularly those in southern India"
+      },
+      {
+        "claim": "The protesters accused the BJP of undermining federalism and social justice through its delimitation proposals and changes relating to reservations",
+        "quote": "The protesters accused the BJP of undermining federalism and social justice through its delimitation proposals and changes relating to reservations"
+      },
+      {
+        "claim": "They also alleged that the Centre had betrayed Andhra Pradesh by failing to fulfil its promise of Special Category Status",
+        "quote": "They also alleged that the Centre had betrayed Andhra Pradesh by failing to fulfil its promise of Special Category Status"
+      },
+      {
+        "claim": "Questioning the support extended by the State’s major political parties to the Centre, the leaders alleged that the TDP, Jana Sena Party and YSRCP had compromised the State’s interests for political gains",
+        "quote": "Questioning the support extended by the State’s major political parties to the Centre, the leaders alleged that the TDP, Jana Sena Party and YSRCP had compromised the State’s interests for political gains"
+      },
+      {
+        "claim": "They demanded that Mr. Jagan explain his recent meeting with Union Home Minister Amit Shah and clarify whether he had raised the issues of Special Category Status and the pending assurances made at the time of the State’s bifurcation",
+        "quote": "They demanded that Mr. Jagan explain his recent meeting with Union Home Minister Amit Shah and clarify whether he had raised the issues of Special Category Status and the pending assurances made at the time of the State’s bifurcation"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protesters accused Andhra Pradesh Chief Minister Naidu of using public funds for Modi-aligned programs and criticized the Centre's handling of women's reservation and federalism.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": [
+        "name “Andhra Pradesh Chief Minister Naidu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

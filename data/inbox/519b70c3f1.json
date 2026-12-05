@@ -1,0 +1,70 @@
+{
+  "id": "519b70c3f1",
+  "url": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-students-protest-keralam-govt-ready-for-talks-to-resolve-issue-says-higher-education-minister/article71776286.ece",
+  "title": "Sanskrit varsity students’ protest: Keralam govt ready for talks to resolve issue, says Higher Education Minister",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2302,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "sanskrit-university-kalady-2026",
+    "new_movement": null,
+    "summary": "Kerala's Higher Education Minister said the government is willing to facilitate talks with Sree Sankaracharya University of Sanskrit students protesting disciplinary actions after a symbolic funeral procession.",
+    "facts": [
+      {
+        "claim": "Kerala's Higher Education Minister Roji M. John said the government is willing to intervene to resolve the students’ protest at the Sree Sankaracharya University of Sanskrit (SSUS), Kalady",
+        "quote": "Keralam Higher Education Minister Roji M. John has said the government is willing to intervene to resolve the students’ protest at the Sree Sankaracharya University of Sanskrit (SSUS), Kalady, and facilitate discussions if the students seek a settlement."
+      },
+      {
+        "claim": "The government does not have a negative approach towards the ongoing agitation",
+        "quote": "He clarified that the government “does not have a negative approach” towards the ongoing agitation."
+      },
+      {
+        "claim": "The government was committed to safeguarding the education and future of the protesting students",
+        "quote": "The government would take the necessary steps to facilitate talks and resolve the issue if the students came forward seeking such an intervention, he said."
+      },
+      {
+        "claim": "The government had not received any complaints or demands from the students",
+        "quote": "However, the government had not received any complaints or demands in this regard thus far. None of the protesting students has directly approached the government."
+      },
+      {
+        "claim": "Students approached the court instead of the government",
+        "quote": "Instead, they had approached the court, the Minister said."
+      },
+      {
+        "claim": "Disciplinary proceedings against 16 students were initiated after a symbolic funeral procession",
+        "quote": "Subsequently, on August 13, while a Syndicate meeting was under way, the students staged a protest and “a symbolic funeral procession”."
+      },
+      {
+        "claim": "The SFI has been protesting against the disciplinary proceedings against the 16 students",
+        "quote": "The SFI has been protesting against the disciplinary proceedings against the 16 students following the alleged ‘mock funeral’ held by them against the university Vice-Chancellor Ciza Thomas."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kerala's Higher Education Minister confirmed the government is willing to facilitate talks with Sree Sankaracharya University of Sanskrit students protesting disciplinary actions after a symbolic funeral procession.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

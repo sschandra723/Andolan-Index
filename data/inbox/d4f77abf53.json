@@ -1,0 +1,62 @@
+{
+  "id": "d4f77abf53",
+  "url": "https://theshillongtimes.com/2026/12/05/scrap-ropeway-project-or-face-war-jac-warns/",
+  "title": "Scrap ropeway project or face ‘war’, JAC warns",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-05",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "ropeway"
+  ],
+  "alternatives": [
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2538,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "The Joint Action Committee (JAC) Against the Shillong Ropeway Project warns of a 'war-like situation' if its president, Deborah Marbaniang, is harmed during her fifth day of an indefinite hunger strike demanding the Rs 151-crore project be scrapped. The committee has received four notices to vacate the site but insists on continuing the peaceful protest.",
+    "facts": [
+      {
+        "claim": "The Joint Action Committee (JAC) Against the Shillong Ropeway Project warns of a 'war-like situation' if its president, Deborah Marbaniang, is harmed during her fifth day of an indefinite hunger strike",
+        "quote": "SHILLONG, Dec 4: The Joint Action Committee (JAC) Against the Shillong Ropeway Project on Friday warned of a “war-like situation” in Shillong if anything happens to its president, Deborah Marbaniang, who is on an indefinite hunger strike demanding that the proposed Rs 151-crore project be scrapped."
+      },
+      {
+        "claim": "The hunger strike entered its fifth day on Friday, while the overall protest entered its 29th day",
+        "quote": "The hunger strike entered its fifth day on Friday, while the overall protest entered its 29th day."
+      },
+      {
+        "claim": "The committee has received four notices to vacate the site",
+        "quote": "The committee has received four such notices so far, with the government repeatedly asking them to submit replies and leave the spot even as the women sit in the open."
+      },
+      {
+        "claim": "The project is Rs 151-crore",
+        "quote": "the proposed Rs 151-crore project"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The JAC has been protesting the Shillong Ropeway Project since November, demanding its cancellation. The government has cut 544 trees for the project after clearances, and the Meghalaya High Court ruled in favor of the project.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

@@ -8,5 +8,59 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 861,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI staged a protest against NDA governments' anti-people policies, focusing on price hikes and PDS failures in Puducherry.",
+    "facts": [
+      {
+        "claim": "CPI staged a protest against the anti-people policies of the National Democratic Alliance governments at the Centre and in the Union Territory",
+        "quote": "The Communist Party of India on Thursday staged a protest against the anti-people policies of the National Democratic Alliance governments at the Centre and in the Union Territory."
+      },
+      {
+        "claim": "The protest, held in front of the Civil Supplies Department, was mainly to condemn the failure of the NDA government to control the rise in prices of essential commodities",
+        "quote": "The protest, held in front of the Civil Supplies Department, was mainly to condemn the failure of the NDA government to control the rise in prices of essential commodities."
+      },
+      {
+        "claim": "The party, in particular, criticised the AINRC-BJP government in Puducherry for its failure to distribute free rice through Public Distribution System outlets",
+        "quote": "The party, in particular, criticised the AINRC-BJP government in Puducherry for its failure to distribute free rice through Public Distribution System outlets."
+      },
+      {
+        "claim": "The CPI urged the government to strengthen the PDS outlets for distribution of essential food items in the Union Territory",
+        "quote": "The CPI urged the government to strengthen the PDS outlets for distribution of essential food items in the Union Territory."
+      },
+      {
+        "claim": "Both the Centre and the Puducherry government have failed to address the growing unemployment problem in the region, the protesters said",
+        "quote": "Both the Centre and the Puducherry government have failed to address the growing unemployment problem in the region, the protesters said."
+      },
+      {
+        "claim": "CPI secretary A. M Saleem led the protest",
+        "quote": "CPI secretary A. M Saleem led the protest."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI protest targets NDA governments' failures in price control and PDS distribution in Puducherry, highlighting unemployment issues.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

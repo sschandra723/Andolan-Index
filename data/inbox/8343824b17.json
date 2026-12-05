@@ -1,0 +1,58 @@
+{
+  "id": "8343824b17",
+  "url": "https://www.greaterkashmir.com/business/bengaluru-based-ssgserv-to-expand-gcc-operations-to-srinagar-12864477",
+  "title": "Bengaluru-based SSGSERV to expand GCC operations to Srinagar",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3925,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bengaluru-based company SSGSERV plans 500 jobs in Srinagar by mid-2028 to expand GCC operations, aiming to create high-skilled employment without relocating youth to major tech hubs.",
+    "facts": [
+      {
+        "claim": "SSGSERV plans 500 jobs in Srinagar by mid-2028",
+        "quote": "A Bengaluru-based company, SSGSERV, has signed a memorandum of understanding envisaging 500 jobs in Srinagar by mid-2028"
+      },
+      {
+        "claim": "SSGSERV aims to expand employment to 1,500 across GCC and managed services operations",
+        "quote": "with the potential to expand employment to 1,500 across GCC and managed services operations"
+      },
+      {
+        "claim": "SSGSERV believes Jammu and Kashmir has the talent required for GCC industry",
+        "quote": "Jammu and Kashmir had the talent required to participate in the expanding GCC industry"
+      },
+      {
+        "claim": "The GCC industry is growing with Tier-2 cities hiring at 23% annually",
+        "quote": "hiring in Tier-2 cities is reportedly growing at around 23 per cent annually"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "SSGSERV's proposed investment could test Srinagar's viability as a technology employment hub without requiring youth to move to major cities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

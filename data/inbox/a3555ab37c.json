@@ -1,0 +1,54 @@
+{
+  "id": "a3555ab37c",
+  "url": "https://www.news9live.com/india/ex-ias-divya-mittal-joins-uppsc-candidates-agitation-to-defer-pcs-2026-preliminary-exam-3029965",
+  "title": "Ex-IAS Divya Mittal joins UPPSC candidates’ agitation to defer PCS-2026 preliminary exam",
+  "outlet": "News9Live",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "recruitment rules"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2777,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "UPPSC candidates protested in Prayagraj demanding PCS-2026 preliminary exam postponement until clear recruitment rules are established, with former IAS officer Divya Mittal joining their agitation.",
+    "facts": [
+      {
+        "claim": "UPPSC candidates protested in Prayagraj demanding PCS-2026 preliminary exam postponement until clear recruitment rules are established",
+        "quote": "Aspirants of the Uttar Pradesh Public Service Commission (UPPSC) protested in Prayagraj demanding the postponement of the December 6 PCS-2026 preliminary examination until clear recruitment rules are established."
+      },
+      {
+        "claim": "Former IAS officer Divya Mittal joined the agitation",
+        "quote": "Former IAS officer Divya Mittal joined the agitating aspirants at the protest site and extended her support to their demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

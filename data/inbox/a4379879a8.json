@@ -1,0 +1,60 @@
+{
+  "id": "a4379879a8",
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-congress-president-reminds-brs-of-its-poster-protests-against-pm-modi-rahul-gandhi/article71776971.ece",
+  "title": "Telangana Congress president reminds BRS of its poster protests against PM Modi, Rahul Gandhi",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2087,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Telangana Congress president accused BRS of staging political drama by blaming Congress for alleged attacks on its offices, challenging the party to explain past poster campaigns against Rahul Gandhi and PM Modi visits.",
+    "facts": [
+      {
+        "claim": "Telangana Pradesh Congress Committee (TPCC) president B. Mahesh Kumar Goud accused the Bharat Rashtra Samithi (BRS) of staging a political drama by blaming the Congress for alleged attacks on its party offices and leaders",
+        "quote": "Telangana Pradesh Congress Committee (TPCC) president B. Mahesh Kumar Goud has accused the Bharat Rashtra Samithi (BRS) of staging a political drama by blaming the Congress for alleged attacks on its party offices and leaders"
+      },
+      {
+        "claim": "Challenged BRS working president K.T. Rama Rao to explain their previous poster campaigns against visits of Congress leader Rahul Gandhi and Prime Minister Narendra Modi",
+        "quote": "challenged its working president K.T. Rama Rao to explain their previous poster campaigns against visits of Congress leader Rahul Gandhi and Prime Minister Narendra Modi"
+      },
+      {
+        "claim": "BRS organised protests using posters and banners when Congress leader Rahul Gandhi and Prime Minister Narendra Modi visited Telangana earlier",
+        "quote": "the BRS organised protests using posters and banners when Congress leader Rahul Gandhi and Prime Minister Narendra Modi visited Telangana earlier"
+      },
+      {
+        "claim": "The call for burning effigies of Congress leaders was an attempt to gain public sympathy",
+        "quote": "the call for burning effigies of Congress leaders was an attempt to gain public sympathy"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Telangana Congress president challenged BRS to provide details of welfare schemes implemented during its 10-year rule (2014-2023) and called for an open debate on their performance.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Telangana Congress” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

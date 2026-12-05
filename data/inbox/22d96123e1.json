@@ -1,0 +1,64 @@
+{
+  "id": "22d96123e1",
+  "url": "https://nagalandpost.com/kanimozhi-slams-youth-cong-protest-defends-party-stand-on-delimitation-bill/",
+  "title": "Kanimozhi slams Youth Cong protest, defends party stand on Delimitation Bill",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [
+    "youth-congress-meta-2026",
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2923,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "DMK leader Kanimozhi criticized Congress for protesting outside her Delhi residence, stating democracy shouldn't become 'ugly' and her party supported the amended Delimitation Bill after Centre's changes to meet their demands.",
+    "facts": [
+      {
+        "claim": "Kanimozhi criticized Congress for protesting outside her Delhi residence",
+        "quote": "Kanimozhi told reporters here that political parties could have differences of opinion, and those who talk about freedom of expression and democracy should understand what it truly means."
+      },
+      {
+        "claim": "Democracy should not become this ugly",
+        "quote": "Democracy should not become this ugly… we have had a debate in Parliament."
+      },
+      {
+        "claim": "DMK supported amended Delimitation Bill after Centre's changes",
+        "quote": "We have faced so much. We have seen the Emergency also, and it doesn’t make any difference to me"
+      },
+      {
+        "claim": "DMK's key demands were written into legislation",
+        "quote": "The bill has been changed. DMK has not changed its stand. Our leader has not changed his stand"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "DMK supported the amended Delimitation Bill after Centre's changes to meet their demands, including basing delimitation on 1971 census, equal seat increase across states, and 25-year freeze.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 60,
+    "importance_reason": "10 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
+}

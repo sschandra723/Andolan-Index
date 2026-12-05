@@ -1,0 +1,60 @@
+{
+  "id": "23e747a09b",
+  "url": "https://theprint.in/india/up-police-detains-nsui-chief-vinod-jakhar-en-route-to-meet-uppsc-exam-protesters/3117183/",
+  "title": "UP Police detains NSUI chief Vinod Jakhar en route to meet UPPSC exam protesters",
+  "outlet": "ThePrint",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2152,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "UP police detained NSUI national president Vinod Jakhar at Prayagraj airport while he traveled to support UPPSC exam protesters demanding cancellation of December 6 PCS-2026 preliminary exam until reservation rules are clarified.",
+    "facts": [
+      {
+        "claim": "UP police detained NSUI national president Vinod Jakhar at Prayagraj airport",
+        "quote": "The National Students’ Union of India (NSUI) on Thursday alleged that its national president Vinod Jakhar was detained by Uttar Pradesh Police at Prayagraj airport along with several other party members."
+      },
+      {
+        "claim": "NSUI members were detained at Prayagraj airport",
+        "quote": "Jakhar was on his way to meet students protesting over demands related to the Uttar Pradesh Public Service Commission (UPPSC) examinations and express solidarity with them when police detained him at the airport."
+      },
+      {
+        "claim": "UPPSC aspirants are protesting for cancellation of December 6 PCS-2026 preliminary exam",
+        "quote": "The protesters are demanding the cancellation or postponement of the December 6 Provincial Civil Services (PCS)-2026 preliminary examination until the reservation rules are clearly formulated and implemented."
+      },
+      {
+        "claim": "Allahabad High Court quashed PCS-2024 final result, PCS-2025 preliminary result and APO-2025 preliminary result",
+        "quote": "The agitation follows the Allahabad High Court’s decision to quash the PCS-2024 final result, PCS-2025 preliminary result and APO-2025 preliminary result over discrepancies in the implementation of reservation rules."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "UPPSC aspirants have been protesting since the Allahabad High Court quashed previous exam results due to reservation rule discrepancies, demanding cancellation of December 6 PCS-2026 exam until reservation rules are clarified.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

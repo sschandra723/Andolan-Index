@@ -1,0 +1,62 @@
+{
+  "id": "65b6bf92de",
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/powerloom-weavers-stage-protest-in-somanur-demanding-higher-wages/article71777064.ece",
+  "title": "Powerloom weavers stage protest in Somanur demanding higher wages",
+  "outlet": "The Hindu",
+  "published": "2026-12-04",
+  "collected": "2026-12-05",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1327,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "tn-sanitation-workers-2026",
+    "new_movement": null,
+    "summary": "Powerloom weavers in Somanur staged a protest demanding higher wages after master weavers reduced their pay since January, with only 50% of looms operational in Coimbatore and Tiruppur districts.",
+    "facts": [
+      {
+        "claim": "Powerloom weavers in Somanur staged a protest demanding higher wages",
+        "quote": "Powerloom weavers in Somanur, who do job work for master weavers, staged a protest on Friday (December 4, 2026) demanding implementation of higher wages."
+      },
+      {
+        "claim": "Orders started declining for the units since January this year and only about 50 % of the looms are in operation in the two districts",
+        "quote": "S.E. Bhoopathi, president of the Federation of Coimbatore Tiruppur District Job working Powerloom Weavers' Associations, said orders started declining for the units since January this year and only about 50 % of the looms are in operation in the two districts."
+      },
+      {
+        "claim": "A couple of master weavers in Palladam and Avinashi reduced the wages in March and the job workers approached them for revision of wages. But, there was no response. This led to more master weavers reducing the wages after that. The master weavers reduced the wages after Deepavali.",
+        "quote": "A couple of master weavers in Palladam and Avinashi reduced the wages in March and the job workers approached them for revision of wages. But, there was no response. This led to more master weavers reducing the wages after that. The master weavers reduced the wages after Deepavali."
+      },
+      {
+        "claim": "We made several representations to the officials in Coimbatore and Tiruppur districts and to the Ministers. However, no one has taken any action to ensure the job working weavers get the wages agreed to by the master weavers. Hence, we have no option but to stage protests.",
+        "quote": "We made several representations to the officials in Coimbatore and Tiruppur districts and to the Ministers. However, no one has taken any action to ensure the job working weavers get the wages agreed to by the master weavers. Hence, we have no option but to stage protests."
+      },
+      {
+        "claim": "The weavers staged a protest in Avinashi last month. The next protest will be a one-day fast in Thekkalur next week, he said.",
+        "quote": "The weavers staged a protest in Avinashi last month. The next protest will be a one-day fast in Thekkalur next week, he said."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Powerloom weavers in Somanur, who do job work for master weavers, staged a protest demanding higher wages after master weavers reduced their pay since January, with only 50% of looms operational in Coimbatore and Tiruppur districts.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

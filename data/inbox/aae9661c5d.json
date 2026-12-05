@@ -8,5 +8,53 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2945,
+    "fetch_note": null,
+    "drafted": "2026-12-04",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Councillors from multiple parties protested against the transfer of Hubballi-Dharwad Municipal Corporation Commissioner, demanding his retention or replacement with an IAS officer, leading to a 10-minute dharna and disruption of official visits.",
+    "facts": [
+      {
+        "claim": "Councillors from multiple parties protested against the transfer of Hubballi-Dharwad Municipal Corporation Commissioner",
+        "quote": "The transfer of Hubballi-Dharwad Municipal Corporation (HDMC) Commissioner Rudresh Ghali triggered protests by councillors cutting across party lines on Wednesday, with members first raising the issue at the general body meeting and later staging a 10-minute dharna outside the corporation office, briefly disrupting traffic."
+      },
+      {
+        "claim": "Councillors demanded his retention or replacement with an IAS officer",
+        "quote": "They urged the State government to either retain Mr. Ghali for another six months or appoint an IAS officer in his place."
+      },
+      {
+        "claim": "The protest led to a 10-minute dharna and disruption of traffic",
+        "quote": "Following this, councillors staged a 10-minute protest outside the HDMC office, blocking traffic briefly."
+      },
+      {
+        "claim": "Councillors prevented officials from inspecting a temple pond",
+        "quote": "Even after the adjournment, Congress councillors continued their protest. They prevented HDMC officials, including Commissioner Rudresh Ghali, Additional Commissioner Vijay Kumar R. and Zonal Commissioner Tubaki, from visiting the site of a pushkarni (temple pond) at Asar Honda."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Councillors from multiple political parties in Hubballi-Dharwad Municipal Corporation protested against the transfer of their Commissioner, demanding his retention or replacement with an IAS officer, leading to a 10-minute dharna and disruption of official visits.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Dharwad Municipal Corporation Commissioner” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

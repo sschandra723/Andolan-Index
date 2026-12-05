@@ -14,5 +14,57 @@
   "alternatives": [
     "jk-doctors-stipend-2026",
     "jk-gmc-staff-2026"
-  ]
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4777,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "gmc-doda-doctors-2026",
+    "new_movement": null,
+    "summary": "Doctors at GMC Doda suspended emergency and OPD services to protest MLA Mehraj Malik's alleged misbehavior and intimidation inside the hospital, demanding a written apology and prior permission for future visits.",
+    "facts": [
+      {
+        "claim": "Doctors at Government Medical College (GMC) Doda launched an indefinite strike, suspended Out Patient Department (OPD) services",
+        "quote": "Doctors at Government Medical College (GMC) Doda on Wednesday launched an indefinite strike, suspended Out Patient Department (OPD) services, in protest against an alleged incident of misbehaviour and intimidation by MLA Mehraj Malik inside the hospital premises."
+      },
+      {
+        "claim": "The doctors alleged that MLA Mehraj Malik entered the Emergency wing with cameras and misbehaved with medical staff",
+        "quote": "The protesting doctors alleged that the MLA entered the Emergency wing along with some individuals carrying cameras and misbehaved with on-duty medical staff, including a female doctor."
+      },
+      {
+        "claim": "The doctors claimed the MLA questioned professional conduct, used derogatory language, and asked some to leave",
+        "quote": "They claimed that the MLA questioned the professional conduct of doctors, used derogatory language and allegedly asked some of them to leave the hospital."
+      },
+      {
+        "claim": "The doctors stated the incident occurred while treating critically ill patients including an MI patient and RTA victim",
+        "quote": "The protesting doctors maintained that the entry of outsiders into the emergency treatment area and alleged videography disrupted medical work and compromised the privacy of patients and healthcare professionals."
+      },
+      {
+        "claim": "The doctors demanded a written apology from MLA Mehraj Malik and prior permission for future visits",
+        "quote": "The protesting medical fraternity ... announced that the strike would continue indefinitely until MLA Mehraj Malik tendered a formal written apology for his alleged conduct."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Doctors at GMC Doda suspended emergency and OPD services in protest against MLA Mehraj Malik's alleged misbehavior, demanding a written apology and prior permission for future hospital visits.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The protesting medical fraternity ... announced that the strike would continue i”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "1 outlet in the last 48 hours; coverage up from 0 to 2 reports this week."
+  }
 }

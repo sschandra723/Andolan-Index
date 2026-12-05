@@ -8,5 +8,43 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1482,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Residents of eight fishing hamlets in Ennore staged a protest demanding jobs for families affected by pollution from thermal power plants in north Chennai.",
+    "facts": [
+      {
+        "claim": "Residents of eight fishing hamlets in Ennore staged a protest on Wednesday",
+        "quote": "Residents of eight fishing hamlets in Ennore staged a protest on Wednesday demanding jobs for at least one person from the 5000-odd families affected by the pollution caused by thermal power plants in north Chennai."
+      },
+      {
+        "claim": "demanding jobs for at least one person from the 5000-odd families affected by the pollution caused by thermal power plants in north Chennai",
+        "quote": "demanding jobs for at least one person from the 5000-odd families affected by the pollution caused by thermal power plants in north Chennai."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Fishing communities in Ennore have faced pollution from thermal power plants, leading to depleted resources and health issues, prompting protests for jobs and government intervention.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

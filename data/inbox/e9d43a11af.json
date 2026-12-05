@@ -11,5 +11,43 @@
     "delimitation",
     "Delimitation Bill"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3000,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "National Conference president Farooq Abdullah accused AIMIM chief Asaduddin Owaisi of dividing Muslim voters and weakening their electoral influence, while targeting incarcerated MP Engineer Rashid as a BJP spy.",
+    "facts": [
+      {
+        "claim": "Farooq Abdullah accused AIMIM chief Asaduddin Owaisi of dividing Muslim voters",
+        "quote": "He is dividing the Muslims. I say with regret that he is not a Muslim. He has become a mere statue/effigy of a Muslim,"
+      },
+      {
+        "claim": "Abdullah targeted incarcerated MP Engineer Rashid as a BJP spy",
+        "quote": "Engineer Rashid is their spy. If he is in jail, he is spying on those Kashmiris who are imprisoned there. He is not for Kashmir; he is an agent of the BJP,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "NC president Farooq Abdullah criticized AIMIM chief Asaduddin Owaisi for abstaining from voting against delimitation legislation, which could reduce Muslim representation in elections.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 60,
+    "importance_reason": "12 outlets in the last 48 hours; coverage up from 0 to 32 reports this week."
+  }
 }

@@ -1,0 +1,88 @@
+{
+  "id": "d27bd63f01",
+  "url": "https://nagalandpost.com/protest-ban-enforcedas-ctan-resumes-stir/",
+  "title": "Protest ban enforcedas CTAN resumes stir",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-04",
+  "collected": "2026-12-04",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2017,
+    "fetch_note": null,
+    "drafted": "2026-12-05",
+    "is_protest_in_india": true,
+    "movement": "nagaland-sungro-school-2026",
+    "new_movement": null,
+    "summary": "CTAN resumed peaceful protests in Kohima after suspending from November 30 to December 2, demanding government address their grievances despite prohibitory orders until December 10.",
+    "facts": [
+      {
+        "claim": "CTAN resumed its peaceful democratic agitation at the Nagaland Civil Secretariat, Kohima, on Thursday",
+        "quote": "CTAN resumed its peaceful democratic agitation at the Nagaland Civil Secretariat, Kohima, on Thursday"
+      },
+      {
+        "claim": "the district administration asked the protesters to disperse, citing security concerns and in view of the prohibitory orders",
+        "quote": "the district administration asked the protesters to disperse, citing security concerns and in view of the prohibitory orders"
+      },
+      {
+        "claim": "the resumption came despite a prohibitory order issued by district magistrate B. Henok Buchem, banning all forms of agitation, protests, processions, rallies, dharnas and unlawful assemblies across Kohima district until December 10",
+        "quote": "the resumption came despite a prohibitory order issued by district magistrate B. Henok Buchem, banning all forms of agitation, protests, processions, rallies, dharnas and unlawful assemblies across Kohima district until December 10"
+      },
+      {
+        "claim": "CTAN said it had given the government a three-day grace period in good faith but received no concrete resolution or positive response to its demands, leaving it with no alternative but to resume the agitation",
+        "quote": "CTAN said it had given the government a three-day grace period in good faith but received no concrete resolution or positive response to its demands, leaving it with no alternative but to resume the agitation"
+      },
+      {
+        "claim": "CTAN advisor Meshenlo Kath said the association had earlier been compelled to call off the protest after being forced to leave the venue",
+        "quote": "CTAN advisor Meshenlo Kath said the association had earlier been compelled to call off the protest after being forced to leave the venue"
+      },
+      {
+        "claim": "He alleged that the government was denying justice and undermining democracy by not allowing even a peaceful sit-in demonstration",
+        "quote": "He alleged that the government was denying justice and undermining democracy by not allowing even a peaceful sit-in demonstration"
+      },
+      {
+        "claim": "Kath clarified that the protesters had no intention of creating chaos or confrontation and only wanted to assemble peacefully and voice their grievances",
+        "quote": "Kath clarified that the protesters had no intention of creating chaos or confrontation and only wanted to assemble peacefully and voice their grievances"
+      },
+      {
+        "claim": "He urged aspirants to raise their voices, warning that the future of NSSB and NPSC could be at risk within the next two to three years if they remained silent",
+        "quote": "He urged aspirants to raise their voices, warning that the future of NSSB and NPSC could be at risk within the next two to three years if they remained silent"
+      },
+      {
+        "claim": "the district administration said it had taken serious note of CTAN staging an unauthorised assembly outside the Secretariat despite denial of permission and directives issued through a public advisory on December 2",
+        "quote": "the district administration said it had taken serious note of CTAN staging an unauthorised assembly outside the Secretariat despite denial of permission and directives issued through a public advisory on December 2"
+      },
+      {
+        "claim": "Buchem said the gathering posed a risk to public safety and compromised security arrangements in a high-security zone, prompting the authorities to intervene and disperse it",
+        "quote": "Buchem said the gathering posed a risk to public safety and compromised security arrangements in a high-security zone, prompting the authorities to intervene and disperse it"
+      },
+      {
+        "claim": "He reiterated that maintaining public order and ensuring the safety of citizens, tourists and visitors remained the administration’s priority",
+        "quote": "He reiterated that maintaining public order and ensuring the safety of citizens, tourists and visitors remained the administration’s priority"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CTAN, a Nagaland-based union, has been protesting for the right to hold peaceful demonstrations and has faced repeated government interventions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/11",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “CTAN resumed its peaceful democratic agitation at the Nagaland Civil Secretariat”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

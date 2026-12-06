@@ -1,0 +1,62 @@
+{
+  "id": "8161588f0a",
+  "url": "https://kashmirlife.net/lg-sinha-felicitates-jammu-kashmir-youth-selected-for-viksit-bharat-young-leaders-dialogue-2027-464204/",
+  "title": "LG Sinha Felicitates Jammu Kashmir Youth Selected for Viksit Bharat Young Leaders Dialogue 2027",
+  "outlet": "Kashmir Life",
+  "published": "2026-12-06",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 971,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Lieutenant Governor Manoj Sinha felicitated young leaders from Jammu and Kashmir selected for the Viksit Bharat Young Leaders Dialogue 2027, which aims to engage youth in India's development goals.",
+    "facts": [
+      {
+        "claim": "Lieutenant Governor Manoj Sinha felicitated young leaders from Jammu and Kashmir selected for the Viksit Bharat Young Leaders Dialogue 2027",
+        "quote": "Lieutenant Governor Manoj Sinha on Sunday felicitated young achievers from Jammu and Kashmir selected for the Viksit Bharat Young Leaders Dialogue 2027, scheduled to be held in January."
+      },
+      {
+        "claim": "The selected participants have demonstrated talent and innovation across fields including grassroots inventions, climate security, youth parliament, sustainable development and cultural platforms",
+        "quote": "The selected participants have demonstrated their talent and innovation across various fields, including grassroots inventions, climate security, youth parliament, sustainable development and cultural platforms."
+      },
+      {
+        "claim": "Sinha expressed pride in their innovation, talent and determination, saying their contributions reflected the potential of young people to play a significant role in shaping the country’s future",
+        "quote": "Congratulating the achievers, Sinha expressed pride in their innovation, talent and determination, saying their contributions reflected the potential of young people to play a significant role in shaping the country’s future."
+      },
+      {
+        "claim": "The young participants would contribute to the vision of a Viksit Bharat by 2047, combining new ideas with the country’s rich cultural heritage",
+        "quote": "He said the young participants would contribute to the vision of a Viksit Bharat by 2047, combining new ideas with the country’s rich cultural heritage."
+      },
+      {
+        "claim": "The Viksit Bharat Young Leaders Dialogue provides a platform for young people to showcase their ideas, innovation and leadership potential in contributing to India’s development goals",
+        "quote": "The Viksit Bharat Young Leaders Dialogue provides a platform for young people to showcase their ideas, innovation and leadership potential in contributing to India’s development goals."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The event is part of the ongoing Jammu and Kashmir statehood movement, which seeks to restore J&K's statehood after it was split into two union territories in 2019.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

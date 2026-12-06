@@ -1,0 +1,47 @@
+{
+  "id": "b7d2b13665",
+  "url": "https://www.ndtv.com/india-news/arunachal-pradesh-government-invites-student-body-for-talks-amid-anti-dam-protests-siang-dam-12424528",
+  "title": "Arunachal Invites Student Body For Talks Amid Anti-Dam Protests",
+  "outlet": "NDTV",
+  "published": "2026-12-06",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "siang-dam-protests",
+    "new_movement": null,
+    "summary": "Arunachal Pradesh invites student representatives to discuss dam project concerns amid ongoing protests.",
+    "facts": [
+      {
+        "claim": "Arunachal Pradesh invites student representatives to discuss dam project concerns",
+        "quote": "Arunachal Invites Student Body For Talks Amid Anti-Dam Protests"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Siang Indigenous Farmers' Forum opposes a proposed mega dam on the Siang in Arunachal Pradesh.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

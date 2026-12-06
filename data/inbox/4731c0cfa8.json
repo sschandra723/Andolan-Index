@@ -1,0 +1,64 @@
+{
+  "id": "4731c0cfa8",
+  "url": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Dec/05/bhu-protest-over-muslim-students-admission-to-sanskrit-faculty-enters-fourth-day-students-seek-review",
+  "title": "BHU protest over Muslim student's admission to Sanskrit faculty enters fourth day, students seek review",
+  "outlet": "The New Indian Express",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Lucknow"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4840,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Students at Banaras Hindu University protest over admission of a Muslim student to the Sanskrit faculty, demanding transfer to Arts department and review of admission rules.",
+    "facts": [
+      {
+        "claim": "Students protest over admission of Muslim student to Sanskrit faculty",
+        "quote": "LUCKNOW: The row over the admission of a Muslim student to the PhD programme at the Faculty of Sanskrit Vidya Dharma Vijnan (SVDV) at Banaras Hindu University (BHU) escalated on Saturday, with students protesting outside the faculty, entering the fourth consecutive day of their agitation."
+      },
+      {
+        "claim": "Students demand transfer of Muslim student to Arts department",
+        "quote": "The protesters are demanding that the Muslim student admitted to the ‘Shastri’ programme be transferred from the Faculty of Sanskrit Vidya Dharma Vijnan to the Sanskrit Department of the Faculty of Arts."
+      },
+      {
+        "claim": "Students seek review of admission process and clear rules",
+        "quote": "They are also seeking a thorough probe into the admission process and the formulation of clear and transparent rules governing admissions to the faculty in the future."
+      },
+      {
+        "claim": "University claims no religious discrimination",
+        "quote": "Meanwhile, the BHU administration said the university did not discriminate against students on religious or caste lines and that the PhD student's admission did not violate any rules."
+      },
+      {
+        "claim": "University has historical context for admission rules",
+        "quote": "The Banaras Hindu University Act, amended over the years since the university's inception in 1915, provides that the university shall be open to persons of either sex and of whatever race, creed, caste or class."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Students at BHU protest over admission of Muslim student to Sanskrit faculty, demanding transfer to Arts department and review of admission rules.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

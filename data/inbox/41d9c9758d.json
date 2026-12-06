@@ -1,0 +1,58 @@
+{
+  "id": "41d9c9758d",
+  "url": "https://www.greaterkashmir.com/politics/rahul-gandhi-meets-uppsc-aspirants-amid-concerns-over-reservation-rules-recruitment-process-12870237",
+  "title": "Rahul Gandhi meets UPPSC aspirants amid concerns over reservation rules, recruitment process",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "recruitment rules"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2222,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "UPPSC aspirants protested for postponement of the 2026 preliminary exam due to reservation rules and recruitment process concerns, following the Allahabad High Court's rejection of a stay on the exam.",
+    "facts": [
+      {
+        "claim": "UPPSC aspirants protested for postponement of the 2026 preliminary exam",
+        "quote": "The students urged Gandhi to intervene in the issue over their demand for postponement of the UPPSC PCS Preliminary Examination 2026 until clarity is established on reservation provisions and recruitment rules and the Allahabad High Court’s directions are properly implemented."
+      },
+      {
+        "claim": "Allahabad High Court rejected stay on exam",
+        "quote": "The high court on Friday declined to stay or postpone the Provincial Civil Services (PCS) Preliminary Examination-2026, scheduled for December 6."
+      },
+      {
+        "claim": "Exam postponed due to court ruling",
+        "quote": "The high court has held that meritorious candidates belonging to reserved categories must be considered against unreserved vacancies on the basis of merit at every stage of recruitment. The UPPSC subsequently said that the PCS-2026 preliminary examination will be conducted as scheduled."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "UPPSC aspirants have been protesting since the Allahabad High Court quashed previous exam results over reservation discrepancies, demanding the 2026 exam be postponed until rules are clarified.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

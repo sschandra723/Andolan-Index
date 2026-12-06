@@ -1,0 +1,58 @@
+{
+  "id": "df0c261724",
+  "url": "https://www.thehindu.com/news/cities/Mangalore/samiti-warns-of-intensifying-agitation-if-brahmarakootlu-toll-plaza-is-not-closed-immediately/article71780237.ece",
+  "title": "Samiti warns of intensifying agitation if Brahmarakootlu toll plaza is not closed immediately",
+  "outlet": "The Hindu",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1763,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Brahmarakootlu Tollgate Teravu Horata Samiti warned that protests would intensify if the Mangaluru-Bengaluru NH 75 Brahmarakootlu Toll Plaza wasn't closed immediately, citing NHAI's toll collection at nearby Valalu plaza without consultation.",
+    "facts": [
+      {
+        "claim": "The Brahmarakootlu Tollgate Teravu Horata Samiti warned of intensifying agitation if the Brahmarakootlu Toll Plaza on Mangaluru-Bengaluru NH 75 was not closed immediately",
+        "quote": "The Brahmarakootlu Tollgate Teravu Horata Samiti on Saturday cautioned the district administration of intensifying its agitation if the administration did not get the Brahmarakootlu Toll Plaza on Mangaluru-Bengaluru NH 75 closed immediately"
+      },
+      {
+        "claim": "The Samiti's honourary president, former Minister B. Ramanath Rai, criticized NHAI for starting toll collection at Valalu without holding a meeting with district administration and people's representatives",
+        "quote": "Samiti honourary president and former Minister B. Ramanath Rai told reporters here that the National Highways Authority of India’s action in commencing toll collection at Valalu on the B.C. Road-Addahole new four-lane stretch without holding a meeting with the district administration and people’s representatives was condemnable"
+      },
+      {
+        "claim": "The Samiti highlighted that NHAI has opened toll plazas too close together, with Valalu located about 35 km from Brahmarakootlu and Panakaje about 23 km away",
+        "quote": "While Valalu was located about 35 km from Brahmarakootlu, Ganjimutt was located about 36 km and Panakaje about 23 km from Brahmarakootlu, Mr. Rai said"
+      },
+      {
+        "claim": "The Samiti demanded the district administration convene a meeting of stakeholders to address grievances and allow Brahmarakootlu toll plaza to continue without cost",
+        "quote": "The district administration should therefore convene a meeting of all the stakeholders and take an informed decision in alleviating people’s grievances. At no cost, the Brahmarakootlu toll plaza should be allowed to continue, Mr. Rai demanded"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Brahmarakootlu Tollgate Teravu Horata Samiti is a local group in Dakshina Kannada district, Karnataka, that has been protesting against multiple toll plazas on NH 75, which they claim are too close together and burdening local residents with high toll fees.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

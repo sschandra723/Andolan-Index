@@ -8,5 +8,43 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Gen Z-led protests in India demanded Education Minister's resignation over alleged corruption and exam leaks, with over 2.3 million students affected by the Neet paper leak cancellation that led to 21 suicides. The movement started after a judge called students 'cockroaches' and grew into a major challenge to Modi's government.",
+    "facts": [
+      {
+        "claim": "Gen Z-led protests in India demanded Education Minister's resignation over alleged corruption and exam leaks",
+        "quote": "This July, Soumya Sharma was among tens of thousands of young Indians who took part in a Gen Z-led movement against Prime Minister Narendra Modi's government."
+      },
+      {
+        "claim": "over 2.3 million students affected by the Neet paper leak cancellation that led to 21 suicides",
+        "quote": "Nearly 2.3 million students sat the Neet medical entrance exam on May 3, competing for fewer than 130,000 places. Nine days later, the National Testing Agency cancelled the test amid allegations of paper leaks and irregularities. At least 21 students died by suicide following the cancellation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Gen Z protests against education system corruption and exam leaks led to Education Minister's resignation, marking a significant challenge to Modi's government.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

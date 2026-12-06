@@ -1,0 +1,66 @@
+{
+  "id": "27244df3b1",
+  "url": "https://www.indiatoday.in/india/story/maharashtra-farmers-abhijeet-dipke-rs-50000-aid-crop-insurance-loan-waiver-cjp-hingoli-ptag-3049933-2026-11-30",
+  "title": "Give compensation or face agitation: CJP warns Maharashtra govt over farmer distress",
+  "outlet": "India Today",
+  "published": "2026-11-29",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=CJP"
+  ],
+  "alternatives": [
+    "farmers-india-us-trade-2026",
+    "neet-jantar-mantar-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3012,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "CJP founder Abhijeet Dipke warned Maharashtra government to provide compensation or face farmer agitation over distress, demanding Rs 50,000 per hectare, crop insurance payments and simplified loan waivers.",
+    "facts": [
+      {
+        "claim": "CJP founder Abhijeet Dipke warned Maharashtra government to provide compensation or face farmer agitation over distress",
+        "quote": "CJP founder Abhijeet Dipke on Sunday accused the Maharashtra government of neglecting farmers and demanded financial assistance of Rs 50,000 per hectare, clearance of pending crop insurance payments and a simpler farm loan waiver process, the Press Trust of India reported."
+      },
+      {
+        "claim": "demanding Rs 50,000 per hectare",
+        "quote": "Dipke ... demanded financial assistance of Rs 50,000 per hectare"
+      },
+      {
+        "claim": "clearance of pending crop insurance payments",
+        "quote": "Dipke told PTI that he had spoken to farmers who were not receiving the crop insurance payments they were entitled to."
+      },
+      {
+        "claim": "simplified farm loan waiver process",
+        "quote": "He criticised what he described as complicated procedures for applying for a farm loan waiver, saying many farmers struggled with documentation and know-your-customer requirements."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CJP founder Abhijeet Dipke is warning Maharashtra government over farmer distress, demanding compensation and policy changes to address farmer suicides and financial distress.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Dipke ... demanded financial assistance of Rs 50,000 per hectare”",
+        "quote not in article: “He criticised what he described as complicated procedures for applying for a far”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

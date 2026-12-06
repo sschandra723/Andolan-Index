@@ -1,0 +1,54 @@
+{
+  "id": "d510fefd29",
+  "url": "https://www.hindustantimes.com/cities/jaipur-news/28yrold-worker-s-death-sparks-protest-at-jaisalmer-cement-plant-vehicles-damaged-cop-101796481559028.html",
+  "title": "28-yr-old worker’s death sparks protest at Jaisalmer cement plant; vehicles damaged: Cop",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1699,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A 28-year-old cement plant worker died in an accident near Jaisalmer, triggering protests by fellow workers who allegedly pelted police with stones and damaged vehicles.",
+    "facts": [
+      {
+        "claim": "A 28-year-old worker died in an accident at a cement plant near Parewar village in Jaisalmer district",
+        "quote": "A 28-year-old worker died in an accident at a cement plant near Parewar village in Jaisalmer district on Saturday"
+      },
+      {
+        "claim": "Workers allegedly pelted security personnel with stones and vandalised several vehicles on the premises",
+        "quote": "the agitated workers allegedly pelted stones, damaged several vehicles parked on the premises and overturned one of them"
+      },
+      {
+        "claim": "Police reinforcements from six to seven police stations were deployed to restore order",
+        "quote": "Police reinforcements from six to seven police stations were subsequently deployed, and the situation has now been brought under control"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "1a6664ea53",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/more-than-6000-students-take-part-in-amaravati-balotsavams/article71781436.ece",
+  "title": "More than 6,000 students take part in Amaravati Balotsavams",
+  "outlet": "The Hindu",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 944,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Over 6,000 students from 170 schools joined the second day of Amaravati Balotsavams in Vijayawada, participating in science demonstrations, dance competitions, and literary events.",
+    "facts": [
+      {
+        "claim": "More than 6,000 students from 170 schools participated on the second day of the Amaravati Balotsavams",
+        "quote": "More than 6,000 students from 170 schools participated on the second day of the Amaravati Balotsavams, which is being organised at Chigurupati Sri Krishnaveni Talents School in Poranki in Vijayawada."
+      },
+      {
+        "claim": "Jana Vignana Vedika organised science demonstrations aimed at promoting scientific temper and discouraging superstitious beliefs",
+        "quote": "As part of the programme, Jana Vignana Vedika organised science demonstrations aimed at promoting scientific temper and discouraging superstitious beliefs."
+      },
+      {
+        "claim": "Folk dance and classical dance competitions, short plays, painting and poster-making competitions, elocution, essay writing contests were organised",
+        "quote": "Folk dance and classical dance competitions, short plays, painting and poster-making competitions, elocution, essay writing contests were organised, and students showcased traditional dance forms through rhythmic movements, expressions and colourful costumes."
+      },
+      {
+        "claim": "Literary competitions, newspaper reading and letter writing were held for senior students, while fancy dress competitions were held for juniors and English rhymes for sub-juniors",
+        "quote": "Literary competitions, newspaper reading and letter writing were held for senior students, while fancy dress competitions were held for juniors and English rhymes for sub-juniors."
+      },
+      {
+        "claim": "At the end of the day’s programme, prizes were presented to winners of competitions across 60 categories",
+        "quote": "At the end of the day’s programme, prizes were presented to winners of competitions across 60 categories."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

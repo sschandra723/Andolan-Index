@@ -1,0 +1,72 @@
+{
+  "id": "b39bdbbb45",
+  "url": "https://www.thehindu.com/news/national/kerala/cpi-to-launch-agitation-against-centre-over-denial-of-aiims-to-keralam/article71781012.ece",
+  "title": "CPI to launch agitation against Centre over denial of AIIMS to Keralam",
+  "outlet": "The Hindu",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2186,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI announced an agitation against the Centre over its Supreme Court stance that AIIMS in Keralam wasn't considered until 2031, accusing BJP MP Suresh Gopi of breaking election promises.",
+    "facts": [
+      {
+        "claim": "CPI announced an agitation against the Centre over its Supreme Court stance that AIIMS in Keralam wasn't considered until 2031",
+        "quote": "The Communist Party of India (CPI) has announced an agitation against the Union government over its stand in the Supreme Court that the proposal to establish an All India Institute of Medical Sciences (AIIMS) in Keralam had not been considered up to 2031."
+      },
+      {
+        "claim": "CPI accused BJP MP Suresh Gopi of breaking election promises",
+        "quote": "In a statement, CPI Thrissur district secretary K.G. Shivanandan accused the BJP and Thrissur MP and Union Minister of State Suresh Gopi of going back on their promise to bring AIIMS to Keralam, a key assurance made during the 2024 Lok Sabha election campaign."
+      },
+      {
+        "claim": "AIIMS was repeatedly promised by BJP leaders at election meetings and in the NDA's election manifesto",
+        "quote": "He said the establishment of AIIMS in Keralam, particularly in Thrissur, was repeatedly promised by BJP leaders at election meetings and featured in the NDA’s election manifesto."
+      },
+      {
+        "claim": "Suresh Gopi had reiterated the assurance after winning the election",
+        "quote": "After winning the election and becoming a Union Minister, Mr. Gopi had reiterated the assurance at public functions, initially projecting Thrissur as a suitable location and later making a case for Alappuzha, he said."
+      },
+      {
+        "claim": "CPI demanded the MP clarify his position on AIIMS",
+        "quote": "He also demanded that the MP clarify his position on the AIIMS issue."
+      },
+      {
+        "claim": "CPI criticized Suresh Gopi for alleged objectionable gestures in Parliament",
+        "quote": "He also criticised the MP over his alleged objectionable gestures in Parliament, saying they had hurt the dignity of the people of Thrissur."
+      },
+      {
+        "claim": "Kerala had a legitimate claim to AIIMS but the Centre ignored the State",
+        "quote": "Keralam has a legitimate claim to AIIMS, but the Centre continues to ignore the State."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI is intensifying agitation against Centre's refusal to grant AIIMS to Kerala, which had been a key election promise of BJP leaders.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He also demanded that the MP clarify his position on the AIIMS issue.”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

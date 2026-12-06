@@ -1,0 +1,62 @@
+{
+  "id": "5068394272",
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/protest-by-farmers-hit-by-water-shortage-in-tail-end-of-pap-main-canal-enters-second-day/article71780916.ece",
+  "title": "Protest by farmers hit by water shortage in tail-end of PAP Main Canal enters second day",
+  "outlet": "The Hindu",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2074,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Farmers in Tamil Nadu continued protesting for the second day at Water Resources Department offices after WRD failed to increase water allocation from PAP Main Canal to Vellakovil Branch Canal, as promised in October.",
+    "facts": [
+      {
+        "claim": "Farmers continued their protest for the second consecutive day at the department’s offices in Udumalpet and Pollachi",
+        "quote": "Complaining that the Water Resources Department (WRD) has gone back on its promise to increase water allocation from PAP (Parambikulam Aliyar Project) Main Canal to the Vellakovil Branch Canal, farmers continued their protest for the second consecutive day at the department’s offices in Udumalpet and Pollachi, on Saturday."
+      },
+      {
+        "claim": "The assurance for increasing the allotment by 10 cusecs was made during October-end by the WRD after the members of the PAP Vellakovil Branch Canal (Kangayam-Vellakovil) Water Conservation Association conducted an indefinite hunger strike in the WRD Office in Kangayam",
+        "quote": "The assurance for increasing the allotment by 10 cusecs was made during October-end by the WRD after the members of the PAP Vellakovil Branch Canal (Kangayam-Vellakovil) Water Conservation Association conducted an indefinite hunger strike in the WRD Office in Kangayam."
+      },
+      {
+        "claim": "The deficit water realisation following the release on November 4, despite the assurance, has disappointed the farmers",
+        "quote": "The deficit water realisation following the release on November 4, despite the assurance, has disappointed the farmers, said P. Velusamy, president of the farmers’ association."
+      },
+      {
+        "claim": "The protesting farmers are demanding a written assurance from the WRD for increasing the flow level from 4.5 feet to 4.8 feet at the zero point",
+        "quote": "The protesting farmers are demanding a written assurance from the WRD for increasing the flow level from 4.5 feet to 4.8 feet at the zero point."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Farmers in Tamil Nadu are protesting over water allocation from PAP Main Canal to Vellakovil Branch Canal, following a promise by Water Resources Department to increase water supply that has not been fulfilled.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Tamil Nadu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

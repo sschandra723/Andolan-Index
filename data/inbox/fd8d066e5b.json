@@ -10,5 +10,47 @@
   "matched": [
     "deficit school"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 395,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "meghalaya-deficit-teachers-2026",
+    "new_movement": null,
+    "summary": "Students took English exams at an SSLC centre while deficit schoolteachers continued their sit-in protest at Barik Point.",
+    "facts": [
+      {
+        "claim": "Students took English exams at an SSLC centre",
+        "quote": "Students appear for the English paper on the first day of the SSLC Examination at an exam centre in the city"
+      },
+      {
+        "claim": "deficit schoolteachers continued their sit-in protest at Barik Point",
+        "quote": "deficit schoolteachers continue their sit-in protest at Barik Point"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/2",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Students appear for the English paper on the first day of the SSLC Examination a”",
+        "quote not in article: “deficit schoolteachers continue their sit-in protest at Barik Point”",
+        "name “Barik Point” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

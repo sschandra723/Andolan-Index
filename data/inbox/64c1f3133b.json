@@ -1,0 +1,60 @@
+{
+  "id": "64c1f3133b",
+  "url": "https://www.greaterkashmir.com/politics/er-rashids-vote-ruhullahs-resignation-cm-omar-goes-on-the-offensive-12869981",
+  "title": "Er Rashid’s vote, Ruhullah’s resignation: CM Omar goes on the offensive",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [
+    "jk-statehood-2026",
+    "jkssb-exam-protests-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5678,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Chief Minister Omar Abdullah accused Baramulla MP Engineer Rashid and former National Conference leader Ruhullah Mehdi of secretly supporting the BJP's delimitation bill in Parliament, claiming their actions betrayed public trust and benefited the opposition party.",
+    "facts": [
+      {
+        "claim": "Chief Minister Omar Abdullah accused Baramulla MP Engineer Rashid of betraying voters by supporting the delimitation bill in Parliament",
+        "quote": "Addressing reporters in Srinagar, Abdullah accused Engineer Rashid of betraying the trust of his voters by supporting the delimitation bill in Parliament, alleging that the MP had deliberately concealed his vote in favour of the legislation."
+      },
+      {
+        "claim": "Abdullah alleged that Rashid initially voted against the delimitation bill but later changed his vote through a correction slip",
+        "quote": "According to Omar Abdullah, Rashid initially voted against the delimitation bill through the electronic voting system but later submitted a correction slip to change his vote in favour of the legislation."
+      },
+      {
+        "claim": "Abdullah accused former Srinagar MP Ruhullah Mehdi of resigning directly to the Lok Sabha Speaker to benefit the BJP",
+        "quote": "He said several National Conference colleagues had asked Mehdi to resign earlier, but alleged that the MP chose to submit his resignation directly to the Lok Sabha Speaker rather than through the party."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Chief Minister Omar Abdullah accused Baramulla MP Engineer Rashid and former National Conference leader Ruhullah Mehdi of secretly supporting the BJP's delimitation bill in Parliament, claiming their actions betrayed public trust and benefited the opposition party.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

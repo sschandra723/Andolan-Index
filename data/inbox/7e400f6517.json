@@ -1,0 +1,66 @@
+{
+  "id": "7e400f6517",
+  "url": "https://theprint.in/india/uttarakhand-congress-bjp-protest-against-each-other-day-after-altercation-between-workers/3118802/",
+  "title": "Uttarakhand: Congress, BJP protest against each other, day after altercation between workers",
+  "outlet": "The Print",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2433,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress and BJP staged mutual protests in Uttarakhand after a clash between their members over alleged slapping of an NSUI leader by a BJP worker.",
+    "facts": [
+      {
+        "claim": "Congress held a demonstration demanding the arrest of a BJP worker who allegedly slapped NSUI leader Swati Negi",
+        "quote": "The Congress party held a demonstration demanding the arrest of a BJP worker who allegedly slapped National Students’ Union of India (NSUI) leader Swati Negi."
+      },
+      {
+        "claim": "BJP workers launched protests against the party across Uttarakhand",
+        "quote": "BJP workers launched protests against the party across Uttarakhand."
+      },
+      {
+        "claim": "NSUI activists smeared soot on posters and hoardings of Prime Minister Narendra Modi and other top BJP leaders",
+        "quote": "NSUI activists, while protesting against women’s quota-linked delimitation bills, smeared soot on posters and hoardings of Prime Minister Narendra Modi and other top BJP leaders outside the latter’s headquarters."
+      },
+      {
+        "claim": "The police have taken five Congress activists into custody in connection with the incident",
+        "quote": "The police have taken five Congress activists into custody in connection with the incident."
+      },
+      {
+        "claim": "Former cabinet minister and chairman of the Congress election management committee Harak Singh Rawat, along with state Mahila Congress president Jyoti Rautela, urged the police to take immediate action against the accused",
+        "quote": "Former cabinet minister and chairman of the Congress election management committee Harak Singh Rawat, along with state Mahila Congress president Jyoti Rautela, urged the police to take immediate action against the accused."
+      },
+      {
+        "claim": "BJP workers held counter-protest marches against the Congress in Vikasnagar (Dehradun district), Bageshwar district, and other locations, where they also burned effigies of Congress leader Rahul Gandhi",
+        "quote": "BJP workers held counter-protest marches against the Congress in Vikasnagar (Dehradun district), Bageshwar district, and other locations, where they also burned effigies of Congress leader Rahul Gandhi."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress and BJP engaged in mutual protests in Uttarakhand following a clash between their members over alleged slapping of an NSUI leader by a BJP worker.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

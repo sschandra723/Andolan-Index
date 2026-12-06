@@ -1,0 +1,58 @@
+{
+  "id": "3d9203f42b",
+  "url": "https://www.indiatoday.in/india/video/actor-prakash-rajs-vehicle-targeted-in-telangana-over-alleged-hindutva-opposition-ytvd-3054928-2026-12-05",
+  "title": "Actor Prakash Raj's vehicle targeted in Telangana amid protests over Hindutva stance",
+  "outlet": "India Today",
+  "published": "2026-12-05",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1277,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Actor Prakash Raj's vehicle was targeted in Telangana by alleged BJP workers who tried to block his convoy and threw eggs, following his state conference address where he was accused of opposing Hindutva.",
+    "facts": [
+      {
+        "claim": "Actor Prakash Raj's vehicle was targeted in Telangana's Kothagudem district by alleged Bharatiya Janata Party workers who tried to block his convoy and threw eggs",
+        "quote": "Actor Prakash Raj's vehicle was targeted in Telangana's Kothagudem district by alleged Bharatiya Janata Party workers who tried to block his convoy and threw eggs."
+      },
+      {
+        "claim": "The protest followed a state-level conference address by the actor, with demonstrators raising slogans and accusing him of opposing Hindutva",
+        "quote": "The protest followed a state-level conference address by the actor, with demonstrators raising slogans and accusing him of opposing Hindutva."
+      },
+      {
+        "claim": "Police intervened promptly, dispersing the crowd and taking several into custody",
+        "quote": "Police intervened promptly, dispersing the crowd and taking several into custody."
+      },
+      {
+        "claim": "Authorities confirmed a case has been filed and investigations are ongoing",
+        "quote": "Authorities confirmed a case has been filed and investigations are ongoing."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

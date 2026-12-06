@@ -1,0 +1,62 @@
+{
+  "id": "410a8d9301",
+  "url": "https://www.hindustantimes.com/india-news/pm-modi-s-tirupparankundram-visit-on-babri-masjid-demolition-anniversary-draws-criticism-101796550461991.html",
+  "title": "PM Modi’s Tirupparankundram visit on Babri Masjid demolition anniversary draws criticism",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-06",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2016,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "tn-thiruparankundram-deepam-2026",
+    "new_movement": null,
+    "summary": "Tamil Nadu Congress and Left parties criticized PM Modi's visit to Tirupparankundram temple on Babri Masjid demolition anniversary, urging against politicizing worship and using religious sites for political gains.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu Congress Committee, the Left parties, and a few political outfits in the state questioned the timing of PM Modi’s visit to the Arulmigu Subramanya Swamy Temple in Tirupparankundram near Madurai",
+        "quote": "Tamil Nadu Congress Committee, the Left parties, and a few political outfits in the state on Sunday questioned the timing of Prime Minister Narendra Modi’s visit to the Arulmigu Subramanya Swamy Temple in Tirupparankundram near Madurai, noting that it coincides with the December 6 anniversary of the Babri Masjid demolition."
+      },
+      {
+        "claim": "CPI(M) State secretary P Shanmugam alleged that the trip was driven by politics rather than devotion",
+        "quote": "CPI(M) State secretary P Shanmugam alleged that the trip was driven by politics rather than devotion. \"Had he come yesterday or scheduled it for tomorrow, we would have had no issue. Since he is visiting today, we are raising this question,\" he said."
+      },
+      {
+        "claim": "Tamil Nadu Congress Committee president B Manickam Tagore said while there was no objection to the PM visiting Tirupparankundram, he should also visit other shrines",
+        "quote": "Tamil Nadu Congress Committee president B Manickam Tagore said while there was no objection to the PM visiting Tirupparankundram, the first of Lord Murugan’s six abodes, he should also visit the other shrines, including Palani, Tiruchendur, and Pazhamudhircholai. \"Let him not politicise worship,\" Tagore said."
+      },
+      {
+        "claim": "Activists staged demonstrations in Madurai with placards urging leaders not to use a place of worship for political mileage",
+        "quote": "Activists from various political outfits staged demonstrations in Madurai with placards urging leaders not to use a Supreme Court order or a place of worship for political mileage."
+      },
+      {
+        "claim": "The placards read: 'Temple is a place of worship. Not for making political gain.' and 'Respect the judiciary. Don’t use the SC order for political gains.'",
+        "quote": "The placards read: \"Temple is a place of worship. Not for making political gain.\" \"Respect the judiciary. Don’t use the SC order for political gains.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tamil Nadu Congress and Left parties criticized PM Modi's visit to Tirupparankundram temple on Babri Masjid demolition anniversary, urging against politicizing worship and using religious sites for political gains.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

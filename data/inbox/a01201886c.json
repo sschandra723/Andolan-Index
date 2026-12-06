@@ -1,0 +1,74 @@
+{
+  "id": "a01201886c",
+  "url": "https://www.thehindu.com/news/national/telangana/ailu-advocates-protest-alleged-egg-attack-on-prakash-rajs-car/article71783472.ece",
+  "title": "AILU advocates protest alleged egg attack on Prakash Raj’s car",
+  "outlet": "The Hindu",
+  "published": "2026-12-06",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1480,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "blo-sir-workload-2025",
+    "new_movement": null,
+    "summary": "AILU Telangana advocates protested against alleged egg-throwing at actor Prakash Raj's car during his visit to Kothagudem, claiming RSS and BJP involvement. They condemned the incident as anti-democratic and demanded constitutional values.",
+    "facts": [
+      {
+        "claim": "AILU Telangana advocates staged a protest rally in Kothagudem on Sunday (December 06)",
+        "quote": "Advocates of the All-India Lawyers Union (AILU), Telangana, staged a protest rally in Kothagudem on Sunday (December 06)"
+      },
+      {
+        "claim": "They condemned the alleged hurling of eggs at actor Prakash Raj’s car and an attempt to block its passage",
+        "quote": "condemning the alleged hurling of eggs at actor and activist Prakash Raj’s car and an attempt to block its passage during his visit to the coal town on Saturday"
+      },
+      {
+        "claim": "AILU members alleged individuals associated with the RSS and BJP were involved",
+        "quote": "AILU members alleged that individuals associated with the RSS and BJP were involved in the incident, which they strongly condemned"
+      },
+      {
+        "claim": "The protest was led by AILU State president K. Satyanarayana",
+        "quote": "Led by AILU State president K. Satyanarayana, advocates wearing black badges took out a protest rally from Kothagudem Club to the bus stand on Sunday"
+      },
+      {
+        "claim": "They raised slogans such as 'Save Democracy – Save India'",
+        "quote": "Slogans such as “Save Democracy – Save India” were raised during the rally"
+      },
+      {
+        "claim": "They garlanded Dr. B. R. Ambedkar's statue near the Post Office",
+        "quote": "The advocates later garlanded the statue of Dr. B. R. Ambedkar near the Post Office"
+      },
+      {
+        "claim": "Satyanarayana stated the right to question is a fundamental constitutional right",
+        "quote": "Addressing the gathering, Mr. Satyanarayana said the right to question was a fundamental right guaranteed by the Constitution"
+      },
+      {
+        "claim": "Satyanarayana condemned the incident as anti-democratic and contrary to constitutional values",
+        "quote": "He strongly condemned Saturday’s incident, stating that such acts were contrary to democratic principles and constitutional values"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AILU Telangana advocates protested against alleged egg-throwing at actor Prakash Raj's car during his visit to Kothagudem, claiming RSS and BJP involvement. They condemned the incident as anti-democratic and demanded constitutional values.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

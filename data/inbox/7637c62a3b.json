@@ -1,0 +1,66 @@
+{
+  "id": "7637c62a3b",
+  "url": "https://www.hindustantimes.com/cities/kolkata-news/ju-ec-decides-to-replace-convocation-robe-with-uttariya-teachers-organisations-protest-101796551366918.html",
+  "title": "JU EC decides to replace convocation robe with uttariya; teachers' organisations protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-06",
+  "collected": "2026-12-06",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2774,
+    "fetch_note": null,
+    "drafted": "2026-12-06",
+    "is_protest_in_india": true,
+    "movement": "panjab-university-staff-2026",
+    "new_movement": null,
+    "summary": "Jadavpur University's Executive Council approved replacing convocation robes with uttariya, prompting teachers' organisations to protest the move as a denial of educational heritage and democratic traditions.",
+    "facts": [
+      {
+        "claim": "Jadavpur University's Executive Council approved a proposal to replace the traditional robe at its convocation with an uttariya",
+        "quote": "The EC on Saturday decided that men and women would wear white dress with an uttariya instead of the traditional robe, while women wearing sarees would don white sarees with orange or saffron borders at the convocation."
+      },
+      {
+        "claim": "The Jadavpur University Teachers' Association said the move amounted to a denial of the legacy of the National Council of Education",
+        "quote": "Changing the convocation attire is, in a way, a denial of the heritage of the National Council of Education. This attire carries the swadeshi tradition and history,"
+      },
+      {
+        "claim": "The Jadavpur University unit of the All Bengal University Teachers' Association also lodged a strong protest against the decision",
+        "quote": "The Jadavpur University unit of the All Bengal University Teachers' Association also lodged a strong protest against the decision."
+      },
+      {
+        "claim": "Statute 106, Part III specifies the prescribed convocation attire and that the procedure laid down for amending the statute must be followed before making any change",
+        "quote": "Statute 106, Part III , specifies the prescribed convocation attire and that the procedure laid down for amending the statute must be followed before making any change."
+      },
+      {
+        "claim": "The University Grants Commission communication cited in support of the decision was merely an advisory demi-official notice and was not binding",
+        "quote": "The University Grants Commission communication cited in support of the decision was merely an advisory demi-official notice and was not binding, ABUTA said."
+      },
+      {
+        "claim": "The traditional robe is part of the university's identity, and teachers, students and other stakeholders should have been consulted before taking such a decision",
+        "quote": "The traditional robe is part of the university's identity, and teachers, students and other stakeholders should have been consulted before taking such a decision, it said, adding that the unilateral move went against the university's democratic ethos and autonomy."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Jadavpur University's Executive Council approved replacing convocation robes with uttariya, prompting teachers' organisations to protest the move as a denial of educational heritage and democratic traditions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

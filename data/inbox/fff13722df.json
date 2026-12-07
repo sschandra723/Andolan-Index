@@ -1,0 +1,60 @@
+{
+  "id": "fff13722df",
+  "url": "https://timesofindia.indiatimes.com/world/rest-of-world/memes-that-went-viral-protests-that-brought-change-the-year-gen-z-took-centre-stage/articleshow/136498742.cms",
+  "title": "Memes that went viral, protests that brought change: The year Gen Z took centre stage",
+  "outlet": "The Times of India",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Gen Z-led protests globally, including in India, addressed issues like exam leaks and electoral roll revisions, with movements such as the Cockroach Janta Party demanding education reforms and the resignation of officials.",
+    "facts": [
+      {
+        "claim": "NEET-UG 2026 paper leak",
+        "quote": "The NEET-UG 2026 paper, taken by more than 22 lakh students, was cancelled nine days after the exam over a suspected leak, and students sat it again in June."
+      },
+      {
+        "claim": "Cockroach Janta Party (CJP) formed",
+        "quote": "The Cockroach Janta Party (CJP), named after the term \"cockroaches\" used by CJI Surya Kant, began as an online joke but soon became a rallying point for students protesting examination irregularities and the NEET-UG 2026 paper leak."
+      },
+      {
+        "claim": "CJP demanded resignation of education minister",
+        "quote": "What started as satire grew into a nationwide campaign demanding examination reforms and the resignation of then education minister Dharmendra Pradhan."
+      },
+      {
+        "claim": "SIR electoral roll revision protests",
+        "quote": "In October, CJP returned to the streets, this time over the special intensive revision (SIR) of electoral rolls and allegations surrounding the deletion of voters' names."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Gen Z-led protests globally, including in India, addressed issues like exam leaks and electoral roll revisions, with movements such as the Cockroach Janta Party demanding education reforms and the resignation of officials.",
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The NEET-UG 2026 paper, taken by more than 22 lakh students, was cancelled nine ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

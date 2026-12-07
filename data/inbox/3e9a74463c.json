@@ -1,0 +1,78 @@
+{
+  "id": "3e9a74463c",
+  "url": "https://www.greaterkashmir.com/sports/khelo-india-national-conclave-on-dec-8-12872048",
+  "title": "Khelo India National Conclave on Dec 8",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1681,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Union Sports Minister Mansukh Mandaviya will chair a conclave to strengthen India's sports academy ecosystem with over 200 stakeholders participating to improve athlete intake, coaching, and expand the Khelo India Academy Network.",
+    "facts": [
+      {
+        "claim": "Union Sports Minister Mansukh Mandaviya will chair the Khelo India National Conclave for Sports Academies",
+        "quote": "Union Sports Minister Mansukh Mandaviya will chair the Khelo India National Conclave for Sports Academies on Tuesday"
+      },
+      {
+        "claim": "Over 200 stakeholders are expected to participate in the conclave",
+        "quote": "Over 200 stakeholders are expected to participate in the conclave"
+      },
+      {
+        "claim": "Deliberations will centre on strengthening existing KIAAs, covering aspects ranging from athlete intake and coaching quality to sports science and performance monitoring",
+        "quote": "Deliberations will centre on strengthening existing KIAAs, covering aspects ranging from athlete intake and coaching quality to sports science and performance monitoring"
+      },
+      {
+        "claim": "Expanding the Khelo India Academy Network through sport-specific criteria and performance-based grading",
+        "quote": "expanding the Khelo India Academy Network through sport-specific criteria and performance-based grading"
+      },
+      {
+        "claim": "Enabling new academies by tapping the National Sports Development Fund, CSR, CPSU and State/UT funding to build financially sustainable training ecosystems",
+        "quote": "enabling new academies by tapping the National Sports Development Fund, CSR, CPSU and State/UT funding to build financially sustainable training ecosystems"
+      },
+      {
+        "claim": "The conclave will equip participating academies to leverage support under the Khelo India Scheme (2026-27 to 2030-31)",
+        "quote": "The conclave will equip participating academies to leverage support under the Khelo India Scheme (2026-27 to 2030-31)"
+      },
+      {
+        "claim": "Telangana will introduce a dedicated menstrual health and hygiene initiative for athletes during the Khelo India Youth Games",
+        "quote": "Telangana will introduce a dedicated menstrual health and hygiene initiative for athletes during the Khelo India Youth Games (KIYG)"
+      },
+      {
+        "claim": "The initiative will see sanitary napkin vending machines installed across 20 venues and 3,000 menstrual care kits distributed among athletes",
+        "quote": "The initiative will see sanitary napkin vending machines installed across 20 venues and 3,000 menstrual care kits distributed among athletes"
+      },
+      {
+        "claim": "The KIYG will be held across six cities in Telangana, with over 7,500 participants competing in 27 medal disciplines and two demonstration events",
+        "quote": "The KIYG will be held across six cities in Telangana, with over 7,500 participants competing in 27 medal disciplines and two demonstration events"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

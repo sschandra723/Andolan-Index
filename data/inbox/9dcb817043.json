@@ -1,0 +1,96 @@
+{
+  "id": "9dcb817043",
+  "url": "https://www.greaterkashmir.com/jammu/bjp-mlas-to-protest-outside-jammu-secretariat-tomorrow-against-nc-govts-decision-on-nlu-12871611",
+  "title": "BJP MLAs to protest outside Jammu Secretariat tomorrow against NC govt’s decision on NLU",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Omar Abdullah"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3406,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "BJP legislators plan to protest outside Jammu Secretariat on December 7 against the NC government's decision to establish National Law University's main campus in Budgam while offering Jammu only an extended campus.",
+    "facts": [
+      {
+        "claim": "BJP legislators will stage a protest outside the civil secretariat, Jammu, tomorrow at 10.30 am",
+        "quote": "BJP legislators will stage a protest outside the civil secretariat, Jammu, tomorrow at 10.30 am against the government's decision to establish the main campus of National Law University (NLU) at Budgam while offering Jammu only an extended campus."
+      },
+      {
+        "claim": "The decision was made by the Leader of Opposition (LoP) in J&K Legislative Assembly, Sunil Sharma",
+        "quote": "This announcement was made by the Leader of Opposition (LoP) in J&K Legislative Assembly, Sunil Sharma, while chairing a meeting of BJP legislators along with Jammu and Kashmir BJP president and Rajya Sabha MP Sat Sharma, at the party headquarters, Trikuta Nagar, Jammu on Sunday, December 6, 2026, to discuss the Omar Abdullah-led NC government’s decision on this account."
+      },
+      {
+        "claim": "Sat Sharma termed it a grave injustice to the students and people of Jammu",
+        "quote": "Condemning the decision, Sat Sharma termed it a grave injustice to the students and people of Jammu, who, he said, had been awaiting an independent NLU for more than a year."
+      },
+      {
+        "claim": "The BJP had consistently championed this demand both inside the Legislative Assembly and by standing firmly with students protesting on the streets",
+        "quote": "He said the BJP had consistently championed this demand both inside the Legislative Assembly and by standing firmly with students protesting on the streets."
+      },
+      {
+        "claim": "Sat Sharma asserted that the geographical realities, population requirements and academic aspirations of both regions justified two independent National Law Universities",
+        "quote": "Sat Sharma asserted that the geographical realities, population requirements and academic aspirations of both regions justified two independent National Law Universities, one each in Jammu and Kashmir."
+      },
+      {
+        "claim": "The NC government once again exposed its discriminatory mindset towards Jammu",
+        "quote": "He alleged that the NC government once again exposed its discriminatory mindset towards Jammu."
+      },
+      {
+        "claim": "Students cannot be expected to overcome enormous geographical distances and regional challenges to access an institution that should rightfully be established in their own region",
+        "quote": "Students cannot be expected to overcome enormous geographical distances and regional challenges to access an institution that should rightfully be established in their own region,"
+      },
+      {
+        "claim": "The BJP would not allow Jammu's youth to become victims of NC’s discriminatory politics",
+        "quote": "Sunil Sharma declared that the BJP would not allow Jammu's youth to become victims of NC’s discriminatory politics."
+      },
+      {
+        "claim": "BJP legislators would stage a protest outside the Civil Secretariat, Jammu on December 7, 2026",
+        "quote": "Announcing the party's next course of action, he said BJP legislators would stage a protest outside the Civil Secretariat, Jammu on December 7, 2026 to protest against the government's decision."
+      },
+      {
+        "claim": "The protest is described as the 'Shankhnaad' of a sustained public struggle for Jammu's rights",
+        "quote": "Describing the protest as the 'Shankhnaad' of a sustained public struggle for Jammu's rights, Sunil Sharma said the NC government must understand that Jammu would never accept a second-class arrangement for its students."
+      },
+      {
+        "claim": "Citing Madhya Pradesh and Maharashtra, he pointed out that states with diverse geographical regions had recognised the need for separate institutions to ensure equitable access to higher education",
+        "quote": "Citing Madhya Pradesh and Maharashtra, he pointed out that states with diverse geographical regions had recognised the need for separate institutions to ensure equitable access to higher education."
+      },
+      {
+        "claim": "An extended campus could never substitute for an independent university",
+        "quote": "An extended campus, he emphatically stated, could never substitute for an independent university."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The NC government established the main campus of National Law University in Budgam while offering Jammu only an extended campus, sparking BJP's protest against the decision.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/12",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “BJP legislators will stage a protest outside the civil secretariat, Jammu, tomor”",
+        "quote not in article: “Describing the protest as the 'Shankhnaad' of a sustained public struggle for Ja”",
+        "name “Jammu Secretariat” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

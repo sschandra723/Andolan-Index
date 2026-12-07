@@ -1,0 +1,50 @@
+{
+  "id": "59df5f60dc",
+  "url": "https://www.thehindu.com/news/national/karnataka/sugar-factory-staff-go-on-snap-strike-in-hidkal-after-worker-dies/article71784178.ece",
+  "title": "Sugar factory staff go on snap strike in Hidkal after worker dies",
+  "outlet": "The Hindu",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1945,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Sugar factory staff at Hidkal in Belagavi went on a snap strike after a worker died in a workplace accident, demanding ₹50 lakh compensation and safety improvements.",
+    "facts": [
+      {
+        "claim": "Sugar factory staff at Hidkal in Belagavi went on a snap strike after a worker died in a workplace accident",
+        "quote": "Staff of the Sri Sangam Cooperative Sugar Factory went on a snap strike at the Hidkal dam site in Belagavi on Sunday after one of the workers died in a workplace accident."
+      },
+      {
+        "claim": "demanding ₹50 lakh compensation and safety improvements",
+        "quote": "The protestors refused to resume work until a compensation of ₹50 lakh was paid to the deceased worker’s family and adequate safety measures ensured for others."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

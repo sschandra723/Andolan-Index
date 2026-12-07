@@ -1,0 +1,60 @@
+{
+  "id": "41a9dc4dc8",
+  "url": "https://theshillongtimes.com/2026/12/07/united-ease-pressure-with-coventry-win/",
+  "title": "United ease pressure with Coventry win",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3243,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Manchester United faced delays in leaving training due to protesting fans before a Premier League match, leading to a 3-1 win over Coventry. The club remains in the relegation zone amid fan discontent over ownership by the Glazer family and Jim Ratcliffe.",
+    "facts": [
+      {
+        "claim": "Manchester United's players were blocked by protesting fans from leaving training ground",
+        "quote": "It was three hours of chaos for Manchester United’s players. Then 30 minutes of bliss. On a wild day at English soccer’s crisis club, United’s squad and coaching staff were blocked by protesting fans from leaving its training ground in a team bus ahead of the Premier League game against Coventry at Old Trafford."
+      },
+      {
+        "claim": "United won 3-1 against Coventry",
+        "quote": "Despite the turbulent buildup, United put on a show by scoring three goals in the first half-hour against Coventry on the way to a 3-1 win, a first victory in the league since August, and its first points under recently hired manager Mauricio Pochettino."
+      },
+      {
+        "claim": "Manchester United remains in the relegation zone",
+        "quote": "Still, United remained in the relegation zone in third-to-last place"
+      },
+      {
+        "claim": "Fans chanted for Glazers to be removed",
+        "quote": "As Bruno Fernandes was celebrating scoring United’s third goal, home fans chanted in unison: “We want the Glazers out.”"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “It was three hours of chaos for Manchester United’s players. Then 30 minutes of ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

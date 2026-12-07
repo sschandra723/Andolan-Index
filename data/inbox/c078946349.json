@@ -1,0 +1,60 @@
+{
+  "id": "c078946349",
+  "url": "https://www.hindustantimes.com/india-news/sonam-wangchuk-calls-ladakhs-72-turnout-a-vote-of-protest-as-bjp-loses-crucial-local-body-polls-101796565327891.html",
+  "title": "Sonam Wangchuk calls Ladakh's 72% turnout a ‘vote of protest’ as BJP loses crucial local body polls",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": "ladakh-statehood",
+  "score": 2.0,
+  "matched": [
+    "Ladakh",
+    "Sonam Wangchuk"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026",
+    "neet-jantar-mantar-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5306,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Ladakh's hill council elections saw 71.85% voter turnout, with Congress winning five councils and BJP losing to a 'vote of protest' against stalled talks with the Centre, winter polling timing, and alleged delimitation irregularities.",
+    "facts": [
+      {
+        "claim": "71.85% voter turnout",
+        "quote": "Sonam Wangchuk has described the 71.85% voter turnout in Ladakh's hill council elections as a “vote of protest, not happiness”"
+      },
+      {
+        "claim": "Congress won five hill councils",
+        "quote": "The Congress won five of Ladakh's eight hill councils in the region's first council elections since it became a Union Territory"
+      },
+      {
+        "claim": "BJP lost to a 'vote of protest'",
+        "quote": "Climate activist Sonam Wangchuk has described the 71.85% voter turnout in Ladakh's hill council elections as a “vote of protest, not happiness”"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Ladakh became a Union Territory in 2019 after Article 370 was abrogated; the movement seeks statehood and Sixth Schedule protections for tribal communities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

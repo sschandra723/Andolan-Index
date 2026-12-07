@@ -1,0 +1,55 @@
+{
+  "id": "ec98eb7858",
+  "url": "https://nenow.in/north-east-news/arunachal-pradesh/arunachal-govt-sets-conditions-for-release-of-anti-sump-protesters-capf-withdrawal.html",
+  "title": "Arunachal govt sets conditions for release of anti-SUMP protesters, CAPF withdrawal",
+  "outlet": "Northeast Now",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": "siang-dam-protests",
+  "score": 5.0,
+  "matched": [
+    "SUMP protest",
+    "Siang",
+    "Siang Upper Multipurpose",
+    "=SUMP"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2437,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "siang-dam-protests",
+    "new_movement": null,
+    "summary": "Arunachal Pradesh government agreed to discuss releasing students arrested during protests against the 11.2 GW Siang Upper Multipurpose Project and withdrawing CAPF from Siang and Upper Siang districts, pending conditions including a written guarantee of peace.",
+    "facts": [
+      {
+        "claim": "Arunachal Pradesh government agreed to discuss releasing students arrested during protests against the 11.2 GW Siang Upper Multipurpose Project",
+        "quote": "Itanagar: The Arunachal Pradesh government has expressed its willingness to consider releasing students arrested during protests against the proposed 11.2 gigawatt (GW) Siang Upper Multipurpose Project (SUMP) and withdrawing Central Armed Police Forces (CAPF) personnel from Siang and Upper Siang districts, subject to certain conditions."
+      },
+      {
+        "claim": "Arunachal Pradesh government agreed to discuss withdrawing CAPF from Siang and Upper Siang districts",
+        "quote": "The government has expressed in-principle willingness to consider the demand, provided the joint committee submits a written undertaking guaranteeing peace and preventing further law-and-order disturbances in both districts."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Arunachal Pradesh government is negotiating with indigenous student groups over conditions for releasing arrested protesters and withdrawing central forces from Siang and Upper Siang districts amid opposition to the 11.2 GW Siang Upper Multipurpose Project.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "0b0e50656c",
+  "url": "https://www.newsbytesapp.com/news/science/whatsapp-protests-india-sim-rule-applying-to-all-users/tldr",
+  "title": "WhatsApp protests India SIM rule applying to all users",
+  "outlet": "NewsBytes",
+  "published": "2026-12-02",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protests against WhatsApp's new SIM rule affecting all users in India began on 20 November, with the Congress youth wing demanding the company reverse its actions.",
+    "facts": [
+      {
+        "claim": "Protests against WhatsApp's new SIM rule affecting all users in India began on 20 November",
+        "quote": "WhatsApp protests India SIM rule applying to all users"
+      },
+      {
+        "claim": "the Congress youth wing demanding the company reverse its actions",
+        "quote": "Youth Congress vs Meta (Meta's offices in Hyderabad, Mumbai's Bandra-Kurla Complex and Gurugram). Since 20 November the Congress youth wing has protested outside Meta's offices in Hyderabad, Mumbai and Gurugram, saying the company removed or restricted its members' Instagram accounts and posts."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

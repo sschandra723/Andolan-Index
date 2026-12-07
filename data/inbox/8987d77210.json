@@ -1,0 +1,70 @@
+{
+  "id": "8987d77210",
+  "url": "https://www.thehindu.com/news/national/activist-arrested-in-noida-protest-case-can-sit-for-law-exams-with-police-escorts-supreme-court/article71783828.ece",
+  "title": "Activist arrested in Noida protest case can sit for law exams with police escorts: Supreme Court",
+  "outlet": "The Hindu",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2567,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "The Supreme Court allowed one activist jailed in connection with Noida workers' protest to sit for law exams with police escorts, while the Allahabad High Court granted bail to another activist in all 11 cases after UP Police failed to provide evidence.",
+    "facts": [
+      {
+        "claim": "The Supreme Court allowed Akriti Chaudhary to sit for law exams from December 7",
+        "quote": "The Supreme Court allowed Akriti Chaudhary, one of the eight activists in jail in connection with Noida workers’ protest, to sit for her law examinations beginning December 7."
+      },
+      {
+        "claim": "The Supreme Court ordered the Allahabad High Court to expedite bail hearings by December 2026",
+        "quote": "The Supreme Court accepted their prayers, ordering the High Court to expeditiously finish all the hearings at the latest by the end of December 2026."
+      },
+      {
+        "claim": "Eight activists were arrested by UP Police for organizing violence during Noida workers' protest",
+        "quote": "Eight activists – Aditya Anand, Akriti Chaudhary, Satyam Verma, Rupesh Roy, Manisha Chauhan, Srishti Gupta, Himanshu Thakur and Yogesh Meena – were arrested by Uttar Pradesh Police alleging that they pre-planned and organised arson and vandalism that took place on April 13 during the workers’ protest at Noida."
+      },
+      {
+        "claim": "All activists were named in 11 FIRs registered in connection with the violence",
+        "quote": "All activists were named in the 11 FIRs registered in connection with the violence."
+      },
+      {
+        "claim": "The Allahabad High Court granted bail to Aditya Anand in two pending cases, with which he now has secured bail in all 11 FIRs",
+        "quote": "On December 3, the Allahabad High Court granted bail to Aditya Anand in two pending cases, with which Aditya now has secured bail in all 11 FIRs against him."
+      },
+      {
+        "claim": "UP Police failed to provide evidence against the activists",
+        "quote": "The U.P. Police has not been able to produce any evidence before the courts that shows any involvement of the arrested activists, as noted by the Allahabad High Court while quashing the NSA charges against Akriti."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court has allowed one activist jailed in connection with Noida workers' protest to sit for law exams with police escorts, while the Allahabad High Court granted bail to another activist in all 11 cases after UP Police failed to provide evidence.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

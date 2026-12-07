@@ -1,0 +1,90 @@
+{
+  "id": "772cca9c49",
+  "url": "https://www.greaterkashmir.com/politics/bjp-mlas-to-protest-outside-jammu-secretariat-today-against-nc-govts-decision-on-nlu-12872053",
+  "title": "BJP MLAs to protest outside Jammu Secretariat today against NC govt’s decision on NLU",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Omar Abdullah"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3396,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "BJP legislators in Jammu plan to protest outside the civil secretariat on December 7 against the NC government's decision to establish the main National Law University in Budgam while offering Jammu only an extended campus, calling it discriminatory and demanding equal educational opportunities.",
+    "facts": [
+      {
+        "claim": "BJP legislators will stage a protest outside the civil secretariat, Jammu, tomorrow at 10.30 am",
+        "quote": "BJP legislators will stage a protest outside the civil secretariat, Jammu, tomorrow at 10.30 am"
+      },
+      {
+        "claim": "the government's decision to establish the main National Law University (NLU) at Budgam while offering Jammu only an extended campus",
+        "quote": "the government's decision to establish the main National Law University (NLU) at Budgam while offering Jammu only an extended campus"
+      },
+      {
+        "claim": "Sat Sharma termed it a grave injustice to the students and people of Jammu, who, he said, had been awaiting an independent NLU for more than a year",
+        "quote": "Sat Sharma termed it a grave injustice to the students and people of Jammu, who, he said, had been awaiting an independent NLU for more than a year"
+      },
+      {
+        "claim": "the BJP had consistently championed this demand both inside the Legislative Assembly and by standing firmly with students protesting on the streets",
+        "quote": "the BJP had consistently championed this demand both inside the Legislative Assembly and by standing firmly with students protesting on the streets"
+      },
+      {
+        "claim": "Sat Sharma asserted that the geographical realities, population requirements and academic aspirations of both regions justified two independent National Law Universities, one each in Jammu and Kashmir",
+        "quote": "Sat Sharma asserted that the geographical realities, population requirements and academic aspirations of both regions justified two independent National Law Universities, one each in Jammu and Kashmir"
+      },
+      {
+        "claim": "the NC government once again exposed its discriminatory mindset towards Jammu",
+        "quote": "the NC government once again exposed its discriminatory mindset towards Jammu"
+      },
+      {
+        "claim": "Students cannot be expected to overcome enormous geographical distances and regional challenges to access an institution that should rightfully be established in their own region",
+        "quote": "Students cannot be expected to overcome enormous geographical distances and regional challenges to access an institution that should rightfully be established in their own region"
+      },
+      {
+        "claim": "the BJP would not allow Jammu's youth to become victims of NC’s discriminatory politics",
+        "quote": "the BJP would not allow Jammu's youth to become victims of NC’s discriminatory politics"
+      },
+      {
+        "claim": "BJP legislators would stage a protest outside the Civil Secretariat, Jammu on December 7, 2026 to protest against the government's decision",
+        "quote": "BJP legislators would stage a protest outside the Civil Secretariat, Jammu on December 7, 2026 to protest against the government's decision"
+      },
+      {
+        "claim": "the NC government must understand that Jammu would never accept a second-class arrangement for its students",
+        "quote": "the NC government must understand that Jammu would never accept a second-class arrangement for its students"
+      },
+      {
+        "claim": "the demand for two independent universities was rooted in educational requirements and regional justice, not political considerations or interference by any central authority",
+        "quote": "the demand for two independent universities was rooted in educational requirements and regional justice, not political considerations or interference by any central authority"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The J&K statehood movement has been active since 2026, with protests demanding restoration of statehood after it was split into two union territories in 2019. The NC government's decision to establish the main National Law University in Budgam has been a focal point for demands for equal educational opportunities between Jammu and Kashmir.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/11",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “BJP legislators will stage a protest outside the civil secretariat, Jammu, tomor”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

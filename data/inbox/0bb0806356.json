@@ -1,0 +1,74 @@
+{
+  "id": "0bb0806356",
+  "url": "https://www.greaterkashmir.com/world/us-military-executes-fort-hood-shooter-after-17-year-legal-battle-12872042",
+  "title": "US military executes Fort Hood shooter after 17-year legal battle",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1123,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The US military executed Nidal Hasan, a former Army psychiatrist who killed 13 soldiers at Fort Hood in 2009, becoming the first US military execution since 1961. The execution followed a legal battle and was witnessed by victims' families and others.",
+    "facts": [
+      {
+        "claim": "The US military executed Nidal Hasan, a former Army psychiatrist who killed 13 soldiers at Fort Hood in 2009, becoming the first US military execution since 1961",
+        "quote": "The US military has executed former Army psychiatrist Nidal Hasan, who killed 13 unarmed military personnel and injured more than 30 others in a shooting at Fort Hood army base in Texas in 2009, the BBC reported."
+      },
+      {
+        "claim": "Hasan was executed by firing squad on Saturday, becoming the first person to be executed by the US military since 1961",
+        "quote": "Hasan, 56, was executed by firing squad on Saturday, becoming the first person to be executed by the US military since 1961."
+      },
+      {
+        "claim": "Hasan had been paralysed from the chest down after being shot during the attack",
+        "quote": "Hasan had been paralysed from the chest down after being shot during the attack."
+      },
+      {
+        "claim": "The execution followed a prolonged legal battle, with Hasan's lawyers making a final unsuccessful appeal to the Supreme Court earlier this week to postpone it",
+        "quote": "The execution followed a prolonged legal battle, with Hasan's lawyers making a final unsuccessful appeal to the Supreme Court earlier this week to postpone it."
+      },
+      {
+        "claim": "US President Donald Trump described the execution as \"an act of justice\"",
+        "quote": "US President Donald Trump described the execution as \"an act of justice\""
+      },
+      {
+        "claim": "The Trump administration had earlier proposed livestreaming the execution but dropped the plan following widespread criticism",
+        "quote": "The Trump administration had earlier proposed livestreaming the execution but dropped the plan following widespread criticism."
+      },
+      {
+        "claim": "The execution was witnessed by 55 victims and family members, military personnel and two journalists",
+        "quote": "The execution was witnessed by 55 victims and family members, military personnel and two journalists."
+      },
+      {
+        "claim": "Protesters gathered outside the base to oppose the death penalty",
+        "quote": "Meanwhile, protesters gathered outside the base to oppose the death penalty."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

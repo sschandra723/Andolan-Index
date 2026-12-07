@@ -1,0 +1,73 @@
+{
+  "id": "249c3d66d9",
+  "url": "https://www.greaterkashmir.com/business/jkrlms-2-day-umeed-ka-zaika-live-demonstration-food-court-concludes-12872034",
+  "title": "JKRLM's 2-day ‘Umeed Ka Zaika’ Live Demonstration Food Court concludes",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2371,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "JKRLM and IHM Srinagar organized a two-day food demonstration event showcasing rural women entrepreneurs' culinary skills across Jammu and Kashmir, highlighting their transition to sustainable food businesses.",
+    "facts": [
+      {
+        "claim": "The two-day ‘Umeed Ka Zaika’ Live Demonstration Food Court, organised by the Jammu & Kashmir Rural Livelihood Mission (JKRLM) in collaboration with the Institute of Hotel Management, Catering Technology & Applied Nutrition, Srinagar (IHM) and Kudumbashree National Resource Organisation (NRO), successfully concluded today at the Jhelum Riverfront, Bund, Rajbagh.",
+        "quote": "Srinagar, Dec 6: The two-day ‘Umeed Ka Zaika’ Live Demonstration Food Court, organised by the Jammu & Kashmir Rural Livelihood Mission (JKRLM) in collaboration with the Institute of Hotel Management, Catering Technology & Applied Nutrition, Srinagar (IHM) and Kudumbashree National Resource Organisation (NRO), successfully concluded today at the Jhelum Riverfront, Bund, Rajbagh."
+      },
+      {
+        "claim": "The event brought together Self-Help Group (SHG) women entrepreneurs from across all 20 districts of Jammu & Kashmir, featuring 10 live food counters celebrating the region’s rich culinary heritage.",
+        "quote": "The event brought together Self-Help Group (SHG) women entrepreneurs from across all 20 districts of Jammu & Kashmir, featuring 10 live food counters celebrating the region’s rich culinary heritage."
+      },
+      {
+        "claim": "Over the two days, visitors experienced live cooking demonstrations and relished with mouth watering traditional delicacies—ranging from Kashmiri kahwa, Fishes and grilled specialties to Dogra, Kashmiri thalis, kaladi kulcha, and regional sweets.",
+        "quote": "Over the two days, visitors experienced live cooking demonstrations and relished with mouth watering traditional delicacies—ranging from Kashmiri kahwa, Fishes and grilled specialties to Dogra, Kashmiri thalis, kaladi kulcha, and regional sweets."
+      },
+      {
+        "claim": "Dr. Shubhra Sharma, Mission Director, JKRLM, commended the SHG members for turning their traditional culinary skills into viable, market-ready enterprises she said that ‘Umeed Ka Zaika’ is more than just a food festival; it is a testament to the resilience, skill, and entrepreneurial spirit of our rural women.",
+        "quote": "Dr. Shubhra Sharma, Mission Director, JKRLM, commended the SHG members for turning their traditional culinary skills into viable, market-ready enterprises she said that \"‘Umeed Ka Zaika’ is more than just a food festival; it is a testament to the resilience, skill, and entrepreneurial spirit of our rural women.\""
+      },
+      {
+        "claim": "She informed that ahead of the live demonstration, the participating SHG members underwent an intensive five-day specialized training program at IHM Srinagar, where they were groomed in modern culinary techniques, hygiene standards, food presentation, and enterprise management.",
+        "quote": "She informed that ahead of the live demonstration, the participating SHG members underwent an intensive five-day specialized training program at IHM Srinagar, where they were groomed in modern culinary techniques, hygiene standards, food presentation, and enterprise management."
+      },
+      {
+        "claim": "She extended her heartfelt gratitude to the faculty and management of IHM Srinagar & Kudumvhusheee NRO, supporting partners for their technical guidance and relentless efforts in making the initiative a resounding success.",
+        "quote": "She extended her heartfelt gratitude to the faculty and management of IHM Srinagar & Kudumvhusheee NRO, supporting partners for their technical guidance and relentless efforts in making the initiative a resounding success."
+      },
+      {
+        "claim": "Speaking on the occasion, Principal IHM, Dr Vimal Kumar said that \"It has been inspiring to see how quickly these women entrepreneurs adapted professional hospitality standards during their training and brought them to life at the counters while keeping the authentic soul of Kashmiri and Dogra cuisine intact.\"",
+        "quote": "Speaking on the occasion, Principal IHM, Dr Vimal Kumar said that \"It has been inspiring to see how quickly these women entrepreneurs adapted professional hospitality standards during their training and brought them to life at the counters while keeping the authentic soul of Kashmiri and Dogra cuisine intact.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The event was a successful initiative by JKRLM to empower rural women entrepreneurs through culinary training and market exposure, highlighting their transition to sustainable food businesses across Jammu and Kashmir.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Dr. Shubhra Sharma, Mission Director, JKRLM, commended the SHG members for turni”",
+        "quote not in article: “Speaking on the occasion, Principal IHM, Dr Vimal Kumar said that \"It has been i”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

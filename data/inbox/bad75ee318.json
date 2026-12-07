@@ -1,0 +1,61 @@
+{
+  "id": "bad75ee318",
+  "url": "https://www.greaterkashmir.com/politics/political-landscape-changing-in-jk-ladakh-tariq-karra-12872055",
+  "title": "Political landscape changing in J&K, Ladakh: Tariq Karra",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": "jk-statehood-2026",
+  "score": 2.0,
+  "matched": [
+    "Tariq Hameed Karra",
+    "Jammu and Kashmir Pradesh Congress"
+  ],
+  "alternatives": [
+    "ladakh-statehood"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1227,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "JKPCC president Tariq Karra stated that political sentiment in Jammu and Kashmir and Ladakh has shifted, with Ladakh people already demonstrating this change and expecting similar shifts in J&K through upcoming local elections.",
+    "facts": [
+      {
+        "claim": "political sentiment in Jammu and Kashmir and Ladakh has shifted",
+        "quote": "The political winds in Jammu and Kashmir, including Ladakh, are changing. In fact, they have already changed."
+      },
+      {
+        "claim": "Ladakh people have already demonstrated this change",
+        "quote": "The people of Ladakh have had an opportunity to demonstrate this change"
+      },
+      {
+        "claim": "J&K people will demonstrate political change through upcoming local elections",
+        "quote": "Whenever the people of Jammu and Kashmir get an opportunity, whether through Panchayat, BDC or DDC elections, they too will demonstrate this political change"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The J&K statehood movement has been active since 2026, with protests demanding restoration of statehood after it was split into two union territories in 2019.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Tariq Karra” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

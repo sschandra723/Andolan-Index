@@ -1,0 +1,62 @@
+{
+  "id": "f0784b35b1",
+  "url": "https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms",
+  "title": "Mark Carney likely to join PM Modi at Toronto rally during Canada visit: Report",
+  "outlet": "Times of India",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3668,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Canadian Prime Minister Mark Carney may attend Prime Minister Modi's Toronto rally, with sources indicating his participation but his office declining to confirm details. The visit aims to advance trade negotiations despite criticism from Sikh separatists planning protests.",
+    "facts": [
+      {
+        "claim": "Canadian Prime Minister Mark Carney is likely to attend a rally for Prime Minister Narendra Modi in Toronto next week",
+        "quote": "Canadian Prime Minister Mark Carney is likely to attend a rally for Prime Minister Narendra Modi in Toronto next week, two sources told Reuters."
+      },
+      {
+        "claim": "Carney's office said details of his itinerary would be shared later and declined to comment on his possible participation",
+        "quote": "Carney's office said details of his itinerary would be shared later and declined to comment on his possible participation."
+      },
+      {
+        "claim": "PM Modi is scheduled to visit Toronto on December 11 and Ottawa on December 12",
+        "quote": "PM Modi is scheduled to visit Toronto on December 11 and Ottawa on December 12."
+      },
+      {
+        "claim": "The two leaders are expected to work towards concluding negotiations on a comprehensive trade agreement",
+        "quote": "The two leaders are expected to work towards concluding negotiations on a comprehensive trade agreement that could double bilateral trade over the next four years."
+      },
+      {
+        "claim": "Sikhs for Justice, a banned outfit under UAPA, has announced plans for a protest campaign beginning December 11",
+        "quote": "Sikhs for Justice, a banned outfit under Unlawful Activities (Prevention) Act (UAPA) by ministry of home affairs, has announced plans for a protest campaign beginning December 11, coinciding with PM Modi's arrival in Canada."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

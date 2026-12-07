@@ -1,0 +1,54 @@
+{
+  "id": "2211bd738a",
+  "url": "https://www.thehindu.com/news/national/karnataka/jds-takes-out-rally-in-belagavi-to-protest-against-congress-govts-failures-on-all-fronts/article71783837.ece",
+  "title": "JD(S) takes out rally in Belagavi in protest against Congress govt.’s failures on all fronts",
+  "outlet": "The Hindu",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4147,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "karnataka-sugarcane-2025",
+    "new_movement": null,
+    "summary": "Janata Dal (Secular) leaders criticized Congress government in Belagavi for failing to address sugarcane farmers' issues, demanding detailed discussions on irrigation projects and crop losses.",
+    "facts": [
+      {
+        "claim": "The Congress government led by D.K. Shivakumar has failed to address problems of sugarcane farmers who have been protesting.",
+        "quote": "The Congress government led by D.K. Shivakumar has failed to address problems of sugarcane farmers who have been protesting."
+      },
+      {
+        "claim": "He demanded detailed discussions on the Upper Krishna Project, other irrigation schemes, the challenges faced by farmers and the losses caused by floods and droughts.",
+        "quote": "He demanded detailed discussions on the Upper Krishna Project, other irrigation schemes, the challenges faced by farmers and the losses caused by floods and droughts."
+      },
+      {
+        "claim": "The State government has no concern for growers of sugarcane, red gram and cotton and other crops in the region who are facing several issues.",
+        "quote": "The State government has no concern for growers of sugarcane, red gram and cotton and other crops in the region who are facing several issues."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The movement involves sugarcane farmers in North Karnataka protesting against low prices and government inaction, with the JD(S) using the rally to highlight failures of the Congress government.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

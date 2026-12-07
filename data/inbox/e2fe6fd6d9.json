@@ -1,0 +1,54 @@
+{
+  "id": "e2fe6fd6d9",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/roadways-punbus-workers-threaten-to-go-on-strike-from-dec-16-over-unmet-demands-101796579864314.html",
+  "title": "Roadways, PUNBUS workers threaten to go on strike from Dec 16 over ‘unmet’ demands",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2453,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Punjab Roadways and PUNBUS workers threaten a transport shutdown across Punjab starting December 16 unless the state government addresses their demands for job regularisation and inclusion of excluded employee categories in the 2026 Bill.",
+    "facts": [
+      {
+        "claim": "Punjab Roadways, PUNBUS, and PRTC workers threaten a complete transport shutdown across Punjab starting December 16",
+        "quote": "Contractual employees of Punjab Roadways, PUNBUS, and PRTC have threatened a complete transport shutdown across Punjab starting December 16 unless the state government addresses their demands"
+      },
+      {
+        "claim": "The union demands job regularisation for long-serving employees",
+        "quote": "Gill said several PUNBUS employees had been working on a contractual basis for the past 11-12 years but were still awaiting regularisation under the service rules"
+      },
+      {
+        "claim": "The union demands inclusion of excluded employee categories in the 2026 Bill",
+        "quote": "The union also demanded that all outsourced employees of PUNBUS and PRTC be included in the 2026 Bill, alleging that categories such as workshop staff, data entry operators and clerical employees had been left out despite working against sanctioned posts"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab Roadways and PUNBUS workers have been demanding job regularisation and inclusion of excluded employee categories in the 2026 Bill for over a year, with the union threatening a transport shutdown if their demands are not met by December 16.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

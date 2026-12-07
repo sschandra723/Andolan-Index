@@ -1,0 +1,52 @@
+{
+  "id": "cdf7526cb8",
+  "url": "https://www.greaterkashmir.com/kashmir/even-months-delay-cant-be-condoned-without-a-satisfactory-reason-hc-12872014",
+  "title": "Even month’s delay can’t be condoned without a satisfactory reason: HC",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Ladakh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2434,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "The J&K High Court dismissed an appeal challenging the rejection of a suit restoration application due to a 31-day delay without justification, ruling that even a month's delay cannot be condoned without a satisfactory explanation.",
+    "facts": [
+      {
+        "claim": "The High Court dismissed an appeal challenging the rejection of a suit restoration application due to a 31-day delay without justification",
+        "quote": "Holding that even a delay of about a month could not be condoned without a satisfactory explanation, the High Court of J&K and Ladakh on Friday dismissed an appeal assailing the rejection of a restoration application."
+      },
+      {
+        "claim": "The court ruled that even a month's delay cannot be condoned without a satisfactory explanation",
+        "quote": "Even though the delay in filing the restoration application is merely about a month, but it is not the length of delay, rather it is the justification for delayed filing of the proceedings which is material for deciding whether or not the delay should be condoned,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The court's decision reinforces the legal challenges faced by individuals in J&K regarding procedural delays in civil litigation, which may impact the broader context of legal rights in the region.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

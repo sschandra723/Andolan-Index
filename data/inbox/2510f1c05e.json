@@ -1,0 +1,71 @@
+{
+  "id": "2510f1c05e",
+  "url": "https://nenow.in/north-east-news/manipur/manipur-home-guard-employees-threaten-agitation-over-pending-welfare-demands.html",
+  "title": "Manipur: Home Guard employees threaten agitation over pending welfare demands",
+  "outlet": "Northeast Now",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": "manipur-protests-2026",
+  "score": 2.0,
+  "matched": [
+    "Manipur",
+    "Imphal"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1605,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "The Manipur Home Guard Employees Welfare Association warned of an agitation if the state government fails to address long-pending welfare demands like seniority lists, promotion guidelines, and full Dearness Allowance payments by the end of December.",
+    "facts": [
+      {
+        "claim": "The Manipur Home Guard Employees Welfare Association (MHGEWA) has warned of launching an agitation if the state government fails to fulfil its long-pending demands within this month.",
+        "quote": "Imphal: The Manipur Home Guard Employees Welfare Association (MHGEWA) has warned of launching an agitation if the state government fails to fulfil its long-pending demands within this month."
+      },
+      {
+        "claim": "MHGEWA president Yanglem Mangi urged the authorities to immediately address the welfare needs of the personnel.",
+        "quote": "Speaking at the 64th Raising Day observance of the Home Guard at the association’s office in Luwangsangbam on Sunday, MHGEWA president Yanglem Mangi urged the authorities to immediately address the welfare needs of the personnel."
+      },
+      {
+        "claim": "The association had previously deferred its planned protests following assurances from concerned officials that their demands would be met.",
+        "quote": "He stated that the association had previously deferred its planned protests following assurances from concerned officials that their demands would be met."
+      },
+      {
+        "claim": "Mangi warned that if the government fails to act before the end of December, the association would convene an emergency meeting to decide on its next course of action.",
+        "quote": "However, he warned that if the government fails to act before the end of December, the association would convene an emergency meeting to decide on its next course of action."
+      },
+      {
+        "claim": "The association had long been pressing for the preparation of a seniority list, the framing of promotion guidelines, full payment of Dearness Allowance (DA), recruitment against vacant posts, and the appointment of a regular Commandant General, among other welfare measures.",
+        "quote": "Mangi said the association had long been pressing for the preparation of a seniority list, the framing of promotion guidelines, full payment of Dearness Allowance (DA), recruitment against vacant posts, and the appointment of a regular Commandant General, among other welfare measures."
+      },
+      {
+        "claim": "He expressed disappointment over the government’s lack of concrete action and the absence of any new welfare announcements on the occasion of the Raising Day.",
+        "quote": "He expressed disappointment over the government’s lack of concrete action and the absence of any new welfare announcements on the occasion of the Raising Day."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Manipur Home Guard Employees Welfare Association has been demanding welfare measures for Home Guard personnel, including seniority lists, promotion guidelines, and full Dearness Allowance payments, which the state government has not addressed despite previous assurances.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “However, he warned that if the government fails to act before the end of Decembe”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

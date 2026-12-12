@@ -1,0 +1,60 @@
+{
+  "id": "6fa334dee2",
+  "url": "https://www.greaterkashmir.com/national/india-aims-to-become-global-defence-manufacturing-hub-rajnath-singh-12874366",
+  "title": "India aims to become global defence manufacturing hub: Rajnath Singh",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Defence Minister Rajnath Singh called for global partnerships to boost India's defence manufacturing, citing increased domestic production and exports, with targets of USD 32.35 billion in production and USD 5.38 billion in exports by 2029.",
+    "facts": [
+      {
+        "claim": "Defence Minister Rajnath Singh called for global partnerships to boost India's defence manufacturing",
+        "quote": "‘Strong infrastructure, skilled human resources, a vast domestic market and a rapidly growing economy make India a natural investment destination,’ said Defence Minister Rajnath Singh as he called upon global investors and industry leaders to partner in India's journey towards becoming a global defence manufacturing hub through collaborations based on mutual trust and shared growth."
+      },
+      {
+        "claim": "Domestic defence production increased from approximately Rs 46,000 crore in 2014 to a record level of over Rs 1.77 lakh crore",
+        "quote": "Rajnath Singh stated that domestic defence production had increased from approximately Rs 46,000 crore in 2014 to a record level of over Rs 1.77 lakh crore."
+      },
+      {
+        "claim": "Defence exports had registered a significant rise, from less than Rs 1,000 crore to a record Rs 38,424 crore",
+        "quote": "Defence exports had also registered a significant rise, from less than Rs 1,000 crore to a record Rs 38,424 crore."
+      },
+      {
+        "claim": "India aims to achieve annual defence production of USD 32.35 billion and defence exports of USD 5.38 billion by 2029",
+        "quote": "India aims to achieve annual defence production of USD 32.35 billion and defence exports of USD 5.38 billion by 2029, he added."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “‘Strong infrastructure, skilled human resources, a vast domestic market and a ra”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

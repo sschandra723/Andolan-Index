@@ -1,0 +1,75 @@
+{
+  "id": "bca0eba2f7",
+  "url": "https://www.thehindu.com/news/national/telangana/bjp-protests-over-delay-in-cherlapalli-terminal-approach-road/article71799754.ece",
+  "title": "BJP protests over delay in Cherlapalli terminal approach road",
+  "outlet": "The Hindu",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 952,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Former BJP MLA N.V.S.S. Prabhakar staged a four-hour dharna at NFC Bridge in Mallapur demanding immediate construction of the Cherlapalli Railway Terminal approach road and bridge expansion.",
+    "facts": [
+      {
+        "claim": "Former BJP MLA N.V.S.S. Prabhakar staged a four-hour dharna at NFC Bridge in Mallapur",
+        "quote": "Former BJP MLA N.V.S.S. Prabhakar on Thursday staged a four-hour dharna at NFC Bridge in Mallapur demanding that the State government immediately take up the approach road to the Cherlapalli Railway Terminal on a war footing."
+      },
+      {
+        "claim": "demanding that the State government immediately take up the approach road to the Cherlapalli Railway Terminal on a war footing",
+        "quote": "demanding that the State government immediately take up the approach road to the Cherlapalli Railway Terminal on a war footing."
+      },
+      {
+        "claim": "alleged that despite the Cherlapalli terminal being inaugurated by Prime Minister Narendra Modi nearly a year ago, the government had failed to expedite construction of the crucial approach road",
+        "quote": "alleged that despite the Cherlapalli terminal being inaugurated by Prime Minister Narendra Modi nearly a year ago, the government had failed to expedite construction of the crucial approach road"
+      },
+      {
+        "claim": "causing inconvenience to commuters and passengers",
+        "quote": "causing inconvenience to commuters and passengers."
+      },
+      {
+        "claim": "raised concerns over the long-pending expansion of the NFC Bridge",
+        "quote": "raised concerns over the long-pending expansion of the NFC Bridge"
+      },
+      {
+        "claim": "alleged that the government has failed to relocate utilities like water pipelines, resulting in delays",
+        "quote": "alleged that the government has failed to relocate utilities like water pipelines, resulting in delays."
+      },
+      {
+        "claim": "issued a one-month ultimatum to the government to begin work on the approach road and address pending issues related to the bridge expansion",
+        "quote": "The BJP leader issued a one-month ultimatum to the government to begin work on the approach road and address pending issues related to the bridge expansion."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Former BJP MLA N.V.S.S. Prabhakar on Thursday staged a four-hour dharna at NFC B”",
+        "quote not in article: “demanding that the State government immediately take up the approach road to the”",
+        "quote not in article: “alleged that despite the Cherlapalli terminal being inaugurated by Prime Ministe”",
+        "name “Cherlapalli Railway Terminal” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "de98c5c5bd",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/womens-body-protests-irregular-ration-supply-price-hike-in-shimla-101796584570966.html",
+  "title": "Women’s body protests irregular ration supply, price hike in Shimla",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "price hike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1550,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Women's groups in Shimla protested irregular ration supply and price hikes, citing reduced allocations and poor-quality rations with adulteration.",
+    "facts": [
+      {
+        "claim": "Women’s groups in Shimla protested irregular ration supply and price hikes",
+        "quote": "The All India Democratic Women’s Association (AIDWA) – Shimla Urban Committee – staged a protest at the ration depot located at the Panchayat Bhawan, near the Old Bus Stand, to highlight issues concerning the public distribution system."
+      },
+      {
+        "claim": "Cuts in the allocation of rations are making it difficult for families to manage their daily needs",
+        "quote": "During the protest, state secretary Falma Chauhan pointed out that cuts in the allocation of rations are making it difficult for families to manage their daily needs"
+      },
+      {
+        "claim": "The public is facing significant distress due to rising prices and the failure to provide rations on time",
+        "quote": "She noted that the public is facing significant distress due to rising prices and the failure to provide rations on time."
+      },
+      {
+        "claim": "The quality of the rations is extremely poor, with signs of adulteration throughout",
+        "quote": "District treasurer Rama Rawat said that the quality of the rations is extremely poor, with signs of adulteration throughout."
+      },
+      {
+        "claim": "The person managing the depot uses inappropriate and disrespectful language toward women",
+        "quote": "she alleged that the person managing the depot uses inappropriate and disrespectful language toward women."
+      },
+      {
+        "claim": "Women’s Association demanded improvement in the quality of the rations provided, ensure the full quota of rations is supplied at once, discontinue the use of biometric machines, roll back the price hikes on rations and increase the quantity of rations allocated",
+        "quote": "The Women’s Association demanded improvement in the quality of the rations provided, ensure the full quota of rations is supplied at once, discontinue the use of biometric machines, roll back the price hikes on rations and increase the quantity of rations allocated."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Women’s groups in Shimla protested irregular ration supply and price hikes, citing reduced allocations and poor-quality rations with adulteration.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

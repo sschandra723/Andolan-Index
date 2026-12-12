@@ -1,0 +1,54 @@
+{
+  "id": "59de71efcd",
+  "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-pradesh-congress-committee-protests-against-land-revenue-hike",
+  "title": "Assam Pradesh Congress Committee Protests against Land Revenue Hike",
+  "outlet": "The Sentinel",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2647,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Assam Pradesh Congress Committee launched a statewide campaign against Assam government's decision to sharply increase land revenue, demanding immediate withdrawal of revised rates and warning of mass agitation if not rolled back.",
+    "facts": [
+      {
+        "claim": "Assam Pradesh Congress Committee launched a statewide campaign against the state government's decision to sharply increase land revenue",
+        "quote": "The Assam Pradesh Congress Committee (APCC) on Tuesday launched a statewide campaign against the state government's decision to sharply increase land revenue, demanding immediate withdrawal of the revised rates and warning of a mass agitation if the decision is not rolled back."
+      },
+      {
+        "claim": "demanding immediate withdrawal of the revised rates",
+        "quote": "demanding immediate withdrawal of the revised rates and warning of a mass agitation if the decision is not rolled back."
+      },
+      {
+        "claim": "warning of a mass agitation if the decision is not rolled back",
+        "quote": "warning of a mass agitation if the decision is not rolled back."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Assam Pradesh Congress Committee is demanding withdrawal of land revenue hike that they claim has increased nearly 300 times under the current government, burdening farmers and rural households.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

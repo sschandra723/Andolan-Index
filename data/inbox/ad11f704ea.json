@@ -1,0 +1,76 @@
+{
+  "id": "ad11f704ea",
+  "url": "https://www.thehindu.com/news/cities/Coimbatore/job-working-powerloom-weavers-plan-to-stage-hunger-protest/article71805096.ece",
+  "title": "Job working powerloom weavers plan to stage hunger protest",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1382,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "tn-sanitation-workers-2026",
+    "new_movement": null,
+    "summary": "Job working powerloom weavers in Coimbatore and Tiruppur plan hunger strikes if master weavers don't increase wages after six months of unpaid 10-15% hikes.",
+    "facts": [
+      {
+        "claim": "Job working powerloom weavers in Coimbatore and Tiruppur plan to stage a series of protests if the master weavers do not increase the wages",
+        "quote": "Job working powerloom weavers in Coimbatore and Tiruppur districts plan to stage a series of protests if the master weavers do not increase the wages."
+      },
+      {
+        "claim": "President of the Coimbatore Tiruppur district job working powerloom weavers association Bhoopathi told the media at Thekkalur on Friday that the master weavers agreed for 10% to 15% wage hike last year in the presence of Tamil Nadu ministers and officials",
+        "quote": "President of the Coimbatore Tiruppur district job working powerloom weavers association Bhoopathi told the media at Thekkalur on Friday that the master weavers agreed for 10% to 15% wage hike last year in the presence of Tamil Nadu ministers and officials."
+      },
+      {
+        "claim": "However, for the last six months, the job working units are not paid the agreed wages and are getting only lower wages",
+        "quote": "However, for the last six months, the job working units are not paid the agreed wages and are getting only lower wages."
+      },
+      {
+        "claim": "Orders have also reduced for these job working units",
+        "quote": "Orders have also reduced for these job working units"
+      },
+      {
+        "claim": "The weavers have already protested against this and submitted petitions to the officials and ministers",
+        "quote": "The weavers have already protested against this and submitted petitions to the officials and ministers."
+      },
+      {
+        "claim": "The government should interfere immediately and ensure that the job working units get the wages according to the agreement with the master weavers. If not, we will decide on a series of protests",
+        "quote": "The government should interfere immediately and ensure that the job working units get the wages according to the agreement with the master weavers. If not, we will decide on a series of protests."
+      },
+      {
+        "claim": "There is a plan to stage a hunger strike in front of the Collectorate too",
+        "quote": "There is a plan to stage a hunger strike in front of the Collectorate too."
+      },
+      {
+        "claim": "The Recycle Textile Federation said the weavers should jointly look at direct export of fabric to African countries",
+        "quote": "The Recycle Textile Federation said the weavers should jointly look at direct export of fabric to African countries."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Job working powerloom weavers in Coimbatore and Tiruppur districts have not received 10-15% wage hikes agreed with master weavers, leading to planned hunger strikes after six months of unpaid wages and reduced orders.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The government should interfere immediately and ensure that the job working unit”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

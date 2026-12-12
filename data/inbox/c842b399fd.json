@@ -1,0 +1,56 @@
+{
+  "id": "c842b399fd",
+  "url": "https://nenow.in/north-east-news/meghalaya/meghalaya-cjp-backs-jac-protest-against-proposed-shillong-ropeway-project.html",
+  "title": "Meghalaya: CJP backs JAC protest against proposed Shillong ropeway project",
+  "outlet": "Northeast Now",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": "anti-sir-2026",
+  "score": 2.0,
+  "matched": [
+    "Cockroach Janata Party",
+    "=CJP"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026",
+    "shillong-ropeway-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3425,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "Women in Shillong protest against the proposed Lum Shyllong ropeway project, claiming it threatens their land, water and livelihoods. The Cockroach Janata Party (CJP) visited the sit-in to express solidarity and advocate for public consultation before development projects.",
+    "facts": [
+      {
+        "claim": "Women in Shillong protest against the proposed Lum Shyllong ropeway project, claiming it threatens their land, water and livelihoods",
+        "quote": "protesters, comprising mothers and grandmothers from the locality, say the project could threaten their land, water sources and livelihoods."
+      },
+      {
+        "claim": "The Cockroach Janata Party (CJP) visited the sit-in to express solidarity and advocate for public consultation before development projects",
+        "quote": "Representatives of the Cockroach Janata Party (CJP) visited an ongoing sit-in protest in Shillong to express solidarity with local women opposing the proposed ropeway project in the Lum Shyllong area."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Shillong ropeway project faces opposition from local women in Meghalaya, with the CJP supporting their demands for public consultation and consent before development projects in tribal areas.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

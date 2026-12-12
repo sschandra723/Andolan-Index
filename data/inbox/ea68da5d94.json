@@ -1,0 +1,70 @@
+{
+  "id": "ea68da5d94",
+  "url": "https://www.sentinelassam.com/north-east-india-news/arunachal-news/rehab-centre-set-ablaze-police-station-vandalised-during-protest-in-arunachals-tirap",
+  "title": "Rehab Centre Set Ablaze, Police Station Vandalised During Protest in Arunachal’s Tirap",
+  "outlet": "The Sentinel",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1143,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "siang-dam-protests",
+    "new_movement": null,
+    "summary": "Protesters in Arunachal Pradesh's Tirap district set a rehabilitation centre on fire and vandalised a police station after accusing authorities of negligence in a missing person case.",
+    "facts": [
+      {
+        "claim": "rehabilitation centre set ablaze",
+        "quote": "A rehabilitation centre was set ablaze"
+      },
+      {
+        "claim": "police station vandalised",
+        "quote": "a police station vandalised"
+      },
+      {
+        "claim": "protesters in Tirap district",
+        "quote": "in Arunachal Pradesh's Tirap district"
+      },
+      {
+        "claim": "missing person case",
+        "quote": "after protests over the disappearance of a man"
+      },
+      {
+        "claim": "Nali Wotey missing since November 5",
+        "quote": "who was admitted to Deomali Wellness and Rehab Centre for counselling but remained untraceable since November 5"
+      },
+      {
+        "claim": "family accused centre of negligence",
+        "quote": "Wotey's family accused the centre of negligence"
+      },
+      {
+        "claim": "OWS president Wanggo Lowang made allegations",
+        "quote": "OWS president Wanggo Lowang alleged that the centre admitted Wotey without his family's consent"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest in Tirap district relates to the disappearance of Nali Wotey, who was admitted to a rehab centre but went missing since November 5, with his family accusing the centre of negligence and demanding legal action.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

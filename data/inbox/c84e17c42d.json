@@ -1,0 +1,47 @@
+{
+  "id": "c84e17c42d",
+  "url": "https://www.ndtv.com/india-news/12-hour-bandh-over-teacher-shortage-in-arunachals-longding-district-12443823",
+  "title": "12-Hour Bandh Over Teacher Shortage In Arunachal's Longding District",
+  "outlet": "NDTV",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Teachers in Arunachal Pradesh's Longding district staged a 12-hour strike over shortages of staff, prompting a protest by the district's education committee.",
+    "facts": [
+      {
+        "claim": "Teachers in Arunachal Pradesh's Longding district staged a 12-hour strike over shortages of staff",
+        "quote": "12-Hour Bandh Over Teacher Shortage In Arunachal's Longding District"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "65c17b3194",
+  "url": "https://www.hindustantimes.com/india-news/omar-abdullah-questions-protests-over-nlu-assures-parity-at-jammu-campus-101796827565269.html",
+  "title": "Omar Abdullah questions protests over NLU, assures parity at Jammu campus",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Omar Abdullah"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2211,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Jammu and Kashmir Chief Minister Omar Abdullah assured students that the proposed National Law University satellite campus in Jammu would offer equal education quality and degrees as the main campus in Budgam, addressing protests by BJP legislators demanding a separate university for the region.",
+    "facts": [
+      {
+        "claim": "Jammu and Kashmir government notified establishment of NLU with headquarters in Budgam and satellite campus in Jammu",
+        "quote": "The Jammu and Kashmir government on November 28 notified the establishment of the NLU, with its headquarters and main campus in central Kashmir's Budgam district and a satellite campus in Jammu."
+      },
+      {
+        "claim": "BJP Legislative Party staged protest demanding separate NLU for Jammu",
+        "quote": "The BJP Legislative Party on Monday staged a protest outside the Civil Secretariat in Jammu, demanding the establishment of a separate NLU for the region."
+      },
+      {
+        "claim": "Chief Minister Omar Abdullah assured no compromise on education quality or infrastructure at Jammu campus",
+        "quote": "Why is there such an outcry? There is no need for it. We will have a university campus here (in Jammu), where the same courses offered at the main campus will be taught. There will be no difference between the degrees awarded by the two campuses. There will be no difference in the quality of education or teaching at either campus,"
+      },
+      {
+        "claim": "Infrastructure at Jammu campus will be at par with main campus",
+        "quote": "He said the infrastructure will be at par with the main campus, and there will be no discrimination in this regard."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Jammu and Kashmir government established a National Law University with headquarters in Budgam and a satellite campus in Jammu, addressing demands by BJP legislators for a separate university for the region.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Kashmir Chief Minister Omar Abdullah” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

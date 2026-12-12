@@ -1,0 +1,47 @@
+{
+  "id": "876d1a9beb",
+  "url": "https://indianexpress.com/article/cities/chandigarh/kangana-ranaut-manali-home-fir-delimitation-protest-11002802/",
+  "title": "Gate jumped, eggs hurled: FIR over protest at Kangana Ranaut’s Manali home",
+  "outlet": "The Indian Express",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protesters at Kangana Ranaut's Manali home were accused of jumping gates and hurling eggs, leading to an FIR.",
+    "facts": [
+      {
+        "claim": "Protesters at Kangana Ranaut's Manali home were accused of jumping gates and hurling eggs",
+        "quote": "Gate jumped, eggs hurled: FIR over protest at Kangana Ranaut’s Manali home"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

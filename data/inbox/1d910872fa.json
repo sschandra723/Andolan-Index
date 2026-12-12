@@ -1,0 +1,58 @@
+{
+  "id": "1d910872fa",
+  "url": "https://www.freepressjournal.in/india/delimitation-womens-reservation-bills-introduced-in-rajasthan-assembly-amid-youth-congress-protest",
+  "title": "Delimitation & Women's Reservation Bills Introduced In Rajasthan Assembly Amid Youth Congress Protest",
+  "outlet": "Free Press Journal",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [
+    "youth-congress-meta-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2728,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Youth Congress workers protested in Jaipur against Rajasthan's introduction of delimitation and women's reservation bills, attempting to march to BJP headquarters and defacing a cabinet minister's residence with black paint.",
+    "facts": [
+      {
+        "claim": "Constitutional amendment bills related to delimitation and women's reservation were introduced in the Rajasthan Legislative Assembly",
+        "quote": "Constitutional amendment bills related to delimitation and women's reservation were introduced in the Rajasthan Legislative Assembly on Wednesday."
+      },
+      {
+        "claim": "Youth Congress workers attempted to march towards the BJP headquarters",
+        "quote": "Youth Congress workers took to the streets against the proposed legislation, attempted to march towards the BJP headquarters and defaced the residence of a state minister with black paint."
+      },
+      {
+        "claim": "Youth Congress workers defaced Cabinet Minister Avinash Gehlot's residence with black paint",
+        "quote": "Youth Congress workers had targeted the official residence of Cabinet Minister Avinash Gehlot. They smeared black paint outside the bungalow and wrote '850' in black on its exterior as a mark of protest."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Rajasthan government introduced delimitation and women's reservation bills, prompting Youth Congress protest against the legislation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "6 outlets in the last 48 hours."
+  }
+}

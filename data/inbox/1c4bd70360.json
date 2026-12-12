@@ -1,0 +1,74 @@
+{
+  "id": "1c4bd70360",
+  "url": "https://timesofindia.indiatimes.com/india/evening-news-wrap-stones-protests-and-scuffles-spanish-commentators-spark-gukesh-row-and-more/articleshow/136561571.cms",
+  "title": "Evening news wrap: Stones, protests and scuffles; Spanish commentators spark Gukesh row and more",
+  "outlet": "Times of India",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3254,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protests erupted in Ayodhya over SP chief Akhilesh Yadav's visit to Ram Lalla and Hanumangarhi temples, leading to clashes with police. Spanish commentators sparked controversy over racially insensitive remarks during D Gukesh's chess match.",
+    "facts": [
+      {
+        "claim": "Protests erupted in Ayodhya over SP chief Akhilesh Yadav's visit to the Ram Lalla and Hanumangarhi temples",
+        "quote": "Protests erupted in Ayodhya over SP chief Akhilesh Yadav’s visit to the Ram Lalla and Hanumangarhi temples"
+      },
+      {
+        "claim": "Priests and seers staged demonstrations against his visit to Hanumangarhi temple",
+        "quote": "Priests and seers staged demonstrations against his visit to Hanumangarhi temple"
+      },
+      {
+        "claim": "Mahant Raju Das and his supporters were also present at the protest site",
+        "quote": "Mahant Raju Das and his supporters were also present at the protest site"
+      },
+      {
+        "claim": "D Gukesh kept his bid to defend the World Championship title on track with a hard-fought win over Javokhir Sindarov in the 11th game of the 2026 FIDE World Chess Championship",
+        "quote": "D Gukesh kept his bid to defend the World Championship title on track with a hard-fought win over Javokhir Sindarov in the 11th game of the 2026 FIDE World Chess Championship"
+      },
+      {
+        "claim": "Clips from the live broadcast have since gone viral on social media, with viewers accusing commentators Luis Fernandez Siles and Carlos Matamoros of making racially insensitive remarks about Gukesh and Indians",
+        "quote": "Clips from the live broadcast have since gone viral on social media, with viewers accusing commentators Luis Fernandez Siles and Carlos Matamoros of making racially insensitive remarks about Gukesh and Indians"
+      },
+      {
+        "claim": "Congress MP Pawan Khera shared a post on X featuring two photographs that purportedly highlighted a difference in PM Modi's appearance",
+        "quote": "Congress MP Pawan Khera shared a post on X featuring two photographs that purportedly highlighted a difference in PM Modi's appearance"
+      },
+      {
+        "claim": "If it is true that Modi tans his skin before visiting Tamil Nadu, it is racist, deeply insulting and utterly disgraceful",
+        "quote": "If it is true that Modi tans his skin before visiting Tamil Nadu, it is racist, deeply insulting and utterly disgraceful"
+      },
+      {
+        "claim": "Tamil Nadu Congress president Manickam Tagore alleged that DMK leaders made Sonia Gandhi wait for more than two hours when she visited chief minister MK Stalin to seek his support against the Centre's delimitation Bill in Parliament",
+        "quote": "Tamil Nadu Congress president Manickam Tagore alleged that DMK leaders made Sonia Gandhi wait for more than two hours when she visited chief minister MK Stalin to seek his support against the Centre's delimitation Bill in Parliament"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protests in Ayodhya over SP chief's temple visit and controversy around Spanish commentators' remarks during chess match.",
+    "confidence": 0.8,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

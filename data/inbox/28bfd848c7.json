@@ -1,0 +1,58 @@
+{
+  "id": "28bfd848c7",
+  "url": "https://www.hindustantimes.com/cities/delhi-news/dda-yet-to-demarcate-protest-site-at-delhis-cbd-ground-two-months-after-centres-approval-101796868693439.html",
+  "title": "DDA yet to demarcate protest site at Delhi's CBD Ground, two months after Centre's approval",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jantar Mantar"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5272,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "The Delhi Development Authority has not yet demarcated a specific land parcel at CBD Ground in east Delhi for protests, two months after the Centre designated it as an alternative protest site following Jantar Mantar's de-notification.",
+    "facts": [
+      {
+        "claim": "The Delhi Development Authority is yet to identify and demarcate the specific parcel of land at east Delhi’s CBD Ground that will serve as a venue for protests and demonstrations",
+        "quote": "The Delhi Development Authority (DDA) is yet to identify and demarcate the specific parcel of land at east Delhi’s CBD Ground that will serve as a venue for protests and demonstrations, two months after the Centre designated it as one of three alternative sites following the de-notification of Jantar Mantar as a designated protest site."
+      },
+      {
+        "claim": "A DDA letter dated October 16, addressed to the Shahdara deputy commissioner of police (DCP), said vacant land parcels of varying sizes were available at CBD Ground in Shahdara, but none had been earmarked as a designated protest site in the existing layout plan",
+        "quote": "A DDA letter dated October 16, addressed to the Shahdara deputy commissioner of police (DCP), said vacant land parcels of varying sizes were available at CBD Ground in Shahdara, but none had been earmarked as a designated protest site in the existing layout plan."
+      },
+      {
+        "claim": "The DDA’s Horticulture, Urban Planning and Works (HUPW) wing will undertake the physical demarcation, measurement and preparation of a site plan once a suitable parcel is identified",
+        "quote": "The DDA’s Horticulture, Urban Planning and Works (HUPW) wing will undertake the physical demarcation, measurement and preparation of a site plan once a suitable parcel is identified."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Centre designated CBD Ground as an alternative protest site after Jantar Mantar was de-notified as a designated protest venue, following a standing order by Delhi Police commissioner Anurag Kumar.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The Delhi Development Authority (DDA) is yet to identify and demarcate the speci”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

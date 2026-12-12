@@ -1,0 +1,66 @@
+{
+  "id": "93d226b702",
+  "url": "https://www.hindustantimes.com/cities/delhi-news/lawyers-protest-at-delhi-s-karkardooma-court-against-new-traffic-challan-mechanism-101796984994289.html",
+  "title": "Lawyers protest at Delhi's Karkardooma court against new traffic challan mechanism",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2242,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Lawyers in Delhi protested against a new traffic challan mechanism that shifts adjudication of contested challans from judicial courts to government officials, demanding restoration to regular courts.",
+    "facts": [
+      {
+        "claim": "Lawyers staged a protest at Karkardooma court complex in Delhi against new traffic challan mechanism",
+        "quote": "Lawyers on Friday staged a protest at the Karkardooma court complex in east Delhi against the new traffic challan mechanism introduced through an amendment to the Central Motor Vehicles Rules, 1989."
+      },
+      {
+        "claim": "They demanded adjudication of contested challans be restored to regular judicial courts",
+        "quote": "They demanded that the adjudication of contested challans be restored to regular judicial courts."
+      },
+      {
+        "claim": "The protest was called by Shahdara Bar Association",
+        "quote": "Following a protest call given by the Shahdara Bar Association , lawyers assembled outside the New Court Building"
+      },
+      {
+        "claim": "The bar body opposed transferring adjudication to executive and departmental authorities",
+        "quote": "The bar body opposed the transfer of adjudication of contested traffic challans from judicial magistrates to executive and departmental authorities, including sub-divisional magistrates, executive magistrates and other government officers."
+      },
+      {
+        "claim": "The amendment requires 50% pre-deposit if challenging a challan",
+        "quote": "The amendment also mandates a 50 per cent pre-deposit of the challan amount if a person seeks to approach a competent court as the designated authority has rejected their challenge."
+      },
+      {
+        "claim": "The bar body called the pre-deposit requirement an unreasonable impediment to justice",
+        "quote": "The pre-deposit requirement is an unreasonable impediment to judicial remedy, the association said, arguing that it could adversely affect ordinary citizens' access to justice."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of ongoing legal and administrative disputes over traffic challan adjudication mechanisms in Delhi, with lawyers arguing the amendment undermines judicial independence and access to justice.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "c4ff628e1d",
+  "url": "https://www.ctvnews.ca/video/2026/12/11/indian-pm-modi-set-to-meet-pm-carney-as-toronto-rally-attract-crowds-of-protesters/",
+  "title": "Indian PM Modi set to meet PM Carney as Toronto rally attract crowds of protesters",
+  "outlet": "CTV News",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 254,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Indian Prime Minister Narendra Modi is scheduled to meet with Canadian Prime Minister Mark Carney ahead of trade talks, while Toronto rallies attract large crowds of protesters.",
+    "facts": [
+      {
+        "claim": "Indian PM Modi set to meet PM Carney",
+        "quote": "Indian PM Modi set to meet PM Carney"
+      },
+      {
+        "claim": "Toronto rally attract crowds of protesters",
+        "quote": "Toronto rally attract crowds of protesters"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "name “Canadian Prime Minister Mark Carney” in the summary does not appear in the article",
+        "name “Indian Prime Minister Narendra Modi” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

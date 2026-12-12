@@ -1,0 +1,56 @@
+{
+  "id": "f0f5986e8f",
+  "url": "https://www.outlookindia.com/national/imran-khan-leave-india-notice-bombay-high-court-january-4-2027-sir-protest-oci-apology",
+  "title": "Imran Khan 'Leave India' Notice: Bombay HC Extends Relief Till January 4 After Actor's Apology",
+  "outlet": "Outlook India",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=SIR"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2916,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "The Bombay High Court extended interim protection for Imran Khan against a 'Leave India' notice issued by the FRRO until January 4, following his alleged participation in a protest against the Special Intensive Revision (SIR) of electoral rolls.",
+    "facts": [
+      {
+        "claim": "The Bombay High Court extended interim protection against the FRRO's 'Leave India' notice until 4 January",
+        "quote": "- The Bombay High Court extended interim protection against the FRRO's 'Leave India' notice until 4 January, when the matter will be heard next."
+      },
+      {
+        "claim": "Khan, a US citizen and OCI cardholder, has filed an apology and affidavit over an alleged SIR protest in Mumbai",
+        "quote": "- Khan, a US citizen and OCI cardholder, has filed an apology and affidavit over an alleged SIR protest in Mumbai, while the Centre calls the notice lawful."
+      },
+      {
+        "claim": "The court asked Maharashtra for an update on the FIR and gave Khan time to reply to the Centre's affidavit",
+        "quote": "The court asked Khan to file his reply to the Centre's affidavit. It also asked the Maharashtra government to file an affidavit on the status of the FIR against the actor"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The court extended interim protection for Imran Khan against a 'Leave India' notice issued by the FRRO until January 4, following his alleged participation in a protest against the Special Intensive Revision (SIR) of electoral rolls.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

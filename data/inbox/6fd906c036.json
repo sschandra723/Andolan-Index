@@ -1,0 +1,62 @@
+{
+  "id": "6fd906c036",
+  "url": "https://scroll.in/latest/1097659/canadian-pm-mark-carney-will-not-attend-modis-diaspora-event-amid-pushback",
+  "title": "Canadian PM Mark Carney will not attend Modi’s diaspora event amid pushback",
+  "outlet": "Scroll.in",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3615,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Canadian Prime Minister Mark Carney will not attend Narendra Modi's diaspora event in Toronto due to criticism from Canadian Opposition leaders and Sikh community groups, who argue it normalizes relations with India despite past allegations of Indian government involvement in violent crimes against Sikhs.",
+    "facts": [
+      {
+        "claim": "Canadian Prime Minister Mark Carney will not attend his Indian counterpart Narendra Modi’s diaspora event in Toronto on Friday",
+        "quote": "Canadian Prime Minister Mark Carney will not attend his Indian counterpart Narendra Modi’s diaspora event in Toronto on Friday, CTV News reported."
+      },
+      {
+        "claim": "The event is expected to be attended by 30,000 persons",
+        "quote": "which is expected to be attended by 30,000 persons."
+      },
+      {
+        "claim": "Marit Stiles, the Opposition leader in Ontario, urged Carney to skip Modi’s rally",
+        "quote": "On Wednesday, Marit Stiles, the Opposition leader in Ontario, had said that “sharing that stage sends the wrong message to Canadians, and above all to Sikh Canadians\"."
+      },
+      {
+        "claim": "The Canadian Police linked agents of the Modi government to homicides, extortion and other violent crime on Canadian soil",
+        "quote": "Stiles said that the Canadian Police had publicly linked agents of the Modi government to homicides, extortion and other violent crime on Canadian soil, citing the 2023 killing of Khalistani separatist leader Hardeep Singh Nijjar in Surrey."
+      },
+      {
+        "claim": "Nijjar was the head of the Khalistan Tiger Force, a designated terrorist outfit in India",
+        "quote": "Nijjar was an advocate for Khalistan, an independent Sikh nation sought by some groups. He was the head of the Khalistan Tiger Force, which is a designated terrorist outfit in India."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

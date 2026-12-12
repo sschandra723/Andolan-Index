@@ -1,0 +1,63 @@
+{
+  "id": "253999e435",
+  "url": "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864",
+  "title": "SP MLA votes in favour as Uttar Pradesh Assembly ratifies delimitation bill amid Opposition protests",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1432,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Uttar Pradesh Assembly ratified the delimitation bill increasing its legislative strength from 403 to 605 members and Lok Sabha seats from 80 to 120 amid opposition protests, with one SP legislator voting in favor despite party opposition.",
+    "facts": [
+      {
+        "claim": "Uttar Pradesh Assembly ratified the delimitation bill",
+        "quote": "The Uttar Pradesh Assembly on Saturday ratified the Constitution (132nd Amendment) Bill 2026 linked to the delimitation and 33 per cent reservation for women in legislature by a voice-vote amid Opposition protests"
+      },
+      {
+        "claim": "The bill increases legislative strength from 403 to 605 members",
+        "quote": "The strength of the Uttar Pradesh Assembly would rise from the existing 403 to 605"
+      },
+      {
+        "claim": "The bill increases Lok Sabha seats from 80 to 120",
+        "quote": "the Lok Sabha seats would increase from 80 to 120 after the Bill came into force"
+      },
+      {
+        "claim": "One SP legislator voted in favor despite party opposition",
+        "quote": "SP member Swami Omvesh, however, did not join his party in the walk out and supported the resolution"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Uttar Pradesh Assembly passed the delimitation bill to expand its legislative strength and Lok Sabha seats, with one SP legislator defying party line to support the bill despite opposition protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "6 outlets in the last 48 hours."
+  }
+}

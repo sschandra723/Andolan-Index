@@ -1,0 +1,64 @@
+{
+  "id": "65bfec1cb1",
+  "url": "https://timesofindia.indiatimes.com/education/news/nsui-protests-against-delhi-university-land-allotment-for-maurice-nagar-police-station-demands-hostels-for-students/articleshow/136658685.cms",
+  "title": "NSUI protests against Delhi University land allotment for Maurice Nagar Police Station, demands hostels for students",
+  "outlet": "The Times of India",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4621,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "NSUI protested at Delhi University against allotting 2,500 sq m of land for Maurice Nagar Police Station, demanding instead to use it for student hostels amid accommodation shortages.",
+    "facts": [
+      {
+        "claim": "NSUI staged a protest outside Delhi University's Vice-Chancellor's office",
+        "quote": "Members of the National Students’ Union of India (NSUI) staged a protest outside the Vice-Chancellor’s office at Delhi University (DU)"
+      },
+      {
+        "claim": "NSUI opposed the proposed allotment of 2,500 square metres of university land in Reids Line for Maurice Nagar Police Station",
+        "quote": "The proposed allotment of 2,500 square metres of land in Reids Line has triggered opposition from NSUI members, who questioned the university administration’s decision to earmark institutional land for the Maurice Nagar Police Station."
+      },
+      {
+        "claim": "NSUI demanded the university withdraw the land allotment and use it for student hostels",
+        "quote": "The protesting students demanded that the university administration withdraw the proposed land allotment and instead utilise the available space to strengthen student infrastructure, particularly hostel facilities."
+      },
+      {
+        "claim": "NSUI argued that university land should prioritize student welfare over police construction",
+        "quote": "NSUI maintained that university land should primarily serve academic requirements and student welfare rather than being diverted for the construction of a police establishment."
+      },
+      {
+        "claim": "NSUI raised concerns about security deployment and alleged lathi-charge",
+        "quote": "According to the protest account, security personnel allegedly resorted to using lathis to stop the protesting students, triggering further resentment among NSUI members."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "NSUI is demanding Delhi University prioritize student accommodation over land allotment for police infrastructure amid ongoing housing shortages.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Members of the National Students’ Union of India (NSUI) staged a protest outside”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

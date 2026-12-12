@@ -1,0 +1,47 @@
+{
+  "id": "df93bedc55",
+  "url": "https://www.ndtv.com/india-news/4-rajasthan-women-threaten-suicide-over-kidney-failure-after-c-sections-12437201",
+  "title": "4 Women Suffer Kidney Failures After C-Section, Threaten To Burn Self",
+  "outlet": "NDTV",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Women in India threatened to burn themselves after suffering kidney failures from C-sections, according to a headline.",
+    "facts": [
+      {
+        "claim": "Women in India threatened to burn themselves after suffering kidney failures from C-sections",
+        "quote": "4 Women Suffer Kidney Failures After C-Section, Threaten To Burn Self"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "0d51fccdf5",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-skm-protests-outside-cm-s-sangrur-house-over-sugarcane-rates-loan-waivers-101797017779666.html",
+  "title": "Punjab: SKM protests outside CM’s Sangrur house over sugarcane rates, loan waivers",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": "farmers-india-us-trade-2026",
+  "score": 2.0,
+  "matched": [
+    "=SKM",
+    "farmers"
+  ],
+  "alternatives": [
+    "haryana-sugarcane-2026",
+    "karnataka-sugarcane-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2611,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Punjab farmers protest outside CM's Sangrur residence demanding ₹500 per quintal sugarcane rate, loan waivers, and mill relief amid claims the state's current price is lower than Uttar Pradesh's and cooperative loan settlements remain unfulfilled.",
+    "facts": [
+      {
+        "claim": "Punjab farmers protest outside CM's Sangrur residence",
+        "quote": "Members of the Samyukt Kisan Morcha (SKM) held a protest outside chief minister Bhagwant Mann’s residence in Sangrur on Friday"
+      },
+      {
+        "claim": "demanding a rate of ₹500 per quintal for sugarcane",
+        "quote": "demanding a rate of ₹500 per quintal for sugarcane"
+      },
+      {
+        "claim": "a one-time loan settlement scheme",
+        "quote": "a one-time loan settlement scheme"
+      },
+      {
+        "claim": "mill-related relief",
+        "quote": "mill-related relief"
+      },
+      {
+        "claim": "the state government had promised a sugarcane rate higher than any other state",
+        "quote": "the state government had promised a sugarcane rate higher than any other state"
+      },
+      {
+        "claim": "Uttar Pradesh was offering more",
+        "quote": "Uttar Pradesh was offering more"
+      },
+      {
+        "claim": "Punjab’s 2026–27 state advised price (SAP) set at ₹431 a quintal",
+        "quote": "Punjab’s 2026–27 state advised price (SAP) set at ₹431 a quintal"
+      },
+      {
+        "claim": "up ₹15 from ₹416 and ₹1 above Haryana’s ₹430",
+        "quote": "up ₹15 from ₹416 and ₹1 above Haryana’s ₹430"
+      },
+      {
+        "claim": "the promised settlement scheme for cooperative bank loans had not been implemented",
+        "quote": "the promised settlement scheme for cooperative bank loans had not been implemented"
+      },
+      {
+        "claim": "Farmers are willing to clear dues, but need interest relaxations",
+        "quote": "Farmers are willing to clear dues, but need interest relaxations"
+      },
+      {
+        "claim": "Punjab’s rate remains at ₹431 per quintal while Uttar Pradesh offers ₹450 per quintal for early-maturing cane varieties",
+        "quote": "Punjab’s rate remains at ₹431 per quintal while Uttar Pradesh offers ₹450 per quintal for early-maturing cane varieties"
+      },
+      {
+        "claim": "deductions by private mills hurt growers and shrink acreage under sugarcane",
+        "quote": "deductions by private mills hurt growers and shrink acreage under sugarcane"
+      },
+      {
+        "claim": "driving down output and pushing retail sugar prices higher",
+        "quote": "driving down output and pushing retail sugar prices higher"
+      },
+      {
+        "claim": "called for restoring power to the Nawanshahr cooperative sugar mill",
+        "quote": "called for restoring power to the Nawanshahr cooperative sugar mill"
+      },
+      {
+        "claim": "clearing ₹28 crore in pending dues to the Phagwara mill for 2020-21",
+        "quote": "clearing ₹28 crore in pending dues to the Phagwara mill for 2020-21"
+      },
+      {
+        "claim": "the government must guarantee the assured MSP purchase of alternative crops",
+        "quote": "the government must guarantee the assured MSP purchase of alternative crops"
+      },
+      {
+        "claim": "establish agro-based industries",
+        "quote": "establish agro-based industries"
+      },
+      {
+        "claim": "Sugar mills should be run",
+        "quote": "Sugar mills should be run"
+      },
+      {
+        "claim": "the government must guarantee the assured MSP purchase of alternative crops",
+        "quote": "the government must guarantee the assured MSP purchase of alternative crops"
+      },
+      {
+        "claim": "Sangrur deputy superintendent of police Dalbir Singh said the protest started around 12.30pm and continued till 3pm",
+        "quote": "Sangrur deputy superintendent of police Dalbir Singh said the protest started around 12.30pm and continued till 3pm"
+      },
+      {
+        "claim": "the farmers met with the deputy commissioner before the protest",
+        "quote": "the farmers met with the deputy commissioner before the protest"
+      },
+      {
+        "claim": "The DC assured farmers that she would forward their demands to the government",
+        "quote": "The DC assured farmers that she would forward their demands to the government"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab farmers demand higher sugarcane prices and loan waivers amid claims the state's current price is lower than Uttar Pradesh's and cooperative loan settlements remain unfulfilled.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "21/22",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Punjab’s 2026–27 state advised price (SAP) set at ₹431 a quintal”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

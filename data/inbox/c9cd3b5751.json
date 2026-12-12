@@ -1,0 +1,58 @@
+{
+  "id": "c9cd3b5751",
+  "url": "https://www.hindustantimes.com/india-news/trains-roads-blocked-tyres-burnt-odisha-observes-bandh-over-42-hooch-deaths-bjd-makes-non-negotiable-demands-101796785306853.html",
+  "title": "Roads blocked, tyres burnt: Odisha observes bandh called by BJD over 42 hooch deaths; party makes ‘non-negotiable’ demands",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Odisha's BJD called an eight-hour bandh to protest 42 deaths from poisonous liquor, demanding excise minister resignation and ₹25 lakh per family compensation.",
+    "facts": [
+      {
+        "claim": "BJD called an eight-hour bandh",
+        "quote": "Odisha's Opposition Biju Janata Dal (BJD) called an eight-hour bandh from 6am to 2pm on Wednesday to protest the deaths of 42 people caused by the consumption of poisonous liquor in Balasore's Simulia area."
+      },
+      {
+        "claim": "42 deaths from poisonous liquor",
+        "quote": "deaths of 42 people caused by the consumption of poisonous liquor in Balasore's Simulia area"
+      },
+      {
+        "claim": "demanding excise minister resignation",
+        "quote": "Led by former chief minister Naveen Patnaik, the BJD has demanded the resignation of excise minister Prithviraj Harichandan"
+      },
+      {
+        "claim": "₹25 lakh per family compensation",
+        "quote": "Sahoo also demanded ₹25 lakh compensation for the families of those who died"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

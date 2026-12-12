@@ -1,0 +1,64 @@
+{
+  "id": "36fe65be68",
+  "url": "https://kashmirobserver.net/2026/12/07/jkpcc-workers-protest-against-amit-shahs-anti-minority-remarks-in-rs/",
+  "title": "JKPCC Workers Protest Against Amit Shah’s ‘Anti-Minority’ Remarks in RS",
+  "outlet": "Kashmir Observer",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jammu and Kashmir Pradesh Congress"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 986,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "JKPCC workers protested against Union Home Minister Amit Shah's alleged anti-minority remarks in Rajya Sabha, demanding an apology.",
+    "facts": [
+      {
+        "claim": "JKPCC workers held a protest against Union Home Minister Amit Shah for his alleged anti-minority remarks in Rajya Sabha",
+        "quote": "Srinagar- Jammu and Kashmir Pradesh Congress Committee workers on Monday held a protest here against Union Home Minister Amit Shah for his alleged anti-minority remarks in the Rajya Sabha recently."
+      },
+      {
+        "claim": "The Congress workers assembled at the PCC headquarters at Maulana Azad Road and tried to move onto the road but were stopped by police",
+        "quote": "The Congress workers assembled at the PCC headquarters at Maulana Azad Road and tried to move onto the road but were stopped by a posse of police personnel."
+      },
+      {
+        "claim": "The protestors raised slogans against the Home Minister for his alleged anti-minority remarks and demanded an apology from him",
+        "quote": "The protestors raised slogans against the Home Minister for his alleged anti-minority remarks and demanded an apology from him."
+      },
+      {
+        "claim": "Shah used the term 'kathmulla' against Muslims while mounting a sharp attack on the Congress in the Rajya Sabha over alleged appeasement in the Shah Bano case",
+        "quote": "Shah on Thursday used the term \"kathmulla\" against Muslims while mounting a sharp attack on the Congress in the Rajya Sabha over alleged appeasement in the Shah Bano case"
+      },
+      {
+        "claim": "The BJP has slammed the Congress over its objection to the use of the word 'kathmulla' by Shah in Parliament",
+        "quote": "The BJP has slammed the Congress over its objection to the use of the word \"kathmulla\" by Shah in Parliament, pointing out that former prime minister Jawaharlal Nehru had also used the term in the House."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of the J&K statehood movement, where the Congress and other groups have been protesting the Centre's failure to restore J&K's statehood since 2019.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

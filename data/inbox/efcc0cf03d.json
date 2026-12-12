@@ -1,0 +1,69 @@
+{
+  "id": "efcc0cf03d",
+  "url": "https://factly.in/an-old-video-of-a-protest-against-chandrashekhar-azad-over-the-waqf-bill-is-falsely-linked-to-the-delimitation-bill/",
+  "title": "An old video of a protest against Chandrashekhar Azad over the Waqf Bill is falsely linked to the Delimitation Bill",
+  "outlet": "Factly",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2633,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "A viral video falsely claims Muslim protesters accused Chandrashekhar Azad of RSS links for supporting the Delimitation Bill, but it actually shows 20 Oct 2024 protests over the Waqf Amendment Bill.",
+    "facts": [
+      {
+        "claim": "A video shows members of the Muslim community protesting against Chandrashekhar Azad and raising \"Go Back\" slogans, accusing him of having links with the RSS for supporting the Delimitation Bill.",
+        "quote": "Claim: A video shows members of the Muslim community protesting against Chandrashekhar Azad and raising \"Go Back\" slogans, accusing him of having links with the RSS for supporting the Delimitation Bill."
+      },
+      {
+        "claim": "The viral video dates back to 20 October 2024 and shows an incident at Jantar Mantar in Delhi, where some people protested against Chandrashekhar Azad during his speech on the Waqf Amendment Bill, accusing him of politicising the issue.",
+        "quote": "The viral video dates back to 20 October 2024 and shows an incident at Jantar Mantar in Delhi, where some people protested against Chandrashekhar Azad during his speech on the Waqf Amendment Bill, accusing him of politicising the issue."
+      },
+      {
+        "claim": "We found no credible media reports of Muslim community members physically protesting against Chandrashekhar Azad or chanting \"Go Back\" slogans against him over the Delimitation Bill.",
+        "quote": "We found no credible media reports of Muslim community members physically protesting against Chandrashekhar Azad or chanting \"Go Back\" slogans against him over the Delimitation Bill."
+      },
+      {
+        "claim": "On 20 October 2024, Chandrashekhar Azad attended a protest organised by the Delhi unit of the Azad Samaj Party at Jantar Mantar against the Waqf Amendment Bill.",
+        "quote": "According to these reports, on 20 October 2024, Chandrashekhar Azad attended a protest organised by the Delhi unit of the Azad Samaj Party at Jantar Mantar against the Waqf Amendment Bill."
+      },
+      {
+        "claim": "During his speech, he criticised the government over the Bill. Following this, some people tried to stop him from speaking, accusing him of politicising the issue. They also raised \"Go Back\" slogans against him.",
+        "quote": "During his speech, he criticised the government over the Bill. Following this, some people tried to stop him from speaking, accusing him of politicising the issue. They also raised \"Go Back\" slogans against him."
+      },
+      {
+        "claim": "Reacting to the incident, Azad said that such opposition is common when someone raises issues concerning people’s rights.",
+        "quote": "Reacting to the incident, Azad said that such opposition is common when someone raises issues concerning people’s rights."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Delimitation Bill protests in Delhi involve opposition to the Centre's bills to expand the Lok Sabha to as many as 850 seats, redraw constituencies and bring in 33% reservation for women.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "10 outlets in the last 48 hours."
+  }
+}

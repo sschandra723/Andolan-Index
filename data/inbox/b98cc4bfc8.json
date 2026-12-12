@@ -1,0 +1,64 @@
+{
+  "id": "b98cc4bfc8",
+  "url": "https://www.thehindu.com/news/national/kerala/cuk-student-approaches-kerala-hc-challenging-denial-of-library-services-hostel-accommodation/article71796820.ece",
+  "title": "CUK student approaches Kerala HC challenging denial of library services, hostel accommodation",
+  "outlet": "The Hindu",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Vande Mataram"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2347,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A CUK postgraduate student approached Kerala High Court to restore hostel and library access after being denied services and expelled from accommodation without notice, claiming the actions were based on a Proctor's ID Note related to a library incident and prior suspension over a Vande Mataram protest.",
+    "facts": [
+      {
+        "claim": "CUK postgraduate student approached Kerala High Court for hostel and library access restoration",
+        "quote": "S. Syed Ali, a postgraduate student at the Central University of Kerala (CUK), Kasaragod, has approached the Kerala High Court seeking restoration of his hostel accommodation and library access."
+      },
+      {
+        "claim": "Student was prohibited from library use on November 13",
+        "quote": "on November 13, he, along with other students, was prohibited from using the library, for allegedly occupying the first-floor area designated for PhD students."
+      },
+      {
+        "claim": "Hostel accommodation was cancelled without notice",
+        "quote": "On that evening, Mr. Ali’s hostel accommodation near the campus was permanently cancelled without notice."
+      },
+      {
+        "claim": "Student claims actions were based on a Proctor's ID Note",
+        "quote": "He stated that both the hostel cancellation order and denial of library services were based on a \"Proctor’s ID Note\", which was not disclosed to him."
+      },
+      {
+        "claim": "Student was suspended earlier over Vande Mataram protest",
+        "quote": "He further stated that he had been suspended earlier in connection with the students’ protest against the 150th anniversary of Vande Mataram."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The student is part of the Kerala LPS T rank holders' protest movement that has been ongoing since July 2026, demanding delayed appointments after the state PSC's rank list for lower primary school teachers was released.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

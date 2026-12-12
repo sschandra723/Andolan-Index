@@ -1,0 +1,47 @@
+{
+  "id": "932306a854",
+  "url": "https://www.indiatvnews.com/entertainment/news/imran-khan-leave-india-case-bombay-hc-seeks-maharashtra-government-s-report-on-protest-fir-2026-12-07-1061304",
+  "title": "Imran Khan 'Leave India' case: Bombay HC seeks Maharashtra government's report on protest FIR",
+  "outlet": "India TV News",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bombay High Court ordered Maharashtra government to provide report on protest-related FIR in Imran Khan's 'leave India' case.",
+    "facts": [
+      {
+        "claim": "Bombay High Court ordered Maharashtra government to provide report on protest-related FIR in Imran Khan's 'leave India' case",
+        "quote": "Imran Khan 'Leave India' case: Bombay HC seeks Maharashtra government's report on protest FIR"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

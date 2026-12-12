@@ -1,0 +1,64 @@
+{
+  "id": "b2d088991c",
+  "url": "https://www.indiatoday.in/india/uttarakhand/story/dehraduns-lakhwar-dam-protest-enters-day-25-as-villagers-demand-rehabilitation-compensation-and-jobs-ptag-3057273-2026-12-09",
+  "title": "Dehradun dam site protests enter day 25, anger mounts over rehabilitation delays",
+  "outlet": "India Today",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3402,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Displaced villagers and project workers have been sit-in at Dehradun's Lakhwar Dam site for 25 days, demanding rehabilitation, employment, compensation and labour protections after four years of delays.",
+    "facts": [
+      {
+        "claim": "sit-in entered 25th day",
+        "quote": "Tensions continued to rise at the Lakhwar Dam project site in Dehradun as a continuous sit-in by displaced villagers and project workers entered its 25th day on Tuesday, news agency Press Trust of India reported."
+      },
+      {
+        "claim": "rehabilitation delays",
+        "quote": "A key concern is the unresolved rehabilitation of Lohari, about 500 metres from the protest site. Villagers said that although a nearby dam has been completed and is generating significant power revenue, Lohari's rehabilitation remains incomplete four years after residents were moved on March 22, 2022."
+      },
+      {
+        "claim": "unfulfilled promises of employment",
+        "quote": "Residents also expressed frustration over unfulfilled promises of project-related employment."
+      },
+      {
+        "claim": "alleged police intimidation",
+        "quote": "The protesters accused the local administration of trying to end the peaceful agitation through what they described as 'colonial-era police-State tactics.'"
+      },
+      {
+        "claim": "detentions of protesters",
+        "quote": "Several villagers alleged that police detained protesters, including women and children, on Monday, PTI reported."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Displaced villagers and project workers have been sit-in at Dehradun's Lakhwar Dam site for 25 days, demanding rehabilitation, employment, compensation and labour protections after four years of delays.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The protesters accused the local administration of trying to end the peaceful ag”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

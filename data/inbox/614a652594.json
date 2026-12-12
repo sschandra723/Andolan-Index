@@ -1,0 +1,56 @@
+{
+  "id": "614a652594",
+  "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/10/sir-delimitation-twin-weapons-against-democracy-protesters-at-delhis-mandi-house",
+  "title": "SIR, delimitation ‘twin weapons’ against democracy: Protesters at Delhi's Mandi House",
+  "outlet": "The New Indian Express",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": "anti-sir-2026",
+  "score": 3.0,
+  "matched": [
+    "Special Intensive Revision",
+    "=SIR",
+    "electoral roll"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 958,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Protesters at Delhi's Mandi House warned that the Special Intensive Revision (SIR) of electoral rolls and delimitation bills could weaken democratic representation, calling for Gyanesh Kumar's resignation.",
+    "facts": [
+      {
+        "claim": "Protesters at Delhi's Mandi House warned that the Special Intensive Revision (SIR) of electoral rolls and delimitation bills could weaken democratic representation",
+        "quote": "A protest against the Special Intensive Revision (SIR) of electoral rolls and the delimitation bills was organised at Mandi House, Delhi on Thursday, with demonstrators warning that the two exercises could weaken democratic representation."
+      },
+      {
+        "claim": "Protesters called for Gyanesh Kumar's resignation",
+        "quote": "SFI members held up posters reading, \"If you have to ban 13 crore people from voting to win, you stole the election\", and demanding, \"Gyanesh Kumar must resign\"."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protesters organized by the People Against SIR campaign and joined by SFI, KYS, and Disha warn that SIR and delimitation bills could lead to electoral manipulation and gerrymandering.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

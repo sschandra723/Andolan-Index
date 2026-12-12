@@ -1,0 +1,61 @@
+{
+  "id": "21587361fe",
+  "url": "https://theprint.in/india/twin-weapons-against-democracy-protest-against-sir-delimitation-held-at-delhis-mandi-house/3122820/",
+  "title": "‘Twin weapons against democracy’: Protest against SIR, delimitation held at Delhi’s Mandi House",
+  "outlet": "The Print",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": "anti-sir-2026",
+  "score": 3.0,
+  "matched": [
+    "Special Intensive Revision",
+    "=SIR",
+    "electoral roll"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Protesters held demonstrations in Delhi's Mandi House against the Centre's delimitation bills that expand the Lok Sabha to 850 seats and redraw constituencies, as part of broader opposition to the government's electoral reforms.",
+    "facts": [
+      {
+        "claim": "delimitation bills",
+        "quote": "delimitation bills"
+      },
+      {
+        "claim": "expand the Lok Sabha to 850 seats",
+        "quote": "expand the Lok Sabha to as many as 850 seats"
+      },
+      {
+        "claim": "redraw constituencies",
+        "quote": "redraw constituencies"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Centre's delimitation bills passed the Lok Sabha on 1 December amid opposition protests in Parliament and on the street.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "8 outlets in the last 48 hours."
+  }
+}

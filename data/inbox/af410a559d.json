@@ -1,0 +1,92 @@
+{
+  "id": "af410a559d",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-farmers-labourers-protest-in-sirsa-seek-legal-msp-guarantee-101796842593338.html",
+  "title": "Haryana farmers, labourers protest in Sirsa; seek legal MSP guarantee",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2546,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Haryana farmers and agricultural labourers under Bharatiya Kisan Ekta (BKE) protested in Sirsa demanding legal MSP procurement guarantees, loan waivers, and other agricultural policy changes.",
+    "facts": [
+      {
+        "claim": "Haryana farmers and agricultural labourers under Bharatiya Kisan Ekta (BKE) protested in Sirsa",
+        "quote": "Hundreds of farmers and agricultural labourers under the banner of Bharatiya Kisan Ekta (BKE) took out a protest march in Sirsa on Wednesday"
+      },
+      {
+        "claim": "demanding a legal guarantee for procurement of all crops at minimum support price (MSP)",
+        "quote": "In the memorandum to the Prime Minister, the protesters demanded a legal guarantee for MSP-based procurement of all crops and fixation of crop prices in accordance with the recommendations of the Swaminathan Commission"
+      },
+      {
+        "claim": "complete loan waiver for farmers and agricultural labourers",
+        "quote": "They also sought a complete loan waiver for farmers and agricultural labourers and an increase in the Kisan Credit Card loan limit from ₹3 lakh to ₹5 lakh"
+      },
+      {
+        "claim": "withdrawal of the Electricity Amendment Bill-2025 and Seed Bill-2025",
+        "quote": "Other demands included withdrawal of the Electricity Amendment Bill-2025 and Seed Bill-2025"
+      },
+      {
+        "claim": "scrapping of prepaid electricity meters",
+        "quote": "scrapping of prepaid electricity meters"
+      },
+      {
+        "claim": "halt to trade agreements considered detrimental to farmers’ interests",
+        "quote": "a halt to trade agreements considered detrimental to farmers’ interests"
+      },
+      {
+        "claim": "effective implementation of the Pradhan Mantri Fasal Bima Yojana",
+        "quote": "effective implementation of the Pradhan Mantri Fasal Bima Yojana"
+      },
+      {
+        "claim": "fulfilment of the pending demands raised during the first and second phases of the farmers’ movement",
+        "quote": "fulfilment of the pending demands raised during the first and second phases of the farmers’ movement"
+      },
+      {
+        "claim": "permanent solution to crop damage caused by stray animals",
+        "quote": "In the memorandum to the CM, the protesters sought a permanent solution to crop damage caused by stray animals"
+      },
+      {
+        "claim": "daytime electricity supply for agricultural tubewells",
+        "quote": "They also demanded daytime electricity supply for agricultural tubewells, citing severe cold conditions and the threat posed by wild animals during night hours"
+      },
+      {
+        "claim": "restoration of the earlier canal water supply schedule",
+        "quote": "The union further demanded restoration of the earlier canal water supply schedule of two weeks of supply followed by one week of closure"
+      },
+      {
+        "claim": "construction of a new channel from the Ghaggar river to serve the Rori, Kalanwali, Odhan and Dabwali areas",
+        "quote": "construction of a new channel from the Ghaggar river to serve the Rori, Kalanwali, Odhan and Dabwali areas"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Haryana farmers and agricultural labourers under Bharatiya Kisan Ekta (BKE) are demanding legal MSP procurement guarantees, loan waivers, and other agricultural policy changes as part of their ongoing agitation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

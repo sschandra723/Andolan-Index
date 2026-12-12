@@ -1,0 +1,60 @@
+{
+  "id": "dad7af6f33",
+  "url": "https://www.greaterkashmir.com/pir-panjal/strike-hits-patient-care-at-gmc-rajouri-12875447",
+  "title": "Strike hits patient care at GMC Rajouri",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": "jk-gmc-staff-2026",
+  "score": 3.0,
+  "matched": [
+    "non-gazetted",
+    "recruitment rules",
+    "GMC Rajouri"
+  ],
+  "alternatives": [
+    "jk-statehood-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2257,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "jk-gmc-staff-2026",
+    "new_movement": null,
+    "summary": "Non-gazetted staff at GMC Rajouri have struck for 15 days, halting elective surgeries and other services, despite assurances from the Chief Minister and Chief Secretary.",
+    "facts": [
+      {
+        "claim": "Non-gazetted staff at GMC Rajouri have struck for 15 days",
+        "quote": "The ongoing strike by non-gazetted cadre employees of Government Medical College (GMC) Rajouri has severely affected patient care, with elective surgeries and several other hospital services bearing the brunt of the protest, which entered its 15th day."
+      },
+      {
+        "claim": "Halting elective surgeries and other services",
+        "quote": "According to official sources, around 10 to 15 elective surgeries are ordinarily conducted at GMC Rajouri every day. However, these scheduled procedures have remained suspended for the past fifteen days due to the strike, taking the estimated number of affected surgeries to around 150 or even more."
+      },
+      {
+        "claim": "Despite assurances from the Chief Minister and Chief Secretary",
+        "quote": "The employees have continued their agitation despite assurances given by Chief Minister Omar Abdullah during his visit to Rajouri and subsequent assurance by Chief Secretary Dr Sajjan Singh Yadav over their demand for notification of service recruitment rules."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Non-gazetted employees of GMC Rajouri have been on strike since 16 November demanding service recruitment rules, which the Chief Secretary has promised to address.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

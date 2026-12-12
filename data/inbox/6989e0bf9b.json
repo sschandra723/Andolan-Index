@@ -1,0 +1,54 @@
+{
+  "id": "6989e0bf9b",
+  "url": "https://www.indiatoday.in/india/video/rajendra-pal-gautams-jinnah-comment-sparks-political-uproar-in-up-ytvd-3059490-2026-12-11",
+  "title": "Rajendra Pal Gautam's jinnah remark causes political uproar in up with protests planned",
+  "outlet": "India Today",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1155,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Rajendra Pal Gautam, Congress's Uttar Pradesh in-charge, faced criticism after paying tribute to Muhammad Ali Jinnah during a speech in Mathura, later apologising as a slip of the tongue. The BJP condemned the remarks, accusing Congress of showing affinity to Pakistan and questioning Rahul Gandhi's silence.",
+    "facts": [
+      {
+        "claim": "Rajendra Pal Gautam, Congress's Uttar Pradesh in-charge, faced criticism after paying tribute to Muhammad Ali Jinnah during a speech in Mathura",
+        "quote": "Rajendra Pal Gautam, Congress's Uttar Pradesh in-charge, faced criticism after he paid tribute to Muhammad Ali Jinnah during a speech in Mathura, alongside other leaders like Mahatma Gandhi and Sardar Patel."
+      },
+      {
+        "claim": "later apologised, calling it a slip of the tongue",
+        "quote": "He later apologised, calling it a slip of the tongue."
+      },
+      {
+        "claim": "The Bharatiya Janata Party condemned the remarks, accusing Congress of showing affinity to Pakistan and questioning Rahul Gandhi's silence",
+        "quote": "The Bharatiya Janata Party condemned the remarks, accusing Congress of showing affinity to Pakistan and questioned Rahul Gandhi's silence."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress's Uttar Pradesh in-charge made a remark about Muhammad Ali Jinnah that caused political backlash, with BJP condemning the remarks and announcing nationwide protests for accountability.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

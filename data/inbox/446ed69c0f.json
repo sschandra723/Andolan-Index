@@ -1,0 +1,60 @@
+{
+  "id": "446ed69c0f",
+  "url": "https://www.greaterkashmir.com/srinagar/student-led-venture-from-dps-srinagar-wins-national-title-heads-to-international-competition-12874311",
+  "title": "Student-led venture from DPS Srinagar wins national title, heads to international competition",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3585,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Students from Delhi Public School Srinagar won a national award for an agricultural tech venture addressing Kashmir's apple quality issues, qualifying for an international competition.",
+    "facts": [
+      {
+        "claim": "Malus Lens Pvt. Ltd. won the LEAD Company of the Year Award at the tGELF and JA India National Finals 2026",
+        "quote": "Malus Lens Pvt. Ltd., an agricultural technology venture founded by its students, won the prestigious LEAD Company of the Year Award at the tGELF and JA India National Finals 2026, held in New Delhi on 5 December."
+      },
+      {
+        "claim": "The venture uses computer vision, machine learning and image processing to assess apple quality",
+        "quote": "The team developed an inspection system that employs computer vision, machine learning and image processing to assess the quality of incoming apple consignments."
+      },
+      {
+        "claim": "The company is led by four Class XI students of Delhi Public School Srinagar",
+        "quote": "The company is led by four Class XI students of Delhi Public School Srinagar: Zayaan Banday, Co-founder and Chief Executive Officer; Ahmad Bin Imran, Co-founder and Chief Financial Officer; Muzamil Tak, Chief Operating Officer; and Zairah Sartaj Mantoo, Chief Marketing Officer."
+      },
+      {
+        "claim": "The team will represent India at the JA Asia Pacific Company of the Year Competition in Bali, Indonesia",
+        "quote": "The victory earned the team the opportunity to represent India at the forthcoming JA Asia Pacific Company of the Year Competition in Bali, Indonesia."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The team developed an inspection system that employs computer vision, machine le”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

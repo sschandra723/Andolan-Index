@@ -1,0 +1,64 @@
+{
+  "id": "b564d18abb",
+  "url": "https://scroll.in/latest/1097605/centre-defends-imran-khans-leave-india-notice-alleges-actor-concealed-role-in-protest",
+  "title": "Centre defends Imran Khan’s ‘Leave India’ notice, alleges actor concealed role in protest",
+  "outlet": "Scroll.in",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3480,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government defended issuing a 'Leave India' notice to actor Imran Khan, alleging he deliberately participated in protests against the Chief Election Commissioner and violated laws through social media. Khan claimed he was a bystander at the protest and offered to stop future involvement.",
+    "facts": [
+      {
+        "claim": "The Union government defended issuing a 'Leave India' notice to actor Imran Khan",
+        "quote": "The Union government on Monday defended its decision to issue a \"Leave India\" notice to actor Imran Khan, alleging that he had \"suppressed facts\" about his participation in a protest against Chief Election Commissioner Gyanesh Kumar and followed a \"systematic pattern\" of violating the law, The Indian Express reported."
+      },
+      {
+        "claim": "Khan was detained during the protest at the August Kranti Maidan in Mumbai on October 10",
+        "quote": "Khan had been detained during the protest at the protest at the August Kranti Maidan in Mumbai on October 10."
+      },
+      {
+        "claim": "Khan claimed he was a bystander at the protest",
+        "quote": "Speaking at the protest, the actor had said that he was attending in his capacity as a resident of Mumbai and was not affiliated with any organisation. \"I am here as a citizen, as a person who lives in this city,\" he had said. \"I am here to see why freedom of movement is being restricted. Why are people’s voices being suppressed?\""
+      },
+      {
+        "claim": "The government alleged Khan had misled the court by portraying himself as a bystander",
+        "quote": "The office alleged that Khan had misled the court by portraying himself as a mere bystander at the October 10 protest in Mumbai."
+      },
+      {
+        "claim": "The government cited a July 16 Instagram post and an August 17 podcast as evidence of Khan's involvement",
+        "quote": "The affidavit cited \"adverse security reports\" and publicly available material, including a July 16 Instagram post and an August 17 podcast, to argue that Khan’s involvement in the protests was deliberate."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government issued a 'Leave India' notice to Imran Khan, a US citizen holding an OCI card, for allegedly participating in protests against the Chief Election Commissioner. Khan was detained during the protest and claimed he was a bystander, but the government alleges he deliberately participated in the protests and violated laws through social media.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Khan had been detained during the protest at the protest at the August Kranti Ma”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

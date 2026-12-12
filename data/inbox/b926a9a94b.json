@@ -1,0 +1,59 @@
+{
+  "id": "b926a9a94b",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/after-ministers-assurance-residents-halt-protest-against-merger-of-18-villages-with-tiruvannamalai-corporation/article71791538.ece",
+  "title": "After Minister’s assurance, residents halt protest against merger of 18 villages with Tiruvannamalai Corporation",
+  "outlet": "The Hindu",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Chennai"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2571,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "madurai-disability-allowance-2026",
+    "new_movement": null,
+    "summary": "Residents in 18 villages near Tiruvannamalai Temple halted protests after the Public Works and Sports Development Minister assured a review of their merger with Tiruvannamalai Corporation, which they fear will cut rural employment under the VB-G RAM-G scheme.",
+    "facts": [
+      {
+        "claim": "Residents in 18 villages near Tiruvannamalai Temple halted protests after the Public Works and Sports Development Minister assured a review of their merger with Tiruvannamalai Corporation",
+        "quote": "Residents, mostly women, in 18 villages around Girivalam path near Arunachaleswarar Temple have temporarily stopped their protest against the merger of the villages with Tiruvannamalai Corporation, after the Minister for Public Works and Sports Development Aadhav Arjuna gave an assurance that a review of the decision will be done."
+      },
+      {
+        "claim": "The merger is feared to cut rural employment under the VB-G RAM-G scheme",
+        "quote": "We have been protesting against the merger since September 10. Many agricultural workers in affected villages depend on rural work under the scheme,"
+      },
+      {
+        "claim": "The merger has increased taxes on basic amenities without improving civic services",
+        "quote": "The merger of villages with the Corporation has also resulted in increased taxes on basic amenities such as water supply, garbage removal, and houses. Despite an increase in taxes, civic amenities in affected villages around the town have not improved,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Residents in 18 villages near Tiruvannamalai Temple halted protests after the Public Works and Sports Development Minister assured a review of their merger with Tiruvannamalai Corporation, which they fear will cut rural employment under the VB-G RAM-G scheme.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Sports Development Minister” in the summary does not appear in the article",
+        "name “Tiruvannamalai Temple” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

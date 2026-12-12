@@ -1,0 +1,64 @@
+{
+  "id": "2a53d9b81d",
+  "url": "https://www.cnbctv18.com/india/hindu-outfits-protest-move-to-repeal-anti-conversion-cattle-slaughter-laws-in-ktaka-20051490.htm",
+  "title": "Hindu outfits protest move to repeal anti-conversion, cattle slaughter laws in K'taka",
+  "outlet": "CNBCTV18",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Freedom Park"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2990,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Hindu organisations in Karnataka protested against the Congress government's plan to repeal anti-conversion and cattle slaughter laws, calling the move 'anti-Hindu' and threatening to campaign against Congress in upcoming elections if the laws are withdrawn.",
+    "facts": [
+      {
+        "claim": "Hindu organisations in Karnataka protested against the Congress government's plan to repeal anti-conversion and cattle slaughter laws",
+        "quote": "Several Hindu organisations staged a protest at Freedom Park here on Wednesday against the Congress government’s move to repeal the anti-conversion and cattle slaughter laws."
+      },
+      {
+        "claim": "The protesters called the Congress government 'anti-Hindu' and warned it might not return to power in the next Assembly election if it proceeds with the repeal",
+        "quote": "Raising slogans against the government, the protesters termed the D K Shivakumar-led Congress government in the state as ”anti-Hindu” and warned that the party might not return to power in the next Assembly election if it proceeds with its decision to repeal the laws."
+      },
+      {
+        "claim": "The protesters urged the government to retain the anti-conversion and cattle slaughter laws",
+        "quote": "Speaking against the government’s proposal to withdraw the Karnataka Protection of Right to Freedom of Religion Act and the Karnataka Prevention of Slaughter and Preservation of Cattle Act, enacted by the previous BJP government, the protesters urged it to retain the laws."
+      },
+      {
+        "claim": "The protesters alleged the government's move was driven by vote-bank politics and anti-religious elements",
+        "quote": "He alleged that the government’s move was driven by vote-bank politics and anti-religious elements."
+      },
+      {
+        "claim": "The protesters expressed concern that withdrawing the anti-conversion law would lead to an increase in religious conversions",
+        "quote": "The protesters also expressed apprehension that withdrawing the anti-conversion law would lead to an increase in religious conversions."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Hindu organisations in Karnataka have mobilised to oppose the Congress government's proposed repeal of anti-conversion and cattle slaughter laws, which were enacted by the previous BJP government.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

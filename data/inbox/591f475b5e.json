@@ -1,0 +1,64 @@
+{
+  "id": "591f475b5e",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/tribunal-orders-pgimer-to-reinstate-doctor-101796931169827.html",
+  "title": "Tribunal orders PGIMER to reinstate doctor",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "resident doctors"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2705,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "kolkata-medical-college-2026",
+    "new_movement": null,
+    "summary": "A central administrative tribunal ordered PGIMER to reinstate a doctor after two years of legal battles over his resignation and withdrawal requests.",
+    "facts": [
+      {
+        "claim": "central administrative tribunal ordered PGIMER to reinstate doctor",
+        "quote": "After two years of litigation, the former president of the Association of Resident Doctors (ARD), Dr. Hariharan, will be able to appear in his doctorate of medicine (DM) intensive care exit examination at the Post Graduate Institute of Medical Education and Research (PGIMER) after central administrative tribunal (CAT) bench orders."
+      },
+      {
+        "claim": "doctor resigned in October 2024 for better facilities following RG Kar Medical College incident",
+        "quote": "Dr Hariharan leading the resident doctors’ protest in PGIMER in October 2024 for better facilities, following the RG Kar Medical College and Hospital incident had resigned on October 15, 2024"
+      },
+      {
+        "claim": "PGIMER accepted resignation retrospectively from October 14, 2024",
+        "quote": "it was accepted via a letter dated October 18, 2024 in retrospect from the afternoon of October 14, 2024 by PGIMER"
+      },
+      {
+        "claim": "PGIMER rejected doctor's request to withdraw resignation on January 20, 2025",
+        "quote": "Dr Hariharan further requested to withdraw his resignation on January 10, 2025 which was again rejected by PGIMER on January 20, 2025"
+      },
+      {
+        "claim": "Tribunal found PGIMER failed to prove resignation was validly accepted before withdrawal",
+        "quote": "Respondents have failed to establish that the applicant’s resignation had been validly and finally accepted by the competent authority before its withdrawal on October 15, 2024"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The tribunal ruled that PGIMER improperly accepted the doctor's resignation retrospectively and failed to follow notice periods, allowing the doctor to return to his academic position.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

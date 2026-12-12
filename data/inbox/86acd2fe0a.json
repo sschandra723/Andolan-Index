@@ -1,0 +1,65 @@
+{
+  "id": "86acd2fe0a",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/vck-to-launch-legal-battle-protests-against-passing-of-delimitation-bill/article71793063.ece",
+  "title": "VCK to launch legal battle, protests against passing of delimitation Bill",
+  "outlet": "The Hindu",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1489,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "VCK leader Thol. Thirumavalavan claims the delimitation Bill and Constitution amendment passed by Parliament with two-thirds majority through 'high-handedness', reeking of BJP's political agenda, and plans a state-wide protest on December 10 for World Human Rights Day.",
+    "facts": [
+      {
+        "claim": "delimitation Bill and Constitution (132nd Amendment) Bill were passed by both houses of Parliament with a two-thirds majority through 'high-handedness'",
+        "quote": "VCK leader Thol. Thirumavalavan on Tuesday said the delimitation Bill and the Constitution (132nd Amendment) Bill were passed by both houses of Parliament with a two-thirds majority through “high-handedness”, and reeked of the BJP’s political agenda."
+      },
+      {
+        "claim": "VCK plans a State-wide protest on December 10 to mark World Human Rights Day",
+        "quote": "Mr. Thirumavalavan said the party would organise a State-wide protest on December 10 to mark World Human Rights Day, and launch a “legal protest” against the passage of the Bills."
+      },
+      {
+        "claim": "The Constitution mandated reservation for women and SCs/STs based on Census taken after 2026",
+        "quote": "The Constitution [amended 25 years ago] mandated that the reservation for women and SCs/STs should be based on the Census taken after 2026."
+      },
+      {
+        "claim": "The Constitution does not state that reservation can be based on 2011 Census",
+        "quote": "Does the Constitution state that the reservation can be based on the 2011 Census?"
+      },
+      {
+        "claim": "VCK leader claims MPs split TMC, Shiv Sena, NCP(SP), and DMK/AIADMK over the Bills",
+        "quote": "They split the Trinamool Congress and disregarded the party’s Whip. No action was taken,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "VCK leader Thol. Thirumavalavan alleges the delimitation Bill and Constitution amendment passed through undemocratic means, citing party splits and voting patterns, and plans legal action and protests against the Bills.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

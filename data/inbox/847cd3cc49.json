@@ -1,0 +1,52 @@
+{
+  "id": "847cd3cc49",
+  "url": "https://www.ndtv.com/india-news/bombay-high-court-continues-protection-to-actor-imran-khan-in-leave-india-notice-case-12429506",
+  "title": "Bombay High Court Continues Protection To Actor Imran Khan In 'Leave India' Notice Case",
+  "outlet": "NDTV",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": "anti-sir-2026",
+  "score": 4.0,
+  "matched": [
+    "Gyanesh Kumar",
+    "chief election commissioner",
+    "=CEC",
+    "Election Commission"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bombay High Court has continued protection for actor Imran Khan in the 'Leave India' notice case, preventing his arrest.",
+    "facts": [
+      {
+        "claim": "Bombay High Court has continued protection for actor Imran Khan in the 'Leave India' notice case",
+        "quote": "Bombay High Court Continues Protection To Actor Imran Khan In 'Leave India' Notice Case"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

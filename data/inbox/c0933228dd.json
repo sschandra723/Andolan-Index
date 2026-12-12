@@ -1,0 +1,47 @@
+{
+  "id": "c0933228dd",
+  "url": "https://indianexpress.com/article/india/india-breaking-news-live-updates-december-12-2026-punjab-up-election-weather-today-pm-modi-canada-visit-11002320/",
+  "title": "India News Highlights 12 Dec, 2026: BJP youth wing stages protest against Rajendra Pal Gautam over Jinnah remark",
+  "outlet": "The Indian Express",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The BJP youth wing staged a protest in Delhi against Rajendra Pal Gautam for a remark about Jinnah.",
+    "facts": [
+      {
+        "claim": "The BJP youth wing staged a protest in Delhi against Rajendra Pal Gautam for a remark about Jinnah.",
+        "quote": "India News Highlights 12 Dec, 2026: BJP youth wing stages protest against Rajendra Pal Gautam over Jinnah remark"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

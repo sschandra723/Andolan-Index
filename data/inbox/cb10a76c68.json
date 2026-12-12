@@ -1,0 +1,50 @@
+{
+  "id": "cb10a76c68",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/protests-greet-akhilesh-temple-trust-backs-his-visit-101796759538468.html",
+  "title": "Protests greet Akhilesh; temple trust backs his visit",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4679,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protests occurred in Ayodhya against Samajwadi Party chief Akhilesh Yadav's visit to Ram Mandir, with seers demanding an apology for 1990 firing on karsevaks during his father's tenure as chief minister.",
+    "facts": [
+      {
+        "claim": "Protests occurred in Ayodhya against Samajwadi Party chief Akhilesh Yadav's visit to Ram Mandir",
+        "quote": "A section of seers opposed the visit and staged protest, demanding an apology from the SP chief for the firing on karsevaks in 1990, when his late father Mulayam Singh Yadav was chief minister"
+      },
+      {
+        "claim": "Seers demanded an apology for 1990 firing on karsevaks during his father's tenure as chief minister",
+        "quote": "A section of seers opposed the visit and staged protest, demanding an apology from the SP chief for the firing on karsevaks on October 30 and November 2, 1990, when his late father Mulayam Singh Yadav was chief minister."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

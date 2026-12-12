@@ -1,0 +1,96 @@
+{
+  "id": "9c7f6f5d03",
+  "url": "https://www.thehindu.com/news/national/telangana/ktr-questions-congress-govts-water-management-in-telangana-expenditure-on-musi-project/article71794700.ece",
+  "title": "KTR questions Congress Govt’s water management in Telangana, expenditure on Musi project",
+  "outlet": "The Hindu",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3266,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BRS president KTR criticized Telangana government's water management and spending priorities, citing irrigation failures and farmer distress amid claims of authoritarian tactics.",
+    "facts": [
+      {
+        "claim": "BRS working president K.T. Rama Rao questioned the Telangana government’s priorities",
+        "quote": "Bharat Rashtra Samithi (BRS) working president K.T. Rama Rao questioned the Telangana government’s priorities at a time when farmers were struggling for fertilisers, electricity and irrigation water."
+      },
+      {
+        "claim": "The Congress government has just 500 days left with political developments in the State set for a change thereafter",
+        "quote": "He said the Congress government has just 500 days left with political developments in the State set for a change thereafter."
+      },
+      {
+        "claim": "The government had failed to take precautionary measures for water management despite El Nino threat",
+        "quote": "speaking at Telangana Bhavan in Hyderabad after meeting BRS workers from Ramagundam — who undertook a padayatra from Alugunur to Amar Jyoti opposite the Secretariat to mark Vijay Diwas — on Wednesday (December 9, 2026), he said despite the El Nino threat being known well in advance, the government had failed to take precautionary measures for water management."
+      },
+      {
+        "claim": "The government allowed nearly 1,000 TMC of Krishna and Godavari waters to flow into the sea",
+        "quote": "Accusing the government of allowing nearly 1,000 TMC of Krishna and Godavari waters to flow into the sea"
+      },
+      {
+        "claim": "The government failed to utilise the Kaleshwaram project and the Palamuru-Rangareddy lift irrigation scheme effectively",
+        "quote": "he alleged that it had failed to utilise the Kaleshwaram project and the Palamuru-Rangareddy lift irrigation scheme effectively."
+      },
+      {
+        "claim": "Farmers were being asked to sacrifice the Yasangi crop because the government could not provide irrigation water",
+        "quote": "Farmers were now being asked to sacrifice the Yasangi crop because the government could not provide irrigation water."
+      },
+      {
+        "claim": "The government was facing drinking water shortages and irrigation distress",
+        "quote": "The BRS working president also questioned the expenditure proposed for the Musi rejuvenation project when the State was facing drinking water shortages and irrigation distress."
+      },
+      {
+        "claim": "The booking of 2.5 lakh water tankers in Hyderabad in October reflected the gravity of the situation",
+        "quote": "The booking of 2.5 lakh water tankers in Hyderabad in October itself reflected the gravity of the situation, he said."
+      },
+      {
+        "claim": "Farmers had not received adequate crop-loss compensation despite 370 mandals being identified as drought-affected",
+        "quote": "Despite 370 mandals being identified as drought-affected, farmers had not received adequate crop-loss compensation, he alleged."
+      },
+      {
+        "claim": "The government was unable to tolerate criticism and resorted to cases and arrests to silence critics",
+        "quote": "Stating that action was taken against some people who criticized Invest Telangana Global Summit as a \"Global Circus\", KTR said the Congress government was unable to tolerate criticism and resorted to cases and arrests to silence its critics."
+      },
+      {
+        "claim": "Police entered homes without search warrants and intimidated family members during arrests",
+        "quote": "Alleging that the police had entered their homes without search warrants, intimidated family members and harassed women during the arrests, he said the government was displaying authoritarian tendencies."
+      },
+      {
+        "claim": "KTR called the Congress government's actions a '100% circus'",
+        "quote": "If calling it a circus invites imprisonment, I reiterate that this is a 100% circus,"
+      },
+      {
+        "claim": "KTR paid tribute to KCR's hunger strike for Telangana statehood",
+        "quote": "Marking Vijay Diwas on December 9 — when formation of a separate Telangana was announced — KTR paid tribute to former Chief Minister K. Chandrashekar Rao, asserting that November 29, when the latter launched his hunger strike, had paved the way for the December 9 [2009] announcement on Telangana statehood and ultimately the formation of the State on June 2 [2014]."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "KTR criticized Telangana government's water management and spending priorities, citing irrigation failures and farmer distress amid claims of authoritarian tactics.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "13/13",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

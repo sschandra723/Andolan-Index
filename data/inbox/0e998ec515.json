@@ -1,0 +1,49 @@
+{
+  "id": "0e998ec515",
+  "url": "https://www.ndtv.com/education/high-court-directs-status-quo-on-orders-quashing-results-of-uttar-pradesh-services-exams-12429281",
+  "title": "High Court Directs Status Quo On Orders Quashing Results Of Uttar Pradesh Services Exams",
+  "outlet": "NDTV",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "obc-caste-census-2026",
+    "new_movement": null,
+    "summary": "The High Court has directed the status quo on orders quashing results of Uttar Pradesh Services Exams, which were canceled due to alleged irregularities.",
+    "facts": [
+      {
+        "claim": "High Court directed status quo on orders quashing results of Uttar Pradesh Services Exams",
+        "quote": "High Court Directs Status Quo On Orders Quashing Results Of Uttar Pradesh Services Exams"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

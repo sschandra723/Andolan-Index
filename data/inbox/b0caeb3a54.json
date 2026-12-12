@@ -1,0 +1,75 @@
+{
+  "id": "b0caeb3a54",
+  "url": "https://www.greaterkashmir.com/kashmir/ladakh-poll-verdict-reflects-rejection-of-bjp-policies-nc-12875476",
+  "title": "Ladakh poll verdict reflects rejection of BJP policies: NC",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": "ladakh-statehood",
+  "score": 3.0,
+  "matched": [
+    "Ladakh",
+    "Leh",
+    "Kargil"
+  ],
+  "alternatives": [
+    "jk-statehood-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3496,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "National Conference MLA Zadibal Tanvir Sadiq congratulated Ladakh voters for defeating BJP in polls, calling it a rejection of central government policies and a democratic verdict despite cold weather.",
+    "facts": [
+      {
+        "claim": "Ladakh voters defeated BJP in polls",
+        "quote": "The Jammu and Kashmir National Conference Chief Spokesperson and MLA Zadibal Tanvir Sadiq Monday congratulated the people of Leh and Kargil for defeating BJP and ensuring victory for the Congress."
+      },
+      {
+        "claim": "People rejected central government decisions",
+        "quote": "He said that the people's verdict in Ladakh was a clear expression of resentment against the policies and decisions of the BJP."
+      },
+      {
+        "claim": "BJP's former MP failed to win council seat",
+        "quote": "He said that the BJP’s former Member of Parliament, who had supported the decisions taken by the Central Government in 2019, had even failed to win his council seat."
+      },
+      {
+        "claim": "National Conference secured 40% of contested seats",
+        "quote": "Tanvir Sadiq said that the National Conference had contested elections on a limited number of seats and managed to secure victory in nearly 40 per cent of them."
+      },
+      {
+        "claim": "Waqf Board claimed gates named Bab-ul-Islam and Bab-ul-Noor existed",
+        "quote": "an administrator announced on social media that two already existing gates at the shrine had been named Bab-ul-Islam and Bab-ul-Noor, even though both gates were already in existence."
+      },
+      {
+        "claim": "National Conference challenged Waqf Board to produce evidence",
+        "quote": "Tanvir Sadiq said that the National Conference had openly challenged the Waqf Board to produce any document, photograph or concrete evidence establishing that gates bearing the names Bab-ul-Islam and Bab-ul-Noor existed there previously."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Ladakh lost statehood in 2019 when it was split into two union territories. The elected government and Congress say the Centre has not kept its promise to restore it, and protested in July 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He said that the people's verdict in Ladakh was a clear expression of resentment”",
+        "quote not in article: “Tanvir Sadiq said that the National Conference had contested elections on a limi”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

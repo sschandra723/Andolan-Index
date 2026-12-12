@@ -1,0 +1,57 @@
+{
+  "id": "52bae5f5cb",
+  "url": "https://www.hindustantimes.com/india-news/rajasthan-assembly-passes-resolution-backing-women-s-quota-delimitation-bills-amid-congress-protest-101797005420363.html",
+  "title": "Rajasthan Assembly passes resolution backing women’s quota, delimitation Bills amid Congress protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4581,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Rajasthan Assembly passed a resolution supporting women's reservation and delimitation bills amid Congress protest, with Chief Minister Bhajan Lal Sharma accusing Congress of obstructing women's reservation and Leader of Opposition Tikaram Jully questioning BJP's record on women's empowerment and delimitation impacts.",
+    "facts": [
+      {
+        "claim": "Rajasthan Assembly passed a resolution supporting women's reservation and delimitation bills",
+        "quote": "The Rajasthan Assembly on Friday passed a resolution supporting the Women’s Reservation and Delimitation Bills by voice vote amid protests by the Congress"
+      },
+      {
+        "claim": "Chief Minister Bhajan Lal Sharma accused Congress of obstructing women's reservation",
+        "quote": "Chief minister Bhajan Lal Sharma backed the legislation, accusing the Congress of obstructing women’s reservation"
+      },
+      {
+        "claim": "Leader of Opposition Tikaram Jully questioned BJP's record on women's empowerment",
+        "quote": "Jully questioned the BJP’s record on women’s empowerment and raised concerns over the proposed delimitation exercise"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Rajasthan Assembly passed a resolution supporting women's reservation and delimitation bills amid Congress protest, with Chief Minister Bhajan Lal Sharma accusing Congress of obstructing women's reservation and Leader of Opposition Tikaram Jully questioning BJP's record on women's empowerment and delimitation impacts.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

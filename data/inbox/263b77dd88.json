@@ -1,0 +1,93 @@
+{
+  "id": "263b77dd88",
+  "url": "https://scroll.in/latest/1097677/akhilesh-yadav-demands-booth-wise-publication-of-up-voter-deletion-lists-within-24-hours",
+  "title": "Akhilesh Yadav demands booth-wise publication of UP voter deletion lists within 24 hours",
+  "outlet": "Scroll.in",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": "anti-sir-2026",
+  "score": 2.0,
+  "matched": [
+    "=SIR",
+    "electoral roll"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2276,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "blo-sir-workload-2025",
+    "new_movement": null,
+    "summary": "Samajwadi Party chief Akhilesh Yadav demanded the Election Commission publish booth-wise voter deletion lists within 24 hours to ensure transparency in Uttar Pradesh's electoral roll revision, warning of a statewide agitation if not met.",
+    "facts": [
+      {
+        "claim": "Samajwadi Party chief Akhilesh Yadav demanded that the Election Commission publish booth-wise Form 9 lists and disclose the number of duplicate and suspicious voter entries deleted in Uttar Pradesh’s 403 Assembly constituencies",
+        "quote": "Samajwadi Party chief Akhilesh Yadav on Thursday demanded that the Election Commission publish booth-wise Form 9 lists and disclose the number of duplicate and suspicious voter entries deleted in Uttar Pradesh’s 403 Assembly constituencies."
+      },
+      {
+        "claim": "He warned that the party would launch a statewide agitation if the demands were not met within 24 hours",
+        "quote": "He warned that the party would launch a statewide agitation if the demands were not met within 24 hours."
+      },
+      {
+        "claim": "Form 9 is an official list maintained by election authorities containing applications from people seeking to register as new voters in a constituency",
+        "quote": "Form 9 is an official list maintained by election authorities containing applications from people seeking to register as new voters in a constituency."
+      },
+      {
+        "claim": "In a social media post, Yadav urged Uttar Pradesh’s chief electoral officer to publish daily, booth-wise lists of deleted voter names to ensure transparency in the revision of electoral rolls",
+        "quote": "In a social media post, Yadav urged Uttar Pradesh’s chief electoral officer to publish daily, booth-wise lists of deleted voter names to ensure transparency in the revision of electoral rolls."
+      },
+      {
+        "claim": "The public should know that obtaining any such list is our right – your right and mine",
+        "quote": "The public should know that obtaining any such list is our right – your right and mine"
+      },
+      {
+        "claim": "He added that the party was compelled to act because, if genuine votes were deleted, \"nothing will be left\"",
+        "quote": "He added that the party was compelled to act because, if genuine votes were deleted, \"nothing will be left\"."
+      },
+      {
+        "claim": "He also warned that allowing fraudulent votes in favour of the wrong candidates could enable criminals to seize power, with ordinary citizens bearing the consequences",
+        "quote": "He also warned that allowing fraudulent votes in favour of the wrong candidates could enable criminals to seize power, with ordinary citizens bearing the consequences."
+      },
+      {
+        "claim": "More than two crore, or 13.2%, names were deleted from Uttar Pradesh’s electoral rolls published on April 10 after a special intensive revision",
+        "quote": "More than two crore, or 13.2%, names were deleted from Uttar Pradesh’s electoral rolls published on April 10 after a special intensive revision."
+      },
+      {
+        "claim": "The BJP-ruled state had more than 15 crore electors before the roll revision",
+        "quote": "The BJP-ruled state had more than 15 crore electors before the roll revision."
+      },
+      {
+        "claim": "Following this, a special summary revision began in Uttar Pradesh in November",
+        "quote": "Following this, a special summary revision began in Uttar Pradesh in November"
+      },
+      {
+        "claim": "As of November 17, more than 18.8 lakh persons were added to the draft voter list of Uttar Pradesh as part of their special summary revision",
+        "quote": "As of November 17, more than 18.8 lakh persons were added to the draft voter list of Uttar Pradesh as part of their special summary revision."
+      },
+      {
+        "claim": "With this, the electorate in the state provisionally increased to 13.5 crore ahead of the Assembly elections early next year",
+        "quote": "With this, the electorate in the state provisionally increased to 13.5 crore ahead of the Assembly elections early next year."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Samajwadi Party is demanding transparency in Uttar Pradesh's voter roll revision process, which involves deleting duplicate and suspicious entries and adding new voters through a special summary revision.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

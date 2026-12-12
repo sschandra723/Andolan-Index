@@ -1,0 +1,60 @@
+{
+  "id": "c088cef845",
+  "url": "https://www.thehindu.com/news/national/pm-modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests/article71803828.ece",
+  "title": "PM Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3828,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Indian Prime Minister Narendra Modi travels to Canada for trade talks amid Sikh protests over past allegations involving a Canadian Sikh separatist.",
+    "facts": [
+      {
+        "claim": "Indian Prime Minister Narendra Modi arrives in Toronto on Friday (December 11, 2026) for his first official visit to Canada in more than a decade",
+        "quote": "Indian Prime Minister Narendra Modi arrives in Toronto on Friday (December 11, 2026) for his first official visit to Canada in more than a decade"
+      },
+      {
+        "claim": "In 2023, Mr. Trudeau alleged in Parliament that the Indian government was linked to the assassination of a Canadian citizen who was also a prominent Sikh separatist",
+        "quote": "In 2023, Mr. Trudeau alleged in Parliament that the Indian government was linked to the assassination of a Canadian citizen who was also a prominent Sikh separatist"
+      },
+      {
+        "claim": "Sikh groups plan to protest outside the rally at Rogers Centre",
+        "quote": "Sikh groups plan to protest outside the rally at Rogers Centre"
+      },
+      {
+        "claim": "More than 60 organisations wrote to him this week objecting to the normalisation of Canada’s relations with India",
+        "quote": "More than 60 organisations wrote to him this week objecting to the normalisation of Canada’s relations with India"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Sikh groups in Canada protest over past allegations involving a Canadian Sikh separatist and Indian government, with over 60 organizations objecting to normalizing Canada-India relations.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Canadian Sikh” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

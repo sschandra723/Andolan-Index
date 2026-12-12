@@ -1,0 +1,66 @@
+{
+  "id": "4b5bc0a885",
+  "url": "https://scroll.in/latest/1097631/sc-criticises-uttar-pradesh-posters-naming-caa-protesters-accused-of-rioting",
+  "title": "SC criticises Uttar Pradesh posters naming CAA protesters accused of rioting",
+  "outlet": "Scroll.in",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3081,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "The Supreme Court criticized Uttar Pradesh for displaying banners with names of people accused of rioting during 2019 CAA protests, stating it violated their right to reputation.",
+    "facts": [
+      {
+        "claim": "The Supreme Court criticised the Uttar Pradesh government for putting up banners displaying the names of persons accused of rioting during the 2019 protests against the Citizenship Amendment Act",
+        "quote": "The Supreme Court on Tuesday criticised the Uttar Pradesh government for putting up banners displaying the names of persons accused of rioting during the 2019 protests against the contentious Citizenship Amendment Act, saying that the practice affected the right to reputation of the persons concerned, Live Law reported."
+      },
+      {
+        "claim": "The Supreme Court said the practice affected the right to reputation of the persons concerned",
+        "quote": "The Supreme Court on Tuesday criticised the Uttar Pradesh government for putting up banners displaying the names of persons accused of rioting during the 2019 protests against the contentious Citizenship Amendment Act, saying that the practice affected the right to reputation of the persons concerned, Live Law reported."
+      },
+      {
+        "claim": "The Supreme Court bench disposed of the state government’s petition challenging a 2020 Allahabad High Court order directing the removal of the banners",
+        "quote": "The bench, comprising Justices BV Nagarathna, R Mahadevan and NK Singh, disposed of the state government’s petition challenging a 2020 Allahabad High Court order directing the removal of the banners, after it was informed that the High Court’s directions had been complied with, the legal news outlet reported."
+      },
+      {
+        "claim": "The Supreme Court questioned why the authorities needed to publicly identify the persons accused in the matter instead of taking legal action against them",
+        "quote": "She further questioned why the authorities needed to publicly identify the persons accused in the matter instead of taking legal action against them in accordance with the law, Live Law reported."
+      },
+      {
+        "claim": "The Supreme Court said the banners constituted an 'unwarranted interference in privacy' and violated Article 21 of the Constitution",
+        "quote": "The High Court had said that the banners constituted an 'unwarranted interference in privacy' and that they had violated Article 21 of the Constitution, which guarantees the protection of life and personal liberty."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court has been involved in a legal battle over Uttar Pradesh's display of banners with names of individuals accused of rioting during 2019 protests against the Citizenship Amendment Act, which has been criticized for excluding Muslims and led to deaths in Uttar Pradesh.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The High Court had said that the banners constituted an 'unwarranted interferenc”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

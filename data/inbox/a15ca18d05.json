@@ -1,0 +1,90 @@
+{
+  "id": "a15ca18d05",
+  "url": "https://www.hindustantimes.com/india-news/ooty-to-host-national-tribal-food-festival-with-chefs-from-24-states-uts-101796999536873.html",
+  "title": "Ooty to host National Tribal Food Festival with chefs from 24 states, UTs",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2903,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Ministry of Tribal Affairs will host a two-day National Tribal Food Festival in Ooty, Tamil Nadu on December 12-13, featuring tribal chefs from 24 states and Union territories to showcase indigenous cuisines and food practices.",
+    "facts": [
+      {
+        "claim": "The Ministry of Tribal Affairs will organise a two-day National Tribal Food Festival in Tamil Nadu’s Ooty on December 12 and 13",
+        "quote": "The Ministry of Tribal Affairs will organise a two-day National Tribal Food Festival in Tamil Nadu’s Ooty on December 12 and 13"
+      },
+      {
+        "claim": "bringing together tribal chefs from 24 states and Union territories to showcase indigenous cuisines, traditional ingredients and food practices rooted in local biodiversity",
+        "quote": "bringing together tribal chefs from 24 states and Union territories to showcase indigenous cuisines, traditional ingredients and food practices rooted in local biodiversity"
+      },
+      {
+        "claim": "The festival, to be held at the Government Botanical Garden in Udhagamandalam, will be inaugurated by minister of state for tribal affairs Durgadas Uikey in the presence of Tamil Nadu ministers and senior central and state government officials",
+        "quote": "The festival, to be held at the Government Botanical Garden in Udhagamandalam, will be inaugurated by minister of state for tribal affairs Durgadas Uikey in the presence of Tamil Nadu ministers and senior central and state government officials"
+      },
+      {
+        "claim": "The event aims to promote India’s diverse tribal culinary heritage and create opportunities for tribal food practitioners to connect with the hospitality, tourism and mainstream food sectors",
+        "quote": "The event aims to promote India’s diverse tribal culinary heritage and create opportunities for tribal food practitioners to connect with the hospitality, tourism and mainstream food sectors"
+      },
+      {
+        "claim": "Three initiatives will be launched during the festival: Nilgiris Served: A Visual Journey into Tribal Food Traditions, a publication documenting the culinary heritage of tribal communities in the Nilgiris; Toda Community Ghee, which highlights the indigenous dairy practices of the Toda community; and the ministry’s National Tribal Cuisine Repository Portal, aimed at documenting and preserving traditional food knowledge from across the country",
+        "quote": "Three initiatives will be launched during the festival: Nilgiris Served: A Visual Journey into Tribal Food Traditions, a publication documenting the culinary heritage of tribal communities in the Nilgiris; Toda Community Ghee, which highlights the indigenous dairy practices of the Toda community; and the ministry’s National Tribal Cuisine Repository Portal, aimed at documenting and preserving traditional food knowledge from across the country"
+      },
+      {
+        "claim": "Food stalls representing states and Union territories will allow visitors to sample regional specialities prepared by tribal chefs",
+        "quote": "Food stalls representing states and Union territories will allow visitors to sample regional specialities prepared by tribal chefs"
+      },
+      {
+        "claim": "The programme will also feature panel discussions on preserving indigenous food traditions and the nutritional significance of traditional tribal diets, including their potential to address malnutrition and micronutrient deficiencies",
+        "quote": "The programme will also feature panel discussions on preserving indigenous food traditions and the nutritional significance of traditional tribal diets, including their potential to address malnutrition and micronutrient deficiencies"
+      },
+      {
+        "claim": "Masterclasses led by tribal food practitioners and professional chefs will demonstrate traditional recipes and cooking techniques, while exploring contemporary food presentation, hospitality skills and entrepreneurship opportunities",
+        "quote": "Masterclasses led by tribal food practitioners and professional chefs will demonstrate traditional recipes and cooking techniques, while exploring contemporary food presentation, hospitality skills and entrepreneurship opportunities"
+      },
+      {
+        "claim": "The choice of the Nilgiris is significant as the region is home to six Particularly Vulnerable Tribal Groups (PVTGs) in Tamil Nadu — Toda, Kota, Kurumba, Irula, Paniya and Kattunayakan",
+        "quote": "The choice of the Nilgiris is significant as the region is home to six Particularly Vulnerable Tribal Groups (PVTGs) in Tamil Nadu — Toda, Kota, Kurumba, Irula, Paniya and Kattunayakan"
+      },
+      {
+        "claim": "The ministry said tribal food traditions, shaped by forest produce, seasonal ingredients, indigenous agricultural practices and traditional preservation methods, offer lessons in nutrition, biodiversity conservation and climate-resilient food systems",
+        "quote": "The ministry said tribal food traditions, shaped by forest produce, seasonal ingredients, indigenous agricultural practices and traditional preservation methods, offer lessons in nutrition, biodiversity conservation and climate-resilient food systems"
+      },
+      {
+        "claim": "Organised in collaboration with the Nilgiris district administration and the Tribal Research Centre in Udhagamandalam, the festival is aligned with the government’s Viksit Bharat@2047 vision and the spirit of Vikas bhi, Virasat bhi",
+        "quote": "Organised in collaboration with the Nilgiris district administration and the Tribal Research Centre in Udhagamandalam, the festival is aligned with the government’s Viksit Bharat@2047 vision and the spirit of Vikas bhi, Virasat bhi"
+      },
+      {
+        "claim": "The festival will be open to the public from 10.30am to 6pm on both days. Entry tickets will cost ₹100 for adults and ₹50 for children. Visitors will also be able to purchase traditional dishes at the stalls",
+        "quote": "The festival will be open to the public from 10.30am to 6pm on both days. Entry tickets will cost ₹100 for adults and ₹50 for children. Visitors will also be able to purchase traditional dishes at the stalls"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

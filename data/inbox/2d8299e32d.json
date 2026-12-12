@@ -1,0 +1,60 @@
+{
+  "id": "2d8299e32d",
+  "url": "https://www.greaterkashmir.com/kashmir/collector-not-a-court-under-limitation-act-high-court-12897015",
+  "title": "Collector not a Court under Limitation Act: High Court",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Ladakh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4000,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "High Court ruled that a collector under J&K Land Acquisition Act is not a court for limitation purposes, upholding rejection of landowners' reference for enhanced compensation due to time-barred claims.",
+    "facts": [
+      {
+        "claim": "A collector exercising powers under Section 18 of the J&K Land Acquisition Act, 1990, is a statutory authority and not a Court for the purposes of the Limitation Act",
+        "quote": "Srinagar, Dec 10: A collector exercising powers under Section 18 of the J&K Land Acquisition Act, 1990, is a statutory authority and not a Court for the purposes of the Limitation Act, the High Court of J&K and Ladakh ruled on Thursday."
+      },
+      {
+        "claim": "The Division Bench upheld Collector Land Acquisition, Anantnag’s decision rejecting as time-barred the landowners’ application seeking a reference for determination of enhanced compensation for 10 kanals and 3 marlas of land acquired at Nunwan, Pahalgam, under an award passed in 1982",
+        "quote": "Underscoring that the Authority, therefore, cannot invoke Section 5 of the Act to condone delay in seeking a reference for enhanced compensation, a Division Bench of Justice Sanjeev Kumar and Justice Muhammad Yousuf Wani in its ruling upheld Collector Land Acquisition, Anantnag’s decision rejecting as time-barred the landowners’ application seeking a reference for determination of enhanced compensation for 10 kanals and 3 marlas of land acquired at Nunwan, Pahalgam, under an award passed in 1982."
+      },
+      {
+        "claim": "The landowners had acquired knowledge of the award and the compensation determined therein in 2015, when they approached the High Court seeking alternative land and also sought deposit of the awarded amount under protest",
+        "quote": "The Bench pointed out that the landowners had acquired knowledge of the award and the compensation determined therein in 2015, when they approached the High Court seeking alternative land and also sought deposit of the awarded amount under protest."
+      },
+      {
+        "claim": "The court held them entitled to the awarded compensation along with statutory solatium and interest",
+        "quote": "With the observation that the landowners had been deprived of fair and just compensation due to these lapses, the court held them entitled to the awarded compensation along with statutory solatium and interest."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "High Court ruling on land acquisition limitation period affects J&K landowners' claims for enhanced compensation under J&K Land Acquisition Act.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

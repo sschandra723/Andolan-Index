@@ -1,0 +1,69 @@
+{
+  "id": "f1617399f1",
+  "url": "https://kashmirvision.in/2026/12/07/bjp-holds-dharna-outside-secretariat-in-jammu-demanding-separate-nlu/",
+  "title": "BJP holds dharna outside secretariat in Jammu demanding separate NLU",
+  "outlet": "Kashmir Vision",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4541,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "BJP held a dharna outside Jammu's civil secretariat demanding a separate National Law University for Jammu, claiming the government's decision to establish the main NLU campus in Budgam discriminates against Jammu.",
+    "facts": [
+      {
+        "claim": "BJP held a dharna outside the civil secretariat in Jammu",
+        "quote": "BJP Legislative Party on Monday held a protest outside the civil secretariat in Jammu, demanding the establishment of a separate National Law University (NLU) in Jammu following the government’s decision to set up the main NLU campus in Budgam."
+      },
+      {
+        "claim": "The government decided to set up the main NLU campus in Budgam",
+        "quote": "The Jammu and Kashmir Government on November 28 notified the establishment of an NLU, with its headquarters and main campus in Budgam and a satellite campus in Jammu, an official said."
+      },
+      {
+        "claim": "BJP leader Sunil Sharma said the protest would intensify in the coming weeks",
+        "quote": "Leader of Opposition in the J-K Assembly and senior BJP leader Sunil Sharma said the protest would intensify in the coming weeks and will be taken from the streets to the assembly."
+      },
+      {
+        "claim": "BJP demanded a separate NLU for Jammu",
+        "quote": "BJP leaders, including party MLAs led by Sharma, held a dharna outside the secretariat and assembly complex, demanding what they described as justice for the Jammu region through the establishment of a separate NLU."
+      },
+      {
+        "claim": "Sharma claimed the government is trying to 'erect a wall between Jammu and Kashmir'",
+        "quote": "He said the agitation was not against Kashmir but against the J-K government, which he alleged was trying to 'erect a wall between Jammu and Kashmir'."
+      },
+      {
+        "claim": "Sharma argued that Jammu needs an independent NLU with its own resources",
+        "quote": "We are not asking the government to take away anyone else’s rights. We are simply demanding another NLU for Jammu."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP has been demanding a separate NLU for Jammu for over a year, citing the state's dual capital cities and high court sittings as justification.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He said the agitation was not against Kashmir but against the J-K government, wh”",
+        "quote not in article: “We are not asking the government to take away anyone else’s rights. We are simpl”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

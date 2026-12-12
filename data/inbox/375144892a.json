@@ -1,0 +1,66 @@
+{
+  "id": "375144892a",
+  "url": "https://www.sentinelassam.com/north-east-india-news/arunachal-news/parshuram-kund-protest-suma-gives-arunachal-government-two-day-ultimatum",
+  "title": "Parshuram Kund Protest: SUMA Gives Arunachal Government Two-Day Ultimatum",
+  "outlet": "The Sentinel",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3003,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "siang-dam-protests",
+    "new_movement": null,
+    "summary": "SUMA gave Arunachal Pradesh government a two-day ultimatum to address concerns over proposed religious tourism developments at Parshuram Kund, warning of a statewide shutdown if demands for a legislative debate and joint committee are not met by December 14.",
+    "facts": [
+      {
+        "claim": "SUMA gave Arunachal Pradesh government a two-day ultimatum",
+        "quote": "Itanagar: The Student Movement of Arunachal (SUMA) on Saturday, December 12, staged a protest rally in Itanagar against proposed religious tourism developments at Parshuram Kund in Lohit district, giving the state government a two-day ultimatum to address its concerns and warning of a statewide shutdown if its demands are not met."
+      },
+      {
+        "claim": "SUMA demanded a debate in the Arunachal Pradesh Legislative Assembly and formation of a Joint High-Power Committee",
+        "quote": "The organization has demanded a debate in the Arunachal Pradesh Legislative Assembly and the formation of a Joint High-Power Committee (JHPC) involving indigenous stakeholders before the government takes further decisions on the proposed developments."
+      },
+      {
+        "claim": "SUMA questioned the scale of tourism and potential impact on indigenous communities",
+        "quote": "SUMA has raised concerns about the potential impact of the proposed developments on the indigenous Mishmi and Khamti communities of Lohit district."
+      },
+      {
+        "claim": "SUMA questioned the estimated ₹40-crore cost and visitor projections",
+        "quote": "The organization has also questioned the estimated ₹40-crore cost of the proposed temple project and the scale of visitor projections associated with the religious tourism plans."
+      },
+      {
+        "claim": "SUMA called for institutional process involving affected communities",
+        "quote": "It has called for the proposed developments to be examined through an institutional process involving representatives of the affected communities."
+      },
+      {
+        "claim": "SUMA gave government until Monday, December 14 to respond",
+        "quote": "The organisation has given the state government, headed by Chief Minister Pema Khandu, until Monday, December 14, to respond to its demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "SUMA is demanding a legislative debate and joint committee involving indigenous stakeholders before Arunachal Pradesh government proceeds with proposed religious tourism developments at Parshuram Kund in Lohit district.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

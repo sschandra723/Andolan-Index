@@ -1,0 +1,65 @@
+{
+  "id": "cf622dd3cb",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/hc-extends-protection-to-imran-khan-against-leave-india-notice-next-hearing-on-january-4-101796671023787.html",
+  "title": "HC extends protection to Imran Khan against ‘Leave India’ notice; next hearing on January 4",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3211,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Bombay High Court extended protection to Imran Khan, a US citizen with an OCI card, against a 'Leave India' notice issued by the Foreigners Regional Registration Office (FRRO) after he attended a protest near August Kranti Maidan demanding Chief Election Commissioner Gyanesh Kumar's resignation over alleged irregularities in electoral rolls during the Special Intensive Revision (SIR) exercise. The court granted him temporary protection to stay in India while his petition challenging the notice is pending.",
+    "facts": [
+      {
+        "claim": "The Bombay High Court extended protection to Imran Khan, a US citizen with an OCI card, against a 'Leave India' notice issued by the Foreigners Regional Registration Office (FRRO) after he attended a protest near August Kranti Maidan demanding Chief Election Commissioner Gyanesh Kumar's resignation over alleged irregularities in electoral rolls during the Special Intensive Revision (SIR) exercise.",
+        "quote": "The Bombay High Court on Monday continued its protection to actor Imran Khan against a ‘Leave India’ notice issued by the Foreigners Regional Registration Office (FRRO), allowing the US citizen, who holds an Overseas Citizen of India (OCI) card, to stay in India while his petition challenging the notice is pending."
+      },
+      {
+        "claim": "The court granted him temporary protection from the notice on November 2, allowing him to continue staying in the country.",
+        "quote": "The court had granted him temporary protection from the notice on November 2, allowing him to continue staying in the country."
+      },
+      {
+        "claim": "Khan had earlier submitted an unconditional apology to the court, undertaking that he would neither participate in nor encourage any protests in India in the future.",
+        "quote": "Khan had earlier submitted an unconditional apology to the court, undertaking that he would neither participate in nor encourage any protests in India in the article"
+      },
+      {
+        "claim": "The court has sought the Maharashtra government’s report on the police investigation against him and given Khan two weeks to respond to the Centre’s stand that the notice was legally valid.",
+        "quote": "The court has sought the Maharashtra government’s report on the police investigation against him and given Khan two weeks to respond to the Centre’s stand that the notice was legally valid."
+      },
+      {
+        "claim": "The FRRO issued the notice after Khan attended a protest near August Kranti Maidan on October 10, demanding the resignation of Chief Election Commissioner Gyanesh Kumar over alleged irregularities in electoral rolls and mass voter deletions during the Special Intensive Revision (SIR) exercise.",
+        "quote": "A division bench of chief justice Mahesh Chandra Tripathi and justice Advait Sethna was hearing Khan’s petition challenging the FRRO notice, which was issued after he attended a protest near August Kranti Maidan on October 10, demanding the resignation of Chief Election Commissioner Gyanesh Kumar over alleged irregularities in electoral rolls and mass voter deletions during the Special Intensive Revision (SIR) exercise."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The court extended protection to Imran Khan against a 'Leave India' notice issued by the FRRO following his attendance at a protest near August Kranti Maidan demanding the resignation of Chief Election Commissioner Gyanesh Kumar over alleged irregularities in electoral rolls during the SIR exercise.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 514 characters; it should be 20 to 400",
+        "quote not in article: “Khan had earlier submitted an unconditional apology to the court, undertaking th”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

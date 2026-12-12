@@ -1,0 +1,74 @@
+{
+  "id": "707e28ecc8",
+  "url": "https://www.thehindu.com/news/cities/Mangalore/vhp-protests-repeal-of-anti-conversion-anti-cow-slaughter-laws/article71805123.ece",
+  "title": "VHP protests repeal of anti-conversion, anti-cow slaughter laws",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1748,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "VHP protested against Karnataka's repeal of anti-conversion law and replacement of anti-cow slaughter law with a revised cattle protection bill, citing violations of Section 40 of BNSS and Supreme Court rulings.",
+    "facts": [
+      {
+        "claim": "VHP staged a protest against the State government’s decision to repeal the anti-conversion law and replace the 2020 anti-cow slaughter law with a revised cattle protection Bill in 2026",
+        "quote": "The Vishwa Hindu Parishad (VHP) staged a protest here on Friday against the State government’s decision to repeal the anti-conversion law and replace the 2020 anti-cow slaughter law with a revised cattle protection Bill in 2026."
+      },
+      {
+        "claim": "The new Karnataka Protection of Cow and Preservation of Cattle Bill, 2026, has a provision prohibiting people from stopping vehicles suspected of illegally transporting cattle",
+        "quote": "Addressing the protesters near the Clock Tower Circle, VHP Karnataka Dakshina Pranta Karyakarini member Kateel Dinesh Pai said the new Karnataka Protection of Cow and Preservation of Cattle Bill, 2026, passed by the State legislature to replace the 2020 Act, has a provision prohibiting people from stopping vehicles suspected of illegally transporting cattle."
+      },
+      {
+        "claim": "This provision was in contravention of Section 40 of the Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+        "quote": "This provision, he said, was in contravention of Section 40 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), which empowers a private person to “arrest” any person who commits a non-bailable and cognisable offence in their presence."
+      },
+      {
+        "claim": "Illegal transportation of cows and illegal cow slaughter were cognisable offences",
+        "quote": "Illegal transportation of cows and illegal cow slaughter were cognisable offences."
+      },
+      {
+        "claim": "Hence, barring people from stopping vehicles carrying cattle in an illegal manner goes against Section 40 of the BNSS",
+        "quote": "Hence, barring people from stopping vehicles carrying cattle in an illegal manner goes against Section 40 of the BNSS."
+      },
+      {
+        "claim": "The new Bill also allows the slaughter of bullocks aged above 13 years, which was also in contravention of recent verdicts of the Supreme Court",
+        "quote": "The new Bill also allows the slaughter of bullocks aged above 13 years, which was also in contravention of recent verdicts of the Supreme Court, he said."
+      },
+      {
+        "claim": "VHP Mangaluru Pranta Prachara Pramukh Pradeep Saripalla said effective implementation of the Karnataka Prevention of Slaughter and Preservation of Cattle Act, 2020, by the police was among the reasons for peace in Dakshina Kannada for the last couple of years",
+        "quote": "VHP Mangaluru Pranta Prachara Pramukh Pradeep Saripalla said effective implementation of the Karnataka Prevention of Slaughter and Preservation of Cattle Act, 2020, by the police was among the reasons for peace in Dakshina Kannada for the last couple of years."
+      },
+      {
+        "claim": "With the repeal of the Act and the withdrawal of the anti-conversion law, the government has ignited religious passions, which will lead to unrest in the region in the coming days",
+        "quote": "With the repeal of the Act and the withdrawal of the anti-conversion law, the government has ignited religious passions, which will lead to unrest in the region in the coming days, he said."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "VHP protested against Karnataka's repeal of anti-conversion law and replacement of anti-cow slaughter law with a revised cattle protection bill, citing violations of Section 40 of BNSS and Supreme Court rulings.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

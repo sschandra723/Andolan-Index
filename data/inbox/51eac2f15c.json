@@ -1,0 +1,50 @@
+{
+  "id": "51eac2f15c",
+  "url": "https://www.deccanherald.com/india/jammu-and-kashmir/jkpcc-workers-protest-against-amit-shahs-anti-minority-remarks-in-rajya-sabha-4244936",
+  "title": "JKPCC workers protest against Amit Shah's 'anti-minority' remarks in Rajya Sabha",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 399,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress workers protested at JKPCC headquarters in Srinagar against Union Home Minister Amit Shah's alleged 'anti-minority' remarks in Rajya Sabha, with police blocking their movement.",
+    "facts": [
+      {
+        "claim": "Congress workers assembled at the PCC headquarters at Maulana Azad Road",
+        "quote": "The Congress workers assembled at the PCC headquarters at Maulana Azad Road and tried to move onto the road but were stopped by a posse of police personnel."
+      },
+      {
+        "claim": "Police blocked Congress workers from moving onto the road",
+        "quote": "Police personnel stop Congress leaders and workers during a protest against the alleged remarks made by Union Home Minister Amit Shah in Parliament, in Srinagar."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress workers protested against Union Home Minister Amit Shah's alleged 'anti-minority' remarks in Rajya Sabha, with police blocking their movement at JKPCC headquarters in Srinagar.",
+    "confidence": 0.8,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

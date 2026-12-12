@@ -1,0 +1,100 @@
+{
+  "id": "d7dd4973ad",
+  "url": "https://www.sentinelassam.com/breakingnews/shillong-peak-ropeway-protest-women-ready-to-continue-hunger-strike-till-christmas",
+  "title": "Shillong Peak Ropeway Protest: Women Ready to Continue Hunger Strike Till Christmas",
+  "outlet": "The Sentinel",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": "shillong-ropeway-2026",
+  "score": 4.0,
+  "matched": [
+    "Shillong Peak ropeway protest",
+    "ropeway",
+    "Shillong Peak"
+  ],
+  "alternatives": [
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2512,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "Women protesters in Meghalaya threaten to continue indefinite hunger strike through Christmas unless state government relocates Shillong Peak Ropeway Project to protect drinking water sources at Lum Shyllong.",
+    "facts": [
+      {
+        "claim": "Women protesters in Meghalaya threaten to continue indefinite hunger strike through Christmas",
+        "quote": "The Women protesting against the proposed Shillong Peak Ropeway Project in Meghalaya have threatened to continue their indefinite hunger strike through Christmas unless the state government gives a firm assurance to relocate the project."
+      },
+      {
+        "claim": "The proposed Shillong Peak Ropeway Project has faced opposition from women protesters who have raised concerns about its potential impact on drinking water sources at Lum Shyllong",
+        "quote": "The proposed Shillong Peak Ropeway Project has faced opposition from women protesters who have raised concerns about its potential impact on drinking water sources at Lum Shyllong."
+      },
+      {
+        "claim": "The Joint Action Committee (JAC), which is leading the agitation, has maintained that relocating the project is necessary to address these concerns",
+        "quote": "The Joint Action Committee (JAC), which is leading the agitation, has maintained that relocating the project is necessary to address these concerns."
+      },
+      {
+        "claim": "JAC General Secretary Linda Marbaniang said the protesters hoped for a positive response from the Meghalaya government but would not end their agitation simply to bring the hunger strike to a close",
+        "quote": "Speaking on 10th December , JAC General Secretary Linda Marbaniang said the protesters hoped for a positive response from the Meghalaya government but would not end their agitation simply to bring the hunger strike to a close."
+      },
+      {
+        "claim": "The protesters have indicated that they are prepared to spend Christmas at the protest site if the government does not agree to their demand",
+        "quote": "The protesters have indicated that they are prepared to spend Christmas at the protest site if the government does not agree to their demand."
+      },
+      {
+        "claim": "Marbaniang said the JAC would not back down without a concrete commitment from the government to shift the proposed ropeway project",
+        "quote": "Marbaniang said the JAC would not back down without a concrete commitment from the government to shift the proposed ropeway project."
+      },
+      {
+        "claim": "The committee has maintained that ending the hunger strike without addressing its concerns would not meet the purpose of the agitation",
+        "quote": "The committee has maintained that ending the hunger strike without addressing its concerns would not meet the purpose of the agitation."
+      },
+      {
+        "claim": "Reacting to Health and Family Welfare Minister Wailadmiki Shylla's description of the controversy as political, Marbaniang questioned whether protecting drinking water sources could be treated as a political issue",
+        "quote": "Reacting to Health and Family Welfare Minister Wailadmiki Shylla's description of the controversy as political, Marbaniang questioned whether protecting drinking water sources could be treated as a political issue."
+      },
+      {
+        "claim": "She argued that access to safe drinking water was a basic right and that the protest was driven by concerns over protecting sources that sustain life",
+        "quote": "She argued that access to safe drinking water was a basic right and that the protest was driven by concerns over protecting sources that sustain life."
+      },
+      {
+        "claim": "Marbaniang maintained that the JAC's agitation had no political agenda and was focused solely on safeguarding the water sources at Lum Shyllong",
+        "quote": "Marbaniang maintained that the JAC's agitation had no political agenda and was focused solely on safeguarding the water sources at Lum Shyllong."
+      },
+      {
+        "claim": "The JAC wants the Meghalaya government to acknowledge its concerns regarding the drinking water sources at Lum Shyllong and take corrective steps by shifting the proposed Shillong Peak Ropeway Project",
+        "quote": "The JAC wants the Meghalaya government to acknowledge its concerns regarding the drinking water sources at Lum Shyllong and take corrective steps by shifting the proposed Shillong Peak Ropeway Project."
+      },
+      {
+        "claim": "The committee has made a firm assurance on relocation the condition for reconsidering its ongoing hunger strike",
+        "quote": "The committee has made a firm assurance on relocation the condition for reconsidering its ongoing hunger strike."
+      },
+      {
+        "claim": "For now, the protesters have maintained that they will continue their agitation, even through the Christmas period, if their demand remains unaddressed",
+        "quote": "For now, the protesters have maintained that they will continue their agitation, even through the Christmas period, if their demand remains unaddressed."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Women protesters in Meghalaya have been demanding relocation of the Shillong Peak Ropeway Project to protect drinking water sources at Lum Shyllong since November.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "13/13",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

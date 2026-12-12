@@ -1,0 +1,68 @@
+{
+  "id": "568125a12e",
+  "url": "https://www.thehindu.com/news/cities/Delhi/delhi-police-issue-fresh-notices-to-anjali-bhardwaj-two-activists-over-human-rights-day-protestagainst-delimitation-sir/article71807988.ece",
+  "title": "Delhi Police issue fresh notices to Anjali Bhardwaj, two activists over Human Rights Day protest against delimitation, SIR",
+  "outlet": "The Hindu",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=SIR"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4019,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Delhi police issued fresh notices to three activists, including Anjali Bhardwaj, over an FIR related to a Human Rights Day protest against the Special Intensive Revision (SIR) of electoral rolls.",
+    "facts": [
+      {
+        "claim": "Delhi police issued fresh notices to three activists, including Anjali Bhardwaj",
+        "quote": "The Delhi Police have issued fresh notices to three activists, including transparency campaigner Anjali Bhardwaj, asking them to appear at Barakhamba Road police station, less than 24 hours after they were allegedly assured that they were not named in the FIR and would not be called again."
+      },
+      {
+        "claim": "The notices were issued under Section 35(3) of the Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+        "quote": "The fresh notices have been issued to Ms. Bhardwaj, former Kerala MLA Krishna Prasad, and civil rights activist Rajesh under Section 35(3) of the Bharatiya Nagarik Suraksha Sanhita (BNSS)"
+      },
+      {
+        "claim": "The FIR was registered on December 10",
+        "quote": "The FIR was registered at Barakhamba Road police station on December 10"
+      },
+      {
+        "claim": "The protest was against the Special Intensive Revision (SIR) of electoral rolls",
+        "quote": "The FIR was registered following a protest against the Special Intensive Revision (SIR) of electoral rolls near the Mandi House roundabout near the Nepal embassy on December 10"
+      },
+      {
+        "claim": "More than 50 people were detained during the police action",
+        "quote": "More than 50 people, including Bhardwaj, Prasad, and Rajesh, were detained during the police action."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Delhi police issued fresh notices to activists after initial assurances that they were not named in an FIR related to a Human Rights Day protest against the Special Intensive Revision (SIR) of electoral rolls.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The FIR was registered at Barakhamba Road police station on December 10”"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

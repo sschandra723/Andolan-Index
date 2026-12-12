@@ -1,0 +1,52 @@
+{
+  "id": "ea6acceadd",
+  "url": "https://www.deccanherald.com/india/maharashtra/leave-india-notice-bombay-high-court-seeks-probe-status-on-fir-against-actor-imran-khan-for-anti-cec-protest-4245163",
+  "title": "'Leave India' notice: Bombay High Court seeks probe status on FIR against actor Imran Khan for anti-CEC protest",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=CEC"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 434,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bombay High Court seeks probe status on FIR against actor Imran Khan for alleged anti-CEC protest, as Union government claims the 'leave India' notice served on Khan is lawful.",
+    "facts": [
+      {
+        "claim": "Bombay High Court seeks probe status on FIR against actor Imran Khan for alleged anti-CEC protest",
+        "quote": "Bombay High Court seeks probe status on FIR against actor Imran Khan for anti-CEC protest"
+      },
+      {
+        "claim": "Union government claims the 'leave India' notice served on Khan is lawful and not arbitrary",
+        "quote": "the Union government submitted an affidavit in reply, contending that the 'leave India' notice served on Khan, a US citizen and Overseas Citizen of India (OCI) cardholder, is lawful and not arbitrary."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

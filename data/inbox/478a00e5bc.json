@@ -1,0 +1,70 @@
+{
+  "id": "478a00e5bc",
+  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/adopt-path-of-dialogue-address-legitimate-demands-mirwaiz-on-pok-protests/article71788418.ece",
+  "title": "Adopt path of dialogue, address legitimate demands: Mirwaiz on PoK protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-07",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1136,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Kashmir chief cleric Mirwaiz Umar Farooq called for dialogue and mutual trust to address legitimate demands of PoK protesters who ended a sit-in protest, urging the Pakistani government to fulfill commitments.",
+    "facts": [
+      {
+        "claim": "Kashmir chief cleric Mirwaiz Umar Farooq welcomed the move of the Jammu Kashmir Joint Awami Action Committee (JKAAC) to end its peaceful sit-in protest",
+        "quote": "Kashmir chief cleric Mirwaiz Umar Farooq on Monday (December 7, 2026) welcomed the move of the Jammu Kashmir Joint Awami Action Committee (JKAAC), a civil society body in Pakistan Occupied Kashmir (PoK), \"to end its peaceful sit-in protest\" a day ago."
+      },
+      {
+        "claim": "The Mirwaiz pitched for talks between the civil society body and the Pakistani government",
+        "quote": "The Mirwaiz pitched for talks between the civil society body and the Pakistani government."
+      },
+      {
+        "claim": "The path of dialogue adopted is the right approach towards addressing the legitimate demands of the people",
+        "quote": "The path of dialogue adopted is the right approach towards addressing the legitimate demands of the people."
+      },
+      {
+        "claim": "He also called for \"mutual trust and peaceful engagement\" and termed it \"the best way forward\"",
+        "quote": "He also called for \"mutual trust and peaceful engagement\" and termed it \"the best way forward\"."
+      },
+      {
+        "claim": "The Mirwaiz said he prayed for lasting peace, stability and the well-being of the people of Jammu and Kashmir on both sides of the Line of Control",
+        "quote": "The Mirwaiz said he prayed for lasting peace, stability and the well-being of the people of Jammu and Kashmir on both sides of the Line of Control."
+      },
+      {
+        "claim": "PoK has been rattled by street protests since June this year over a range of demands",
+        "quote": "PoK has been rattled by street protests since June this year over a range of demands."
+      },
+      {
+        "claim": "Scores of protesters were reported dead in the security forces action against the agitators in PoK’s Rawalakot and Poonch",
+        "quote": "Scores of protesters were reported dead in the security forces action against the agitators in PoK’s Rawalakot and Poonch."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Jammu Kashmir Joint Awami Action Committee (JKAAC) is a civil society body in Pakistan Occupied Kashmir (PoK) that has been conducting protests since June 2026 over various demands, including the right to self-determination and political representation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "b1c20005f7",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-demands-booth-wise-publication-of-form-9-lists-warns-of-statewide-agitation/article71798876.ece",
+  "title": "Akhilesh Yadav demands booth-wise publication of Form-9 lists, warns of statewide agitation",
+  "outlet": "The Hindu",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "electoral roll"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1389,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Samajwadi Party president Akhilesh Yadav demanded the Election Commission publish booth-wise Form-9 lists within 24 hours to address voter list revisions in Uttar Pradesh, warning of a statewide agitation if not met.",
+    "facts": [
+      {
+        "claim": "Samajwadi Party president Akhilesh Yadav demanded that the Election Commission of India (ECI) make booth-wise lists of Form-9 available and publicly disclose the number of duplicate and suspicious voter entries deleted across all 403 Assembly constituencies in Uttar Pradesh",
+        "quote": "Samajwadi Party president Akhilesh Yadav on Thursday (December 10, 2026) demanded that the Election Commission of India (ECI) make booth-wise lists of Form-9 available and publicly disclose the number of duplicate and suspicious voter entries deleted across all 403 Assembly constituencies in Uttar Pradesh."
+      },
+      {
+        "claim": "Demanding that the ECI begin publishing the lists within 24 hours, the SP chief warned of a statewide agitation if the demands were not met",
+        "quote": "Demanding that the ECI begin publishing the lists within 24 hours, the SP chief warned of a statewide agitation if the demands were not met."
+      },
+      {
+        "claim": "In a post on X, Mr. Yadav urged the Chief Electoral Officer (CEO) to publish daily, booth-wise lists of deleted voter names to ensure transparency in the electoral roll revision process",
+        "quote": "In a post on X, Mr. Yadav urged the Chief Electoral Officer (CEO) to publish daily, booth-wise lists of deleted voter names to ensure transparency in the electoral roll revision process."
+      },
+      {
+        "claim": "He said booth-wise Form-9 lists should be made available so that objections could be raised against suspicious entries in time",
+        "quote": "He said booth-wise Form-9 lists should be made available so that objections could be raised against suspicious entries in time."
+      },
+      {
+        "claim": "Mr. Yadav also sought details of the action taken on the list of duplicate and suspicious voters submitted by the Samajwadi Party, asking how many names had been deleted so far across the state's 403 Assembly constituencies",
+        "quote": "Mr. Yadav also sought details of the action taken on the list of duplicate and suspicious voters submitted by the Samajwadi Party, asking how many names had been deleted so far across the state's 403 Assembly constituencies."
+      },
+      {
+        "claim": "Within 24 hours, the Election Commission should start releasing the lists; otherwise, we will be compelled to launch a statewide agitation",
+        "quote": "Within 24 hours, the Election Commission should start releasing the lists; otherwise, we will be compelled to launch a statewide agitation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of the broader 'BLO protests' movement, where booth-level officers (mostly teachers and government staff) protest over workload and deadlines following deaths linked to the pressure of the Special Intensive Revision (SIR) voter list recheck process.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Within 24 hours, the Election Commission should start releasing the lists; other”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

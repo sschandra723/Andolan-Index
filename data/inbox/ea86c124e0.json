@@ -1,0 +1,66 @@
+{
+  "id": "ea86c124e0",
+  "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/fishermen-protest-against-trawling-in-palk-strait/article71792225.ece",
+  "title": "Fishermen protest against trawling in Palk Strait",
+  "outlet": "The Hindu",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 809,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Fishermen from Mayiladuthurai, Karaikal, and Nagapattinam protested at Kodiyakarai beach against trawling in Palk Strait, claiming it damages marine resources and threatens their livelihoods.",
+    "facts": [
+      {
+        "claim": "Fishermen from Mayiladuthurai, Karaikal, and Nagapattinam staged a protest at Kodiyakarai beach near Vedaranyam",
+        "quote": "Fishermen from Mayiladuthurai, Karaikal, and Nagapattinam staged a protest at Kodiyakarai beach near Vedaranyam on Tuesday,"
+      },
+      {
+        "claim": "condemning the use of trawlers in the Palk Strait",
+        "quote": "condemning the use of trawlers in the Palk Strait."
+      },
+      {
+        "claim": "alleging that the practice was causing extensive damage to marine resources",
+        "quote": "alleging that the practice was causing extensive damage to marine resources"
+      },
+      {
+        "claim": "trawlers drag heavy fishing nets along the seabed, indiscriminately catching fish and destroying juvenile fish, coral reefs, and other marine habitats",
+        "quote": "trawlers drag heavy fishing nets along the seabed, indiscriminately catching fish and destroying juvenile fish, coral reefs, and other marine habitats"
+      },
+      {
+        "claim": "Such practices, they alleged, were depleting fish stocks and threatening the livelihood of traditional fishing communities",
+        "quote": "Such practices, they alleged, were depleting fish stocks and threatening the livelihood of traditional fishing communities"
+      },
+      {
+        "claim": "The protesters urged the authorities to take immediate steps to curb trawling and protect marine resources",
+        "quote": "The protesters urged the authorities to take immediate steps to curb trawling and protect marine resources."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Fishermen from Tamil Nadu's Mayiladuthurai, Karaikal, and Nagapattinam districts have been protesting against trawling in Palk Strait since February 2025, following repeated arrests by the Sri Lankan Navy.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

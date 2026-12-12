@@ -1,0 +1,58 @@
+{
+  "id": "ea8ce5e025",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-surjewala-backs-cane-farmer-s-demand-for-600-per-quintal-101796584245319.html",
+  "title": "Haryana: Surjewala backs cane farmer’s demand for ₹600 per quintal",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2305,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Congress leader Randeep Singh Surjewala joined sugarcane farmers in a sit-in outside Haryana's CM residence, demanding the state raise sugarcane procurement price to ₹600 per quintal after claiming five years of minimal price increases and declining cultivation areas.",
+    "facts": [
+      {
+        "claim": "Congress leader Randeep Singh Surjewala joined sugarcane farmers in a sit-in outside Haryana's CM residence",
+        "quote": "Participating in a sit-in by sugarcane farmers outside chief minister (CM) Nayab Singh Saini’s residence in Kurukshetra"
+      },
+      {
+        "claim": "demanding the state raise sugarcane procurement price to ₹600 per quintal",
+        "quote": "Congress general secretary and Rajya Sabha MP Randeep Singh Surjewala on Sunday accused the BJP government in Haryana of betraying sugarcane growers, demanding that the state increase the procurement price to ₹600 per quintal"
+      },
+      {
+        "claim": "claiming five years of minimal price increases",
+        "quote": "He claimed that over the past five years, sugarcane prices had increased by only 68 paise per kg"
+      },
+      {
+        "claim": "declining cultivation areas",
+        "quote": "the area under sugarcane cultivation decreased by over 30%, from 1 lakh hectares in 2021-22 to 71,640 hectares in 2024-25"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Haryana sugarcane farmers have been protesting since mid-November against this season's price of ₹430 a quintal, demanding ₹600. The protest has spread to several districts with sit-ins at a Yamunanagar mill and outside the agriculture minister's home.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

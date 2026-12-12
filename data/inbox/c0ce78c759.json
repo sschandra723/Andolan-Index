@@ -1,0 +1,58 @@
+{
+  "id": "c0ce78c759",
+  "url": "https://www.theweek.in/news/india/2026/12/08/no-uav-was-operated-by-iaf-or-army-along-india-bangladesh-border-india-denies-bangladeshs-drone-incursion-claims.html",
+  "title": "‘No UAV was operated by IAF or Army along India-Bangladesh border’: India denies Bangladesh's drone incursion claims",
+  "outlet": "The Week",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1723,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India denies Bangladesh's claim of Indian drones entering its airspace near the border, stating no UAVs were operated by the Indian military in the region as alleged.",
+    "facts": [
+      {
+        "claim": "India denies Bangladesh's claim of Indian drones entering its airspace near the border",
+        "quote": "Hours after the Bangladeshi foreign ministry summoned India's acting high commissioner to Bangladesh and lodged a strong protest over alleged violation of Bangladeshi airspace by Indian drones along the border areas, India strongly rejected the claims."
+      },
+      {
+        "claim": "India states no UAVs were operated by the Indian Air Force or Indian Army along the India-Bangladesh border",
+        "quote": "We have checked these reports and confirm that no UAV was operated by the Indian Air Force or the Indian Army along the India-Bangladesh border as alleged."
+      },
+      {
+        "claim": "Indian radars detected low radar cross-section objects at 2-3 km altitude, which India says correspond to migratory birds",
+        "quote": "Indian radars have detected several pickups in this region over the last few days of low radar cross-section at an altitude of two to three km"
+      },
+      {
+        "claim": "Bangladesh's ISPR alleged nine UAVs entered Bangladesh's airspace along western and northwestern border stretches",
+        "quote": "A day earlier, the ISPR alleged that nine UAVs entered the country's airspace along the western and northwestern stretches of the border with India on Monday night."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "India has denied Bangladesh's allegations of Indian military drones entering its airspace near the border, with Indian authorities attributing radar detections to migratory birds.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

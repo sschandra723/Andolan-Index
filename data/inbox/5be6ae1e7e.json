@@ -1,0 +1,54 @@
+{
+  "id": "5be6ae1e7e",
+  "url": "https://www.hindustantimes.com/india-news/ht-evening-news-brief-december-8-akhilesh-yadav-targets-bjp-modi-promises-drug-free-punjab-gukesh-wins-and-more-101796731453329.html",
+  "title": "HT Evening News Brief December 8: Akhilesh Yadav targets BJP after Ayodhya protests, PM Modi’s Punjab promise and more",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4931,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Samajwadi Party chief Akhilesh Yadav accused BJP of orchestrating an attack on Pawan Pandey's vehicle during his Ayodhya visit, which saw black flag protests and clashes with police.",
+    "facts": [
+      {
+        "claim": "Samajwadi Party chief Akhilesh Yadav accused the BJP of orchestrating an attack on the vehicle of party leader Pawan Pandey",
+        "quote": "Samajwadi Party chief Akhilesh Yadav accused the BJP of orchestrating an attack on the vehicle of party leader Pawan Pandey, the party’s declared candidate from Ayodhya for the 2027 Uttar Pradesh assembly election."
+      },
+      {
+        "claim": "The visit was marked by black flag protests and clashes between demonstrators and police",
+        "quote": "The allegation came after Yadav’s visit to the Ram Lalla and Hanuman Garhi temples, which was marked by black flag protests and clashes between demonstrators and police."
+      },
+      {
+        "claim": "Police said his convoy came under attack near Janaki Ghat, leaving several vehicles damaged",
+        "quote": "Police said his convoy came under attack near Janaki Ghat, leaving several vehicles damaged."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Akhilesh Yadav, leader of the Samajwadi Party, accused the BJP of orchestrating an attack on Pawan Pandey's vehicle during his Ayodhya visit, which saw black flag protests and clashes with police.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "403ff97b77",
+  "url": "https://www.theweek.in/news/world/2026/12/12/narendra-modi-toronto-rally-khalistan-protests.html",
+  "title": "VIDEO | Pro-Khalistan protesters face pushback from crowd at PM Modi's Toronto rally",
+  "outlet": "The Week",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1623,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Pro-Khalistan protesters tried to disrupt PM Modi's Toronto rally but were chased away by the crowd, which supported Modi by waving the Indian flag and chanting slogans. Around 30,000 attended the event.",
+    "facts": [
+      {
+        "claim": "Pro-Khalistan protesters tried to disrupt PM Modi's Toronto rally",
+        "quote": "A group of pro-Khalistan protesters allegedly attempted to disrupt Prime Minister Narendra Modi’s rally in Toronto by raising slogans and waving flags."
+      },
+      {
+        "claim": "They were chased away by the crowd",
+        "quote": "However, they were reportedly chased away by members of the audience attending the event."
+      },
+      {
+        "claim": "The crowd supported Modi by waving the Indian flag and chanting slogans",
+        "quote": "According to reports, the crowd responded to the protest by waving the Indian Tricolour and raising slogans in support of the Prime Minister."
+      },
+      {
+        "claim": "Around 30,000 attended the event",
+        "quote": "Around 30,000 people reportedly attended the mega gathering of the Indian diaspora at Toronto’s Rogers Centre."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Pro-Khalistan protests in Canada, which have been a concern for Indian officials due to past tensions with Canada over the killing of pro-Khalistan separatist Hardeep Singh Nijjar in 2023.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

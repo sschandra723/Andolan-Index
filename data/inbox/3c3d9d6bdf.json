@@ -1,0 +1,68 @@
+{
+  "id": "3c3d9d6bdf",
+  "url": "https://scroll.in/latest/1097679/delimitation-protest-student-leader-neha-bora-activist-anjali-bharadwaj-among-50-persons-detained",
+  "title": "Delimitation protest: Student leader Neha Bora, activist Anjali Bharadwaj among 50 persons detained",
+  "outlet": "Scroll.in",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2378,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Student leader Neha Bora and activist Anjali Bharadwaj were detained in Delhi during a protest against delimitation bills and voter roll revisions, as police stopped the march near the Nepal Embassy without permission.",
+    "facts": [
+      {
+        "claim": "Student leader Neha Bora and activist Anjali Bharadwaj were among 50 persons detained in Delhi on Thursday during a protest against the delimitation bill and the special intensive revision of voter rolls.",
+        "quote": "Student leader Neha Bora and activist Anjali Bharadwaj were among 50 persons detained in Delhi on Thursday during a protest against the delimitation bill and the special intensive revision of voter rolls."
+      },
+      {
+        "claim": "The protesters planned to march from near the Nepal Embassy towards Barakhamba Road, but the police stopped them within metres of the starting point.",
+        "quote": "The protesters planned to march from near the Nepal Embassy towards Barakhamba Road, but the police stopped them within metres of the starting point."
+      },
+      {
+        "claim": "The police said that the organisers had neither applied for permission to hold the protest in the area nor been granted permission for the demonstration.",
+        "quote": "The police said that the organisers had neither applied for permission to hold the protest in the area nor been granted permission for the demonstration, The Hindu reported."
+      },
+      {
+        "claim": "The delimitation legislation provides for an increase in the number of seats in Parliament and state Assemblies, alongside the redrawing of constituency boundaries.",
+        "quote": "The delimitation legislation provides for an increase in the number of seats in Parliament and state Assemblies, alongside the redrawing of constituency boundaries."
+      },
+      {
+        "claim": "The Opposition has been raising concerns that delimitation could upset the political balance between the states and give the ruling Bharatiya Janata Party an electoral advantage through gerrymandering.",
+        "quote": "The Opposition has been raising concerns that delimitation could upset the political balance between the states and give the ruling Bharatiya Janata Party an electoral advantage through gerrymandering."
+      },
+      {
+        "claim": "Since the special intensive revision began, concerns have been raised that the revision could eliminate genuine voters from the rolls and even shape electoral outcomes.",
+        "quote": "Since the special intensive revision began, concerns have been raised that the revision could eliminate genuine voters from the rolls and even shape electoral outcomes, as Scroll has reported."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protests against delimitation bills and voter roll revisions have been ongoing since October 2026, with nationwide demonstrations in response to concerns about the Election Commission's functioning and potential electoral manipulation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "9 outlets in the last 48 hours."
+  }
+}

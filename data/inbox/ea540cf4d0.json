@@ -1,0 +1,73 @@
+{
+  "id": "ea540cf4d0",
+  "url": "https://eastmojo.com/meghalaya/2026/12/07/vpp-backs-shillong-ropeway-protest-demands-project-scrapped/",
+  "title": "VPP backs Shillong ropeway protest, demands project scrapped",
+  "outlet": "EastMojo",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": "shillong-ropeway-2026",
+  "score": 2.0,
+  "matched": [
+    "ropeway",
+    "Shillong Peak"
+  ],
+  "alternatives": [
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4195,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "The Voice of the People Party (VPP) has extended support to the Joint Action Committee (JAC) protesting against the Shillong Peak Ropeway project, urging the government to scrap the project due to its impact on Shillong's water sources.",
+    "facts": [
+      {
+        "claim": "VPP extended support to JAC",
+        "quote": "Shillong: The Voice of the People Party (VPP) on Monday extended its support to the Joint Action Committee (JAC) opposing the Shillong Peak Ropeway project, with party leaders and members gathering at U Kiang Nangbah Junction in solidarity with protesting women and JAC president Deborah Marbaniang, who is on an indefinite hunger strike."
+      },
+      {
+        "claim": "VPP president Ardent Basaiawmoit said the party would encourage protesters",
+        "quote": "VPP president Ardent Basaiawmoit said the party had come forward to encourage the protesters and convey to the government that the JAC was not alone in its opposition to the project."
+      },
+      {
+        "claim": "VPP demands government scrap the ropeway project",
+        "quote": "We are here to extend our strong support until the government decides to scrap the ropeway project."
+      },
+      {
+        "claim": "VPP identified water sources in the project area",
+        "quote": "Referring to the party’s recent three-hour trek through the forest, Basaiawmoit said its members had identified nine water sources within the proposed project area."
+      },
+      {
+        "claim": "VPP points to historical water importance",
+        "quote": "Basaiawmoit said the British administration had recognised the importance of protecting the plateau as far back as 1925, when the area was identified as a catchment supporting several streams and rivers."
+      },
+      {
+        "claim": "VPP calls for environmental impact accountability",
+        "quote": "The VPP president also called for greater accountability from those defending the project’s environmental impact, demanding that officials and experts who maintain that the ropeway would not affect the environment or water sources back their claims with sworn affidavits."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The VPP has joined the JAC's protest against the Shillong Peak Ropeway project, emphasizing the area's critical role in Shillong's water supply and urging the government to abandon the project.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Referring to the party’s recent three-hour trek through the forest, Basaiawmoit ”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

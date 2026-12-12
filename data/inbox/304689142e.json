@@ -1,0 +1,54 @@
+{
+  "id": "304689142e",
+  "url": "https://theshillongtimes.com/2026/12/09/nagaland-university-study-identifies-rice-varieties-resistant-to-sheath-rot-disease/",
+  "title": "Nagaland University study identifies rice varieties resistant to sheath rot disease",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3137,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Nagaland University researchers identified rice varieties resistant to sheath rot disease, which threatens rice production in humid regions. The study, published in Plant Science Today, aims to improve food security by developing region-specific disease management strategies.",
+    "facts": [
+      {
+        "claim": "Nagaland University identified three rice genotypes with complete immunity to sheath rot disease and eight others with resistance",
+        "quote": "The study identified three rice genotypes that showed complete immunity to the disease and eight others that demonstrated resistance."
+      },
+      {
+        "claim": "Rice sheath rot is caused by a fungal pathogen called 'sarocladium oryzae'",
+        "quote": "Rice sheath rot is caused by a fungal pathogen called ‘sarocladium oryzae’."
+      },
+      {
+        "claim": "The study found a strong positive correlation between disease severity and maximum relative humidity",
+        "quote": "Statistical analysis revealed a strong positive correlation between disease severity and maximum relative humidity."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

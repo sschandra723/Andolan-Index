@@ -1,0 +1,90 @@
+{
+  "id": "1f77a5a953",
+  "url": "https://www.greaterkashmir.com/kashmir/pulwama-reclaims-garbage-dump-plans-green-public-space-12875449",
+  "title": "Pulwama reclaims garbage dump, plans green public space",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2624,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Authorities in south Kashmir's Pulwama town reclaimed a garbage dumping site along Circular Road through scientific remediation, transforming it into a green public space by 2027-28, which residents welcomed as a relief from long-standing waste issues.",
+    "facts": [
+      {
+        "claim": "Authorities in south Kashmir’s Pulwama town have reclaimed a garbage dumping site along Circular Road through scientific remediation",
+        "quote": "Authorities in south Kashmir’s Pulwama town have reclaimed a garbage dumping site along Circular Road through scientific remediation and are transforming it into a green public space, a move welcomed by residents who say the site had long been a nuisance."
+      },
+      {
+        "claim": "The site, previously occupied by a mountain of accumulated waste, has been cleared and reclaimed by the Municipal Council Pulwama",
+        "quote": "The site, previously occupied by a mountain of accumulated waste, has been cleared and reclaimed by the Municipal Council Pulwama as part of an initiative aimed at improving urban sanitation and the town’s environment."
+      },
+      {
+        "claim": "Ornamental fencing work is currently underway at the site, which is envisaged to be opened to the public during the 2027-28 financial year",
+        "quote": "Ornamental fencing work is currently underway at the site, which is envisaged to be opened to the public during the 2027-28 financial year, according to Chief Executive Officer Municipal Council Pulwama Tafveez Mir."
+      },
+      {
+        "claim": "The proposed green space will include landscaping, greenery and basic recreational amenities",
+        "quote": "The proposed green space will include landscaping, greenery and basic recreational amenities, providing residents with a place to relax and spend time with their families."
+      },
+      {
+        "claim": "The dumping site had become a source of inconvenience for residents, passersby and business establishments along Circular Road",
+        "quote": "The dumping site had become a source of inconvenience for residents, passersby and business establishments along Circular Road."
+      },
+      {
+        "claim": "Mushtaq Ahmad, a resident, welcomed the closure of the garbage site and its proposed conversion into a park",
+        "quote": "Mushtaq Ahmad, a resident, welcomed the closure of the garbage site and its proposed conversion into a park."
+      },
+      {
+        "claim": "It will provide a space for people to sit, relax and spend time with their families",
+        "quote": "It will provide a space for people to sit, relax and spend time with their families,"
+      },
+      {
+        "claim": "The initiative was among the first of its kind in Jammu and Kashmir, involving the scientific remediation of a site previously occupied by a large accumulation of legacy waste and its transformation into a public green space",
+        "quote": "Mir said the initiative was among the first of its kind in Jammu and Kashmir, involving the scientific remediation of a site previously occupied by a large accumulation of legacy waste and its transformation into a public green space."
+      },
+      {
+        "claim": "The project also aimed to establish a model that could be replicated in other municipal and non-municipal areas to encourage the scientific remediation, reclamation and productive reuse of legacy waste sites",
+        "quote": "He said the project also aimed to establish a model that could be replicated in other municipal and non-municipal areas to encourage the scientific remediation, reclamation and productive reuse of legacy waste sites."
+      },
+      {
+        "claim": "The initiative reflects the Municipal Council’s commitment to improving urban sanitation, environmental sustainability and the overall urban landscape",
+        "quote": "The initiative reflects the Municipal Council’s commitment to improving urban sanitation, environmental sustainability and the overall urban landscape, Mir said."
+      },
+      {
+        "claim": "The transformation of the Circular Road site is expected to improve the surroundings and provide an additional public space for recreation in Pulwama",
+        "quote": "The transformation of the Circular Road site is expected to improve the surroundings and provide an additional public space for recreation in Pulwama."
+      },
+      {
+        "claim": "Residents said the initiative would bring relief to people who had been living and working near the dumping site and welcomed the prospect of a green space replacing the accumulated waste",
+        "quote": "Residents said the initiative would bring relief to people who had been living and working near the dumping site and welcomed the prospect of a green space replacing the accumulated waste."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

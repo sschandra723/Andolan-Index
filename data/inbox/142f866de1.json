@@ -1,0 +1,56 @@
+{
+  "id": "142f866de1",
+  "url": "https://www.thehindu.com/news/cities/kolkata/protests-at-kolkata-mall-over-alleged-mistreatment-of-person-with-autism-police-file-fir/article71785840.ece",
+  "title": "Protests at Kolkata mall over alleged mistreatment of person with autism; police file FIR",
+  "outlet": "The Hindu",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2498,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protests erupted at a south Kolkata shopping complex after police filed an FIR for alleged mistreatment of a 25-year-old autistic man by mall security, who was pushed away and injured. Parents and activists joined the protest demanding sensitivity training for staff.",
+    "facts": [
+      {
+        "claim": "Protests erupted at a south Kolkata shopping complex after police filed an FIR for alleged mistreatment of a 25-year-old autistic man by mall security",
+        "quote": "Protests erupted at a south Kolkata shopping complex on Sunday (December 6, 2026) evening after an alleged incident of mistreatment of a 25-year-old man with autism."
+      },
+      {
+        "claim": "The man was pushed away by mall security and injured",
+        "quote": "Fact of the case was that on 05.12.26 at about 15.00 hrs the complainant’s autistic son was pushed away from Spencer’s shop through Mall Security with an allegation of taking some foods without paying resulting scratches injuries on his persons,"
+      },
+      {
+        "claim": "Parents and activists joined the protest demanding sensitivity training for staff",
+        "quote": "Some activists questioned the sensitivity and awareness of the mall workers and authorities. \"An autistic person who communicates differently should never have to fight for patience, dignity or safety. The incident at the shopping complex is a reminder that sensitivity cannot be left to individual discretion. Public-facing personnel need mandatory disability-sensitisation training, clear protocols and accountability.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "A 25-year-old autistic man was allegedly pushed by mall security at a south Kolkata shopping complex, leading to scratches and protests by his mother and parents of autistic children demanding staff sensitivity training.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Some activists questioned the sensitivity and awareness of the mall workers and ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

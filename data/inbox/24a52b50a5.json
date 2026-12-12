@@ -1,0 +1,75 @@
+{
+  "id": "24a52b50a5",
+  "url": "https://www.indiatoday.in/india/video/indian-youth-congress-protests-at-shobha-karandlajes-bengaluru-office-over-delimitation-ytvd-3056133-2026-12-07",
+  "title": "Indian Youth Congress protests at Shobha Karandlaje's Bengaluru office over delimitation concerns",
+  "outlet": "India Today",
+  "published": "2026-12-07",
+  "collected": "2026-12-08",
+  "suggested_movement": "youth-congress-meta-2026",
+  "score": 2.0,
+  "matched": [
+    "Indian Youth Congress",
+    "Youth Congress"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1246,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "youth-congress-meta-2026",
+    "new_movement": null,
+    "summary": "Indian Youth Congress workers vandalized Shobha Karandlaje's Bengaluru office with black spray paint over delimitation concerns, prompting a suo moto FIR and BJP's condemnation as hooliganism.",
+    "facts": [
+      {
+        "claim": "Indian Youth Congress workers demonstrated outside Union Minister Shobha Karandlaje's Bengaluru office",
+        "quote": "Indian Youth Congress workers demonstrated outside Union Minister Shobha Karandlaje's Bengaluru office"
+      },
+      {
+        "claim": "defacing walls and nameplates with black spray paint amid a delimitation dispute",
+        "quote": "defacing walls and nameplates with black spray paint amid a delimitation dispute"
+      },
+      {
+        "claim": "Protesters allege that Karnataka's political representation has been compromised",
+        "quote": "Protesters allege that Karnataka's political representation has been compromised"
+      },
+      {
+        "claim": "Similar vandalism incidents targeted Mysore MP Yaduveer Wadiyar and opposition residences",
+        "quote": "Similar vandalism incidents targeted Mysore MP Yaduveer Wadiyar and opposition residences"
+      },
+      {
+        "claim": "A suo moto FIR has been filed",
+        "quote": "A suo moto FIR has been filed"
+      },
+      {
+        "claim": "The Bharatiya Janata Party condemned the protest as hooliganism",
+        "quote": "The Bharatiya Janata Party condemned the protest as hooliganism"
+      },
+      {
+        "claim": "urging for democratic debate within Parliament instead of vandalising public representatives' offices",
+        "quote": "urging for democratic debate within Parliament instead of vandalising public representatives' offices"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of the Youth Congress's opposition to delimitation bills that could affect electoral representation in Karnataka.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "338e3a83e9",
+  "url": "https://inshorts.com/en/news/aidwa-protests-ration-cuts--price-hike-at-shimla-depot-1796613773667",
+  "title": "AIDWA protests ration cuts, price hike at Shimla depot",
+  "outlet": "Inshorts",
+  "published": "2026-12-06",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "price hike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 374,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The All India Democratic Women's Association protested at a Shimla ration depot demanding better quality, price reductions, and removal of biometric machines after alleging ration adulteration and poor staff treatment.",
+    "facts": [
+      {
+        "claim": "The All India Democratic Women's Association staged a protest at a ration depot near Shimla's Old Bus Stand",
+        "quote": "The All India Democratic Women's Association staged a protest at a ration depot near Shimla's Old Bus Stand"
+      },
+      {
+        "claim": "demanding full quota supply, better quality, price rollback, and removal of biometric machines",
+        "quote": "demanding full quota supply, better quality, price rollback, and removal of biometric machines"
+      },
+      {
+        "claim": "Leaders alleged adulteration in rations and disrespectful behaviour by depot staff toward women",
+        "quote": "Leaders alleged adulteration in rations and disrespectful behaviour by depot staff toward women"
+      },
+      {
+        "claim": "calling government's new depot plan insufficient to resolve core issues",
+        "quote": "calling government's new depot plan insufficient to resolve core issues"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

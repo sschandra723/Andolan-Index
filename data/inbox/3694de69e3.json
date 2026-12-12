@@ -1,0 +1,90 @@
+{
+  "id": "3694de69e3",
+  "url": "https://www.hindustantimes.com/india-news/rajnath-singh-calls-for-stronger-defence-ecosystem-at-telangana-summit-101796645101294.html",
+  "title": "Rajnath Singh calls for stronger defence ecosystem at Invest Telangana Global Summit",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4795,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Union Defence Minister Rajnath Singh called for increased private sector involvement in India's defence manufacturing at the Invest Telangana Global Summit, emphasizing peace as the foundation of New India with strength as its crown.",
+    "facts": [
+      {
+        "claim": "Union defence minister Rajnath Singh on Monday emphasised the need to increase private sector participation in defence manufacturing to realise the full potential of India’s defence ecosystem",
+        "quote": "Union defence minister Rajnath Singh on Monday emphasised the need to increase private sector participation in defence manufacturing to realise the full potential of India’s defence ecosystem"
+      },
+      {
+        "claim": "He was speaking at the launch of the seven-day Raksha Expo, part of the Invest Telangana Global Summit 2026, at Bharat Future City on the outskirts of Hyderabad",
+        "quote": "He was speaking at the launch of the seven-day Raksha Expo, part of the Invest Telangana Global Summit 2026, at Bharat Future City on the outskirts of Hyderabad"
+      },
+      {
+        "claim": "He also outlined India’s approach to development, saying it was rooted in peace but backed by the ability to demonstrate strength when necessary",
+        "quote": "He also outlined India’s approach to development, saying it was rooted in peace but backed by the ability to demonstrate strength when necessary"
+      },
+      {
+        "claim": "For New India, peace and defence are not separate matters. The foundation of New India rests on peace, while its crown is forged through valour. India conveys the message of peace and, when required, also demonstrates its valour",
+        "quote": "For New India, peace and defence are not separate matters. The foundation of New India rests on peace, while its crown is forged through valour. India conveys the message of peace and, when required, also demonstrates its valour"
+      },
+      {
+        "claim": "Stating that India was one of the fastest-growing major economies, Singh said the country withstood several challenges, including disruptions in global supply chains, geopolitical tensions and changes in trade relations",
+        "quote": "Stating that India was one of the fastest-growing major economies, Singh said the country withstood several challenges, including disruptions in global supply chains, geopolitical tensions and changes in trade relations"
+      },
+      {
+        "claim": "Highlighting investment opportunities, Singh said up to 100% foreign direct investment (FDI) was permitted through the automatic route in several important sectors, including manufacturing",
+        "quote": "Highlighting investment opportunities, Singh said up to 100% foreign direct investment (FDI) was permitted through the automatic route in several important sectors, including manufacturing"
+      },
+      {
+        "claim": "Our objective is not merely to make India a large consumer market, but to make it a major centre of global manufacturing, innovation and investment. Strong infrastructure, skilled human resources, a vast domestic market and a rapidly growing economy make India a natural investment destination",
+        "quote": "Our objective is not merely to make India a large consumer market, but to make it a major centre of global manufacturing, innovation and investment. Strong infrastructure, skilled human resources, a vast domestic market and a rapidly growing economy make India a natural investment destination"
+      },
+      {
+        "claim": "Appealing to domestic and international investors, Singh said investing in India would make them part of one of the world’s largest growth stories",
+        "quote": "Appealing to domestic and international investors, Singh said investing in India would make them part of one of the world’s largest growth stories"
+      },
+      {
+        "claim": "The Raksha Expo brought together domestic and international companies from the defence, aerospace, space, homeland security and cybersecurity sectors",
+        "quote": "The Raksha Expo brought together domestic and international companies from the defence, aerospace, space, homeland security and cybersecurity sectors"
+      },
+      {
+        "claim": "The exhibition, which will continue until December 13, has attracted nearly 150 companies, besides hundreds of representatives of foreign companies and investors",
+        "quote": "The exhibition, which will continue until December 13, has attracted nearly 150 companies, besides hundreds of representatives of foreign companies and investors"
+      },
+      {
+        "claim": "The exhibition features military equipment, drones and robotics across an indoor hall spread over 14,400 square metres and an outdoor area covering 40,000 square metres",
+        "quote": "The exhibition features military equipment, drones and robotics across an indoor hall spread over 14,400 square metres and an outdoor area covering 40,000 square metres"
+      },
+      {
+        "claim": "Major global defence and aerospace companies, including Lockheed Martin, Boeing, GE Aerospace, Airbus, Pratt & Whitney, Dassault Aviation, Honeywell, Elbit Systems, Rafael Advanced Defence Systems and Mitsubishi Heavy Industries, are participating in the expo",
+        "quote": "Major global defence and aerospace companies, including Lockheed Martin, Boeing, GE Aerospace, Airbus, Pratt & Whitney, Dassault Aviation, Honeywell, Elbit Systems, Rafael Advanced Defence Systems and Mitsubishi Heavy Industries, are participating in the expo"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Rajnath Singh called for increased private sector participation in India's defence manufacturing at the Invest Telangana Global Summit, emphasizing peace as the foundation of New India with strength as its crown.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

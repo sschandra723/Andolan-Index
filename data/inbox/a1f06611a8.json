@@ -1,0 +1,84 @@
+{
+  "id": "a1f06611a8",
+  "url": "https://www.thehindu.com/news/national/karnataka/complete-work-on-naribol-chamanur-bridge-or-demolish-it-plead-villagers/article71787547.ece",
+  "title": "Complete work on Naribol-Chamanur bridge or demolish it, plead villagers",
+  "outlet": "The Hindu",
+  "published": "2026-12-07",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2228,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Villagers in Kalaburagi district demand completion or demolition of the incomplete Naribol-Chamanur bridge after nine years of delays, starting an indefinite dharna at the site.",
+    "facts": [
+      {
+        "claim": "villagers in Kalaburagi district demand completion or demolition of the incomplete Naribol-Chamanur bridge after nine years of delays",
+        "quote": "Residents of several villages have decided to launch an indefinite dharna at the incomplete Naribol-Chamanur bridge in Jewargi taluk, Kalaburagi district, starting Tuesday, demanding that the State government immediately resume and complete the long-pending construction work or demolish the structure if it cannot finish the project."
+      },
+      {
+        "claim": "villagers have launched an indefinite dharna at the bridge",
+        "quote": "Announcing the agitation on Monday, president of the Kalyana Karnataka Pratyeka Rajya Horata Samiti M.S. Patil Naribol and president of the Grameena Abhivriddhi Horata Samiti Shravan Kumar said that the villagers have no option but to launch an indefinite protest after years of unfulfilled assurances from the authorities."
+      },
+      {
+        "claim": "the bridge has remained incomplete for nearly nine years",
+        "quote": "They said that the bridge, which connects Naribol village in Jewargi taluk with Chamanur in Chittapur taluk, has remained incomplete for nearly nine years despite repeated representations, meetings and assurances from the authorities concerned."
+      },
+      {
+        "claim": "nearly 70% of the construction work has been completed",
+        "quote": "Mr. Naribol said that nearly 70% of the construction work has been completed when floods washed away several slabs on the bridge last year."
+      },
+      {
+        "claim": "the bridge is a vital connectivity link for lakhs of people in more than 100 villages",
+        "quote": "He said that the bridge is a vital connectivity link for lakhs of people in more than 100 villages, including Naribol, Chamanur, Rajawal, Yenagunti, Madri, Gudur, Channur, Andola and Biryal."
+      },
+      {
+        "claim": "the continued delay has caused immense hardship to villagers",
+        "quote": "The continued delay in completing work has caused immense hardship to villagers, affecting their daily movement and connectivity."
+      },
+      {
+        "claim": "villagers have lost patience with repeated assurances from officials",
+        "quote": "Mr. Patil and Mr. Shravan Kumar said that the villagers have lost their patience with the repeated assurances from officials and wanted the State government to take immediate action."
+      },
+      {
+        "claim": "the dharna will continue indefinitely until construction resumes",
+        "quote": "They cautioned that the dharna will continue indefinitely until construction work resumes and the bridge is completed."
+      },
+      {
+        "claim": "if the State government cannot complete the bridge, it should demolish the incomplete structure",
+        "quote": "‘If the State government is not capable of completing the bridge, it should demolish the incomplete structure rather than keep the people waiting indefinitely,’ they said."
+      },
+      {
+        "claim": "they appealed to residents of surrounding villages to participate in the dharna",
+        "quote": "They appealed to residents of all the surrounding villages to participate in the indefinite agitation at the bridge in large numbers and press the State government to resolve the long-pending issue."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Villagers in Kalaburagi district demand completion or demolition of the incomplete Naribol-Chamanur bridge after nine years of delays, starting an indefinite dharna at the site.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/10",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “‘If the State government is not capable of completing the bridge, it should demo”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

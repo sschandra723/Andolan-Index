@@ -1,0 +1,93 @@
+{
+  "id": "456a3c47a7",
+  "url": "https://www.thehindu.com/news/national/karnataka/four-bills-adopted-in-karnataka-legislative-council-amidst-protest-over-objectionable-remark-by-bjp-member/article71803175.ece",
+  "title": "Four Bills adopted in Karnataka Legislative Council amidst protest over objectionable remark by BJP member",
+  "outlet": "The Hindu",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2258,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Karnataka Legislative Council passed four bills amid controversy over BJP member C.T. Ravi's objectionable remark during debate on a public property bill.",
+    "facts": [
+      {
+        "claim": "Karnataka Legislative Council adopted four Bills",
+        "quote": "Amid protests and a furore over an objectionable remark by BJP member C.T. Ravi, the Legislative Council adopted four Bills, including three controversial ones, on December 11."
+      },
+      {
+        "claim": "The four Bills included Karnataka Regulation of Use of Government Premises and Public Property Bill, 2026",
+        "quote": "They were: Karnataka Regulation of Use of Government Premises and Public Property Bill, 2026"
+      },
+      {
+        "claim": "The four Bills included Karnataka Protection of Right to Freedom of Religion (Repeal) Bill, 2026",
+        "quote": "Karnataka Protection of Right to Freedom of Religion (Repeal) Bill, 2026"
+      },
+      {
+        "claim": "The four Bills included Karnataka Societies Registration (Amendment) Bill, 2026",
+        "quote": "Karnataka Societies Registration (Amendment) Bill, 2026"
+      },
+      {
+        "claim": "The four Bills included Karnataka Appointment of Recovery Commissioner for Seizure and Attachment of Property of Illegal Mining and Proceeds of Crime Bill, 2026",
+        "quote": "Karnataka Appointment of Recovery Commissioner for Seizure and Attachment of Property of Illegal Mining and Proceeds of Crime Bill, 2026"
+      },
+      {
+        "claim": "Home Minister Priyank Kharge tabled the public property Bill",
+        "quote": "Tabling it, Home Minister Priyank Kharge said that it was a simple piece of legislation necessitated by the High Court of Karnataka staying a government order on the subject."
+      },
+      {
+        "claim": "Mr. Ravi opposed the Bill",
+        "quote": "Opposing the Bill, Mr. Ravi said that there were no such laws even under British rule."
+      },
+      {
+        "claim": "Mr. Ravi suggested that only a 'jobless person' would bring such legislation",
+        "quote": "He suggested that only a “jobless person” would bring such legislation, citing a Kannada saying that refers to a jobless craftsman, but leaving its objectionable part unsaid."
+      },
+      {
+        "claim": "Mr. Kharge demanded to know whether the remark was aimed at him or his caste",
+        "quote": "Mr. Kharge demanded to know whether the remark was aimed at him, as he had tabled the Bill, or at his caste."
+      },
+      {
+        "claim": "Treasury bench members backed Mr. Kharge",
+        "quote": "Treasury bench members backed him, with some wanting the remark expunged and others seeking an apology."
+      },
+      {
+        "claim": "Mr. Kharge said the remark should remain on record",
+        "quote": "Mr. Kharge, however, said that it should remain on record to expose the BJP leader’s character."
+      },
+      {
+        "claim": "Leader of the Opposition in the Legislative Council Chalavadi Narayanaswamy accused the Congress government of deliberately creating disruptions",
+        "quote": "Leader of the Opposition in the Legislative Council Chalavadi Narayanaswamy, accused the Congress government of deliberately creating disruptions in the House to push through Bills without allowing a proper discussion."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka Legislative Council passed four bills amid controversy over BJP member C.T. Ravi's objectionable remark during debate on a public property bill.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "11/12",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “They were: Karnataka Regulation of Use of Government Premises and Public Propert”",
+        "name “Karnataka Legislative Council” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "91053ab2bb",
+  "url": "https://www.nationalheraldindia.com/politics/youth-congress-protest-against-delimitation-bill-turns-tense-in-jaipur-police-use-water-cannons",
+  "title": "Youth Congress protest against delimitation bill turns tense in Jaipur; police use water cannons",
+  "outlet": "National Herald",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": "youth-congress-meta-2026",
+  "score": 3.0,
+  "matched": [
+    "Indian Youth Congress",
+    "Youth Congress",
+    "=IYC"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026",
+    "jaipur-sanitation-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1851,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Youth Congress workers in Jaipur protested against the delimitation bill, which increases Lok Sabha seats from 543 to 850, clashing with police who used water cannons to disperse them.",
+    "facts": [
+      {
+        "claim": "delimitation bill increases Lok Sabha seats from 543 to 850",
+        "quote": "The bill proposed increasing the maximum strength of the Lok Sabha from 543 to 850."
+      },
+      {
+        "claim": "Youth Congress workers marched towards BJP headquarters",
+        "quote": "Hundreds of party supporters marched from the IYC office towards the BJP headquarters"
+      },
+      {
+        "claim": "Police used water cannons to disperse protesters",
+        "quote": "Police used water cannons to disperse the protesters."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The delimitation bill passed Parliament in December 2025, aiming to expand the Lok Sabha to 850 seats and redraw constituencies.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "7 outlets in the last 48 hours."
+  }
+}

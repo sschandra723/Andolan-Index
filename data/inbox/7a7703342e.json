@@ -1,0 +1,56 @@
+{
+  "id": "7a7703342e",
+  "url": "https://scroll.in/latest/1097681/noida-workers-protest-journalists-detention-quashed-hc-tells-up-not-to-let-dm-pass-nsa-orders",
+  "title": "Noida workers’ protest: Journalist’s detention quashed, HC tells UP not to let DM pass NSA orders",
+  "outlet": "Scroll.in",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5686,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "Allahabad High Court quashed preventive detention of journalist Satyam Verma under National Security Act for Noida workers' protest in April 2026, ordering UP government to pay Rs 10 lakh compensation within 30 days.",
+    "facts": [
+      {
+        "claim": "Allahabad High Court quashed preventive detention of journalist Satyam Verma under National Security Act",
+        "quote": "The Allahabad High Court on Thursday quashed the preventive detention of journalist Satyam Verma under the National Security Act in connection with the workers’ protest in Noida that took place in April."
+      },
+      {
+        "claim": "Ordering UP government to pay Rs 10 lakh compensation within 30 days",
+        "quote": "Quashing his detention, the court told the Uttar Pradesh government to pay Verma Rs 10 lakh as compensation within 30 days."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "High Court found district magistrate's order to detain journalist based on 'personal bias' and 'ideology' rather than material evidence, with compensation order to be paid within 30 days.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

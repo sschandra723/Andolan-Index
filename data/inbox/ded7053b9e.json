@@ -1,0 +1,70 @@
+{
+  "id": "ded7053b9e",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/poor-facilities-at-proposed-fish-market-stall-bmc-s-relocation-plan-101796841635571.html",
+  "title": "Poor facilities at proposed fish market stall BMC’s relocation plan",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Mumbai's Brihanmumbai Municipal Corporation (BMC) has paused issuing allotment letters for fish traders relocating to a proposed basement market site after traders and fishermen's groups raised concerns about inadequate infrastructure and space.",
+    "facts": [
+      {
+        "claim": "BMC has put on hold the issuance of allotment letters to licensed wholesale fish traders",
+        "quote": "Mumbai Following objections from fishermen’s representatives over inadequate infrastructure and poor facilities at the proposed relocation site, the Brihanmumbai Municipal Corporation (BMC) has put on hold the issuance of allotment letters to licensed wholesale fish traders of the Chhatrapati Shivaji Maharaj Municipal Fish Market at Crawford Market."
+      },
+      {
+        "claim": "Traders oppose shifting the wholesale market to basement levels of Mahatma Jyotiba Phule Municipal Market",
+        "quote": "The traders have opposed shifting the wholesale market to the basement levels of Mahatma Jyotiba Phule Municipal Market, citing concerns over its suitability for handling approximately 100 tonnes of fish daily."
+      },
+      {
+        "claim": "Fishermen’s representatives raised concerns over poor condition of proposed site, inadequate infrastructure and reduced space",
+        "quote": "The representatives raised serious concerns over the proposal to accommodate the wholesale fish market on the two basement levels of Jyotiba market, with fisherwomen vendors slated to be accommodated on the ground floor. They said the alternative premises were in poor condition, with incomplete work and inadequate infrastructure, making them unsuitable for a wholesale fish market handling around 100 tonnes of fish every day."
+      },
+      {
+        "claim": "Deficiencies include poor basement ventilation, inadequate trading space, non-functional goods lifts, insufficient ice-storage and fish-handling facilities, restricted entry and exit points, inadequate parking and unresolved fire-safety concerns",
+        "quote": "Among the deficiencies flagged were poor basement ventilation, inadequate trading space, non-functional goods lifts, insufficient ice-storage and fish-handling facilities, restricted entry and exit points, inadequate parking and unresolved fire-safety concerns."
+      },
+      {
+        "claim": "Proposed premises would provide traders with approximately 25 per cent less space than their existing market",
+        "quote": "The proposed premises would also provide traders with approximately 25 per cent less space than their existing market."
+      },
+      {
+        "claim": "AMMKS president Devendra Damodar Tandel demanded that no allotment letters be issued until inspections and discussions were concluded",
+        "quote": "AMMKS president Devendra Damodar Tandel said the BMC must ensure that all essential facilities at the proposed market were complete and functional before proceeding with the relocation. He also demanded that no allotment letters be issued until inspections and discussions were concluded."
+      },
+      {
+        "claim": "BMC assistant commissioner (Markets) Nitin Shukla maintained that the transit facilities at Jyotiba Market were not in a dilapidated condition",
+        "quote": "Nitin Shukla, assistant commissioner (Markets), said that the allotment process had not been put on hold or in abeyance, and maintained that the transit facilities at Jyotiba Market were not in a dilapidated condition."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest involves fishermen and fish traders in Mumbai opposing relocation to a proposed basement market site due to inadequate infrastructure and space concerns, with potential city-wide agitation if the BMC proceeds without addressing their concerns.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

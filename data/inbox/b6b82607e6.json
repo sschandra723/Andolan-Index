@@ -1,0 +1,50 @@
+{
+  "id": "b6b82607e6",
+  "url": "https://www.greaterkashmir.com/jammu-kashmir/srinagar-artisan-rafiq-ahmad-sofi-among-national-handicrafts-awardees-2025-12873756",
+  "title": "Srinagar artisan Rafiq Ahmad Sofi among National Handicrafts Awardees 2025",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2645,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Srinagar artisan Rafiq Ahmad Sofi received National Handicrafts Award 2025 for Kashmiri hand-knotted carpets, with the award ceremony scheduled for December 11 in New Delhi.",
+    "facts": [
+      {
+        "claim": "Srinagar artisan Rafiq Ahmad Sofi received National Handicrafts Award 2025 for Kashmiri hand-knotted carpets",
+        "quote": "Shri Rafiq Ahmad Sofi, an artisan from Srinagar, Jammu and Kashmir, figures among the National Handicrafts Awardees for 2025 in the award category of Handmade Carpets/Floor Coverings, Rugs and Durries, under the craft category of Kashmiri Hand-Knotted Carpet."
+      },
+      {
+        "claim": "Award ceremony scheduled for December 11 in New Delhi",
+        "quote": "President of India Droupadi Murmu scheduled to confer the prestigious award on December 11 in New Delhi."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

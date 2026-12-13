@@ -1,0 +1,67 @@
+{
+  "id": "d671b929b4",
+  "url": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+  "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
+  "outlet": "The Hindu",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [
+    "youth-congress-meta-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1323,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Rahul Gandhi met Indian Youth Congress workers detained during protests against Opposition MPs who supported the Delimitation Bill, signaling party backing for their campaign targeting MPs who broke ranks to back the bill.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi met Indian Youth Congress workers detained during protests against Opposition MPs who supported the Delimitation Bill",
+        "quote": "Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill"
+      },
+      {
+        "claim": "signaling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies",
+        "quote": "signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies"
+      },
+      {
+        "claim": "Youth Congress workers staged demonstrations outside the residences of DMK MP Kanimozhi, NCP (SP) MP Supriya Sule and RJD MP Misa Bharti",
+        "quote": "Youth Congress workers staged demonstrations outside the residences of DMK MP Kanimozhi, NCP (SP) MP Supriya Sule and RJD MP Misa Bharti"
+      },
+      {
+        "claim": "Some protesters were detained following a demonstration outside Ms. Kanimozhi’s residence in Delhi when they had defaced the nameplate outside her official residence by spraying black paint",
+        "quote": "Some protesters were detained following a demonstration outside Ms. Kanimozhi’s residence in Delhi when they had defaced the nameplate outside her official residence by spraying black paint"
+      },
+      {
+        "claim": "Backing the protestors, the Opposition leader is said to have made it clear that those who \"switched\" sides betrayed the cause of the Constitution",
+        "quote": "Backing the protestors, the Opposition leader is said to have made it clear that those who \"switched\" sides betrayed the cause of the Constitution"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Youth Congress targeted Opposition MPs who supported the Delimitation Bill, including DMK, NCP (SP) and RJD MPs, leading to protests and detentions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "6 outlets in the last 48 hours."
+  }
+}

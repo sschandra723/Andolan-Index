@@ -1,0 +1,57 @@
+{
+  "id": "440fe9aed9",
+  "url": "https://timesofindia.indiatimes.com/city/guwahati/caa-protests-have-no-relevance-in-meghalaya-cm-conrad/articleshow/136708062.cms",
+  "title": "CAA protests have no relevance in Meghalaya: CM Conrad",
+  "outlet": "The Times of India",
+  "published": "2026-12-13",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1603,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "meghalaya-deficit-teachers-2026",
+    "new_movement": null,
+    "summary": "Meghalaya Chief Minister Conrad Sangma stated that protests against the Citizenship Amendment Act (CAA) are irrelevant in Meghalaya as no applications for citizenship under the Act have been submitted in the state.",
+    "facts": [
+      {
+        "claim": "no applications for citizenship under the CAA have been submitted in Meghalaya",
+        "quote": "Shillong: Protests against the Citizenship (Amendment) Act have no relevance in Meghalaya because not a single person has applied for citizenship under the Act in the state, chief minister Conrad K Sangma has said."
+      },
+      {
+        "claim": "the CAA was meant to regularise people who migrated from Bangladesh and Pakistan during and after Partition",
+        "quote": "the legislation was meant, in a way, to regularise people who had come from Bangladesh and Pakistan during Partition time and after that, who came into India and were living in the country for decades, but did not have any scope or any law that could actually give them citizenship"
+      },
+      {
+        "claim": "the CAA covers Hindus, Christians, Buddhists and Sikhs who migrated before the Dec 31, 2014 cut-off date",
+        "quote": "He pointed out that the Act covered Hindus, Christians, Buddhists and Sikhs who had migrated before the cut-off date"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Meghalaya Chief Minister Conrad Sangma clarified that the state has no applications for citizenship under the CAA, making protests against the Act irrelevant there.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Citizenship Amendment Act” in the summary does not appear in the article",
+        "name “Meghalaya Chief Minister Conrad Sangma” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

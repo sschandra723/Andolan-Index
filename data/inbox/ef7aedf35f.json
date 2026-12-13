@@ -1,0 +1,86 @@
+{
+  "id": "ef7aedf35f",
+  "url": "https://www.thehindu.com/news/national/kerala/protests-force-archaeologist-kk-muhammed-to-withdraw-from-keralam-nalanda-dialogue-2026-at-gift/article71810974.ece",
+  "title": "Protests force archaeologist K.K. Muhammed to withdraw from Keralam Nalanda Dialogue 2026 at GIFT",
+  "outlet": "The Hindu",
+  "published": "2026-12-13",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3302,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "keralam-lpst-rankholders-2026",
+    "new_movement": null,
+    "summary": "Protests by the Democratic Youth Federation of India forced archaeologist K.K. Muhammed to withdraw from speaking at the Keralam Nalanda Dialogue 2026 in Thiruvananthapuram, as the UDF government distanced itself from the event, claiming no connection to it.",
+    "facts": [
+      {
+        "claim": "Protests by the Democratic Youth Federation of India forced archaeologist K.K. Muhammed to withdraw from speaking at the Keralam Nalanda Dialogue 2026 at the Gulati Institute of Finance and Taxation (GIFT) in Thiruvananthapuram on Sunday (December 13, 2026).",
+        "quote": "Protests by the Democratic Youth Federation of India (DYFI) forced archaeologist K.K. Muhammed to withdraw from speaking at the Keralam Nalanda Dialogue 2026 at the Gulati Institute of Finance and Taxation (GIFT) in Thiruvananthapuram on Sunday (December 13, 2026)."
+      },
+      {
+        "claim": "Mr. Muhammed later told the media that he had withdrawn at the request of the organisers, as everyone wanted the event to progress smoothly.",
+        "quote": "Mr. Muhammed later told the media that he had withdrawn at the request of the organisers, as everyone wanted the event to progress smoothly."
+      },
+      {
+        "claim": "The event was conducted at GIFT, an autonomous institution under the Keralam government, as part of the Nalanda Literature Festival (Nalanda LittFest 2026-27).",
+        "quote": "The event was conducted at GIFT, an autonomous institution under the Keralam government, as part of the Nalanda Literature Festival (Nalanda LittFest 2026-27)."
+      },
+      {
+        "claim": "The issue has snowballed into a political row with the Congress-led United Democratic Front (UDF) government distancing itself from the event, saying it had nothing to do with the Keralam-Nalanda Dialogue 2026.",
+        "quote": "The issue has snowballed into a political row with the Congress-led United Democratic Front (UDF) government distancing itself from the event, saying it had nothing to do with the Keralam-Nalanda Dialogue 2026."
+      },
+      {
+        "claim": "On Saturday (December 12, 2026), Leader of the Opposition Pinarayi Vijayan, in an X post, had slammed the UDF government for “giving a platform” to Mr. Muhammed “whose claims were weaponised by the Sangh Parivar to advance its Babri Masjid agenda.”",
+        "quote": "On Saturday (December 12, 2026), Leader of the Opposition Pinarayi Vijayan, in an X post, had slammed the UDF government for “giving a platform” to Mr. Muhammed “whose claims were weaponised by the Sangh Parivar to advance its Babri Masjid agenda.”"
+      },
+      {
+        "claim": "In a statement on Sunday, the Chief Minister’s office said the State government had no connection with the event.",
+        "quote": "In a statement on Sunday, the Chief Minister’s office said the State government had no connection with the event."
+      },
+      {
+        "claim": "An explanation has been sought from GIFT director K.J. Joseph for letting out the institute auditorium for the event “without consulting the government.”",
+        "quote": "An explanation has been sought from GIFT director K.J. Joseph for letting out the institute auditorium for the event “without consulting the government.”"
+      },
+      {
+        "claim": "The organisers also will be asked to give an explanation for mentioning the Chief Minister as the inaugurator and the names of Kerala Tourism and GIFT in their programme notice without permission, it said.",
+        "quote": "The organisers also will be asked to give an explanation for mentioning the Chief Minister as the inaugurator and the names of Kerala Tourism and GIFT in their programme notice without permission, it said."
+      },
+      {
+        "claim": "The government is not the organiser of the Keralam Nalanda Dialogue 2026. Other than the fact it was held on the GIFT campus, the government has no connection with it.",
+        "quote": "The government is not the organiser of the Keralam Nalanda Dialogue 2026. Other than the fact it was held on the GIFT campus, the government has no connection with it."
+      },
+      {
+        "claim": "The organisers alone are responsible for all decisions, including the content of the programme.",
+        "quote": "The organisers alone are responsible for all decisions, including the content of the programme"
+      },
+      {
+        "claim": "The CMO said the organisers had contacted the Tourism department for permission to conduct the event at the Kanakakkunnu Palace. However, the department turned down the request as the International Film Festival of Kerala was under way at Kanakakkunnu.",
+        "quote": "The CMO said the organisers had contacted the Tourism department for permission to conduct the event at the Kanakakkunnu Palace. However, the department turned down the request as the International Film Festival of Kerala was under way at Kanakakkunnu."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Keralam Nalanda Dialogue 2026, a cultural event in Thiruvananthapuram, became a political issue after the UDF government distanced itself from it, claiming no involvement, while the event's organisers faced criticism for mentioning the Chief Minister as an inaugurator without government permission.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "11/11",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

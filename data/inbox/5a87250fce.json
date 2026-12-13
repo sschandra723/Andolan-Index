@@ -1,0 +1,70 @@
+{
+  "id": "5a87250fce",
+  "url": "https://www.thehindu.com/news/cities/Delhi/bjp-youth-wing-stages-protest-outside-congress-headquarters-over-jinnah-remark/article71807444.ece",
+  "title": "BJP youth wing stages protest outside Congress headquarters over Jinnah remark",
+  "outlet": "The Hindu",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2198,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "youth-congress-meta-2026",
+    "new_movement": null,
+    "summary": "BJP youth wing protested outside Congress headquarters in Delhi over party leader Rajendra Pal Gautam's 'Jinnah ji ko naman' remark, demanding Rahul Gandhi apologize for allegedly hurting Indian sentiments.",
+    "facts": [
+      {
+        "claim": "BJP youth wing staged protest outside Congress headquarters in Delhi",
+        "quote": "The Bharatiya Janata Yuva Morcha (BJYM) on Saturday (December 12, 2026) staged a protest outside the Congress headquarters in Delhi"
+      },
+      {
+        "claim": "protest was over party leader Rajendra Pal Gautam's 'Jinnah ji ko naman' remark",
+        "quote": "staged a protest outside the Congress headquarters in Delhi over party leader Rajendra Pal Gautam's \"Jinnah ji ko naman\" remark"
+      },
+      {
+        "claim": "demanding an apology from Rahul Gandhi",
+        "quote": "demanding an apology from Rahul Gandhi for allegedly hurting the sentiments of Indians"
+      },
+      {
+        "claim": "protesters held lotus flags, placards and posters of Muhammad Ali Jinnah with a red cross marked over his face",
+        "quote": "holding lotus flags, placards and posters of Muhammad Ali Jinnah with a red cross marked over his face"
+      },
+      {
+        "claim": "BJYM president Henag Joshi said Mr. Gautam's remarks exposed Congress party's thinking",
+        "quote": "On Friday, BJYM president Henag Joshi said Mr. Gautam's remarks had exposed the Congress party's thinking"
+      },
+      {
+        "claim": "Congress termed Mr. Gautam's remark 'most unfortunate' and distanced itself from it",
+        "quote": "The Congress had termed Mr. Gautam's remark \"most unfortunate\" and distanced itself from it"
+      },
+      {
+        "claim": "Mr. Gautam later apologised, saying it was a \"slip of the tongue\"",
+        "quote": "He later apologised, saying it was a \"slip of the tongue\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP youth wing protested outside Congress headquarters in Delhi over party leader Rajendra Pal Gautam's 'Jinnah ji ko naman' remark, demanding Rahul Gandhi apologize for allegedly hurting Indian sentiments.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

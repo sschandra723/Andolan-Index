@@ -1,0 +1,64 @@
+{
+  "id": "4bbdff9eff",
+  "url": "https://www.greaterkashmir.com/national/pm-narendra-modi-addresses-over-30000-indians-in-toronto-says-india-canada-ties-enter-new-phase-12903522",
+  "title": "PM Narendra Modi addresses over 30,000 Indians in Toronto, says India-Canada ties enter new phase",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-13",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4606,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Prime Minister Narendra Modi spoke to over 30,000 Indians in Toronto, highlighting India-Canada economic cooperation, trade targets, and development achievements.",
+    "facts": [
+      {
+        "claim": "Prime Minister Narendra Modi addressed a gathering of more than 30,000 members of the Indian community at Toronto’s Rogers Centre",
+        "quote": "New Delhi, Dec 12: Prime Minister Narendra Modi addressed a gathering of more than 30,000 members of the Indian community at Toronto’s Rogers Centre, expressing confidence that India-Canada relations had entered a new phase of cooperation and partnership."
+      },
+      {
+        "claim": "India and Canada are finalizing the Comprehensive Economic Partnership Agreement (CEPA) to boost economic cooperation",
+        "quote": "He said India and Canada were moving towards finalising the Comprehensive Economic Partnership Agreement (CEPA), which would open new opportunities for businesses and strengthen cooperation in several sectors, including energy, critical minerals, artificial intelligence and agriculture."
+      },
+      {
+        "claim": "India and Canada aim to increase bilateral trade to 70 billion Canadian dollars by 2030",
+        "quote": "Referring to the trade target, PM Modi said India and Canada had set an ambitious goal of increasing bilateral trade to 70 billion Canadian dollars, or approximately Rs 4.5 lakh crore, by 2030."
+      },
+      {
+        "claim": "India's economy grew at 7.9% in the July-September quarter",
+        "quote": "He said the country continued to be the world’s fastest-growing major economy, recording 7.9 per cent growth in the July-September quarter."
+      },
+      {
+        "claim": "India's solar power capacity increased from 2 GW to 175 GW",
+        "quote": "He said India’s installed solar power capacity had increased from just 2 GW around 11-12 years ago to 175 GW"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He said the country continued to be the world’s fastest-growing major economy, r”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

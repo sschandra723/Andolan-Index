@@ -1,0 +1,69 @@
+{
+  "id": "58bde5c090",
+  "url": "https://www.greaterkashmir.com/national/india-joins-group-of-friends-for-freedom-of-navigation-launched-at-un-12875593",
+  "title": "India joins 'Group of Friends for Freedom of Navigation' launched at UN",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4748,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India joined over 20 nations in a UN initiative to strengthen global coordination on freedom of navigation amid increased attacks against commercial shipping and maritime disruptions.",
+    "facts": [
+      {
+        "claim": "India joined over 20 nations in a UN initiative to strengthen global coordination on freedom of navigation",
+        "quote": "United Nations, Dec 08: India along with more than 20 nations have launched an initiative on freedom of navigation aimed at strengthening global coordination amid recent increased attacks against commercial shipping and disruptions to maritime navigation."
+      },
+      {
+        "claim": "The initiative is co-chaired by Bahrain and Greece",
+        "quote": "‘The Group of Friends for the Freedom of Navigation’ will be co-chaired by Bahrain and Greece at the United Nations."
+      },
+      {
+        "claim": "The group includes countries such as India, Chile, Cyprus, Denmark, Egypt, France, Indonesia, Japan, Kuwait, Liberia, Malta, Morocco, Norway, Panama, Philippines, Portugal, Qatar, Saudi Arabia, Singapore, Spain, the UAE and the UK",
+        "quote": "Joining the group are India, Chile, Cyprus, Denmark, Egypt, France, Indonesia, Japan, Kuwait, Liberia, Malta, Morocco, Norway, Panama, Philippines, Portugal, Qatar, Saudi Arabia, Singapore, Spain, the UAE and the UK."
+      },
+      {
+        "claim": "Greece’s Permanent Representative to the UN, Ambassador Aglaia Balta, stated that recent attacks against commercial shipping and disruptions to maritime navigation underscore the importance of this initiative",
+        "quote": "‘The security of world seas and waterways cannot be taken for granted,’ Greece’s Permanent Representative to the UN, Ambassador Aglaia Balta, told reporters at the UN Security Council stakeout Monday."
+      },
+      {
+        "claim": "India has been strongly calling for the need to uphold freedom of navigation and the safe and unimpeded flow of maritime commerce through international waterways",
+        "quote": "India, the world's second-largest supplier of seafarers accounting for more than 12 per cent of the global seafaring workforce, has been strongly calling for the need to uphold freedom of navigation and the safe and unimpeded flow of maritime commerce through international waterways."
+      },
+      {
+        "claim": "India reported 20 seafarers lost their lives in attacks, with 15 in West Asia and five in the Black Sea",
+        "quote": "Amid the West Asia crisis this year, India said it has paid a 'heavy price' as 20 of its seafarers have lost their lives when commercial vessels came under attack in the region."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “‘The security of world seas and waterways cannot be taken for granted,’ Greece’s”",
+        "quote not in article: “Amid the West Asia crisis this year, India said it has paid a 'heavy price' as 2”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

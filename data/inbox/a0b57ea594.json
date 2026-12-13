@@ -1,0 +1,62 @@
+{
+  "id": "a0b57ea594",
+  "url": "https://www.hindustantimes.com/cities/noida-news/allahabad-hc-grants-bail-to-techie-activist-aditya-anand-in-last-two-of-11-noida-protest-cases-101796622904739.html",
+  "title": "Allahabad HC grants bail to techie-activist Aditya Anand in last two of 11 Noida protest cases",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2747,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "Allahabad HC granted bail to techie-activist Aditya Anand in two of 11 Noida protest cases from April 2026, citing vague allegations and lack of evidence linking him to violence.",
+    "facts": [
+      {
+        "claim": "Allahabad HC granted bail to Aditya Anand in two of 11 Noida protest cases",
+        "quote": "Allahabad HC grants bail to techie-activist Aditya Anand in last two of 11 Noida protest cases"
+      },
+      {
+        "claim": "The court observed that no WhatsApp conversation or video demonstrating Anand's alleged role in inciting violence had been placed on record",
+        "quote": "no WhatsApp conversation or video demonstrating, either expressly or by necessary implication, Anand's alleged role in inciting violence or involvement in the incident had been placed on record"
+      },
+      {
+        "claim": "Anand had been in custody for more than seven months",
+        "quote": "Anand had remained in custody for more than seven months"
+      },
+      {
+        "claim": "The court granted bail on condition of personal bond and two sureties",
+        "quote": "The court granted bail on the condition that Anand furnish a personal bond and two sureties of the like amount to the satisfaction of the court concerned"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Noida workers' protest in April 2026 demanded salary hikes and other benefits, turning violent in Phase 2 with stone-pelting and property damage.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

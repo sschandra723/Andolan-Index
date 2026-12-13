@@ -1,0 +1,58 @@
+{
+  "id": "9c6d46d978",
+  "url": "https://theprint.in/india/bal-thackeray-photo-row-shiv-sena-ubt-workers-protest-against-prashant-damle-actor-apologises/3124839/",
+  "title": "Bal Thackeray photo row: Shiv Sena (UBT) workers protest against Prashant Damle, actor apologises",
+  "outlet": "ThePrint",
+  "published": "2026-12-12",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4591,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "sonia-gandhi-memoir-protests-2026",
+    "new_movement": null,
+    "summary": "Shiv Sena (UBT) activists defaced Prashant Damle's posters and threatened to ban his plays after he removed Bal Thackeray's photograph from a Mumbai civic office, which the actor said was temporarily taken down for painting work.",
+    "facts": [
+      {
+        "claim": "Shiv Sena (UBT) workers defaced Prashant Damle's posters",
+        "quote": "They tore posters of the actor, a widely recognised star of Marathi theatre whose performance in ‘Eka Lagnachi Pudhchi Goshta’ marked his career’s 12,500th show, at Vile Parle, blackened the actor’s image, and raised slogans against him."
+      },
+      {
+        "claim": "Shiv Sena (UBT) activists threatened to ban Damle's plays in Mumbai, Thane and Nashik",
+        "quote": "The Uddhav Thackeray-led party’s activists also threatened to ban Damle’s plays in Mumbai, Thane and Nashik."
+      },
+      {
+        "claim": "Damle said the photograph was temporarily taken down for painting work",
+        "quote": "Damle clarified that the photograph was only taken down temporarily for safekeeping during painting and renovation work inside the cabin."
+      },
+      {
+        "claim": "Damle restored Bal Thackeray's portrait",
+        "quote": "Damle confirmed that Balasaheb Thackeray’s portrait has been restored to its place in the cabin."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Shiv Sena (UBT) activists targeted Prashant Damle after he removed Bal Thackeray's photograph from a Mumbai civic office, leading to defacement of posters and threats of play bans.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

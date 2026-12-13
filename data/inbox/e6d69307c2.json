@@ -1,0 +1,74 @@
+{
+  "id": "e6d69307c2",
+  "url": "https://www.dawn.com/news/2050372",
+  "title": "AJK marks International Human Rights Day with anti-India protests, seminars",
+  "outlet": "Dawn",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3772,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Protesters in Azad Jammu and Kashmir held rallies and seminars on International Human Rights Day to demand an end to human rights violations and self-determination for Kashmiris, citing Indian laws like AFSPA and UAPA as tools of repression.",
+    "facts": [
+      {
+        "claim": "Anti-India protests and seminars were held in different parts of Azad Jammu and Kashmir (AJK) on Wednesday to mark International Human Rights Day",
+        "quote": "Anti-India protests and seminars were held in different parts of Azad Jammu and Kashmir (AJK) on Wednesday to mark International Human Rights Day"
+      },
+      {
+        "claim": "Protesters condemned illegal detentions, restrictions on civil liberties and confiscation of properties belonging to Kashmiris across the Line of Control",
+        "quote": "protesters condemned illegal detentions, restrictions on civil liberties and confiscation of properties belonging to Kashmiris across the Line of Control"
+      },
+      {
+        "claim": "The first protest, organised by the All Parties Hurriyat Conference (APHC) and Kashmir Liberation Cell, began outside the press club at Burhan Wani Chowk",
+        "quote": "The first protest, organised by the All Parties Hurriyat Conference (APHC) and Kashmir Liberation Cell, began outside the press club at Burhan Wani Chowk"
+      },
+      {
+        "claim": "Former APHC convener Mahmood Ahmed Saghar urged the United Nations and international community to implement their resolutions on Kashmir and take practical steps to secure the people’s right to self-determination",
+        "quote": "Speaking on the occasion, former APHC convener Mahmood Ahmed Saghar urged the United Nations and international community to implement their resolutions on Kashmir and take practical steps to secure the people’s right to self-determination"
+      },
+      {
+        "claim": "The speakers also maintained that Indian investigative agencies were using raids, arrests and property seizures to intimidate Kashmiris",
+        "quote": "The speakers also maintained that Indian investigative agencies were using raids, arrests and property seizures to intimidate Kashmiris"
+      },
+      {
+        "claim": "They called for the release of political prisoners, repeal of what they described as draconian laws and restoration of civil liberties",
+        "quote": "They called for the release of political prisoners, repeal of what they described as draconian laws and restoration of civil liberties"
+      },
+      {
+        "claim": "The speakers expressed concern over extrajudicial killings, enforced disappearances, illegal detentions, house demolitions and property seizures",
+        "quote": "The speakers expressed concern over extrajudicial killings, enforced disappearances, illegal detentions, house demolitions and property seizures"
+      },
+      {
+        "claim": "They also rejected India’s Aug 5, 2019, actions, including the revocation of Articles 370 and 35A of its constitution, accusing New Delhi of undermining the distinct identity of Kashmiris",
+        "quote": "They also rejected India’s Aug 5, 2019, actions, including the revocation of Articles 370 and 35A of its constitution, accusing New Delhi of undermining the distinct identity of Kashmiris"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protesters in Azad Jammu and Kashmir held rallies and seminars on International Human Rights Day to demand an end to human rights violations and self-determination for Kashmiris, citing Indian laws like AFSPA and UAPA as tools of repression.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

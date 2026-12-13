@@ -1,0 +1,60 @@
+{
+  "id": "2e133d5934",
+  "url": "https://www.hindustantimes.com/india-news/ktaka-closer-to-repeal-of-anti-conversion-law-101796930032829.html",
+  "title": "K’taka closer to repeal of anti-conversion law",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3195,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Karnataka government secured Assembly approval for a Bill to repeal its anti-conversion law amid BJP protests, with the opposition calling it a 'death warrant for Hindus' and accusing Congress of facilitating religious conversions for electoral gains.",
+    "facts": [
+      {
+        "claim": "Karnataka government secured Assembly approval for a Bill to repeal its anti-conversion law",
+        "quote": "The Karnataka government moved closer to repealing the state’s anti-conversion law on Thursday, securing Assembly approval for a Bill that challenges the restrictions on religious conversion, marriage and the right to change one’s faith, amid protests by the BJP."
+      },
+      {
+        "claim": "The Bill passed without discussion on its provisions amid protests by the Opposition",
+        "quote": "The Bill passed was without a discussion on its provisions amid protests by the Opposition."
+      },
+      {
+        "claim": "Opposition leader R Ashoka called the Bill a 'death warrant for Hindus'",
+        "quote": "BJP members tore copies of the Bill and threw the pieces towards Speaker GS Patil as the Opposition protested their passage without a full discussion."
+      },
+      {
+        "claim": "Opposition accused Congress of facilitating religious conversions for electoral gains",
+        "quote": "The BJP opposed the move, with leader of the Opposition R Ashoka calling it a 'death warrant for Hindus' and accusing the Congress of facilitating religious conversions for electoral gains."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka government introduced a Bill to repeal its anti-conversion law, which was passed by the state Assembly without discussion amid BJP protests, with opposition accusing Congress of using religious conversions for electoral gains.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The BJP opposed the move, with leader of the Opposition R Ashoka calling it a 'd”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "7ab3fbe88b",
+  "url": "https://www.thehindu.com/news/national/madhya-pradesh/mp-cm-completes-3-years-shares-states-plans-in-space-tech-ai-congress-mlas-detained-during-protest/article71807765.ece",
+  "title": "M.P. CM completes 3 years, shares State’s plans in space tech, AI; Congress MLAs detained during protest",
+  "outlet": "The Hindu",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3092,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Madhya Pradesh Chief Minister Mohan Yadav announced plans to boost industrial growth, space tech, and AI, citing over ₹12 lakh crore in investments materialized in three years. Congress MLAs were detained after protesting the government's refusal to hold a special assembly session.",
+    "facts": [
+      {
+        "claim": "Madhya Pradesh Chief Minister Mohan Yadav announced plans to boost industrial growth, space tech, and AI",
+        "quote": "Madhya Pradesh Chief Minister Mohan Yadav, who completes three years in office on December 13, unveiled the future roadmap for the State and highlighted his government’s work on Saturday (December 12, 2026)"
+      },
+      {
+        "claim": "citing over ₹12 lakh crore in investments materialized in three years",
+        "quote": "the government is currently executing the investment proposals worth ₹12 lakh crore received during his tenure"
+      },
+      {
+        "claim": "Congress MLAs were detained after protesting the government's refusal to hold a special assembly session",
+        "quote": "Congress MLAs continued their protest against the adjournment of the Winter Session and were detained by the police as they staged a demonstration outside the Lok Bhawan to meet Governor Mangubhai Patel seeking a special session of the Assembly to discuss the no-confidence motion it had brought"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Madhya Pradesh Chief Minister Mohan Yadav completed three years in office with industrial growth exceeding 26% and over ₹12 lakh crore in investments materialized, while Congress MLAs protested the government's refusal to hold a special assembly session.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

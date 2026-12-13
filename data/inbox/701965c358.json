@@ -1,0 +1,84 @@
+{
+  "id": "701965c358",
+  "url": "https://www.hindustantimes.com/india-news/will-decide-on-ex-navy-agniveers-police-job-grievance-during-maharashtra-winter-session-minister-nagpur-protest-101796795497285.html",
+  "title": "Will decide on ex-Navy Agniveers' police job grievance during Maharashtra Winter Session: Minister",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3235,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Maharashtra government will decide on former Navy Agniveers' police job grievances during the state legislature's Winter Session, after protesters launched a hunger strike in Nagpur over unfulfilled promises of coastal police jobs.",
+    "facts": [
+      {
+        "claim": "The Maharashtra government is looking into the grievances of former Navy Agniveers, who are left without police jobs that were promised to them",
+        "quote": "The Maharashtra government is looking into the grievances of former Navy Agniveers, who are left without police jobs that were promised to them"
+      },
+      {
+        "claim": "The assurance has raised hopes among the Agniveers, who had launched a hunger strike in Nagpur on Tuesday",
+        "quote": "The assurance has raised hopes among the Agniveers, who had launched a hunger strike in Nagpur on Tuesday"
+      },
+      {
+        "claim": "Minister for ex-servicemen welfare Shambhuraj Desai said all government resolutions and gazette notifications issued by the state pertaining to former Agniveers remain in force but confusion over who qualifies as a “former Agniveer” arose after a letter from the Centre on November 12",
+        "quote": "Desai, who met a delegation of protesting former Agniveers in Nagpur on Tuesday, said all government resolutions and gazette notifications issued by the state pertaining to former Agniveers remain in force but confusion over who qualifies as a “former Agniveer” arose after a letter from the Centre on November 12."
+      },
+      {
+        "claim": "The file will be sent to the state's law and judiciary department. Once the legal position is clear, eligible former Agniveers will continue to get reservation under the state's existing orders",
+        "quote": "The file will be sent to the state's law and judiciary department. Once the legal position is clear, eligible former Agniveers will continue to get reservation under the state's existing orders"
+      },
+      {
+        "claim": "He promised that a decision would be taken during the current House session, which ends on December 18, and implementation as soon as possible",
+        "quote": "He promised that a decision would be taken during the current House session, which ends on December 18, and implementation as soon as possible"
+      },
+      {
+        "claim": "Former Navy Agniveers in Maharashtra are protesting over the state government’s refusal to provide coastal police jobs promised to them",
+        "quote": "On Wednesday, HT reported that former Navy Agniveers in Maharashtra are protesting over the state government’s refusal to provide coastal police jobs promised to them"
+      },
+      {
+        "claim": "Maharashtra had moved ahead a month before their release after the Centre shared a list of Maharashtra-domiciled Navy Agniveers due to exit under the original Agnipath terms, which capped retention in regular service at 25% per batch",
+        "quote": "Maharashtra had moved ahead a month before their release after the Centre shared a list of Maharashtra-domiciled Navy Agniveers due to exit under the original Agnipath terms, which capped retention in regular service at 25% per batch"
+      },
+      {
+        "claim": "The Nagpur protest also includes army Agniveers from the state awaiting release and raises demands for veterans across all three services",
+        "quote": "The Nagpur protest also includes army Agniveers from the state awaiting release and raises demands for veterans across all three services"
+      },
+      {
+        "claim": "People aware of the details said the protesting delegation placed before the minister their certificates of completing four years of military service, along with the \"Unwilling for Second Tour of Duty\" forms they had submitted to decline the two-year extension",
+        "quote": "People aware of the details said the protesting delegation placed before the minister their certificates of completing four years of military service, along with the \"Unwilling for Second Tour of Duty\" forms they had submitted to decline the two-year extension"
+      },
+      {
+        "claim": "The protesters argued that under the original provisions of the Agnipath scheme, anyone who completes four years of service is a former Agniveer, and remains eligible for the state's benefits",
+        "quote": "The protesters argued that under the original provisions of the Agnipath scheme, anyone who completes four years of service is a former Agniveer, and remains eligible for the state's benefits"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Maharashtra government faces pressure to resolve former Navy Agniveers' police job grievances after protesters launched a hunger strike in Nagpur over unfulfilled promises of coastal police jobs.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

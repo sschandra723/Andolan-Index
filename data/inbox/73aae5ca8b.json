@@ -1,0 +1,47 @@
+{
+  "id": "73aae5ca8b",
+  "url": "https://www.ndtv.com/india-news/tutor-dies-by-suicide-in-hyderabad-school-principal-administrator-arrested-12454407",
+  "title": "Tutor Dies By Suicide In Hyderabad, School Principal, Administrator Arrested",
+  "outlet": "NDTV",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A tutor died by suicide in Hyderabad, and school principal and administrator were arrested, according to the headline.",
+    "facts": [
+      {
+        "claim": "A tutor died by suicide in Hyderabad",
+        "quote": "Tutor Dies By Suicide In Hyderabad, School Principal, Administrator Arrested"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

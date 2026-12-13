@@ -1,0 +1,75 @@
+{
+  "id": "f8c4b1e27f",
+  "url": "https://www.newindianexpress.com/india/2026/Dec/08/sc-gives-cong-aap-others-three-weeks-to-respond-to-plea-seeking-to-denotify-ramlila-maidan-as-protest-site",
+  "title": "SC gives Cong, AAP, others three weeks to respond to plea seeking to denotify Ramlila Maidan as protest site",
+  "outlet": "The New Indian Express",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": "anti-sir-2026",
+  "score": 2.0,
+  "matched": [
+    "Cockroach Janta Party",
+    "=CJP"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2881,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "obc-caste-census-2026",
+    "new_movement": null,
+    "summary": "The Supreme Court gave Congress, AAP, CJP and AISA three weeks to respond to a plea by Delhi traders' associations seeking to denotify Ramlila Maidan as a permanent protest site, citing disruptions to commercial activities and livelihoods.",
+    "facts": [
+      {
+        "claim": "The Supreme Court granted three weeks to the Congress, Aam Aadmi Party (AAP), the Cockroach Janta Party (CJP) and the All India Students' Association (AISA) to respond to a plea by traders' bodies seeking to denotify Delhi's Ramlila Maidan as a designated protest site",
+        "quote": "The Supreme Court on Tuesday granted three weeks to the Congress, Aam Aadmi Party (AAP), the Cockroach Janta Party (CJP) and the All India Students' Association (AISA) to respond to a plea by traders' bodies seeking to denotify Delhi's Ramlila Maidan as a designated protest site."
+      },
+      {
+        "claim": "The traders' associations have argued that repeated protests at the venue disrupt commercial activities and infringe upon their right to carry on business and earn a livelihood",
+        "quote": "The traders' associations have argued that repeated protests at the venue disrupt commercial activities and infringe upon their right to carry on business and earn a livelihood."
+      },
+      {
+        "claim": "The plea seeks to prevent Ramlila Maidan, located in the heart of the capital and surrounded by wholesale markets, from being designated as a permanent protest venue",
+        "quote": "The plea seeks to prevent Ramlila Maidan, located in the heart of the capital and surrounded by wholesale markets, from being designated as a permanent protest venue."
+      },
+      {
+        "claim": "The traders' bodies contend that prolonged demonstrations affect businesses, particularly during the festive season, and have caused losses running into thousands of crores of rupees",
+        "quote": "The traders' bodies contend that prolonged demonstrations affect businesses, particularly during the festive season, and have caused losses running into thousands of crores of rupees."
+      },
+      {
+        "claim": "The court had issued notices to the four organisations on November 18 after taking on record an amended petition by the traders' bodies",
+        "quote": "The court had issued notices to the four organisations on November 18 after taking on record an amended petition by the traders' bodies."
+      },
+      {
+        "claim": "The bench had emphasised that the right to protest cannot be exercised in a manner that indefinitely restricts others' access to public spaces or deprives them of their livelihood",
+        "quote": "The bench had emphasised that the right to protest cannot be exercised in a manner that indefinitely restricts others' access to public spaces or deprives them of their livelihood."
+      },
+      {
+        "claim": "The bench had also underscored that the issue extended beyond the interests of commercial establishments to the livelihoods of daily-wage workers",
+        "quote": "The bench had also underscored that the issue extended beyond the interests of commercial establishments to the livelihoods of daily-wage workers."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court is part of a larger batch of petitions concerning the right to protest and restrictions during recent demonstrations in Delhi.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

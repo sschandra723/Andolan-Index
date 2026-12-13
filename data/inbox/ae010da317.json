@@ -1,0 +1,68 @@
+{
+  "id": "ae010da317",
+  "url": "https://www.freepressjournal.in/bhopal/mp-assembly-winter-session-2026-congress-mlas-stage-overnight-dharna-in-assembly-over-no-confidence-motion-lop-singhar-accuses-bjp-govt-of-corruption-video",
+  "title": "MP Assembly Winter Session 2026: Congress MLAs Stage Overnight Dharna In Assembly Over No-Confidence Motion; LoP Singhar Accuses BJP Govt Of Corruption | Video",
+  "outlet": "Free Press Journal",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5384,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress MLAs staged an overnight dharna in Madhya Pradesh Assembly after the session was adjourned sine die without discussing a no-confidence motion, demanding discussion on public welfare issues and accusing the BJP government of corruption and avoiding questions.",
+    "facts": [
+      {
+        "claim": "Congress staged an overnight 'dharna' inside the Madhya Pradesh Assembly",
+        "quote": "Congress staged an overnight 'dharna' inside the Madhya Pradesh Assembly on Thursday, after the house was reportedly adjourned sine die without discussions on the no-confidence motion moved by LoP Umang Singhar."
+      },
+      {
+        "claim": "Congress demands discussion on No-Confidence motion",
+        "quote": "Congress demands discussion on No-Confidence motion, says 'Dharna will continue'"
+      },
+      {
+        "claim": "MP Assembly Winter Session 2026 was adjourned on the fourth day",
+        "quote": "The MP Assembly Winter Session 2026, originally scheduled to run for five days, was adjourned on the fourth day, triggering strong opposition from Congress legislators."
+      },
+      {
+        "claim": "LoP Umang Singhar accused the BJP government of avoiding discussion on no-confidence motion",
+        "quote": "Leader of Opposition (LoP) Umang Singhar announced on Friday morning that the dharna would continue indefinitely until a discussion was held on the no-confidence motion."
+      },
+      {
+        "claim": "Singhar accused the government of financial irregularities",
+        "quote": "Congress leader questioned the government's priorities, including expenditure on helicopters, chartered aircraft and large-scale events, while public concerns allegedly remained unaddressed."
+      },
+      {
+        "claim": "Singhar alleged phenyl bottles costing ₹50 were being purchased for ₹1,000",
+        "quote": "Congress leader alleged that phenyl bottles costing ₹50 were being purchased for ₹1,000."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress MLAs have been protesting in Madhya Pradesh Assembly since the session was adjourned sine die without discussing a no-confidence motion, demanding answers on public welfare issues and accusing the BJP government of corruption.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Congress leader alleged that phenyl bottles costing ₹50 were being purchased for”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

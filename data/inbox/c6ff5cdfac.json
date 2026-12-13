@@ -1,0 +1,58 @@
+{
+  "id": "c6ff5cdfac",
+  "url": "https://www.greaterkashmir.com/opinion/the-voice-of-the-valley-12897446",
+  "title": "The Voice of the Valley",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Leh"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bashir Aarif, a prominent Kashmiri broadcaster and writer, has had a long career in radio and literature, including roles at All India Radio and publishing works in Kashmiri and English. His contributions span decades, with notable achievements in broadcasting, poetry, and storytelling.",
+    "facts": [
+      {
+        "claim": "Bashir Aarif is a prominent Kashmiri broadcaster and writer",
+        "quote": "Bashir Aarif stands as a towering figure in broadcasting and letters."
+      },
+      {
+        "claim": "He has had a long career in radio and literature",
+        "quote": "Over a career spanning several decades, Aarif has distinguished himself as an administrator, intellectual, ace broadcaster, fiction writer, noted poet, and veteran scriptwriter"
+      },
+      {
+        "claim": "His contributions span decades, with notable achievements in broadcasting, poetry, and storytelling",
+        "quote": "He became the first radio broadcaster from the region to interview cinema legend Dilip Kumar and iconic playback singer Lata Mangeshkar, and he also had the distinction of recording a speech by former Prime Minister Indira Gandhi in Uttar Pradesh."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

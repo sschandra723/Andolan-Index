@@ -1,0 +1,58 @@
+{
+  "id": "5ba4ddabee",
+  "url": "https://www.hindustantimes.com/india-news/nagaland-assembly-panel-withdraws-report-on-compulsory-playing-of-vande-mataram-101797061353983.html",
+  "title": "Nagaland assembly panel withdraws report on compulsory playing of Vande Mataram",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": "nagaland-vande-mataram-2026",
+  "score": 3.0,
+  "matched": [
+    "Vande Mataram",
+    "Nagaland Assembly",
+    "=NSF"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2594,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "nagaland-vande-mataram-2026",
+    "new_movement": null,
+    "summary": "Nagaland assembly panel withdrew its report on compulsory playing of Vande Mataram after student protests against the Centre's directive for schools to sing the National Song.",
+    "facts": [
+      {
+        "claim": "Nagaland assembly panel withdrew its report on compulsory playing of Vande Mataram",
+        "quote": "The Nagaland legislative assembly (NLA) panel tasked to examine the applicability of laws on the compulsory singing and playing of the full version of the National Song Vande Mataram withdrew its report."
+      },
+      {
+        "claim": "The report was scheduled to be tabled in the ongoing state assembly session on Saturday",
+        "quote": "The report was scheduled to be tabled in the ongoing state assembly session on Saturday."
+      },
+      {
+        "claim": "The student body suspended its protest on the principled assurance from the state government",
+        "quote": "On Friday, the student body suspended its protest on the principled assurance from the state government conveyed by the MLA Achumbemo Kikon and Principal Secretary to the chief minister KD Vizo, that the matter would be tabled and discussed in the assembly on Saturday."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Naga Students' Federation opposed the Centre's 2026 directive requiring Vande Mataram to be sung in official functions and educational institutions, citing religious conflicts for non-Hindu students.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

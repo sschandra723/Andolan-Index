@@ -1,0 +1,56 @@
+{
+  "id": "55f7b32997",
+  "url": "https://www.hindustantimes.com/cities/others/ldf-members-walk-out-protest-outside-keralam-assembly-over-expat-pension-issue-101796887109903.html",
+  "title": "LDF members walk out, protest outside Keralam Assembly over expat pension issue",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4787,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "keralam-lpst-rankholders-2026",
+    "new_movement": null,
+    "summary": "LDF members walked out and protested outside Kerala Assembly after Speaker denied permission to discuss expatriates' welfare pension issues, with opposition claiming pension delays under UDF government and CM calling it a political drama.",
+    "facts": [
+      {
+        "claim": "LDF members walked out and protested outside Kerala Assembly after Speaker denied permission to discuss expatriates' welfare pension issues",
+        "quote": "Thiruvananthapuram, The opposition LDF in the Keralam Assembly on Thursday staged a walkout and protested outside the legislative complex after the Speaker denied permission for a notice to discuss the issue of expatriates' welfare pensions."
+      },
+      {
+        "claim": "opposition claiming pension delays under UDF government",
+        "quote": "He alleged that it was only under the current UDF government that the pensions of the expats have been delayed and claimed it was a \"cruel neglect\" towards them, which cannot be accepted."
+      },
+      {
+        "claim": "CM calling it a political drama",
+        "quote": "Chief Minister V D Satheesan termed the opposition walkout \"a drama\" and alleged that it was part of LDF's \"wicked intent to use the expats as a political weapon\"."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kerala Assembly opposition staged walkout over expatriates' welfare pension issue after Speaker denied permission for adjournment notice, with claims of pension delays under UDF government and CM's restructured pension scheme.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Kerala Assembly” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

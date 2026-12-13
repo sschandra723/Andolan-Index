@@ -1,0 +1,61 @@
+{
+  "id": "7afc6fec7a",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-youth-congress-defaces-shobha-karandlajes-office-during-protest-against-delimitation/article71786710.ece",
+  "title": "Youth Congress defaces Shobha Karandlaje’s office in Bengaluru during protest against delimitation",
+  "outlet": "The Hindu",
+  "published": "2026-12-07",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [
+    "youth-congress-meta-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 860,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Karnataka Youth Congress protested outside Union Minister Shobha Karandlaje's Bengaluru office, spray-painting 'BJP' and '850' to oppose delimitation bills that could expand the Lok Sabha to 850 seats.",
+    "facts": [
+      {
+        "claim": "Karnataka Youth Congress protested outside Union Minister Shobha Karandlaje's Bengaluru office",
+        "quote": "Members of the Karnataka Pradesh Youth Congress Committee (KPYCC) staged a protest outside the Bengaluru office of Union Minister of State Shobha Karandlaje on Monday, opposing the proposed delimitation exercise and alleging that it would undermine Karnataka’s political representation in Parliament."
+      },
+      {
+        "claim": "spray-painted the word 'BJP' and the number '850' in black on the office walls and on the Minister’s nameplate",
+        "quote": "During the demonstration, protesters allegedly spray-painted the word \"BJP\" and the number \"850\" in black on the office walls and on the Minister’s nameplate in Malleswaram."
+      },
+      {
+        "claim": "delimitation bills that could expand the Lok Sabha to 850 seats",
+        "quote": "The latest delimitation Bills allow the Lok Sabha to be expanded to a maximum of 850 seats."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka Youth Congress opposed delimitation bills that could expand Lok Sabha to 850 seats, claiming it would undermine Karnataka's political representation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Karnataka Youth Congress” in the summary does not appear in the article",
+        "name “Union Minister Shobha Karandlaje” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

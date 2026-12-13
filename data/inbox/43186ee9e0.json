@@ -1,0 +1,60 @@
+{
+  "id": "43186ee9e0",
+  "url": "https://www.greaterkashmir.com/opinion/losing-weight-without-injections-sugar-meal-order-and-a-15-minute-walk-12875081",
+  "title": "Losing Weight Without Injections: Sugar, Meal Order and a 15-Minute Walk",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Meta"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A cardiologist discusses obesity prevention strategies, emphasizing reduced sugar intake, proper eating sequences, and 15-minute post-meal walks as alternatives to GLP-1 medications for sustainable weight loss.",
+    "facts": [
+      {
+        "claim": "1.1 billion people worldwide were living with obesity in 2024—about one in seven people",
+        "quote": "approximately 1.1 billion people worldwide were living with obesity in 2024—about one in seven people"
+      },
+      {
+        "claim": "American Heart Association (AHA) recommendation: Limit ADDED sugar to no more than 36 grams per day for men and 25 grams per day for women",
+        "quote": "Limit ADDED sugar to no more than 36 grams per day for men and 25 grams per day for women"
+      },
+      {
+        "claim": "A medium banana contains about 14 grams of sugar",
+        "quote": "A medium banana contains about 14 grams"
+      },
+      {
+        "claim": "A 330 ml can of Coca-Cola provides around 35 grams of sugar",
+        "quote": "A 330 ml can of Coca-Cola provides around 35 grams"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

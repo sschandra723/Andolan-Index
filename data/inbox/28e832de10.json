@@ -1,0 +1,68 @@
+{
+  "id": "28e832de10",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/asomiya-yuva-mancha-stages-protest-against-price-rise-in-nazira",
+  "title": "Asomiya Yuva Mancha Stages Protest against Price Rise in Nazira",
+  "outlet": "The Sentinel",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "price rise"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 812,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Asomiya Yuva Mancha staged a protest in Nazira against rising essential commodity prices, attempting to burn an effigy of Food and Civil Supplies Minister Kaushik Rai but being stopped by police.",
+    "facts": [
+      {
+        "claim": "Asomiya Yuva Mancha staged a protest in Nazira against rising essential commodity prices",
+        "quote": "Protesting against the unprecedented rise in the prices of essential commodities, the Asomiya Yuva Mancha (AYM) staged a demonstration at Chariali in the heart of Nazira town on Wednesday."
+      },
+      {
+        "claim": "The protest attempted to burn an effigy of Food and Civil Supplies Minister Kaushik Rai",
+        "quote": "The protesters also attempted to burn an effigy of Food and Civil Supplies Minister Kaushik Rai."
+      },
+      {
+        "claim": "Nazira police intervened and prevented the protesters from setting the effigy on fire",
+        "quote": "However, Nazira police intervened and prevented them from setting the effigy on fire."
+      },
+      {
+        "claim": "The protest was organised under the leadership of Bhaskar Gogoi and Sajjad Hussain",
+        "quote": "The protest programme was organised under the leadership of Bhaskar Gogoi, President of the Nazira Sub-Divisional Committee of Asomiya Yuva Mancha, and its Secretary, Sajjad Hussain."
+      },
+      {
+        "claim": "The organisation also condemned the reported brutal attack on police personnel and administrative officials at Nellie",
+        "quote": "Alongside protesting against the price rise, the organisation also condemned the reported brutal attack on police personnel and administrative officials at Nellie."
+      },
+      {
+        "claim": "The organisation demanded strict punishment for those responsible for the incident",
+        "quote": "It demanded strict punishment for those responsible for the incident."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

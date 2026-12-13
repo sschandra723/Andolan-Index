@@ -1,0 +1,58 @@
+{
+  "id": "ce1d32b536",
+  "url": "https://odishatv.in/odisha/odisha-hooch-tragedy-india-bloc-stages-statewide-protests-rahul-gandhi-questions-govt-accountability-12877218",
+  "title": "Odisha hooch tragedy: INDIA bloc stages statewide protests, Rahul Gandhi questions govt accountability",
+  "outlet": "Odisha TV",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2599,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress-led INDIA bloc staged protests across Odisha demanding Rs 50 lakh compensation for deceased families and Excise Minister Prithiviraj Harichandan's resignation following 37 deaths from toxic hooch consumption.",
+    "facts": [
+      {
+        "claim": "Congress-led INDIA bloc staged protests across Odisha",
+        "quote": "Political tensions have escalated over the Simulia hooch tragedy in Odisha’s Balasore district, with the Congress-led INDIA bloc staging protests across the State on Tuesday."
+      },
+      {
+        "claim": "demanding Rs 50 lakh compensation for the families of the deceased",
+        "quote": "The Congress demanding Rs 50 lakh compensation for the families of the deceased"
+      },
+      {
+        "claim": "and the resignation of Excise Minister Prithiviraj Harichandan",
+        "quote": "the Congress demanding Rs 50 lakh compensation for the families of the deceased and the resignation of Excise Minister Prithiviraj Harichandan"
+      },
+      {
+        "claim": "following 37 deaths from toxic hooch consumption",
+        "quote": "Questioning the government’s accountability following the reported deaths of 37 people"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress-led INDIA bloc is demanding judicial inquiry, accountability for minister, and compensation for affected families after 37 deaths from toxic hooch consumption in Odisha's Balasore district.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

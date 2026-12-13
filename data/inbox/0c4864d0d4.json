@@ -1,0 +1,66 @@
+{
+  "id": "0c4864d0d4",
+  "url": "https://news.abplive.com/entertainment/celebrities/imran-khan-gets-interim-relief-from-leave-india-notice-bombay-hc-to-hear-case-on-jan-4-1879226",
+  "title": "Imran Khan Gets Interim Relief From ‘Leave India Notice’; Bombay HC To Hear Case On Jan 4",
+  "outlet": "ABP News",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=SIR"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3599,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "The Bombay High Court extended interim protection for actor Imran Khan against a 'Leave India' notice issued by the FRRO following his alleged participation in an anti-SIR protest.",
+    "facts": [
+      {
+        "claim": "The Bombay High Court extended interim protection for Imran Khan against the 'Leave India' notice",
+        "quote": "The Bombay High Court extended interim protection to Imran Khan against the 'Leave India' notice issued by the Foreigners Regional Registration Office (FRRO)."
+      },
+      {
+        "claim": "Khan apologized for protesting electoral rolls",
+        "quote": "Khan submitted an apology before the court over his alleged participation in a protest against the Special Intensive Revision (SIR) of electoral rolls."
+      },
+      {
+        "claim": "The court noted Khan's apology",
+        "quote": "Khan apologized for protesting electoral rolls, court noted apology."
+      },
+      {
+        "claim": "The court sought Khan's response to government's lawful notice claim",
+        "quote": "Court sought Khan's response to government's lawful notice claim."
+      },
+      {
+        "claim": "Maharashtra government must detail investigation status by January 4",
+        "quote": "Maharashtra government must detail investigation status by January 4."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Imran Khan was detained by Mumbai Police near August Kranti Maidan on October 10 during a youth-led protest demanding Chief Election Commissioner Gyanesh Kumar's resignation over alleged irregularities in electoral rolls linked to the SIR exercise.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The Bombay High Court extended interim protection to Imran Khan against the 'Lea”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

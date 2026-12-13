@@ -1,0 +1,49 @@
+{
+  "id": "4c6090a649",
+  "url": "https://www.indiatvnews.com/uttar-pradesh/akhilesh-yadav-puts-forward-three-demands-over-up-voter-lists-warns-of-statewide-agitation-2026-12-10-1061495",
+  "title": "Akhilesh Yadav puts forward three demands to EC over UP voter lists, warns of statewide agitation",
+  "outlet": "India TV News",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "voter list"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "blo-sir-workload-2025",
+    "new_movement": null,
+    "summary": "UP voters' representatives warned the Election Commission of India about voter list errors, demanding a recheck of voter rolls, and threatened a statewide agitation if their concerns are not addressed.",
+    "facts": [
+      {
+        "claim": "Akhilesh Yadav puts forward three demands to EC over UP voter lists, warns of statewide agitation",
+        "quote": "Akhilesh Yadav puts forward three demands to EC over UP voter lists, warns of statewide agitation"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "UP voters' representatives warned the Election Commission of India about voter list errors, demanding a recheck of voter rolls, and threatened a statewide agitation if their concerns are not addressed.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

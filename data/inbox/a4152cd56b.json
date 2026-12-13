@@ -1,0 +1,65 @@
+{
+  "id": "a4152cd56b",
+  "url": "https://www.thehindu.com/news/cities/Delhi/at-least-50-detained-at-human-rights-day-protest-against-delimitation-bill-sir/article71798974.ece",
+  "title": "At least 50 detained at Human Rights Day protest against Delimitation Bill, SIR",
+  "outlet": "The Hindu",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [
+    "anti-sir-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3970,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "At least 50 protesters detained in Delhi on Human Rights Day for marching against Delimitation Bill and SIR electoral roll revisions, with police citing lack of permission and threats of legal action.",
+    "facts": [
+      {
+        "claim": "At least 50 protesters detained",
+        "quote": "At least 50 protesters, including transparency activist Anjali Bhardwaj and several senior civil society representatives, were detained as the demonstration on Human Rights Day was stopped by the Delhi Police."
+      },
+      {
+        "claim": "Protesters marched against Delimitation Bill and SIR",
+        "quote": "Barricades, heavy police deployment and repeated announcements warning of legal action greeted a group of protesters who gathered in central Delhi on Thursday (December 10, 2026) to march against the Delimitation Bill and the Special Intensive Revision (SIR) of electoral rolls."
+      },
+      {
+        "claim": "Police cited lack of permission for protest",
+        "quote": "The police said the organisers had neither applied for permission to hold the protest in the area nor been granted permission for the demonstration."
+      },
+      {
+        "claim": "Protesters were stopped near Nepal Embassy",
+        "quote": "The protesters were stopped by the police within metres of its starting point near the Nepal Embassy."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protesters in Delhi on Human Rights Day against Delimitation Bill and SIR electoral roll revisions, with police detaining at least 50 activists and citing lack of permission for the demonstration.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The protesters were stopped by the police within metres of its starting point ne”"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "10 outlets in the last 48 hours."
+  }
+}

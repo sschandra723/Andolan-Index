@@ -1,0 +1,86 @@
+{
+  "id": "666a741960",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-leaders-to-stage-protest-against-rising-prices-in-ongole/article71787710.ece",
+  "title": "CPI(M) leaders to stage protest against rising prices in Ongole",
+  "outlet": "The Hindu",
+  "published": "2026-12-07",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1470,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI(M) leaders announced protests on December 10–11, 2026, against rising essential commodity prices in Ongole, demanding stronger public distribution system to protect poor and middle-class families.",
+    "facts": [
+      {
+        "claim": "CPI(M) leaders announced protests on December 10–11, 2026, at Ward Secretariats against the rising prices of essential commodities",
+        "quote": "The CPI(M) leaders announced protests on December 10–11, 2026, at Ward Secretariats against the rising prices of essential commodities."
+      },
+      {
+        "claim": "They demanded that the government strengthen the public distribution system (PDS) in the State to protect the interests of poor and middle-class families",
+        "quote": "They demanded that the government strengthen the public distribution system (PDS) in the State to protect the interests of poor and middle-class families."
+      },
+      {
+        "claim": "CPI(M) State Secretary V. Srinivasa Rao visited markets in Ongole on Monday (December 7)",
+        "quote": "CPI(M) State Secretary V. Srinivasa Rao visited markets in Ongole on Monday (December 7)."
+      },
+      {
+        "claim": "He raised concern over the prices of vegetables, fruits, eggs, and rice at retail shops",
+        "quote": "He raised concern over the prices of vegetables, fruits, eggs, and rice at retail shops."
+      },
+      {
+        "claim": "He interacted with both traders and consumers",
+        "quote": "He interacted with both traders and consumers."
+      },
+      {
+        "claim": "He also inspected a ration shop in Balaram Colony",
+        "quote": "He also inspected a ration shop in Balaram Colony."
+      },
+      {
+        "claim": "a 26-kg bag of quality rice, which previously cost between ₹1,200 and ₹1,300, is now priced between ₹2,000 and ₹2,200",
+        "quote": "a 26-kg bag of quality rice, which previously cost between ₹1,200 and ₹1,300, is now priced between ₹2,000 and ₹2,200."
+      },
+      {
+        "claim": "Rice is currently selling for ₹65 to ₹70 per kg, while higher-quality rice fetches between ₹90 and ₹100 per kg",
+        "quote": "Rice is currently selling for ₹65 to ₹70 per kg, while higher-quality rice fetches between ₹90 and ₹100 per kg."
+      },
+      {
+        "claim": "We have previously seen people cut back on purchases when prices rise; now, however, the impact of high prices is forcing people to reduce their food consumption",
+        "quote": "We have previously seen people cut back on purchases when prices rise; now, however, the impact of high prices is forcing people to reduce their food consumption,"
+      },
+      {
+        "claim": "the incomes have remained stagnant, while the prices of essential goods have surged by 50-60 per cent over the last three to four months—with the prices of some items even doubling",
+        "quote": "the incomes have remained stagnant, while the prices of essential goods have surged by 50-60 per cent over the last three to four months—with the prices of some items even doubling."
+      },
+      {
+        "claim": "if the government fails to respond to their demands, they will join forces with other political parties and civil society organisations to intensify the movement across the State",
+        "quote": "if the government fails to respond to their demands, they will join forces with other political parties and civil society organisations to intensify the movement across the State."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI(M) leaders are protesting against rising essential commodity prices in Ongole, demanding stronger public distribution system to protect poor and middle-class families.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "11/11",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

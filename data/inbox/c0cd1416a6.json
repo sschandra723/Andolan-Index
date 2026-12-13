@@ -1,0 +1,75 @@
+{
+  "id": "c0cd1416a6",
+  "url": "https://www.hindustantimes.com/cities/others/naga-students-federation-holds-protest-against-compulsory-imposition-of-vande-mataram-101796967569033.html",
+  "title": "Naga Students Federation holds protest against compulsory imposition of Vande Mataram",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": "nagaland-vande-mataram-2026",
+  "score": 2.0,
+  "matched": [
+    "Vande Mataram",
+    "Naga Students Federation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2368,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "nagaland-vande-mataram-2026",
+    "new_movement": null,
+    "summary": "Naga Students' Federation resumed protests against mandatory Vande Mataram singing at Nagaland government events, demanding the state assembly reject the policy and adopt a resolution reflecting Naga people's sentiments.",
+    "facts": [
+      {
+        "claim": "Naga Students' Federation resumed protests against compulsory singing of revised Vande Mataram at government programmes and official functions",
+        "quote": "Naga Students' Federation holds protest against compulsory imposition of Vande Mataram"
+      },
+      {
+        "claim": "Hundreds of student volunteers representing the NSF and its federating units converged at Naga Solidarity Park and marched towards the Assembly Secretariat junction",
+        "quote": "Hundreds of student volunteers representing the NSF and its federating units converged at Naga Solidarity Park and marched towards the Assembly Secretariat junction"
+      },
+      {
+        "claim": "The protesters called on legislators to uphold the collective position of the Naga people",
+        "quote": "the protesters called on legislators to uphold the collective position of the Naga people"
+      },
+      {
+        "claim": "NSF president Mteisuding said the federation was opposed to what it termed the imposition of Vande Mataram on a community whose religious beliefs did not permit it to deviate from its faith",
+        "quote": "NSF president Mteisuding said the federation was opposed to what it termed the imposition of Vande Mataram on a community whose religious beliefs did not permit it to deviate from its faith"
+      },
+      {
+        "claim": "Nagas are 99 per cent Christians, and we cannot deviate from our faith to worship another God",
+        "quote": "Nagas are 99 per cent Christians, and we cannot deviate from our faith to worship another God"
+      },
+      {
+        "claim": "We are not against any national song, symbol or anthem, but we are standing for our right to practise and uphold our beliefs",
+        "quote": "We are not against any national song, symbol or anthem, but we are standing for our right to practise and uphold our beliefs"
+      },
+      {
+        "claim": "The protest comes amid the ongoing debate over the singing of Vande Mataram, with the Nagaland Assembly having earlier adopted a resolution opposing its compulsory singing",
+        "quote": "The protest comes amid the ongoing debate over the singing of Vande Mataram, with the Nagaland Assembly having earlier adopted a resolution opposing its compulsory singing"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Naga Students' Federation has been protesting against the compulsory singing of Vande Mataram at Nagaland government events since September 2026, demanding the state assembly adopt a resolution reflecting Naga people's sentiments.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Naga Students' Federation holds protest against compulsory imposition of Vande M”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

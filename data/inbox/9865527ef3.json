@@ -1,0 +1,56 @@
+{
+  "id": "9865527ef3",
+  "url": "https://www.deccanherald.com/india/mark-carney-to-skip-pm-modis-toronto-rally-amid-protests-leaders-to-meet-in-ottawa-4249067",
+  "title": "Mark Carney to skip PM Modi’s Toronto rally amid protests, leaders to meet in Ottawa",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Canadian Prime Minister Mark Carney skipped PM Modi's Toronto rally due to protests by Khalistani Sikh groups over unresolved allegations of Indian interference in Canada and transnational repression.",
+    "facts": [
+      {
+        "claim": "Canadian Prime Minister Mark Carney skipped PM Modi's Toronto rally",
+        "quote": "Ottawa, however, later scotched the speculation, confirming that the Canadian Prime Minister would not join his Indian counterpart in addressing the Indian Canadian audience."
+      },
+      {
+        "claim": "Khalistani Sikh organisations protested against Modi's visit",
+        "quote": "More than 60 organisations – including the World Sikh Organization, Sikh Federation Canada, several gurdwara management committees, the National Council of Canadian Muslims, Hindus for Human Rights, as well as other human-rights groups, student associations and trade unions – have urged the Canadian Prime Minister to make accountability a precondition for normalising relations with India."
+      },
+      {
+        "claim": "Allegations of Indian interference in Canada and transnational repression",
+        "quote": "They cited unresolved allegations concerning India's interference in Canada, its role in transnational repression and violent criminal activity against Canadians, including Nijjar's killing."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Khalistani Sikh groups have raised concerns about Indian interference in Canada and transnational repression, leading to protests that affected Canada-India diplomatic engagement.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Canadian Prime Minister Mark Carney” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

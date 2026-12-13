@@ -1,0 +1,54 @@
+{
+  "id": "b6734f40b3",
+  "url": "https://www.hindustantimes.com/india-news/fresh-tensions-erupt-as-abhishek-banerjee-reaches-thakurpukur-police-station-over-joka-convoy-attack-101797094862770.html",
+  "title": "Fresh tensions erupt as Abhishek Banerjee reaches Thakurpukur police station over Joka convoy attack",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-12",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3592,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protesters demanded TMC leader Abhishek Banerjee leave police station after alleged convoy attack at Joka; police refused to register FIR for egg attack on his vehicle, sparking tensions.",
+    "facts": [
+      {
+        "claim": "Protesters demanded TMC leader Abhishek Banerjee leave police station",
+        "quote": "Protesters raised \"go back\" slogans and demanded that the TMC leader and his entourage leave the police station premises."
+      },
+      {
+        "claim": "Police refused to register FIR for egg attack on Banerjee's vehicle",
+        "quote": "Abhishek's supporters alleged that police were refusing to register an FIR over the alleged egg attack on his vehicle"
+      },
+      {
+        "claim": "Banerjee was questioned for nearly nine hours at Diamond Harbour SP office",
+        "quote": "Banerjee had reached the police station after he was questioned for nearly nine hours at the Diamond Harbour SP office premises in connection with alleged irregularities in medical camps organised under his 'Sebashray' initiative."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

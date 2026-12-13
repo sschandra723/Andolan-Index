@@ -1,0 +1,75 @@
+{
+  "id": "8b0562b77b",
+  "url": "https://www.greaterkashmir.com/kashmir/farooq-abdullah-omar-abdullah-pay-tributes-to-maulana-masoodi-sufi-mohammad-akbar-on-death-anniversaries-12903587",
+  "title": "Farooq Abdullah, Omar Abdullah pay tributes to Maulana Masoodi, Sufi Mohammad Akbar on death anniversaries",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-13",
+  "collected": "2026-12-13",
+  "suggested_movement": "jk-statehood-2026",
+  "score": 2.0,
+  "matched": [
+    "Omar Abdullah",
+    "National Conference"
+  ],
+  "alternatives": [
+    "ladakh-statehood"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2555,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Jammu and Kashmir National Conference leaders paid tributes to Maulana Masoodi and Sufi Mohammad Akbar on their death anniversaries, highlighting their roles in Kashmir's political history and contributions to the region's autonomy.",
+    "facts": [
+      {
+        "claim": "Jammu and Kashmir National Conference President Dr Farooq Abdullah paid glowing tributes to Maulana Mohammad Sayeed Masoodi and Sufi Mohammad Akbar on their death anniversaries",
+        "quote": "Srinagar, Dec 12: The Jammu and Kashmir National Conference President Dr Farooq Abdullah Saturday paid glowing tributes to the towering leaders, distinguished personalities Maulana Mohammad Sayeed Masoodi and Sufi Mohammad Akbar, on their death anniversaries."
+      },
+      {
+        "claim": "Dr Farooq Abdullah described Maulana Masoodi as a man of exceptional wisdom, political acumen and profound understanding of religious affairs",
+        "quote": "Remembering the late Maulana Mohammad Sayeed Masoodi, Dr Farooq Abdullah described him as a man of exceptional wisdom, political acumen and profound understanding of religious affairs."
+      },
+      {
+        "claim": "Dr Farooq Abdullah recalled that Maulana Masoodi served as Secretary of the Kashmir Committee under the presidency of Allama Iqbal and held the position of General Secretary of the Jammu and Kashmir National Conference",
+        "quote": "Paying homage to Maulana Masoodi, Dr Farooq Abdullah recalled that he had served as Secretary of the Kashmir Committee under the presidency of Allama Iqbal and held the position of General Secretary of the Jammu and Kashmir National Conference."
+      },
+      {
+        "claim": "Dr Farooq Abdullah said that Maulana Masoodi was a member of the Constituent Assembly of Jammu and Kashmir and earned a special place in the hearts of people through his iconic composition, “Lehra-e-Kashmir Ke Jhande”",
+        "quote": "He said that Maulana Masoodi was also a member of the Constituent Assembly of Jammu and Kashmir and earned a special place in the hearts of people through his iconic composition, “Lehra-e-Kashmir Ke Jhande”."
+      },
+      {
+        "claim": "Dr Farooq Abdullah described Sufi Mohammad Akbar as a fearless and forthright orator, a personification of sacrifice and selflessness, and a deeply patriotic and people-oriented personality",
+        "quote": "Remembering the late Sufi Mohammad Akbar, Dr Farooq Abdullah described him as a fearless and forthright orator, a personification of sacrifice and selflessness, and a deeply patriotic and people-oriented personality."
+      },
+      {
+        "claim": "Dr Farooq Abdullah said that Sufi Mohammad Akbar remained steadfast in his commitment to safeguarding the autonomy, integrity and distinct identity of Jammu and Kashmir",
+        "quote": "Dr Farooq Abdullah said that Sufi Mohammad Akbar remained steadfast in his commitment to safeguarding the autonomy, integrity and distinct identity of Jammu and Kashmir, earning an everlasting place in the hearts of its people."
+      },
+      {
+        "claim": "National Conference Vice President and Chief Minister Omar Abdullah described their sacrifices and contributions as golden chapters in the political history of the region",
+        "quote": "Paying tributes to the two leaders, National Conference Vice President and Chief Minister Omar Abdullah also described their sacrifices and contributions as golden chapters in the political history of the region."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Jammu and Kashmir National Conference leaders paid tributes to Maulana Masoodi and Sufi Mohammad Akbar on their death anniversaries, highlighting their roles in Kashmir's political history and contributions to the region's autonomy.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

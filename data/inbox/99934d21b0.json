@@ -1,0 +1,54 @@
+{
+  "id": "99934d21b0",
+  "url": "https://www.thehindu.com/news/national/karnataka/bjp-protests-against-repeal-of-anti-conversion-and-new-cow-protection-laws/article71804122.ece",
+  "title": "BJP protests against repeal of anti-conversion and new cow protection laws",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 923,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "karnataka-price-rise-2026",
+    "new_movement": null,
+    "summary": "BJP staged protests in Mysuru against Karnataka's repeal of anti-conversion and new cow protection laws, burning legislation and criticizing Congress for not fulfilling promises.",
+    "facts": [
+      {
+        "claim": "BJP staged protests in Mysuru against Karnataka's repeal of anti-conversion and new cow protection laws",
+        "quote": "The BJP in Mysuru staged a protest on Friday against the bills passed in the legislature session in Belagavi to repeal the anti-conversion law and new cow protection law."
+      },
+      {
+        "claim": "burning legislation and criticizing Congress for not fulfilling promises",
+        "quote": "Party leaders including Mysuru city BJP unit president L. Nagendra burnt copies of the pieces of legislation in front of the party office and shouted slogans against the Congress government."
+      },
+      {
+        "claim": "BJP criticized Congress for not repealing anti-conversion law and introducing cow protection law",
+        "quote": "Mr. Nagendra criticised the Congress for not only repealing the anti-conversion law and introducing a new law on cow protection, but also lambasted the State government for bringing in the Karnataka Regulation of Use of Government Premises and Public Property Bill."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP in Mysuru protested against Karnataka's repeal of anti-conversion and new cow protection laws, highlighting their opposition to the Congress government's actions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

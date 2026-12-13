@@ -1,0 +1,72 @@
+{
+  "id": "45a623f554",
+  "url": "https://www.thehindu.com/news/cities/Madurai/tnrdoa-members-protest-undue-pressure-from-mlas-tvk-partymen/article71792625.ece",
+  "title": "TNRDOA members protest undue pressure from MLAs, TVK partymen",
+  "outlet": "The Hindu",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1115,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Tamil Nadu Rural Development Department Officers’ Association members protested in Sivaganga district against alleged undue pressure from MLAs and TVK functionaries on department staff.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu Rural Development Department Officers’ Association members staged demonstrations across Sivaganga district",
+        "quote": "Members of Tamil Nadu Rural Development Department Officers’ Association staged demonstrations across Sivaganga district on Tuesday"
+      },
+      {
+        "claim": "condemning MLAs and TVK functionaries for allegedly putting undue pressure on the department staff",
+        "quote": "condemning MLAs and TVK functionaries for allegedly putting undue pressure on the department staff."
+      },
+      {
+        "claim": "The main protest demonstration was held in front of the office of Project Director, District Rural Development Agency",
+        "quote": "The main protest demonstration was held in front of the office of Project Director, District Rural Development Agency."
+      },
+      {
+        "claim": "Association State secretary Radhakrishnan, district president Louis Joseph Prakash and secretary Dhanapal were among those who participated in the agitation",
+        "quote": "Association State secretary Radhakrishnan, district president Louis Joseph Prakash and secretary Dhanapal were among those who participated in the agitation."
+      },
+      {
+        "claim": "They demanded an end to the unnecessary interference of the Manamadurai MLA in the functioning of the Rural Development Department",
+        "quote": "They also demanded action against ruling party functionaries who reportedly prevented a Block Development Officer in Vridhachalam from discharging his duties."
+      },
+      {
+        "claim": "They demanded action against the Kalasapakkam MLA for making derogatory remarks against officials of Pudupalayam panchayat union in Tiruvannamalai district",
+        "quote": "They also demanded action against the Kalasapakkam MLA for making derogatory remarks against officials of Pudupalayam panchayat union in Tiruvannamalai district."
+      },
+      {
+        "claim": "Similar demonstrations were held at all the 12 block development offices in the district",
+        "quote": "Similar demonstrations were held at all the 12 block development offices in the district."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tamil Nadu Rural Development Department Officers’ Association members protested in Sivaganga district against alleged undue pressure from MLAs and TVK functionaries on department staff.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “They also demanded action against the Kalasapakkam MLA for making derogatory rem”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

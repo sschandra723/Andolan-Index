@@ -1,0 +1,56 @@
+{
+  "id": "58569bd6d3",
+  "url": "https://www.greaterkashmir.com/national/negd-trains-85-newly-recruited-epfo-officers-in-emerging-digital-technologies-12903548",
+  "title": "NeGD trains 85 newly recruited EPFO officers in emerging digital technologies",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-13",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2869,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The National e-Governance Division trained 85 newly recruited EPFO officers in digital technologies to enhance their skills for citizen-centric governance.",
+    "facts": [
+      {
+        "claim": "The National e-Governance Division (NeGD) trained 85 newly recruited EPFO officers in digital technologies",
+        "quote": "The National e-Governance Division (NeGD), under the Ministry of Electronics and Information Technology (MeitY), has successfully concluded a five-day capacity-building programme for 85 newly recruited probationary Assistant Section Officers (ASOs) of the Employees’ Provident Fund Organisation (EPFO)."
+      },
+      {
+        "claim": "The training covered digital skills including India’s digital ecosystem, data analytics, AI, and cybersecurity",
+        "quote": "Under the Digital Public Infrastructure (DPI) and India Stack module, participants were introduced to India’s digital ecosystem, including Aadhaar and e-KYC. They also attended live demonstrations of EPFO services integrated with single-window platforms such as UMANG and DigiLocker."
+      },
+      {
+        "claim": "The training included practical exercises on AI, blockchain, and government procurement",
+        "quote": "The artificial intelligence and emerging technologies component covered the fundamentals of Artificial Intelligence and Machine Learning, Generative AI, Large Language Models (LLMs), the Internet of Things (IoT) and blockchain technology. Officers also participated in practical exercises on prompt engineering using the CRAFT method, with sessions led by domain specialists and industry instructors from Google."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

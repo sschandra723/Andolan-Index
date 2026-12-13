@@ -1,0 +1,70 @@
+{
+  "id": "48163e8fdb",
+  "url": "https://www.thehindu.com/news/cities/Madurai/protests-held-against-supreme-court-order-on-hoisting-flag-at-thirupparankundram-dargah/article71804890.ece",
+  "title": "Protests held against Supreme Court order on hoisting flag at Thirupparankundram dargah",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1560,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "tn-thiruparankundram-deepam-2026",
+    "new_movement": null,
+    "summary": "Muslims in Madurai protested against the Supreme Court's order denying permission to hoist the crescent flag at Thirupparankundram hillock for the Uroos and Santhanakoodu festival, claiming they have done so for centuries and urging the state government to file a review petition.",
+    "facts": [
+      {
+        "claim": "Muslims staged protests against the Supreme Court order denying permission for hoisting the crescent flag at Thirupparankundram hillock",
+        "quote": "Muslims on Friday staged protests against the Supreme Court order denying permission for hoisting the crescent flag at the Thirupparankundram hillock in Madurai."
+      },
+      {
+        "claim": "Protests held outside the Hazrat Sulthan Sikkandar Badushah Dargah Masjid in Thirupparankundram and other mosques in Madurai",
+        "quote": "They held demonstrations outside the Hazrat Sulthan Sikkandar Badushah Dargah Masjid in Thirupparankundram and other mosques in Madurai."
+      },
+      {
+        "claim": "Protesters condemned the Supreme Court order denying permission for hoisting the flag of the Sikkandar Badushah Dargah at the Kallathi tree atop Thirupparankundram hillock",
+        "quote": "At the dargah, the protest was staged in the afternoon after Friday prayers. The protesters condemned the Supreme Court order denying permission for hoisting the flag of the Sikkandar Badushah Dargah, as part of the Uroos and Santhanakoodu festival, at the Kallathi tree atop Thirupparankundram hillock."
+      },
+      {
+        "claim": "Muslims claimed they have hoisted the flag at the spot for centuries",
+        "quote": "Expressing disappointment, they said they had been hoisting the flag at the spot for centuries. Now, the Supreme Court had ruled that the flag should not be hoisted there."
+      },
+      {
+        "claim": "Supreme Court permitted lighting of the lamp on the deepathoon/stone pillar atop the hill as a one-time arrangement on Karthigai Deepam",
+        "quote": "The Supreme Court had permitted the lighting of the lamp on the deepathoon/stone pillar atop the hill as a one-time arrangement on Karthigai Deepam."
+      },
+      {
+        "claim": "Protesters urged the State government to file a review petition in the matter",
+        "quote": "They also urged the State government to file a review petition in the matter."
+      },
+      {
+        "claim": "Muslims stated both Hindus and Muslims had been living peacefully without any issues in Thirupparankundram",
+        "quote": "They said both Hindus and Muslims had been living peacefully without any issues in Thirupparankundram. They had not gone to the courts against each other’s festivals."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Muslims in Thirupparankundram have historically hoisted the crescent flag at the Kallathi tree for the Uroos and Santhanakoodu festival, but the Supreme Court denied permission for this practice, prompting protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

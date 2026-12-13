@@ -1,0 +1,61 @@
+{
+  "id": "2dd8c78d56",
+  "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+  "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+  "outlet": "Al Jazeera",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4619,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Pro-Khalistan protesters in Toronto demanded accountability for the killing of Canadian Sikh activist Hardeep Singh Nijjar by Indian government agents, clashing with Modi supporters at a rally.",
+    "facts": [
+      {
+        "claim": "Pro-Khalistan protesters in Toronto demanded accountability for the killing of Canadian Sikh activist Hardeep Singh Nijjar by Indian government agents",
+        "quote": "Across the street, pro-Khalistan protesters began gathering around noon, waving yellow flags and holding up posters bearing the image of Hardeep Singh Nijjar, a Canadian Sikh activist killed in British Columbia in 2023."
+      },
+      {
+        "claim": "Pro-Khalistan protesters held signs reading 'Modi is a terrorist' and created a life-sized cutout of Modi in a prison uniform",
+        "quote": "Some held signs reading “Modi is a terrorist”, standing around a life-sized cutout of the prime minister, handcuffed and dressed in an orange prison uniform inside a makeshift jail cell."
+      },
+      {
+        "claim": "The demonstrations were largely peaceful but tense, with clashes between pro-Khalistan protesters and Modi supporters",
+        "quote": "The demonstrations were largely peaceful, but the atmosphere was tense, with Modi’s supporters chanting his name and pro-Khalistan protesters calling him a 'dog' and a 'thief'."
+      },
+      {
+        "claim": "Canadian Prime Minister Mark Carney has sought to rebuild ties with India as part of a broader push to reduce Canada’s economic dependence on the United States",
+        "quote": "Carney, who took office last year, has sought to rebuild ties with India as part of a broader push to reduce Canada’s economic dependence on the United States amid President Donald Trump’s trade war."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Pro-Khalistan protesters in Toronto demand accountability for the killing of Canadian Sikh activist Hardeep Singh Nijjar by Indian government agents, which led to diplomatic tensions between Canada and India in 2023.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Some held signs reading “Modi is a terrorist”, standing around a life-sized cuto”",
+        "quote not in article: “The demonstrations were largely peaceful, but the atmosphere was tense, with Mod”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

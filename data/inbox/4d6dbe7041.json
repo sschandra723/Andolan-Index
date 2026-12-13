@@ -1,0 +1,54 @@
+{
+  "id": "4d6dbe7041",
+  "url": "https://www.hindustantimes.com/india-news/alleged-tilak-removal-sparks-row-at-telangana-school-teacher-protesters-booked-narayanpet-matkal-101797087041168.html",
+  "title": "Alleged tilak removal sparks row at Telangana school; teacher, protesters booked",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-12",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1728,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Hindu groups and students' unions protested after a teacher allegedly poured water on a student's face during Ayyappa Deeksha, leading to the teacher and protesters being booked by police.",
+    "facts": [
+      {
+        "claim": "Hindu groups and students' unions staged a protest",
+        "quote": "Hindu organisations and students' unions staged a protest and attacked him."
+      },
+      {
+        "claim": "The teacher allegedly poured water on a student's face during Ayyappa Deeksha",
+        "quote": "A teacher named Maulana Mufti Ashraf Ali at Little Angel High School poured water on the face of a student who was in Ayyappa Deeksha."
+      },
+      {
+        "claim": "Police registered a case against the teacher and protesters",
+        "quote": "We have registered a case against the teacher and the protesters in the matter."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

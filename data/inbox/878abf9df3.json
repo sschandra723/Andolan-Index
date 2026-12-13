@@ -1,0 +1,56 @@
+{
+  "id": "878abf9df3",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/hansi-farmers-continue-sit-in-for-third-day-demand-8-day-canal-water-supply-101797101679893.html",
+  "title": "Hansi farmers continue sit-in for third day, demand 8-Day canal water supply",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-13",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2836,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Hansi farmers continue sit-in for third day, demanding eight-day canal water supply for wheat irrigation as the irrigation window closes.",
+    "facts": [
+      {
+        "claim": "Hansi farmers continue sit-in for third day",
+        "quote": "Farmers from the Bass area of Hansi continued their indefinite sit-in protest for the third consecutive day on Saturday, demanding an uninterrupted eight-day supply of water in the Sundar branch canal for irrigation."
+      },
+      {
+        "claim": "demanding an uninterrupted eight-day supply of water in the Sundar branch canal for irrigation",
+        "quote": "Farmers from Bass, Mundhal, Rohnaat, Paposa, Jamalpur and Sipper participated in the protest."
+      },
+      {
+        "claim": "the window for the first irrigation of the wheat crop is fast closing",
+        "quote": "The protest is being held at the grain market outside the Bass tehsil office. Protesters said the demand for a continuous water supply is crucial as the window for the first irrigation of the wheat crop is fast closing."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Hansi farmers are part of a larger movement in Haryana where sugarcane growers have been protesting over price issues since mid-November.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "c09fac0aa4",
+  "url": "https://www.hindustantimes.com/india-news/sp-congress-protest-maharashtra-govt-s-inquiry-into-wakf-properties-101796700757834.html",
+  "title": "SP, Congress protest Maharashtra govt’s inquiry into Wakf properties",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2509,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "SP and Congress protest Maharashtra government's inquiry into Wakf properties, claiming the directive violates the Waqf Act and Supreme Court orders.",
+    "facts": [
+      {
+        "claim": "SP and Congress protest Maharashtra government's inquiry into Wakf properties",
+        "quote": "The Samajwadi Party (SP) and Congress are protesting the state government’s decision to initiate an inquiry into government land allegedly claimed as Wakf properties."
+      },
+      {
+        "claim": "SP MLA Rais Shaikh called the government's action illegal",
+        "quote": "The government has ordered an inquiry and the revenue minister says land will be taken back. This is illegal. We will take up the matter in the legislature and go to court.''"
+      },
+      {
+        "claim": "Congress member Naseem Khan accused government of conspiring to unlawfully acquire Waqf lands",
+        "quote": "Congress Working Committee member and former minister Naseem Khan accused the state government of conspiring to unlawfully acquire Waqf lands and hand them over to industrialists."
+      },
+      {
+        "claim": "The Bombay High Court stayed the operation of Sections 3C to 3C(2), Section 3C(3) and Section 3C(4) of the Waqf Act in September 2025",
+        "quote": "He said that in 2025, the central government amended Section 3(r) of the Waqf Act. In September that year, the Bombay High Court stayed the operation of Sections 3C to 3C(2), Section 3C(3) and Section 3C(4) of the Act."
+      },
+      {
+        "claim": "Naseem Khan said the recent order issued by the revenue minister is illegal and amounts to contempt of the Supreme Court",
+        "quote": "According to Khan, in view of this stay, no one can take possession of Waqf properties. Hence, the recent order issued by the revenue minister is illegal and amounts to contempt of the Supreme Court."
+      },
+      {
+        "claim": "The government says verification of records will help prevent illegal claims and encroachments on land",
+        "quote": "According to the government, verification of records will help prevent illegal claims and encroachments on land belonging to the government, municipal corporations and other public-institutions."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "SP and Congress are challenging Maharashtra government's inquiry into Wakf properties, claiming it violates the Waqf Act and Supreme Court orders.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

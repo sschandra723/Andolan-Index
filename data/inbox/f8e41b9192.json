@@ -13,5 +13,62 @@
   ],
   "alternatives": [
     "anti-sir-2026"
-  ]
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3903,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Police detained 30-40 protesters, including AISA national president Neha Bora, during a Delhi demonstration against the Special Intensive Revision (SIR) exercise and delimitation bill on Human Rights Day. An FIR was filed against Bora for her role in the anti-SIR protest.",
+    "facts": [
+      {
+        "claim": "Police detained 30-40 protesters",
+        "quote": "Bora was among 30-40 protesters detained by the police during the demonstration in the Capital against the SIR exercise and the delimitation bill."
+      },
+      {
+        "claim": "AISA national president Neha Bora was detained",
+        "quote": "Bora was among 30-40 protesters detained by the police during the demonstration in the Capital against the SIR exercise and the delimitation bill."
+      },
+      {
+        "claim": "FIR filed against Bora",
+        "quote": "A first information report (FIR) was registered against All India Students' Association (AISA) national president Neha Bora on Thursday over an anti-SIR protest in Delhi."
+      },
+      {
+        "claim": "Protest on Human Rights Day",
+        "quote": "Bora was also presented before a special executive magistrate (SEM) court, police said."
+      },
+      {
+        "claim": "Bora claimed 100-150 people gathered",
+        "quote": "In a post on X on Thursday after being detained, Bora said around 100-150 people had gathered for the protest, alleging that the police has assured them of no detentions."
+      },
+      {
+        "claim": "Bora criticized human rights",
+        "quote": "‘Tear the Universal Declaration of Human Rights and throw it away. Burn the Geneva Convention and say that in India, we do not believe in human rights,’ Bora said in their post."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "FIR filed against AISA national president Neha Bora for anti-SIR protest activities in Delhi.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “A first information report (FIR) was registered against All India Students' Asso”",
+        "quote not in article: “‘Tear the Universal Declaration of Human Rights and throw it away. Burn the Gene”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
 }

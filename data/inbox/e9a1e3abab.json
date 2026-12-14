@@ -1,0 +1,58 @@
+{
+  "id": "e9a1e3abab",
+  "url": "https://www.livemint.com/news/india/who-is-anjali-bhardwaj-meet-the-rti-activist-who-has-received-fresh-delhi-police-notices-after-a-protest-11797186887042.html",
+  "title": "Who is Anjali Bhardwaj? Meet the RTI activist who has received fresh Delhi Police notices after a protest",
+  "outlet": "Mint",
+  "published": "2026-12-13",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5197,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Delhi police issued fresh notices to RTI activist Anjali Bhardwaj and two others following a protest against the Special Intensive Revision (SIR) of electoral rolls held on Human Rights Day.",
+    "facts": [
+      {
+        "claim": "Delhi Police issued fresh notices to Anjali Bhardwaj, former Kerala MLA Krishna Prasad and civil rights activist Rajesh",
+        "quote": "Delhi Police issued fresh notices to Bhardwaj, former Kerala MLA Krishna Prasad and civil rights activist Rajesh"
+      },
+      {
+        "claim": "The protest was against the Special Intensive Revision (SIR) of electoral rolls",
+        "quote": "protest held in the capital on Human Rights Day"
+      },
+      {
+        "claim": "The protest was organised by People Against SIR-Delhi",
+        "quote": "The latest development began with a protest organised by People Against SIR-Delhi near Mandi House on 10 December 2026"
+      },
+      {
+        "claim": "The protest was held on Human Rights Day",
+        "quote": "The gathering was held on Human Rights Day"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Anjali Bhardwaj is a key figure in the anti-SIR movement, which opposes the Election Commission's house-to-house recheck of India's voter lists.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "3fe431c1bb",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/upsrtc-contract-employees-launch-hunger-strike-over-six-demands-101796757858515.html",
+  "title": "UPSRTC contract employees launch hunger strike over six demands",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": "up-nhm-staff-2026",
+  "score": 2.0,
+  "matched": [
+    "Lucknow",
+    "Uttar Pradesh"
+  ],
+  "alternatives": [
+    "noida-workers-2026",
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1482,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "up-nhm-staff-2026",
+    "new_movement": null,
+    "summary": "Contractual UPSRTC employees in Uttar Pradesh began a hunger strike at Lucknow headquarters demanding minimum wages, social security benefits, and adjustments against vacant posts.",
+    "facts": [
+      {
+        "claim": "Contractual drivers and conductors of the Uttar Pradesh State Road Transport Corporation (UPSRTC) launched a hunger strike at the corporation’s headquarters in Lucknow on Tuesday",
+        "quote": "Contractual drivers and conductors of the Uttar Pradesh State Road Transport Corporation (UPSRTC) launched a hunger strike at the corporation’s headquarters in Lucknow on Tuesday, seeking minimum wages, social security benefits and adjustment against vacant posts"
+      },
+      {
+        "claim": "The protest was led by Kanhaiya Lal Pandey, president of the Contractual Employees’ Front",
+        "quote": "The protest was led by Kanhaiya Lal Pandey, president of the Contractual Employees’ Front"
+      },
+      {
+        "claim": "In their six-point charter, the workers demanded ESI medical coverage and gratuity in case of death during service or on completion of their tenure",
+        "quote": "In their six-point charter, the workers demanded ESI medical coverage and gratuity in case of death during service or on completion of their tenure"
+      },
+      {
+        "claim": "They also sought full kilometre-based payment for drivers assigned double-crew duty and implementation of the Contract Labour Service Rules",
+        "quote": "They also sought full kilometre-based payment for drivers assigned double-crew duty and implementation of the Contract Labour Service Rules"
+      },
+      {
+        "claim": "The demands include revision of night-duty and uniform allowances",
+        "quote": "The demands include revision of night-duty and uniform allowances"
+      },
+      {
+        "claim": "The employees said contractual workers should be adjusted against vacant positions in the corporation and paid minimum wages",
+        "quote": "The employees said contractual workers should be adjusted against vacant positions in the corporation and paid minimum wages"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Contractual UPSRTC employees in Uttar Pradesh began a hunger strike at Lucknow headquarters demanding minimum wages, social security benefits, and adjustments against vacant posts.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

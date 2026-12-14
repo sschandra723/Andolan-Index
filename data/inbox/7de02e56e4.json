@@ -1,0 +1,54 @@
+{
+  "id": "7de02e56e4",
+  "url": "https://timesofindia.indiatimes.com/india/watch-tmcs-kunal-ghosh-pelted-with-eggs-amid-chor-chor-chants-at-mamatas-sit-in/articleshow/136680671.cms",
+  "title": "Watch: TMC's Kunal Ghosh pelted with eggs amid 'chor chor' chants at Mamata's sit-in",
+  "outlet": "Times of India",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2115,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Trinamool Congress MLA Kunal Ghosh was pelted with eggs amid 'chor, chor' chants after arriving in Alipore for Mamata Banerjee's sit-in, which was stopped by police.",
+    "facts": [
+      {
+        "claim": "Kunal Ghosh was pelted with eggs amid 'chor, chor' chants",
+        "quote": "Kunal Ghosh was pelted with egged as people raised slogans against him."
+      },
+      {
+        "claim": "Mamata Banerjee was staging a sit-in",
+        "quote": "Trinamool Congress (Mamata faction) MLA Kunal Ghosh on Saturday was targeted with eggs amid slogans of \"chor, chor\" after arriving in Alipore, where party supremo Mamata Banerjee was staging a sit-in after being stopped by police."
+      },
+      {
+        "claim": "Mamata Banerjee was stopped by police",
+        "quote": "Mamata Banerjee had reached the area after Abhishek's convoy was allegedly attacked near Joka on Diamond Harbour Road. She was stopped by police while attempting to move towards the Diamond Harbour Superintendent of Police's office, where Abhishek was due to appear for questioning."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

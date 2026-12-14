@@ -1,0 +1,74 @@
+{
+  "id": "491aa9b577",
+  "url": "https://www.greaterkashmir.com/opinion/the-full-stop-at-ten-12900566",
+  "title": "The full stop at ten",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4737,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Kashmir Waza Association has implemented a rule to stop serving food after 10 p.m. at marriage functions to ensure timely completion, but the article questions why they haven't similarly restricted dish quantities or meat portions despite social concerns about extravagance.",
+    "facts": [
+      {
+        "claim": "Kashmir Waza Association decided not to serve food after 10 p.m. at marriage functions",
+        "quote": "It is heartening to learn that the Kashmir Waza Association has decided not to serve food after 10 p.m. at marriage functions."
+      },
+      {
+        "claim": "The rule aims to compel bridegroom and baraat to arrive on time",
+        "quote": "The decision is intended to compel the bridegroom and his baraat to arrive on time, and it appears to be producing the desired result."
+      },
+      {
+        "claim": "Gushtaba, the final dish of Wazwan, was not served after 10 p.m. at a recent marriage",
+        "quote": "I am told that at a recent marriage, even gushtaba—the concluding and perhaps most cherished dish of Wazwan—was not served because its turn came after 10 p.m."
+      },
+      {
+        "claim": "Gushtaba is compared to a full stop in English grammar",
+        "quote": "The significance of leaving out gushtaba can be understood only by someone familiar with Wazwan. Gushtaba occupies the same position in the grammar of Wazwan that a full stop occupies in English grammar."
+      },
+      {
+        "claim": "Traditional Kashmiri Wazwan was simple with limited dishes including seekh kabab, tabak maaz, rista, rogan josh, aab gosh, mirchi korma and gushtaba",
+        "quote": "Traditional Kashmiri Wazwan was comparatively simple. The trami would be laid with rice and a limited number of preparations, including seekh kabab, tabak maaz, rista, rogan josh, aab gosh, mirchi korma and, finally, gushtaba."
+      },
+      {
+        "claim": "The expansion of Wazwan has led to longer feasts and excessive meat consumption",
+        "quote": "A feast that could once be completed in about 45 minutes may now continue for two hours or more. The quantity of meat served in one trami of four persons, which was once modest, is said in some lavish functions to have risen to several kilograms."
+      },
+      {
+        "claim": "The Waza Association has shown unity and authority by enforcing the 10 p.m. rule",
+        "quote": "The Wazas deserve appreciation for demonstrating that when they collectively take a firm stand, they can enforce it."
+      },
+      {
+        "claim": "The 10 p.m. rule helps the Wazas finish work at a fixed hour",
+        "quote": "The 10 p.m. rule also serves the convenience of the Wazas. It allows them to finish their work at a fixed hour."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Kashmir Waza Association has implemented a rule to stop serving food after 10 p.m. at marriage functions to ensure timely completion, but the article questions why they haven't similarly restricted dish quantities or meat portions despite social concerns about extravagance.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

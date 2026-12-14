@@ -1,0 +1,54 @@
+{
+  "id": "5ddd30a444",
+  "url": "https://www.businesstoday.in/india/story/actor-imran-khans-leave-india-notice-put-on-hold-till-january-4-after-apology-to-bombay-hc-571958-2026-12-08",
+  "title": "Actor Imran Khan’s ‘leave India’ notice put on hold till January 4 after apology to Bombay HC",
+  "outlet": "Business Today",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": "anti-sir-2026",
+  "score": 3.0,
+  "matched": [
+    "=SIR",
+    "Gyanesh Kumar",
+    "=CEC"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3066,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Actor Imran Khan's 'leave India' notice was temporarily suspended by Bombay High Court until January 4, 2027, after he apologized for allegedly participating in a protest against the Special Intensive Revision (SIR) electoral roll process.",
+    "facts": [
+      {
+        "claim": "Actor Imran Khan's 'leave India' notice was temporarily suspended by Bombay High Court until January 4, 2027",
+        "quote": "The court on December 7 continued its interim protection to the actor, allowing him to remain in India until January 4, 2027, while hearing his petition challenging the notice."
+      },
+      {
+        "claim": "after he apologized for allegedly participating in a protest against the Special Intensive Revision (SIR) electoral roll process",
+        "quote": "The development comes after Khan submitted an unconditional apology and an affidavit before the court over his alleged participation in a protest against the Special Intensive Revision (SIR) of electoral rolls in Mumbai."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The court suspended Khan's 'leave India' notice until January 4, 2027, following his apology for allegedly participating in a protest against the SIR electoral roll process in Mumbai.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

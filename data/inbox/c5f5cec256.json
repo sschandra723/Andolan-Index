@@ -1,0 +1,66 @@
+{
+  "id": "c5f5cec256",
+  "url": "https://scroll.in/article/1097670/we-are-jacky-fatal-attack-on-chinese-chef-in-new-york-sparks-protests-against-anti-asian-violence",
+  "title": "‘We are Jacky’: Fatal attack on Chinese chef in New York sparks protests against anti-Asian violence",
+  "outlet": "Scroll.in",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A Chinese immigrant chef died in New York after a subway assault, sparking protests against anti-Asian hate crimes and calls for a hate-crime investigation.",
+    "facts": [
+      {
+        "claim": "Liang Jie Cai, a 42-year-old Chinese immigrant chef, died in New York after a subway assault on November 25, 2026",
+        "quote": "On November 25, Liang Jie Cai was returning home from work on a New York City subway when an altercation with three young people turned into a brutal assault, ultimately resulting in his death."
+      },
+      {
+        "claim": "The three minors involved were aged 12, 15 and 17 at the time of the incident",
+        "quote": "The three minors, aged 12, 15 and 17 at the time of the incident, have been arrested."
+      },
+      {
+        "claim": "Liang died on December 4 after nine days on life support",
+        "quote": "Liang suffered severe head injuries and was hospitalised in critical condition. He remained on life support for nine days before dying on December 4."
+      },
+      {
+        "claim": "The city’s medical examiner ruled his death a homicide caused by blunt force trauma to the head",
+        "quote": "The city’s medical examiner ruled his death a homicide caused by blunt force trauma to the head."
+      },
+      {
+        "claim": "Thousands marched across the Brooklyn Bridge carrying placards reading 'Justice for Jacky', 'Stop Asian Hate' and 'Our lives matter'",
+        "quote": "A day after his death, thousands marched across the Brooklyn Bridge towards City Hall, carrying American flags and placards reading “Justice for Jacky”, “Stop Asian Hate” and “Our lives matter.”"
+      },
+      {
+        "claim": "New York City Council member Susan Zhuang called for a hate-crime investigation and greater police presence on public transport",
+        "quote": "The community is scared, angry and fed up,” said New York City Council member Susan Zhuang, who organised the march and is herself a Chinese immigrant. Zhuang called for a hate-crime investigation, greater police presence on public transport and improved language assistance for immigrant families navigating the criminal justice system."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The incident reflects longstanding anti-Asian hate crimes in the US, with Chinese New Yorkers reporting increased discrimination since the pandemic.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

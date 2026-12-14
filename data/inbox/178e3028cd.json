@@ -1,0 +1,66 @@
+{
+  "id": "178e3028cd",
+  "url": "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/meghalaya-cabinet-minister-shylla-accuses-opposition-of-politicising-shillong-ropeway-protest",
+  "title": "Meghalaya: Cabinet Minister Shylla accuses opposition of politicising Shillong ropeway protest",
+  "outlet": "The Sentinel",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "ropeway"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 951,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "Meghalaya Cabinet Minister Wailadmiki Shylla accused opposition parties of politicising the Shillong ropeway protest, urging protesters to end the agitation and engage in dialogue with the government.",
+    "facts": [
+      {
+        "claim": "Meghalaya Cabinet Minister Wailadmiki Shylla accused opposition parties of politicising the Shillong ropeway protest",
+        "quote": "Meghalaya Cabinet Minister and MDA-II spokesperson Wailadmiki Shylla accused opposition parties of politicising the Shillong Peak Ropeway protest"
+      },
+      {
+        "claim": "Shylla urged protesters to end the agitation and engage in dialogue with the government",
+        "quote": "Shylla urged protesters to end the agitation and engage in dialogue with the government"
+      },
+      {
+        "claim": "He said the Health Department was monitoring Marbaniang's condition and that the government had requested her hospitalisation after her health deteriorated on Monday night",
+        "quote": "He said the Health Department was monitoring Marbaniang's condition and that the government had requested her hospitalisation after her health deteriorated on Monday night"
+      },
+      {
+        "claim": "Shylla maintained that the project would create employment and livelihood opportunities for local residents",
+        "quote": "Shylla maintained that the project would create employment and livelihood opportunities for local residents"
+      },
+      {
+        "claim": "He said the government had held several meetings, consulted experts and secured the necessary clearances",
+        "quote": "He said the government had held several meetings, consulted experts and secured the necessary clearances"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Shillong ropeway protest involves women under a joint action committee camping near the U Kiang Nangbah statue since 6 November demanding the Rs 151-crore ropeway be scrapped or moved.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “Meghalaya Cabinet Minister Wailadmiki Shylla” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

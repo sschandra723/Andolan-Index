@@ -1,0 +1,76 @@
+{
+  "id": "ef420ff95d",
+  "url": "https://nagalandpost.com/fir-against-neha-bora-over-anti-sir-protest-at-delhis-mandi-house/",
+  "title": "FIR against Neha Bora over anti-SIR protest at Delhi’s Mandi House",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": "anti-sir-2026",
+  "score": 3.0,
+  "matched": [
+    "Special Intensive Revision",
+    "=SIR",
+    "electoral roll"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1633,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "An FIR was registered against AISA national president Neha Bora for protesting against the Special Intensive Revision (SIR) of electoral rolls at Delhi's Mandi House on Human Rights Day, where she and 30-40 others were detained.",
+    "facts": [
+      {
+        "claim": "An FIR was registered against AISA national president Neha Bora",
+        "quote": "An FIR has been registered against All India Students’ Association (AISA) national president Neha Bora at Barakhamba Road police station for allegedly protesting against the Special Intensive Revision (SIR) of electoral rolls at Mandi House on Thursday, officials said."
+      },
+      {
+        "claim": "She was among 30-40 protesters detained",
+        "quote": "She was among 30-40 protesters detained during a demonstration against the SIR exercise and the delimitation bill at Mandi House on Human Rights Day."
+      },
+      {
+        "claim": "The protest was organised by the People Against SIR campaign and the Students’ Federation of India (SFI)",
+        "quote": "The protest was organised by the People Against SIR campaign and the Students’ Federation of India (SFI) and other student organisations joined it."
+      },
+      {
+        "claim": "They alleged that the electoral revision exercise and the proposed delimitation bill could undermine democratic representation",
+        "quote": "They alleged that the electoral revision exercise and the proposed delimitation bill could undermine democratic representation."
+      },
+      {
+        "claim": "In a video posted on X, Bora had alleged that police detained the protesters within minutes of the demonstration, despite assurances that they would be allowed to hold a peaceful protest",
+        "quote": "In a video posted on X, Bora had alleged that police detained the protesters within minutes of the demonstration, despite assurances that they would be allowed to hold a peaceful protest."
+      },
+      {
+        "claim": "About 100-150 people had gathered",
+        "quote": "About 100-150 people had gathered."
+      },
+      {
+        "claim": "The protesters described the SIR exercise and the delimitation bill as 'twin weapons' against democracy and demanded protection of equal political representation",
+        "quote": "The protesters described the SIR exercise and the delimitation bill as 'twin weapons' against democracy and demanded protection of equal political representation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The People Against SIR campaign and SFI organized protests against the Special Intensive Revision (SIR) of electoral rolls and the delimitation bill, which they claim undermine democratic representation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The protesters described the SIR exercise and the delimitation bill as 'twin wea”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

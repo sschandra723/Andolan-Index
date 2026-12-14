@@ -1,0 +1,62 @@
+{
+  "id": "d43f2169f4",
+  "url": "https://www.hindustantimes.com/india-news/personal-bias-to-buck-stops-at-dm-s-table-why-hc-wants-medha-roopam-s-nsa-powers-revoked-101796902974164.html",
+  "title": "‘Personal bias’ to ‘buck stops at DM’s table’: Why HC wants Medha Roopam’s NSA powers revoked",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5425,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "The Allahabad High Court ordered the withdrawal of preventive detention powers from Noida district magistrate Medha Roopam under the National Security Act after finding her order detaining journalist Satyam Verma in April 2026 was based on 'personal bias' and 'factually impossible' charges.",
+    "facts": [
+      {
+        "claim": "Allahabad High Court ordered withdrawal of preventive detention powers from Noida district magistrate Medha Roopam under the National Security Act",
+        "quote": "The Allahabad high court on Thursday ordered the withdrawal of powers of preventive detention from Noida district magistrate (DM) Medha Roopam under the National Security Act (NSA)."
+      },
+      {
+        "claim": "The court found Roopam's order detaining journalist Satyam Verma in April 2026 was based on 'personal bias' and 'factually impossible' charges",
+        "quote": "The bench said that Roopam had found the 'ideals and political ideology of the Corpus reprehensible', while also pointing out the DM's 'acrimonious and vituperative terms' to describe Verma. It added that this bias had prevented Roopam from 'having an objective approach to assess the sufficiency of material to arrive at the subjective satisfaction for detaining a citizen under the NS'"
+      },
+      {
+        "claim": "Verma was detained in connection with the April 2026 Noida workers’ protest under the NSA",
+        "quote": "Journalist Satyam Verma was detained in connection with the April 2026 Noida workers’ protest under the NSA, 1980."
+      },
+      {
+        "claim": "Verma argued he was 500 kilometers away in Lucknow on the day of the alleged violence",
+        "quote": "Citing CCTV footage and Call Detail Records (CDRs), Verma said he was approximately 500 kilometers away in Lucknow, where he was allegedly detained by the Hasanganj Police at 2:14 PM on the same day."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Allahabad High Court quashed preventive detention of journalist Satyam Verma in April 2026 Noida workers' protest case, citing DM's 'personal bias' and 'factually impossible' charges.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The bench said that Roopam had found the 'ideals and political ideology of the C”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

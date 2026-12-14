@@ -1,0 +1,84 @@
+{
+  "id": "7e3b56c8f6",
+  "url": "https://www.greaterkashmir.com/opinion/the-1400-crore-leak-12897426",
+  "title": "The `1,400-Crore Leak",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Jammu and Kashmir faces a significant food and economic shortfall due to its reliance on imported livestock products, costing around ₹2,700 crore annually, with the government proposing six measures to boost local livestock production and reduce imports.",
+    "facts": [
+      {
+        "claim": "Jammu & Kashmir slaughters about 15 lakh sheep annually",
+        "quote": "Every year, Jammu & Kashmir slaughters about 15 lakh sheep."
+      },
+      {
+        "claim": "Roughly 41% of slaughtered sheep arrive by truck from other states",
+        "quote": "Roughly 41% of them arrive by truck from other states"
+      },
+      {
+        "claim": "Estimated cost of imported livestock products is ₹1,400 crore",
+        "quote": "at an estimated cost of ₹1,400 crore ( ETV Bharat )"
+      },
+      {
+        "claim": "The total annual cost of imported livestock products including eggs, broilers, chicks and feed is close to ₹2,700 crore",
+        "quote": "Add imported eggs, broilers, chicks and feed, and the bill comes close to ₹2,700 crore."
+      },
+      {
+        "claim": "J&K has a milk supply of 595 grams per person per day",
+        "quote": "Each person in J&K has 595 grams of milk available a day, against 485 grams nationally ( Kashmir Life )."
+      },
+      {
+        "claim": "J&K produces only about 350 lakh kg of mutton annually",
+        "quote": "J&K eats about 600 lakh kg of mutton a year and produces only about 350 lakh kg of it (Greater Kashmir )."
+      },
+      {
+        "claim": "More than ₹7 crore leaves the region every day",
+        "quote": "That means more than ₹7 crore leaves the region every day."
+      },
+      {
+        "claim": "Mutton output has stayed near 30,000 tonnes a year for decades while demand kept rising",
+        "quote": "Mutton output has stayed near 30,000 tonnes a year for decades while demand kept rising ( Kashmir Times )."
+      },
+      {
+        "claim": "Only about 4% of J&K’s milk goes through organised processing",
+        "quote": "Only about 4% of J&K’s milk goes through organised processing ( Greater Kashmir )."
+      },
+      {
+        "claim": "J&K’s unemployment rate was 6.7% in 2024–25, nearly double the national 3.5%",
+        "quote": "J&K’s unemployment rate was 6.7% in 2024–25, nearly double the national 3.5% ( Outlook )."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Jammu and Kashmir has proposed six measures to address its livestock import dependency and economic shortfall, including localizing sheep production, government procurement of local products, and improving dairy processing.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

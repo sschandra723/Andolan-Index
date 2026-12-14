@@ -1,0 +1,66 @@
+{
+  "id": "b125faa20d",
+  "url": "https://www.indiatoday.in/india/tamil-nadu/story/kanyakumari-collectorate-christmas-tree-hindu-munnani-removal-demand-3059400-2026-12-11",
+  "title": "Kanyakumari Collectorate retains Christmas tree despite Hindu group's protest",
+  "outlet": "India Today",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2895,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kanyakumari District Collectorate retained Christmas tree despite Hindu Munnani's demand for removal, sparking threats of district-wide protests and road blockades.",
+    "facts": [
+      {
+        "claim": "Kanyakumari District Collectorate retained Christmas tree",
+        "quote": "Hindu Munnani objected to a Christmas tree installed at the Kanyakumari District Collectorate."
+      },
+      {
+        "claim": "Hindu Munnani demanded immediate removal",
+        "quote": "The organisation alleged that the move could set a precedent and demanded that the tree be removed immediately."
+      },
+      {
+        "claim": "Hindu Munnani threatened district-wide protests and road blockades",
+        "quote": "The group also threatened to launch district-wide protests and block roads if its demand was not met by the evening."
+      },
+      {
+        "claim": "Hindu Munnani leader Armungam criticized the decision",
+        "quote": "\"This is a new practice. They have never placed a tree before. Today, they have kept a Christmas tree; tomorrow, they will claim the entire office belongs to them,\" he said."
+      },
+      {
+        "claim": "Congress MP Vijay Vasanth condemned the Hindu Munnani's objection",
+        "quote": "Congress MP Vijay Vasanth condemned the Hindu Munnani's objection, accusing the organisation of attempting to create communal disharmony in the district."
+      },
+      {
+        "claim": "District administration stated Christmas tree will remain",
+        "quote": "The administration also clarified that the Christmas tree had been installed following a request from government employees working at the Collectorate, whose wishes deserved to be respected."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Hindu Munnani, a cultural group in Kanyakumari district, opposed the installation of a Christmas tree at the District Collectorate, claiming it set a precedent and threatened to protest if not removed.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "e71d8932b2",
+  "url": "https://www.greaterkashmir.com/jammu/2nd-phase-of-countrywide-ug-quantum-teaching-labs-launched-from-iit-jammu-12872360",
+  "title": "2nd phase of countrywide UG 'Quantum' teaching labs launched from IIT Jammu",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Union Minister of State Dr Jitendra Singh announced India's 1,000 km quantum-secure communication progress under the National Quantum Mission, with 46 institutions now hosting undergraduate quantum teaching labs as part of a nationwide initiative to boost quantum technology education and research.",
+    "facts": [
+      {
+        "claim": "India has achieved 1,000 kilometres of quantum-secure communication in just about three years against the target of 2,000 kilometres set for eight years under the National Quantum Mission",
+        "quote": "India has achieved 1,000 kilometres of quantum-secure communication in just about three years against the target of 2,000 kilometres set for eight years under the National Quantum Mission."
+      },
+      {
+        "claim": "The second phase of 23 laboratories was rolled out from IIT Jammu, taking the total number to 46 institutions across the country",
+        "quote": "the second phase of 23 laboratories was being rolled out from IIT Jammu, taking the total number to 46 institutions across the country"
+      },
+      {
+        "claim": "An initial financial support of Rs 1 Cr was being provided to each institution for establishing these laboratories",
+        "quote": "an initial financial support of Rs 1 Cr was being provided to each institution for establishing these laboratories"
+      },
+      {
+        "claim": "Nearly 2,000 faculty members were already trained through Faculty Development Programmes",
+        "quote": "nearly 2,000 faculty members were already trained through Faculty Development Programmes"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The National Quantum Mission, launched in 2023, aims to establish India's capabilities in quantum technology across the value chain, with 46 institutions now hosting undergraduate teaching labs as part of a nationwide initiative.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Union Minister of State Dr Jitendra Singh” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "600175434a",
+  "url": "https://www.greaterkashmir.com/ladakh/centre-likely-to-resume-ladakh-hpc-talks-on-dec-17-12878917",
+  "title": "Centre likely to resume Ladakh HPC talks on Dec 17",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": "ladakh-statehood",
+  "score": 8.0,
+  "matched": [
+    "Ladakh",
+    "Leh Apex Body",
+    "Kargil Democratic Alliance",
+    "Sixth Schedule",
+    "Leh",
+    "Kargil",
+    "=LAB",
+    "=KDA"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3701,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Union Ministry of Home Affairs plans to resume stalled talks with Ladakh's leadership on December 17, but newly elected representatives may miss the first round of discussions as administrative processes continue after recent hill council elections.",
+    "facts": [
+      {
+        "claim": "The Union Ministry of Home Affairs (MHA) is expected to resume its stalled dialogue with Ladakh’s leadership on December 17",
+        "quote": "Srinagar, Dec 8: The Union Ministry of Home Affairs (MHA) is expected to resume its stalled dialogue with Ladakh’s leadership on December 17, following the conclusion of the Ladakh Autonomous Hill Development Council (LAHDC) elections."
+      },
+      {
+        "claim": "newly elected representatives from the recently polled hill councils are likely to miss the first round of talks with the MHA’s High-Powered Committee (HPC)",
+        "quote": "However, newly elected representatives from the recently polled hill councils are likely to miss the first round of talks with the MHA’s High-Powered Committee (HPC), as administrative formalities and council formations remain underway following the December 4 polls."
+      },
+      {
+        "claim": "The upcoming meeting marks a critical attempt to break a prolonged political impasse between New Delhi and the region's two primary socio-political amalgamations—the Leh Apex Body (LAB) and the Kargil Democratic Alliance (KDA)",
+        "quote": "The upcoming meeting marks a critical attempt to break a prolonged political impasse between New Delhi and the region's two primary socio-political amalgamations—the Leh Apex Body (LAB) and the Kargil Democratic Alliance (KDA)."
+      },
+      {
+        "claim": "Earlier, the Centre had conveyed its readiness to re-engage with the leadership once the winter hill council elections concluded, prompting the LAB to temporarily suspend its sit-in protests in Leh",
+        "quote": "Earlier, the Centre had conveyed its readiness to re-engage with the leadership once the winter hill council elections concluded, prompting the LAB to temporarily suspend its sit-in protests in Leh."
+      },
+      {
+        "claim": "The MHA has not formally invited the Ladakh leadership, however, unofficial sources indicated that the HPC meeting would take place after December 15",
+        "quote": "Speaking to Greater Kashmir Leh Apex Body chairman Chering Dorjey said that they had not received any invitations so far, however, unofficial sources indicated that the HPC meeting would take place after December 15."
+      },
+      {
+        "claim": "Local groups maintain that Ladakh requires full statehood and a democratically elected legislative assembly to address what they describe as a governance deficit since the region became a Union Territory in 2019",
+        "quote": "Local groups maintain that Ladakh requires full statehood and a democratically elected legislative assembly to address what they describe as a governance deficit since the region became a Union Territory in 2019."
+      },
+      {
+        "claim": "Representatives have criticised earlier central drafts providing for a Territorial Council model that leaves executive control concentrated in the hands of the Lieutenant Governor rather than an elected body",
+        "quote": "Representatives have criticised earlier central drafts providing for a Territorial Council model that leaves executive control concentrated in the hands of the Lieutenant Governor rather than an elected body."
+      },
+      {
+        "claim": "The demand for inclusion under the Sixth Schedule of the Constitution—or a tailored equivalent under Article 371—remains central to protecting Ladakh’s fragile ecology, tribal demographics and land rights",
+        "quote": "The demand for inclusion under the Sixth Schedule of the Constitution—or a tailored equivalent under Article 371—remains central to protecting Ladakh’s fragile ecology, tribal demographics and land rights."
+      },
+      {
+        "claim": "While the Centre previously notified domicile rules, 85 percent job reservations for locals and recognition of five official languages, civil society leaders argue these administrative measures lack the permanence of constitutional guarantees",
+        "quote": "While the Centre previously notified domicile rules, 85 percent job reservations for locals and recognition of five official languages, civil society leaders argue these administrative measures lack the permanence of constitutional guarantees."
+      },
+      {
+        "claim": "Political observers and local leaders noted that the December 4 hill council elections conducted across eight councils following the creation of six new districts, underscored strong public sentiment regarding these core demands",
+        "quote": "Political observers and local leaders noted that the December 4 hill council elections conducted across eight councils following the creation of six new districts, underscored strong public sentiment regarding these core demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Ladakh lost statehood in 2019 when it was split into two union territories. The elected government and Congress say the Centre has not kept its promise to restore it, and protested in July 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

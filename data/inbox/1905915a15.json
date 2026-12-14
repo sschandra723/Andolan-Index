@@ -1,0 +1,49 @@
+{
+  "id": "1905915a15",
+  "url": "https://theprint.in/india/hindu-outfits-protest-move-to-repeal-anti-conversion-cattle-slaughter-laws-in-ktaka/3121936/",
+  "title": "Hindu outfits protest move to repeal anti-conversion, cattle slaughter laws in K’taka",
+  "outlet": "The Print",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Freedom Park"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Hindu outfits protested in Karnataka against the government's move to repeal anti-conversion and cattle slaughter laws, as reported in the headline.",
+    "facts": [
+      {
+        "claim": "Hindu outfits protested in Karnataka against the government's move to repeal anti-conversion and cattle slaughter laws",
+        "quote": "Hindu outfits protest move to repeal anti-conversion, cattle slaughter laws in K’taka"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

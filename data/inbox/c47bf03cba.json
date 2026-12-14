@@ -1,0 +1,52 @@
+{
+  "id": "c47bf03cba",
+  "url": "https://www.freepressjournal.in/india/akhilesh-yadav-visits-ayodhya-ram-temple-for-first-time-since-ram-lalla-consecration-ahead-of-2027-up-polls",
+  "title": "'Lord Ram Has Called Me' Akhilesh Yadav Visits Ayodhya Amid Saints' Protests And Alleged Stone-Pelting",
+  "outlet": "Free Press Journal",
+  "published": "2026-12-08",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3788,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Akhilesh Yadav and his wife visited Ayodhya's Ram temple amid protests by saints who allegedly stone-pelted vehicles and vandalised religious sites, demanding an apology for past incidents involving his father.",
+    "facts": [
+      {
+        "claim": "Akhilesh Yadav and his wife visited Ayodhya's Ram temple amid protests by saints who allegedly stone-pelted vehicles and vandalised religious sites",
+        "quote": "Ayodhya: Samajwadi Party president Akhilesh Yadav and his wife Dimple Yadav visited Ayodhya on Tuesday and offered prayers at Hanumangarhi and the Ram temple amid protests by a section of saints."
+      },
+      {
+        "claim": "demanding an apology for past incidents involving his father",
+        "quote": "They also demanded an apology from him over the firing on kar sevaks during the tenure of his father and former chief minister Mulayam Singh Yadav"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

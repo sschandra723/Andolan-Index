@@ -1,0 +1,49 @@
+{
+  "id": "744c935fd5",
+  "url": "https://www.news18.com/india/jk-congress-divided-over-tariq-hameed-karras-muslim-countries-remark-as-bjp-demands-fir-and-stages-protests-ws-blrt-10464268.html",
+  "title": "J&K Congress Divided Over Tariq Hameed Karra’s 'Muslim Countries' Remark As BJP Demands FIR And Stages Protests",
+  "outlet": "News18",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tariq Hameed Karra"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "J&K Congress members are divided over Tariq Hameed Karra's comment about Muslim countries, while BJP demands an FIR and organises protests.",
+    "facts": [
+      {
+        "claim": "J&K Congress members are divided over Tariq Hameed Karra's comment about Muslim countries",
+        "quote": "J&K Congress Divided Over Tariq Hameed Karra’s 'Muslim Countries' Remark As BJP Demands FIR And Stages Protests"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The J&K Congress has internal divisions following a remark by Tariq Hameed Karra, a prominent figure in the region, which the BJP has used to demand an FIR and stage protests.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

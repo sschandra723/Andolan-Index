@@ -1,0 +1,78 @@
+{
+  "id": "18e8494094",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/jinnah-ji-controversy-leads-to-cong-bjp-clash-in-thane-101797100899583.html",
+  "title": "“Jinnah ji” controversy leads to Cong-BJP clash in Thane",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-13",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2082,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "BJP and Congress workers clashed outside Thane Congress office after BJP Yuva Morcha criticized Congress leader Rajendra Pal Gautam for calling Mohammed Ali Jinnah 'Jinnah ji' in a tribute, leading to injuries and arrests.",
+    "facts": [
+      {
+        "claim": "BJP Yuva Morcha workers organised a protest outside the office against Uttar Pradesh Congress in-charge Rajendra Pal Gautam",
+        "quote": "BJP Yuva Morcha workers had organised a protest outside the office against Uttar Pradesh Congress in-charge Rajendra Pal Gautam"
+      },
+      {
+        "claim": "Gautam referred to Mohammed Ali Jinnah as 'Jinnah ji' alongside Mahatma Gandhi, Jawaharlal Nehru, Sardar Patel, Maulana Azad and others in a tribute",
+        "quote": "who respectfully referred to Mohammed Ali Jinnah as \"Jinnah ji\" alongside Mahatma Gandhi, Jawaharlal Nehru, Sardar Patel, Maulana Azad and others in a tribute during a Congress rally in Mathura"
+      },
+      {
+        "claim": "Gautam apologised, saying it was a slip of the tongue, while the Congress distanced itself from the statement and publicly apologised",
+        "quote": "As the controversy escalated, Gautam apologised, saying it was a slip of the tongue, while the Congress distanced itself from the statement and publicly apologised"
+      },
+      {
+        "claim": "Thane district Congress president Rahul Pingle, former district president Vikrant Chavan and other party workers were inside their office at the time",
+        "quote": "Thane district Congress president Rahul Pingle, former district president Vikrant Chavan and other party workers were inside their office at the time"
+      },
+      {
+        "claim": "Bharat Chaudhari, senior police inspector of Thane Nagar police station, sustained an injury to his cheek while several other police personnel were also injured in the stone-pelting",
+        "quote": "Bharat Chaudhari, senior police inspector of Thane Nagar police station, sustained an injury to his cheek while several other police personnel were also injured in the stone-pelting"
+      },
+      {
+        "claim": "The police team struggled to bring the situation under control and detained some BJP workers",
+        "quote": "The police team struggled to bring the situation under control and detained some BJP workers"
+      },
+      {
+        "claim": "The clashes also triggered a traffic jam on the road leading to Thane railway station",
+        "quote": "The clashes also triggered a traffic jam on the road leading to Thane railway station"
+      },
+      {
+        "claim": "Balasaheb Patil, DCP, Zone 1, told HT, \"We have arrested seven to eight workers from either party. Two of our officials sustained minor injuries in the attack. Further investigation is underway.\"",
+        "quote": "Balasaheb Patil, DCP, Zone 1, told HT, \"We have arrested seven to eight workers from either party. Two of our officials sustained minor injuries in the attack. Further investigation is underway.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP and Congress workers clashed outside Thane Congress office after BJP Yuva Morcha criticized Congress leader Rajendra Pal Gautam for calling Mohammed Ali Jinnah 'Jinnah ji' in a tribute, leading to injuries and arrests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": [
+        "name “Thane Congress” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

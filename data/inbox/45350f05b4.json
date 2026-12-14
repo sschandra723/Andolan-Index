@@ -1,0 +1,60 @@
+{
+  "id": "45350f05b4",
+  "url": "https://www.hindustantimes.com/india-news/cong-was-part-of-every-local-agitation-in-ladakh-syed-naseer-hussain-101796930634472.html",
+  "title": "Cong was part of every local agitation in Ladakh: Syed Naseer Hussain",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Ladakh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5637,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress leader Syed Naseer Hussain claims BJP's loss in Ladakh local body polls stems from broken promises on Sixth Schedule status and other demands, while emphasizing Congress's role in local agitations.",
+    "facts": [
+      {
+        "claim": "BJP's defeat in Ladakh local body polls is linked with its betrayal of the people",
+        "quote": "Syed Naseer Hussain, Congress general secretary incharge of J&K and Ladakh, said the BJP’s defeat in the local body polls is linked with its betrayal of the people."
+      },
+      {
+        "claim": "The Prime Minister and Union home minister promised Ladakh Sixth Schedule status since 2019",
+        "quote": "The Prime Minister and the Union home minister have promised the people of Ladakh since 2019 that the UT will get Sixth Schedule status."
+      },
+      {
+        "claim": "Ladakh residents demand inclusion in Sixth Schedule, an Assembly on Puducherry lines, special status under Articles 371A to 371J, and economic package",
+        "quote": "The people of Ladakh have been asking for inclusion in the Sixth Schedule, an Assembly on the lines of Puducherry. special status under Articles 371A to 371J and an economic package as it is a tribal and hilly area with extreme climatic conditions."
+      },
+      {
+        "claim": "Congress was part of every issue and every agitation that the people of Ladakh took up",
+        "quote": "The Congress fought for the people of Ladakh and respected their feelings. The Congress was part of every issue and every agitation that the people of Ladakh took up."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress claims BJP's failure in Ladakh local body polls results from broken promises on Sixth Schedule status and other demands, with Congress emphasizing its role in local agitations.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

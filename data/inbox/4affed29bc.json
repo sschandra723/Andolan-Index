@@ -1,0 +1,54 @@
+{
+  "id": "4affed29bc",
+  "url": "https://www.thehindu.com/news/cities/Mangalore/artist-dayanand-captivates-visitors-with-charcoal-portraiture-live-demonstration/article71811120.ece",
+  "title": "Artist Dayanand captivates visitors with charcoal portraiture live demonstration",
+  "outlet": "The Hindu",
+  "published": "2026-12-13",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1968,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Artists at a cultural marketplace in Mangaluru demonstrated charcoal portraiture, attracting visitors of all ages. The event was organized by Art Kanara Trust and Mangaluru Chapter of INTACH.",
+    "facts": [
+      {
+        "claim": "Artists at a cultural marketplace in Mangaluru demonstrated charcoal portraiture",
+        "quote": "Visitors to ‘Kodial Santhe’, the three-day cultural marketplace organised by Art Kanara Trust and Mangaluru Chapter of the Indian National Trust for Art and Cultural Heritage (INTACH), were treated to a live demonstration of charcoal portraiture by veteran artist Dayanand on Saturday, the second day of the fair."
+      },
+      {
+        "claim": "The event attracted visitors of all ages",
+        "quote": "The workshop attracted visitors of all ages, including art students, hobbyists and families."
+      },
+      {
+        "claim": "The event was organized by Art Kanara Trust and Mangaluru Chapter of INTACH",
+        "quote": "Kodial Santhe’, the three-day cultural marketplace organised by Art Kanara Trust and Mangaluru Chapter of the Indian National Trust for Art and Cultural Heritage (INTACH)"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

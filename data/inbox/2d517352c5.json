@@ -1,0 +1,76 @@
+{
+  "id": "2d517352c5",
+  "url": "https://nagalandpost.com/nsf-ilrc-to-begin-stir-ilp-checking-across-state-in-jan/",
+  "title": "NSF-ILRC to begin stir, ILP checking across state in Jan",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=NSF"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2892,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "nagaland-sungro-school-2026",
+    "new_movement": null,
+    "summary": "The Naga Students' Federation's Inner Line Regulation Commission plans to begin democratic protests and checking of Inner Line Passes across Nagaland in January 2027, citing the state government's failure to establish an independent statutory body to enforce the Bengal Eastern Frontier Regulation, 1873.",
+    "facts": [
+      {
+        "claim": "The Naga Students' Federation's Inner Line Regulation Commission has announced plans to begin democratic protest and checking of Inner Line Passes across Nagaland in January 2027",
+        "quote": "The Inner Line Regulation Commission (ILRC) of the Naga Students’ Federation (NSF) has announced plans to begin democratic protest and checking of Inner Line Passes across Nagaland in January 2027"
+      },
+      {
+        "claim": "The decision followed the November 12, 2026 resolution of the NSF Federal Assembly, which authorised the federation’s executive council to initiate democratic measures if the government failed to take necessary action by November 30",
+        "quote": "In a press release, the ILRC said the decision followed the November 12, 2026 resolution of the NSF Federal Assembly, which authorised the federation’s executive council to initiate democratic measures if the government failed to take necessary action by November 30"
+      },
+      {
+        "claim": "The deadline had passed without a response to its representations",
+        "quote": "It said the deadline had passed without a response to its representations"
+      },
+      {
+        "claim": "The ILRC was responding to the December 3 consultative meeting convened by the state government on the Register of Indigenous Inhabitants of Nagaland (RIIN) and the Inner Line Permit (ILP)",
+        "quote": "ILRC was responding to the December 3 consultative meeting convened by the state government on the Register of Indigenous Inhabitants of Nagaland (RIIN) and the Inner Line Permit (ILP)"
+      },
+      {
+        "claim": "The ILRC said the proposed Bill must adhere to the terms of the Bengal Eastern Frontier Regulation, 1873",
+        "quote": "The commission, however, said the proposed Bill must adhere to the terms of the Bengal Eastern Frontier Regulation, 1873"
+      },
+      {
+        "claim": "The NSF first raised the demand for an independent statutory body with the government on November 12, 2024",
+        "quote": "ILRC said the NSF first raised the demand for an independent statutory body with the government on November 12, 2024"
+      },
+      {
+        "claim": "The demand was reiterated in representations to the chief minister on August 29 and October 1, 2026",
+        "quote": "The demand was reiterated in representations to the chief minister on August 29 and October 1, 2026"
+      },
+      {
+        "claim": "A letter was also submitted on November 2 to the chief minister, deputy chief minister in charge of home and border affairs, chief secretary and home commissioner, seeking the government’s position before the NSF federal assembly",
+        "quote": "A letter was also submitted on November 2 to the chief minister, deputy chief minister in charge of home and border affairs, chief secretary and home commissioner, seeking the government’s position before the NSF federal assembly"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Naga Students' Federation's Inner Line Regulation Commission plans to begin democratic protests and checking of Inner Line Passes across Nagaland in January 2027, citing the state government's failure to establish an independent statutory body to enforce the Bengal Eastern Frontier Regulation, 1873.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

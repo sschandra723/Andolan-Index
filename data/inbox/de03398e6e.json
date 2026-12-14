@@ -1,0 +1,64 @@
+{
+  "id": "de03398e6e",
+  "url": "https://nagalandpost.com/cjp-backs-shillong-ropeway-protest-as-jac-chief-hospitalised/",
+  "title": "CJP backs Shillong ropeway protest as JAC chief hospitalised",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": "anti-sir-2026",
+  "score": 2.0,
+  "matched": [
+    "Cockroach Janta Party",
+    "=CJP"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026",
+    "shillong-ropeway-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3511,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "Women-led Joint Action Committee (JAC) protesters in Shillong demand scrapping or relocating the Rs 151-crore Shillong Peak Ropeway project due to environmental concerns, with CJP representatives joining their sit-in. JAC president Deborah Marbaniang was hospitalized after a week-long hunger strike, while the government urged her to end the fast and negotiate.",
+    "facts": [
+      {
+        "claim": "Women-led Joint Action Committee (JAC) protesters in Shillong demand scrapping or relocating the Rs 151-crore Shillong Peak Ropeway project due to environmental concerns",
+        "quote": "The women protesters are demanding the scrapping or relocation of the ambitious cable car project, citing grave environmental concerns that it will harm the local water catchment area."
+      },
+      {
+        "claim": "CJP representatives joined their sit-in protest",
+        "quote": "CJP national spokesperson Mehr Pasricha, who is heading a central delegation, visited the women protesters at the U Kiang Nangbah monument and conveyed solidarity with their cause."
+      },
+      {
+        "claim": "JAC president Deborah Marbaniang was hospitalized after a week-long hunger strike",
+        "quote": "JAC president Deborah Marbaniang was admitted to Woodland Hospital on Monday night after a week-long hunger strike, member Anita Kharmawphlang took over the indefinite fast to continue the grassroots agitation against the Rs 151-crore project."
+      },
+      {
+        "claim": "The government urged JAC president to end the fast and negotiate",
+        "quote": "Health and Family Welfare Minister and government spokesperson Wailadmiki Shylla urged her to call off the hunger strike, accept medical care, and resolve the impasse across the negotiating table."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Shillong Peak Ropeway project, funded by the New Development Bank and the central government under the PM-DevINE scheme, has faced environmental opposition from local communities, with protests escalating after the JAC president's hunger strike led to hospitalization.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "920475edad",
+  "url": "https://theprint.in/india/protest-against-delimitation-iyc-workers-march-to-bjp-office-in-jaipur-police-use-water-cannons/3121941/",
+  "title": "Protest against delimitation: IYC workers march to BJP office in Jaipur, police use water cannons",
+  "outlet": "The Print",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": "youth-congress-meta-2026",
+  "score": 3.0,
+  "matched": [
+    "Indian Youth Congress",
+    "Youth Congress",
+    "=IYC"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026",
+    "jaipur-sanitation-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "IYC workers marched to BJP office in Jaipur demanding changes to delimitation bills, police used water cannons to disperse the protest.",
+    "facts": [
+      {
+        "claim": "IYC workers marched to BJP office in Jaipur",
+        "quote": "Protest against delimitation: IYC workers march to BJP office in Jaipur, police use water cannons"
+      },
+      {
+        "claim": "police used water cannons to disperse the protest",
+        "quote": "Protest against delimitation: IYC workers march to BJP office in Jaipur, police use water cannons"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

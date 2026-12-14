@@ -1,0 +1,67 @@
+{
+  "id": "6ccc23a9e8",
+  "url": "https://www.greaterkashmir.com/jammu/csir-iiim-mentored-jammu-school-student-develops-robotic-solution-to-reduce-farmers-pesticide-exposure-12880930",
+  "title": "CSIR-IIIM-mentored Jammu school student develops robotic solution to reduce farmers' pesticide exposure",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "karnataka-asha-workers-2026",
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A Class XII student in Jammu developed an autonomous agricultural robot to reduce pesticide exposure for farmers, mentored by CSIR-IIIM under the CSIR-JIGYASA initiative.",
+    "facts": [
+      {
+        "claim": "A Class XII student in Jammu developed an autonomous agricultural robot to reduce pesticide exposure for farmers",
+        "quote": "Ahmed Khurram Murad, a Class XII student of IDRS, Jammu, mentored under the CSIR-JIGYASA initiative at CSIR-Indian Institute of Integrative Medicine (CSIR-IIIM), Jammu, has developed and unveiled an indigenous prototype of the Autonomous Precision Multifunctional Agricultural Robotic Machine (APMARM)."
+      },
+      {
+        "claim": "The robot integrates six agricultural functions",
+        "quote": "Designed with the vision of \"One Machine, Multiple Farm Operations,\" APMARM is a compact, sensor-assisted robotic platform envisaged to integrate six agricultural functions within a single modular system."
+      },
+      {
+        "claim": "The robot focuses on farmer health and occupational safety",
+        "quote": "A particularly significant aspect of the innovation is its focus on farmer health and occupational safety. In horticulture-intensive regions such as Kashmir, agricultural workers frequently undertake pesticide spraying and other labour-intensive operations."
+      },
+      {
+        "claim": "The prototype incorporates robotic control system, smartphone connected operation, motorised mobility, interchangeable mechanical implements and a separate sensor-monitoring unit",
+        "quote": "The prototype incorporates robotic control system, smartphone connected operation, motorised mobility, interchangeable mechanical implements and a separate sensor-monitoring unit."
+      },
+      {
+        "claim": "Dr. Zabeer Ahmed, Director, CSIR-IIIM, congratulated the student",
+        "quote": "Dr. Zabeer Ahmed, Director, CSIR-Indian Institute of Integrative Medicine (CSIR-IIIM), Jammu, and CSIR-National Botanical Research Institute (CSIR-NBRI), Lucknow, congratulated young innovator Ahmed Khurram Murad on developing the Autonomous Precision Multifunctional Agricultural Robotic Machine (APMARM)"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

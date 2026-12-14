@@ -1,0 +1,58 @@
+{
+  "id": "49efbb8b6e",
+  "url": "https://www.indiatoday.in/india/video/political-controversy-intensifies-in-opposition-india-bloc-over-protests-against-alliance-members-ytvd-3058271-2026-12-10",
+  "title": "Political controversy grows in opposition India bloc after protests against alliance members",
+  "outlet": "India Today",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1321,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Political controversy within opposition INDIA bloc after Indian Youth Congress members protested against alliance members supporting a government bill by defacing properties and labeling cross-voting MPs as traitors.",
+    "facts": [
+      {
+        "claim": "Political controversy within opposition INDIA bloc after Indian Youth Congress members protested against alliance members supporting a government bill",
+        "quote": "Political controversy has emerged within the opposition INDIA bloc after Indian Youth Congress members aggressively protested against alliance members supporting a government bill."
+      },
+      {
+        "claim": "Demonstrators targeted leaders such as DMK MP Kanimozhi by defacing properties and labelling cross-voting MPs as traitors",
+        "quote": "Demonstrators targeted leaders such as DMK MP Kanimozhi by defacing properties and labelling cross-voting MPs as traitors."
+      },
+      {
+        "claim": "Rahul Gandhi urged peaceful and non-violent protests",
+        "quote": "Rahul Gandhi urged peaceful and non-violent protests"
+      },
+      {
+        "claim": "Mallikarjun Kharge disapproved of defacing properties or calling members traitors",
+        "quote": "Mallikarjun Kharge disapproved of defacing properties or calling members traitors."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Opposition INDIA bloc faces internal tensions over legislative issues affecting alliance unity, with Congress meeting to assess political fallout from Delimitation Bill.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

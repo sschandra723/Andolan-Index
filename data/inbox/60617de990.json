@@ -1,0 +1,76 @@
+{
+  "id": "60617de990",
+  "url": "https://www.freepressjournal.in/entertainment/imran-khan-submits-apology-to-bombay-high-court-over-leave-india-notice",
+  "title": "Imran Khan Submits Apology To Bombay High Court Over 'Leave India' Notice",
+  "outlet": "Free Press Journal",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1848,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Actor Imran Khan submitted an apology to Bombay High Court after being ordered to leave India following his participation in a Mumbai protest demanding Chief Election Commissioner Gyanesh Kumar's resignation.",
+    "facts": [
+      {
+        "claim": "Imran Khan submitted an apology to the Bombay High Court regarding the notice he received to leave India after participating in a Mumbai protest",
+        "quote": "According to reports, actor Imran Khan has submitted an apology to the Bombay High Court regarding the notice he received to leave India after participating in a Mumbai protest."
+      },
+      {
+        "claim": "The apology was reportedly submitted during a hearing on December 7, 2026",
+        "quote": "The apology was reportedly submitted during a hearing on December 7, 2026."
+      },
+      {
+        "claim": "The court continued the interim stay on the notice, and the next hearing is scheduled after the Christmas vacation",
+        "quote": "The court continued the interim stay on the notice, and the next hearing is scheduled after the Christmas vacation."
+      },
+      {
+        "claim": "In October this year, Imran participated in a protest in Mumbai which was in demand for Chief Election Commissioner Gyanesh Kumar's resignation",
+        "quote": "In October this year, Imran participated in a protest in Mumbai which was in demand for Chief Election Commissioner Gyanesh Kumar's resignation."
+      },
+      {
+        "claim": "During the protest, he was detained by Mumbai Police",
+        "quote": "During the protest, he was detained by Mumbai Police."
+      },
+      {
+        "claim": "Later, FRRO (Foreigners Regional Registration Office) sent a notice to Imran to leave the country, as he is not a citizen of India",
+        "quote": "Later, FRRO (Foreigners Regional Registration Office) sent a notice to Imran to leave the country, as he is not a citizen of India."
+      },
+      {
+        "claim": "The actor, who is an OCI cardholder, challenged the notice in Bombay High Court",
+        "quote": "The actor, who is an OCI cardholder, challenged the court told him to submit an apology and not to attend such protests in future"
+      },
+      {
+        "claim": "On Monday, he submitted the apology, and the next hearing of the cast will take place on January 4, 2027",
+        "quote": "On Monday, he submitted the apology, and the next hearing of the cast will take place on January 4, 2027."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Imran Khan, an OCI cardholder, was detained during a Mumbai protest in October 2026 demanding Chief Election Commissioner Gyanesh Kumar's resignation, leading to FRRO issuing him a notice to leave India. He submitted an apology to the Bombay High Court to stay the notice.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The actor, who is an OCI cardholder, challenged the court told him to submit an ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

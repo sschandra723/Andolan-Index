@@ -1,0 +1,77 @@
+{
+  "id": "828050039c",
+  "url": "https://www.thehindu.com/news/national/kerala/kshb-employees-and-pensioners-confederation-to-stage-protest-march-to-assembly-on-december-10/article71796465.ece",
+  "title": "KSHB Employees and Pensioners Confederation to stage protest march to Assembly on December 10",
+  "outlet": "The Hindu",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1395,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "KSHB Employees and Pensioners Confederation plans protest march to Kerala Assembly on December 10 over delayed salary and pension payments and government's failure to release ₹200 crore due to KSHB.",
+    "facts": [
+      {
+        "claim": "KSHB Employees and Pensioners Confederation will take out a protest march to the Keralam Assembly on Thursday (December 10)",
+        "quote": "The Kerala State Housing Board (KSHB) Employees and Pensioners Confederation will take out a protest march to the Keralam Assembly on Thursday (December 10)."
+      },
+      {
+        "claim": "The confederation registered its strong protest against what it termed a disruption in the timely payment of salaries and pensions and also the delay on the part of the government in releasing ₹200 crore due to the KSHB",
+        "quote": "The confederation registered its strong protest against what it termed a disruption in the timely payment of salaries and pensions and also the delay on the part of the government in releasing ₹200 crore due to KSHB."
+      },
+      {
+        "claim": "Thursday’s protest march, which will be inaugurated by MLA and former Minister K. Rajan, is a follow-up measure to the indefinite strike launched outside the KSHB head office in Thiruvananthapuram on December 3",
+        "quote": "Thursday’s protest march, which will be inaugurated by MLA and former Minister K. Rajan, is a follow-up measure to the indefinite strike launched outside the KSHB head office in Thiruvananthapuram on December 3, confederation leaders said."
+      },
+      {
+        "claim": "According to them, Minister for Housing and Water Resources Mons Joseph at a September 23 meeting assured that salaries and pensions would be paid on time. The promise was not kept",
+        "quote": "According to them, Minister for Housing and Water Resources Mons Joseph at a September 23 meeting assured that salaries and pensions would be paid on time. The promise was not kept, the confederation leaders said."
+      },
+      {
+        "claim": "KSHB employees and pensioners have been forced to stage agitations when the government is yet to release crores of rupees to the board",
+        "quote": "KSHB employees and pensioners have been forced to stage agitations when the government is yet to release crores of rupees to the board, they alleged."
+      },
+      {
+        "claim": "The KSHB is yet to receive ₹105 crore from the government for writing off the Maithri housing loans",
+        "quote": "The KSHB is yet to receive ₹105 crore from the government for writing off the Maithri housing loans"
+      },
+      {
+        "claim": "The arrears on the rent of government establishments functioning in KSHB buildings that have mounted to ₹26.33 crore",
+        "quote": "the arrears on the rent of government establishments functioning in KSHB buildings that have mounted to ₹26.33 crore"
+      },
+      {
+        "claim": "The government is also yet to finalise a decision on the payment of ₹65 crore to the KSHB for taking over its land at Akkulam",
+        "quote": "The government is also yet to finalise a decision on the payment of ₹65 crore to the KSHB for taking over its land at Akkulam"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "KSHB Employees and Pensioners Confederation has been staging agitations over delayed payments and government's failure to release funds to KSHB, leading to an indefinite strike and now a protest march to the Kerala Assembly.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The confederation registered its strong protest against what it termed a disrupt”",
+        "name “Kerala Assembly” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

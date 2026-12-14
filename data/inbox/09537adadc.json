@@ -1,0 +1,70 @@
+{
+  "id": "09537adadc",
+  "url": "https://scroll.in/latest/1097587/sc-seeks-centres-response-to-pil-seeking-uniform-framework-to-verify-journalists-credentials",
+  "title": "SC seeks Centre’s response to PIL seeking uniform framework to verify journalists’ credentials",
+  "outlet": "Scroll.in",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2051,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Supreme Court asked the Union government to respond to a public interest litigation seeking a uniform framework to verify journalists' credentials, particularly for digital media, without restricting press freedom.",
+    "facts": [
+      {
+        "claim": "The Supreme Court sought a response from the Union government to a public interest litigation seeking a uniform accreditation framework and consideration of minimum educational and professional qualifications for journalists, particularly those working in digital and electronic media",
+        "quote": "The Supreme Court on Monday sought a response from the Union government to a public interest litigation seeking a uniform accreditation framework and consideration of minimum educational and professional qualifications for journalists, particularly those working in digital and electronic media, Bar and Bench reported."
+      },
+      {
+        "claim": "The petition stated that the mere assertion of being a journalist or media representative cannot confer automatic entitlement to enter restricted or sensitive locations",
+        "quote": "The petition had stated that \"the mere assertion of being a journalist or media representative cannot, by itself, confer an automatic entitlement to enter restricted or sensitive locations, or disregard lawful security protocols\"."
+      },
+      {
+        "claim": "The petition submitted a representation to the two ministries on October 17, seeking consideration of minimum professional standards and registration-related requirements for digital news platforms",
+        "quote": "The petitioner had submitted a representation to the two ministries on October 17, seeking consideration of minimum professional standards and registration-related requirements for digital news platforms."
+      },
+      {
+        "claim": "The petition argued that existing laws do not establish a uniform system for individual accreditation or minimum professional qualifications for digital media reporters",
+        "quote": "The petition argued that existing laws do not establish a uniform system for individual accreditation or minimum professional qualifications for digital media reporters."
+      },
+      {
+        "claim": "The petition sought standard operating procedures for verifying press credentials during protests, police operations and other sensitive public proceedings",
+        "quote": "It also sought standard operating procedures for verifying press credentials during protests, police operations and other sensitive public proceedings."
+      },
+      {
+        "claim": "The petition stated that any proposed framework should not involve compulsory government licensing of journalism or restrict the fundamental right of citizens to gather and disseminate information",
+        "quote": "However, it said that any proposed framework should not involve compulsory government licensing of journalism or restrict the fundamental right of citizens to gather and disseminate information."
+      },
+      {
+        "claim": "On November 26, the court said it would examine whether accredited journalists enjoy greater protection than self-proclaimed journalists while covering protests",
+        "quote": "On November 26, the court said that it would examine whether accredited journalists enjoy greater protection than \"self-proclaimed\" journalists while covering protests."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court is examining a public interest litigation that seeks a uniform framework for verifying journalists' credentials, particularly for digital media, without restricting press freedom.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

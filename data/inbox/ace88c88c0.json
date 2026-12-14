@@ -1,0 +1,58 @@
+{
+  "id": "ace88c88c0",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-rakshana-vedike-to-launch-protest-seeking-priority-for-kannadigas-in-private-jobs/article71804967.ece",
+  "title": "Karnataka Rakshana Vedike to launch protest seeking priority for Kannadigas in private jobs",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 958,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "karnataka-asha-workers-2026",
+    "new_movement": null,
+    "summary": "Karnataka Rakshana Vedike and pro-Kannada groups plan protest at Bengaluru's Freedom Park demanding priority for Kannadigas in private-sector jobs under the Karnataka State Employment of Local Candidates Bill, 2024.",
+    "facts": [
+      {
+        "claim": "Karnataka Rakshana Vedike and pro-Kannada organisations will launch a protest at Freedom Park in Bengaluru from Saturday (December 12, 2026)",
+        "quote": "The Karnataka Rakshana Vedike, along with other pro-Kannada organisations, will launch a protest at Freedom Park in Bengaluru from Saturday (December 12, 2026)"
+      },
+      {
+        "claim": "The protesters are seeking the implementation of the Karnataka State Employment of Local Candidates Bill, 2024, revised recommendations of the Sarojini Mahishi report and greater transparency in recruitment by private companies",
+        "quote": "The protesters are seeking the implementation of the Karnataka State Employment of Local Candidates Bill, 2024, revised recommendations of the Sarojini Mahishi report and greater transparency in recruitment by private companies, including those in the IT sector."
+      },
+      {
+        "claim": "T.A. Narayan Gowda, State president of the vedike, said the agitation would continue for several days",
+        "quote": "T.A. Narayan Gowda, State president of the vedike, said the agitation would continue for several days, as ensuring employment opportunities for locals in the private sector would require sustained efforts."
+      },
+      {
+        "claim": "He said the organisation had approached more than 1,200 private companies over the past two months",
+        "quote": "He said the organisation had approached more than 1,200 private companies over the past two months, seeking details of their Kannada-speaking workforce and urging them to prioritise local candidates in future recruitment."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka Rakshana Vedike is a pro-Kannada organisation that has been advocating for Kannada-speaking candidates in employment through the Karnataka State Employment of Local Candidates Bill, 2024.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

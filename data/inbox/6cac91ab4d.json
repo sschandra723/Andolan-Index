@@ -1,0 +1,70 @@
+{
+  "id": "6cac91ab4d",
+  "url": "https://www.greaterkashmir.com/national/nit-srinagar-shines-at-inter-nit-tournament-in-nagpur-clinches-five-medals-12905005",
+  "title": "NIT Srinagar shines at inter-NIT tournament in Nagpur, clinches five medals",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-13",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2338,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "NIT Srinagar won two silver and three bronze medals at the Inter-NIT tournament in Nagpur, showcasing sporting talent and teamwork.",
+    "facts": [
+      {
+        "claim": "NIT Srinagar won two silver and three bronze medals at the Inter-NIT tournament in Nagpur",
+        "quote": "Teams representing the National Institute of Technology (NIT) Srinagar delivered an impressive performance at the Inter-NIT Tournament held at Visvesvaraya National Institute of Technology (VNIT), Nagpur, bringing laurels to the Institute by securing five medals across different sporting events."
+      },
+      {
+        "claim": "The NIT Srinagar contingent won two silver and three bronze medals",
+        "quote": "The NIT Srinagar contingent won two silver and three bronze medals, showcasing commendable sporting talent, teamwork and competitive spirit."
+      },
+      {
+        "claim": "In the Table Tennis (TT) Men's 50+ Team Event, the team comprising Dr M S Mir, Dr Tanveer Rasool and Dr Prince A Ganai secured a silver medal",
+        "quote": "In the Table Tennis (TT) Men's 50+ Team Event, the team comprising Dr M S Mir, Dr Tanveer Rasool and Dr Prince A Ganai secured a silver medal."
+      },
+      {
+        "claim": "Dr Janani L won silver in the Women's Singles Table Tennis event",
+        "quote": "Dr Janani L won silver in the Women's Singles Table Tennis event."
+      },
+      {
+        "claim": "Dr M S Mir and Dr Tanveer Rasool won bronze in the Men's 50+ Table Tennis Doubles event",
+        "quote": "Dr M S Mir and Dr Tanveer Rasool won bronze in the Men's 50+ Table Tennis Doubles event"
+      },
+      {
+        "claim": "Dr M S Mir clinched bronze in the Men's 50+ Singles category",
+        "quote": "Dr M S Mir clinched bronze in the Men's 50+ Singles category."
+      },
+      {
+        "claim": "In chess, Dr Manoj Kumar secured a bronze medal in the Chess Board event",
+        "quote": "In chess, Dr Manoj Kumar secured a bronze medal in the Chess Board event."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

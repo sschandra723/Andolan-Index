@@ -1,0 +1,62 @@
+{
+  "id": "523acc5fd4",
+  "url": "https://www.freepressjournal.in/indore/indore-sexual-assault-murder-case-protesters-block-railway-tracks-halt-two-trains-over-8-year-old-girls-murder-several-detained",
+  "title": "Indore Sexual Assault-Murder Case: Protesters Block Railway Tracks, Halt Two Trains Over 8-Year-Old Girl’s Murder; Several Detained",
+  "outlet": "Free Press Journal",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2362,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protesters blocked railway tracks in Indore, halting two trains, as public outrage grew over the sexual assault and murder of an eight-year-old girl in Bhagirathpura.",
+    "facts": [
+      {
+        "claim": "Protesters blocked railway tracks at Laxmi Bai Nagar railway station, halting two trains and disrupting normal railway operations.",
+        "quote": "Protesters reportedly blocked railway tracks at Laxmi Bai Nagar railway station, halting two trains and disrupting normal railway operations."
+      },
+      {
+        "claim": "The Indore Police and Railway Protection Force (RPF) detained several individuals for disrupting operations.",
+        "quote": "The Indore Police and Railway Protection Force (RPF) took action against the protesters and detained several individuals for disrupting operations."
+      },
+      {
+        "claim": "Protesters raised slogans and demanded justice for the eight-year-old girl.",
+        "quote": "They were seen raising slogans and demanding justice for the eight-year-old girl."
+      },
+      {
+        "claim": "Zone 3 Additional DCP Omprakash said police removed protesters from railway tracks and detained some individuals.",
+        "quote": "Taking immediate action, we removed the protesters from the railway tracks. Their presence had slowed down railway operations. Some of the individuals have been taken into police custody, and further legal action will be initiated against them as per the law..."
+      },
+      {
+        "claim": "Police arrested the accused within hours of the incident.",
+        "quote": "police took action as per the law and arrested the accused within hours of the incident coming to light."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Public outrage over the sexual assault and murder of an eight-year-old girl in Indore's Bhagirathpura led to protests blocking railway tracks and halting trains.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

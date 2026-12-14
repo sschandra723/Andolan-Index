@@ -1,0 +1,68 @@
+{
+  "id": "7886592cd2",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/skm-to-protest-outside-punjab-residence-in-sangrur-today-101796931770053.html",
+  "title": "SKM to protest outside Punjab residence in Sangrur today",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-11",
+  "suggested_movement": "farmers-india-us-trade-2026",
+  "score": 2.0,
+  "matched": [
+    "=SKM",
+    "farmers"
+  ],
+  "alternatives": [
+    "haryana-sugarcane-2026",
+    "karnataka-sugarcane-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3416,
+    "fetch_note": null,
+    "drafted": "2026-12-11",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Punjab farmers plan to protest outside Chief Minister Bhagwant Mann's Sangrur residence demanding over ₹450 per quintal increase in sugarcane state advised price (SAP), citing the government's promise to offer the highest SAP in the country.",
+    "facts": [
+      {
+        "claim": "Punjab farmers are demanding an increase of more than ₹450 per quintal in sugarcane SAP",
+        "quote": "Punjab farmers are demanding an increase of more than ₹450 per quintal in sugarcane SAP, saying the state government had promised to offer the highest SAP in the country"
+      },
+      {
+        "claim": "The Punjab government announced an SAP of ₹431 per quintal in November",
+        "quote": "In November, the Punjab government announced an SAP of ₹431 per quintal, while the Uttar Pradesh government subsequently increased it to ₹450 per quintal."
+      },
+      {
+        "claim": "Farmers want timely payments for the crushing season",
+        "quote": "The crushing season has already started and we want the government to decide the price so that farmers can get timely payments"
+      },
+      {
+        "claim": "Farmers demand a one-time settlement (OTS) scheme to recover ₹4,000 crore in loans",
+        "quote": "The farm bodies are also demanding a one-time settlement (OTS) scheme for farmers to recover principal amounts of loans to the tune of ₹4,000 crore taken by them during the past five years."
+      },
+      {
+        "claim": "Farmers need underpasses for new highways due to land dissection",
+        "quote": "It said that around 20 such places had been identified for underpasses to be built because agricultural land parcels had been dissected due to the new highways."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab farmers are demanding an increase in sugarcane state advised price (SAP) from ₹431 to over ₹450 per quintal, citing the government's promise to offer the highest SAP in the country.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

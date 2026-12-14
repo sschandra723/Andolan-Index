@@ -1,0 +1,63 @@
+{
+  "id": "42877f6b85",
+  "url": "https://theshillongtimes.com/2026/12/12/manipur-women-have-always-been-at-forefront-during-challenging-times-cm-singh/",
+  "title": "Manipur women have always been at forefront during challenging times: CM Singh",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": "manipur-protests-2026",
+  "score": 2.0,
+  "matched": [
+    "Manipur",
+    "Imphal"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4090,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Manipur Chief Minister Yumnam Khemchand Singh highlighted women's historical role in state's struggles, including resistance against British rule and contributions to economy, during the Nupee Lal commemoration event.",
+    "facts": [
+      {
+        "claim": "women have always been at the forefront of efforts to address challenges faced by the state",
+        "quote": "women have always been at the forefront of efforts to address challenges faced by the state"
+      },
+      {
+        "claim": "women took to the streets with torches to protect children and communities",
+        "quote": "women took to the streets with torches in their hands to protect their children and communities"
+      },
+      {
+        "claim": "nearly 95 per cent of the handloom and handicraft sectors are run by women",
+        "quote": "nearly 95 per cent of the handloom and handicraft sectors are run by women"
+      },
+      {
+        "claim": "the 132nd Amendment Bill will enable women to enjoy 33 per cent reservation",
+        "quote": "following the passage of the 132nd Amendment Bill, women would enjoy 33 per cent reservation"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The event commemorates Nupee Lal (Women's War), highlighting historical women's contributions in Manipur, including resistance against British rule and economic roles.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Manipur Chief Minister Yumnam Khemchand Singh” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

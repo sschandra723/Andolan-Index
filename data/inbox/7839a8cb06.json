@@ -1,0 +1,54 @@
+{
+  "id": "7839a8cb06",
+  "url": "https://eastmojo.com/meghalaya/2026/12/11/jowai-women-protest-vpp-basaiawmoit-reservation/",
+  "title": "Meghalaya women protest VPP chief’s ‘stay home’ remark",
+  "outlet": "EastMojo",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1448,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "meghalaya-deficit-teachers-2026",
+    "new_movement": null,
+    "summary": "Women leaders in Meghalaya held a sit-in protest against VPP president Ardent Basaiawmoit's remarks that women should stay home, opposing his party's stance against 33% women reservation in the state assembly.",
+    "facts": [
+      {
+        "claim": "Women leaders held a sit-in at Jowai in West Jaintia Hills",
+        "quote": "Women leaders held a sit-in at Jowai in West Jaintia Hills on Thursday, protesting remarks by VPP president Ardent Basaiawmoit that women should stay home, and opposing his party’s position against 33 per cent reservation for women in the Assembly."
+      },
+      {
+        "claim": "VPP president Ardent Basaiawmoit said women should stay home",
+        "quote": "He stated that he supports women reservation, but his words have hurt me as a woman… A mother is overall in-charge of the home, yes, we agree with that…but he stated that women should sit at home and take care of the affairs of the home."
+      },
+      {
+        "claim": "Opposing his party’s position against 33 per cent reservation for women in the Assembly",
+        "quote": "opposing his party’s position against 33 per cent reservation for women in the Assembly."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Women leaders in Meghalaya are protesting against the VPP president's remarks that women should stay home, opposing his party's stance against 33% women reservation in the state assembly.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

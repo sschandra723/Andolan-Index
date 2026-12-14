@@ -1,0 +1,98 @@
+{
+  "id": "8620cfc98f",
+  "url": "https://www.hindustantimes.com/india-news/exagniveers-protest-in-maharashtra-for-recruitment-in-state-police-force-101796757082082.html",
+  "title": "Ex-Agniveers protest in Maharashtra for recruitment in state police force",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-09",
+  "collected": "2026-12-09",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4102,
+    "fetch_note": null,
+    "drafted": "2026-12-09",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Ex-Agniveers in Maharashtra protest for police recruitment after Centre's letter halted their appointments, demanding restored coastal police roles and increased reservation for veterans.",
+    "facts": [
+      {
+        "claim": "Ex-Agniveers protest in Maharashtra for recruitment in state police force",
+        "quote": "Ex-Agniveers protest in Maharashtra for recruitment in state police force"
+      },
+      {
+        "claim": "Mahadev Munde left the Navy on November 25, sure that a police job was waiting for him in Maharashtra",
+        "quote": "Mahadev Munde left the Navy on November 25, sure that a police job was waiting for him in Maharashtra"
+      },
+      {
+        "claim": "Officials told him a letter had arrived from the Centre on November 12 asking the state not to issue appointment letters to former Navy Agniveers",
+        "quote": "Officials told him a letter had arrived from the Centre on November 12 asking the state not to issue appointment letters to former Navy Agniveers"
+      },
+      {
+        "claim": "On December 1, he went to Mumbai to collect his appointment letter",
+        "quote": "On December 1, he went to Mumbai to collect his appointment letter"
+      },
+      {
+        "claim": "Munde is among the former Agniveers protesting in Nagpur during the state legislature’s winter session",
+        "quote": "Munde is among the former Agniveers protesting in Nagpur during the state legislature’s winter session"
+      },
+      {
+        "claim": "Organisers describe it as the first protest of its kind by Agniveers since the Centre announced the two-year extension on November 4",
+        "quote": "Organisers describe it as the first protest of its kind by Agniveers since the Centre announced the two-year extension on November 4"
+      },
+      {
+        "claim": "On September 29, the Maharashtra cabinet approved direct recruitment of former Agniveers into the police and other uniformed services without exams",
+        "quote": "On September 29, the Maharashtra cabinet approved direct recruitment of former Agniveers into the police and other uniformed services without exams"
+      },
+      {
+        "claim": "On October 23, chief minister Devendra Fadnavis announced that 282 Navy Agniveers had been approved as police constables",
+        "quote": "On October 23, chief minister Devendra Fadnavis announced that 282 Navy Agniveers had been approved as police constables"
+      },
+      {
+        "claim": "Maharashtra had moved ahead a month before their release after the Centre shared a list of Maharashtra-domiciled Navy Agniveers due to exit under the original Agnipath terms",
+        "quote": "Maharashtra had moved ahead a month before their release after the Centre shared a list of Maharashtra-domiciled Navy Agniveers due to exit under the original Agnipath terms"
+      },
+      {
+        "claim": "On November 4, after the list had been sent, the Union Cabinet approved a two-year “second tour of duty” for the 75% of Agniveers who earlier had to leave after four years",
+        "quote": "On November 4, after the list had been sent, the Union Cabinet approved a two-year “second tour of duty” for the 75% of Agniveers who earlier had to leave after four years"
+      },
+      {
+        "claim": "Chief of Defence Staff General NS Raja Subramani said there would be no reservation for them in central armed police forces or state jobs afterwards",
+        "quote": "Chief of Defence Staff General NS Raja Subramani said there would be no reservation for them in central armed police forces or state jobs afterwards"
+      },
+      {
+        "claim": "The protesters argue that since the extension is optional, those released after four years remain eligible for direct appointment",
+        "quote": "The protesters argue that since the extension is optional, those released after four years remain eligible for direct appointment"
+      },
+      {
+        "claim": "They want the coastal police appointments restored, the reservation raised to 20% across all departments for veterans of all three services, and age relaxation in state recruitment",
+        "quote": "They want the coastal police appointments restored, the reservation raised to 20% across all departments for veterans of all three services, and age relaxation in state recruitment"
+      },
+      {
+        "claim": "About 18,000 of the 24,000 Agniveers in the first batch were due to leave this December",
+        "quote": "About 18,000 of the 24,000 Agniveers in the first batch were due to leave this December"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Ex-Agniveers in Maharashtra are protesting after Centre's November 12 letter halted their police appointments, demanding restored coastal police roles and increased reservation for veterans.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "14/14",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

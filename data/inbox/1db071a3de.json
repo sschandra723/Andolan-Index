@@ -1,0 +1,60 @@
+{
+  "id": "1db071a3de",
+  "url": "https://www.greaterkashmir.com/opinion/jhelum-the-lifeline-of-kashmir-12903288",
+  "title": "Jhelum: The Lifeline Of Kashmir",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-13",
+  "collected": "2026-12-13",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": false,
+    "movement": "none",
+    "new_movement": null,
+    "summary": "The Jhelum River, a historic lifeline for Kashmir, faces environmental degradation including pollution and encroachment, with inadequate sewage infrastructure and governmental neglect for comprehensive conservation.",
+    "facts": [
+      {
+        "claim": "The Jhelum is the lifeline of Kashmir",
+        "quote": "The Jhelum is not merely a river flowing through the Kashmir Valley; it is the lifeline of Kashmir."
+      },
+      {
+        "claim": "The river has nurtured a civilisation and sustained agriculture",
+        "quote": "Its waters have nurtured a civilisation, sustained agriculture, facilitated commerce, shaped urban settlements and remained inseparably connected with the cultural identity of the people."
+      },
+      {
+        "claim": "The river faces pollution, encroachment, and inadequate sewage infrastructure",
+        "quote": "The most alarming concern is inadequate sewage-treatment infrastructure. Srinagar's sewage generation has substantially exceeded its installed treatment capacity, creating a serious gap between waste generation and scientific disposal."
+      },
+      {
+        "claim": "Governmental neglect for comprehensive conservation",
+        "quote": "Perhaps the most disappointing aspect of the Jhelum's present condition is the absence of a comprehensive, continuous and sufficiently ambitious governmental vision for its preservation and promotion."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “The Jhelum River” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

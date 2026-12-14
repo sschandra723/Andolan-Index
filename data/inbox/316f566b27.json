@@ -1,0 +1,80 @@
+{
+  "id": "316f566b27",
+  "url": "https://www.hindustantimes.com/cities/others/odisha-hooch-tragedy-toll-mounts-to-42-bandh-underway-in-balasore-101796622527959.html",
+  "title": "Odisha hooch tragedy: Toll mounts to 42, bandh underway in Balasore",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2486,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Odisha hooch tragedy death toll rose to 42 as one more patient died in hospital, with a 12-hour bandh organized by BJD in Balasore protesting against the incident.",
+    "facts": [
+      {
+        "claim": "The toll in the hooch tragedy in Odisha's Balasore district rose to 42 on Monday after one more patient died while undergoing treatment",
+        "quote": "Bhubaneswar/Balasore , The toll in the hooch tragedy in Odisha's Balasore district rose to 42 on Monday after one more patient died while undergoing treatment, even as normal life was affected during a 12-hour bandh called by the opposition BJD in protest against the incident."
+      },
+      {
+        "claim": "The latest victim died at SCB Medical College and Hospital in Cuttack",
+        "quote": "According to official sources, the latest victim died at SCB Medical College and Hospital in Cuttack."
+      },
+      {
+        "claim": "The toll at the hospital now stands at 19, while 12 people have died at the District Headquarters Hospital in Bhadrak",
+        "quote": "The toll at the hospital now stands at 19, while 12 people have died at the District Headquarters Hospital in Bhadrak."
+      },
+      {
+        "claim": "Five patients died at hospitals in Balasore and another at AIIMS Bhubaneswar",
+        "quote": "Five patients died at hospitals in Balasore and another at AIIMS Bhubaneswar."
+      },
+      {
+        "claim": "While 37 people died at different hospitals in the state since the hooch tragedy on December 3, five others died after consuming spurious liquor in their villages",
+        "quote": "While 37 people died at different hospitals in the state since the hooch tragedy on December 3, five others died after consuming spurious liquor in their villages."
+      },
+      {
+        "claim": "The Information and Public Relations department said 76 patients were undergoing treatment at three hospitals SCBMCH, Cuttack , DHH, Bhadrak and AIIMS Bhubaneswar",
+        "quote": "The Information and Public Relations department said 76 patients were undergoing treatment at three hospitals SCBMCH, Cuttack , DHH, Bhadrak and AIIMS Bhubaneswar ."
+      },
+      {
+        "claim": "Business establishments, petrol pumps, shops and several educational institutions remained closed, while buses and auto-rickshaws stayed off the roads",
+        "quote": "Business establishments, petrol pumps, shops and several educational institutions remained closed, while buses and auto-rickshaws stayed off the roads."
+      },
+      {
+        "claim": "BJD activists also staged picketing in front of the judicial court",
+        "quote": "BJD activists also staged picketing in front of the judicial court."
+      },
+      {
+        "claim": "The BJD had appealed to farmers, labourers, tribals, students and youth to join the protest",
+        "quote": "The BJD had appealed to farmers, labourers, tribals, students and youth to join the protest."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The hooch tragedy in Odisha's Balasore district has led to a 12-hour bandh organized by BJD in protest against the incident.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": [
+        "name “The Odisha” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

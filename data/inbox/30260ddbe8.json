@@ -1,0 +1,54 @@
+{
+  "id": "30260ddbe8",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-work-at-dc-tehsil-offices-hit-as-staff-go-on-3-day-pen-down-strike-101796844034349.html",
+  "title": "Punjab: Work at DC, tehsil offices hit as staff go on 3-day pen-down strike",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-10",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1861,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "panjab-university-staff-2026",
+    "new_movement": null,
+    "summary": "Punjab government employees initiated a three-day pen-down strike across 23 districts, demanding DA arrears, promotions, Old Pension Scheme implementation, and salary resolutions for newly recruited staff.",
+    "facts": [
+      {
+        "claim": "Punjab government employees initiated a three-day pen-down strike across 23 districts",
+        "quote": "Up in arms against the Punjab government over non-fulfilment of their demands, nearly 5,000 employees working in deputy commissioner and tehsil offices across the state initiated a three-day pen-down strike on Wednesday."
+      },
+      {
+        "claim": "demanding DA arrears, promotions, Old Pension Scheme implementation, and salary resolutions for newly recruited staff",
+        "quote": "Besides seeking pending Dearness Allowance (DA) arrears, the employees are demanding promotions, implementation of the Old Pension Scheme (OPS) and resolution of salary-related issues faced by newly recruited employees."
+      },
+      {
+        "claim": "Regular employees are also demanding an increase in the quota percentage for promotion of superintendent grade-1 and senior assistant to tehsildars and naib tehsildars, respectively; an increase in posts of senior assistants in DC and tehsil complexes; an increase in remuneration of contractual and outsourced employees; and hiring for vacant superintendent (grade 1) posts in Patiala, Rupnagar, Kapurthala and Malerkotla districts",
+        "quote": "Regular employees are also demanding an increase in the quota percentage for promotion of superintendent grade-1 and senior assistant to tehsildars and naib tehsildars, respectively; an increase in posts of senior assistants in DC and tehsil complexes; an increase in remuneration of contractual and outsourced employees; and hiring for vacant superintendent (grade 1) posts in Patiala, Rupnagar, Kapurthala and Malerkotla districts."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab government employees initiated a three-day pen-down strike across 23 districts, demanding DA arrears, promotions, Old Pension Scheme implementation, and salary resolutions for newly recruited staff.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

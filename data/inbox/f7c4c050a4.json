@@ -1,0 +1,74 @@
+{
+  "id": "f7c4c050a4",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/dyfi-seeks-filling-of-vacant-posts-in-government-departments/article71788216.ece",
+  "title": "DYFI seeks filling of vacant posts in government departments",
+  "outlet": "The Hindu",
+  "published": "2026-12-07",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1404,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "attappady-infant-deaths-2026",
+    "new_movement": null,
+    "summary": "The Democratic Youth Federation of India (DYFI) in Andhra Pradesh demands filling government vacancies to address youth unemployment, citing repeated misrepresentations by the state government on recruitment and urging immediate action to provide jobs.",
+    "facts": [
+      {
+        "claim": "The Democratic Youth Federation of India (DYFI) will launch an agitation demanding the filling of vacant posts in various government departments across Andhra Pradesh",
+        "quote": "The Democratic Youth Federation of India (DYFI) will launch an agitation demanding the filling of vacant posts in various government departments across Andhra Pradesh"
+      },
+      {
+        "claim": "They expressed concern that unemployment was becoming increasingly severe in the State and demanded that the government issue recruitment notifications and fill vacant posts to provide employment opportunities to unemployed youth",
+        "quote": "They expressed concern that unemployment was becoming increasingly severe in the State and demanded that the government issue recruitment notifications and fill vacant posts to provide employment opportunities to unemployed youth"
+      },
+      {
+        "claim": "They alleged that the government had repeatedly misled job aspirants by promising to conduct the District Selection Committee (DSC) recruitment examination every year",
+        "quote": "They alleged that the government had repeatedly misled job aspirants by promising to conduct the District Selection Committee (DSC) recruitment examination every year"
+      },
+      {
+        "claim": "They also sought an increase in the upper age limit for DSC candidates to 49 years",
+        "quote": "They also sought an increase in the upper age limit for DSC candidates to 49 years"
+      },
+      {
+        "claim": "Questioning the recruitment of only 1,976 personnel when the police department had 19,996 vacancies, they demanded that the upper age limit for police constable recruitment be increased to 35 years",
+        "quote": "Questioning the recruitment of only 1,976 personnel when the police department had 19,996 vacancies, they demanded that the upper age limit for police constable recruitment be increased to 35 years"
+      },
+      {
+        "claim": "They urged the government to fulfil its election promises of providing jobs to youth and releasing a job calendar every year",
+        "quote": "They urged the government to fulfil its election promises of providing jobs to youth and releasing a job calendar every year"
+      },
+      {
+        "claim": "All vacant posts in various government departments should be filled immediately, they said",
+        "quote": "All vacant posts in various government departments should be filled immediately, they said"
+      },
+      {
+        "claim": "They warned that the organisation would mobilise youngsters across the State and intensify its agitations until the unemployment problem was addressed",
+        "quote": "They warned that the organisation would mobilise youngsters across the State and intensify its agitations until the unemployment problem was addressed"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The DYFI in Andhra Pradesh is part of a broader movement addressing youth unemployment through government job vacancies, following the state's election promises.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b12b95044f",
+  "url": "https://www.ndtv.com/india-news/if-congress-doesnt-get-votes-what-can-we-do-ravi-shankar-prasad-to-ndtv-12453871",
+  "title": "\"If Congress Doesn't Get Votes, What Can We Do\": Ravi Shankar Prasad To NDTV",
+  "outlet": "NDTV",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Indian Union Minister Ravi Shankar Prasad told NDTV that if the Congress party fails to secure votes in upcoming elections, he would consider alternative actions.",
+    "facts": [
+      {
+        "claim": "Ravi Shankar Prasad told NDTV",
+        "quote": "Ravi Shankar Prasad To NDTV"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

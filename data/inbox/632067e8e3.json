@@ -1,0 +1,55 @@
+{
+  "id": "632067e8e3",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-will-not-accept-delimitation-bill-says-shivakumar-bjp-protests/article71805159.ece",
+  "title": "Karnataka will not accept delimitation Bill, says Shivakumar; BJP protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": "delimitation-bills-2026",
+  "score": 2.0,
+  "matched": [
+    "delimitation",
+    "Delimitation Bill"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3827,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Karnataka's Chief Minister Shivakumar stated the state would not accept the delimitation bill passed by Parliament, calling it against southern states' interests, while clarifying Congress supports women's reservation.",
+    "facts": [
+      {
+        "claim": "Karnataka will not accept the delimitation Bill",
+        "quote": "This Bill is against the interests of South India. We will never accept it."
+      },
+      {
+        "claim": "Congress supports women's reservation",
+        "quote": "He maintained that his party had no objection to women’s reservation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka's government opposes the delimitation bill that aims to expand the Lok Sabha to 850 seats and redraw constituencies, which passed the Lok Sabha on 1 December 2026 amid opposition protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "name “Chief Minister Shivakumar” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

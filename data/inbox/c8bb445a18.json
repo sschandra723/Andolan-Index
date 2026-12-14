@@ -1,0 +1,65 @@
+{
+  "id": "c8bb445a18",
+  "url": "https://www.greaterkashmir.com/jammu/bjp-stages-peaceful-protest-outside-civil-secretariat-in-jammu-over-nlu-issue-12872827",
+  "title": "BJP stages peaceful protest outside Civil Secretariat in Jammu over NLU issue",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": "jk-statehood-2026",
+  "score": 2.0,
+  "matched": [
+    "Omar Abdullah",
+    "National Conference"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2365,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "BJP staged a peaceful protest outside Jammu's Civil Secretariat demanding a separate National Law University campus for Jammu, not just Kashmir.",
+    "facts": [
+      {
+        "claim": "BJP staged a peaceful protest outside the Civil Secretariat in Jammu",
+        "quote": "The Bharatiya Janata Party (BJP) on Monday staged a peaceful protest outside the Civil Secretariat in Jammu, opposing the government's decision to set up the main National Law University (NLU) campus in Budgam instead of Jammu."
+      },
+      {
+        "claim": "BJP MLAs held a dharna at the Civil Secretariat",
+        "quote": "All the MLAs of the Bharatiya Janata Party who are present in Jammu today will sit here and stage a dharna"
+      },
+      {
+        "claim": "BJP demands a separate NLU for Jammu",
+        "quote": "We have no complaint about an NLU in Kashmir, it should be there in Kashmir. But it should also be in Jammu."
+      },
+      {
+        "claim": "BJP claims the government hurt Jammu students' sentiments",
+        "quote": "The Jammu and Kashmir government has hurt the sentiments of the students of Jammu."
+      },
+      {
+        "claim": "BJP accuses Chief Minister Omar Abdullah of dual character",
+        "quote": "The same double character, Omar Abdullah Sahab's same dual character has come to the fore again."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP has been advocating for a separate NLU campus in Jammu for over 1.5 years, claiming the government's decision to place the main NLU campus in Budgam (Kashmir) undermines Jammu's interests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

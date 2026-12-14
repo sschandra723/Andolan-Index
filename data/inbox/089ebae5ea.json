@@ -1,0 +1,58 @@
+{
+  "id": "089ebae5ea",
+  "url": "https://www.indiatoday.in/india/video/bjym-protests-over-rajendra-pal-gautam-jinnah-statement-ytvd-3059826-2026-12-12",
+  "title": "BJYM protests Rajendra Pal Gautam's Jinnah remarks during Rahul Gandhi rally",
+  "outlet": "India Today",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1118,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BJYM workers protested at Congress headquarters in Delhi after Rahul Gandhi's ally made Jinnah remarks, demanding apology and accusing party of ideological bias.",
+    "facts": [
+      {
+        "claim": "BJYM workers protested at Congress headquarters in Delhi",
+        "quote": "Bharatiya Janata Yuva Morcha workers protested at the Congress headquarters in Delhi against Rajendra Pal Gautam's controversial statement on Muhammad Ali Jinnah made during a rally by Rahul Gandhi."
+      },
+      {
+        "claim": "Protesters demanded an apology",
+        "quote": "Protesters broke initial barricades and demanded an apology."
+      },
+      {
+        "claim": "Police detained protesters",
+        "quote": "Police and paramilitary forces detained protesters at a second barricade."
+      },
+      {
+        "claim": "Protesters dismissed apology",
+        "quote": "A protesting worker dismissed Gautam's apology, asserting the remarks reflected the party ideology."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "cc11480beb",
+  "url": "https://www.hindustantimes.com/india-news/in-it-for-the-long-game-cjp-leaders-share-future-plans-draft-youth-unemployment-charter-in-keralam-101796620552680.html",
+  "title": "‘In it for the long game’: CJP leaders share future plans, draft youth unemployment charter in Keralam",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-07",
+  "collected": "2026-12-07",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=CJP"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4482,
+    "fetch_note": null,
+    "drafted": "2026-12-07",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Cockroach Janta Party leaders in Kerala plan to expand their movement beyond one or two protests, drafting an unemployment demand charter and focusing on school education reforms and drought-hit farmers in Maharashtra.",
+    "facts": [
+      {
+        "claim": "Cockroach Janta Party leaders plan to expand their movement beyond one or two protests",
+        "quote": "Co-convenor Ashutosh Ranka stated that the group plans to ensure the CJP movement goes beyond \"one or two protests.\""
+      },
+      {
+        "claim": "Cockroach Janta Party will draft an Unemployment Demand Charter",
+        "quote": "The pressure group also announced a statewide outreach programme and the formulation of an \"Unemployment Demand Charter\""
+      },
+      {
+        "claim": "Cockroach Janta Party's 'School Thik Karo' campaign focuses on government-funded schools",
+        "quote": "Speaking to reporters on Sunday, Ranka added that the CJP's \"School Thik Karo\" campaign, which focuses on government-funded schools, remains a pivotal part of the movement."
+      },
+      {
+        "claim": "Cockroach Janta Party will launch a campaign for drought-hit farmers in Maharashtra",
+        "quote": "Along with their campaign for better public education facilities, the CJP also said it would launch a campaign to highlight the hardships faced by drought-hit farmers in Maharashtra."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Cockroach Janta Party is a pressure group active in Kerala that plans to expand nationally, focusing on unemployment, education reforms, and farmer issues in Maharashtra.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The pressure group also announced a statewide outreach programme and the formula”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

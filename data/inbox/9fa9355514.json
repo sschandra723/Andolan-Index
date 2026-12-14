@@ -1,0 +1,72 @@
+{
+  "id": "9fa9355514",
+  "url": "https://theprint.in/india/udf-govt-trying-to-stifle-expat-protests-against-cms-statements-vijayan/3119449/",
+  "title": "UDF govt trying to stifle expat protests against CM’s statements: Vijayan",
+  "outlet": "ThePrint",
+  "published": "2026-12-07",
+  "collected": "2026-12-08",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Meta"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1781,
+    "fetch_note": null,
+    "drafted": "2026-12-08",
+    "is_protest_in_india": true,
+    "movement": "keralam-lpst-rankholders-2026",
+    "new_movement": null,
+    "summary": "Opposition leader Pinarayi Vijayan accused UDF government of using police to silence expatriates' social media protests against CM's statements on insurance and pension issues.",
+    "facts": [
+      {
+        "claim": "UDF government trying to stifle expatriates' voices",
+        "quote": "Leader of Opposition Pinarayi Vijayan accused the UDF government of trying to “stifle” expatriates’ voices by preventing them from airing grievances against the administration on social media."
+      },
+      {
+        "claim": "complaints alleging police directed Meta to remove social media posts",
+        "quote": "Vijayan said complaints alleging the police directed Meta to remove social media posts and videos protesting Chief Minister V D Satheesan’s allegedly anti-expat statements on insurance and pension issues were serious."
+      },
+      {
+        "claim": "protests triggered by CM's statements",
+        "quote": "The opposition leader contended that protests by the expats were triggered by Satheesan’s recent statements in the assembly portraying them as those receiving undeserved benefits and denying them their legitimate demands."
+      },
+      {
+        "claim": "aim of government is not to solve expats' problems",
+        "quote": "He claimed that the aim of the government was not to solve the problems of the expats, who have supported the state in times of crisis, but to restrain those who raise them."
+      },
+      {
+        "claim": "Loka Kerala Sabha platform for expats",
+        "quote": "He claimed that the Loka Kerala Sabha was a platform for expats to raise their demands, but with the abolition of that system, they have no other means to communicate their problems to the government."
+      },
+      {
+        "claim": "removing social media posts will not stop protests",
+        "quote": "‘Now they are also being restrained on social media. Removing social media posts and banning freedom of expression is unacceptable. Taking down the posts will not make the protests go away,’ Vijayan said."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "UDF government in Kerala has faced criticism for handling expatriate grievances, with protests over CM's statements on insurance and pension issues leading to social media activism and police intervention.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The opposition leader contended that protests by the expats were triggered by Sa”",
+        "quote not in article: “He claimed that the aim of the government was not to solve the problems of the e”",
+        "quote not in article: “‘Now they are also being restrained on social media. Removing social media posts”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

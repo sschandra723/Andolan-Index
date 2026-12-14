@@ -1,0 +1,58 @@
+{
+  "id": "78bb43ba4f",
+  "url": "https://www.hindustantimes.com/cities/bengaluru-news/karnataka-passes-new-cattle-protection-bill-retains-slaughter-ban-makes-vigilantism-punishable-101796976718607.html",
+  "title": "Karnataka passes new cattle protection Bill, retains slaughter ban, makes vigilantism punishable",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4332,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Karnataka passed a new cattle protection bill retaining a ban on cattle slaughter and transport while criminalizing private vigilante enforcement.",
+    "facts": [
+      {
+        "claim": "Karnataka passed a new cattle protection Bill",
+        "quote": "The Karnataka Legislative Assembly on Friday passed a new cattle protection Bill that retains the ban on cattle slaughter but increases fines for violations, while making private vigilante enforcement a punishable offence."
+      },
+      {
+        "claim": "The Bill retains restrictions on cattle slaughter and transport",
+        "quote": "Section 4 retains the prohibition on slaughtering or intentionally killing protected cattle. The definition includes calves, cows of all ages, bulls, bullocks and buffaloes below 13 years of age."
+      },
+      {
+        "claim": "The Bill increases fines for violations",
+        "quote": "The new law raises the minimum fine for slaughtering protected cattle from ₹50,000 to ₹2 lakh per animal for a first offence. For repeat offences, the minimum penalty has been increased from ₹1 lakh to ₹5 lakh."
+      },
+      {
+        "claim": "The Bill criminalizes private vigilante enforcement",
+        "quote": "Section 13, which prohibits private individuals, groups and non-governmental organisations from taking enforcement into their own hands. It states: \"No private individual, group, or non-governmental organization shall stop, detain, search, seize, or interrogate any person, vehicle, or premises on the suspicion of an offence committed under this Act.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka passed a new cattle protection Bill retaining the ban on cattle slaughter and transport while criminalizing private vigilante enforcement, amid BJP protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

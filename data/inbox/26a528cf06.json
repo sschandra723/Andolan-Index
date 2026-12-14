@@ -1,0 +1,62 @@
+{
+  "id": "26a528cf06",
+  "url": "https://www.thehindu.com/news/national/karnataka/protest-staged-in-kalaburagi-against-merging-of-147-govt-schools-with-kps/article71804715.ece",
+  "title": "Protest staged in Kalaburagi against merging of 147 govt. schools with KPS",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3799,
+    "fetch_note": null,
+    "drafted": "2026-12-12",
+    "is_protest_in_india": true,
+    "movement": "karnataka-school-mergers-2026",
+    "new_movement": null,
+    "summary": "Activists and students protested in Kalaburagi against merging 147 government schools with Karnataka Public Schools, citing risks to education access for marginalized communities and Urdu-medium schools.",
+    "facts": [
+      {
+        "claim": "147 government schools in Kalaburagi district",
+        "quote": "Activists, students and leaders of several organisations staged a protest in the city on Friday opposing the Education Department’s move to ‘tag’ or merge around 147 government schools in Kalaburagi district with Karnataka Public Schools (KPS)"
+      },
+      {
+        "claim": "147 schools include lower primary, higher primary and high schools",
+        "quote": "All India Democratic Students’ Organisation (AIDSO) State vice-president Apoorva C.M. described the proposal to tag roughly 147 local government lower primary, higher primary and high schools to 53 KKRDB-KPS and 24 ADB-KPS schools – totalling 77 lead schools"
+      },
+      {
+        "claim": "Schools in marginalized areas",
+        "quote": "most of the 147 schools slated for tagging are located in tandas, ashraya colonies, Harijanawada, Bheemanagar and other habitations of marginalised communities"
+      },
+      {
+        "claim": "Urdu-medium schools affected",
+        "quote": "several Urdu-medium lower primary, higher primary and high schools, including those in Chengta, Gadikeshwara, Kodli, Korawar, Shahabad, Kadani, Jewargi, Adaki, Kurakunta and Chandankera, have been listed for tagging"
+      },
+      {
+        "claim": "Concerns about infrastructure",
+        "quote": "citing infrastructure shortcomings, the agitating activists noted that the department’s own meeting agenda sought details on land ownership records (RTC), dilapidated classrooms, discrepancies between project reports and actual classrooms, and shortages of drinking water and toilets"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protesters demand immediate withdrawal of the merger plan, retention of local schools, and public consultation to prevent educational marginalization.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

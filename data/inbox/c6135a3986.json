@@ -1,0 +1,104 @@
+{
+  "id": "c6135a3986",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-protests-against-price-rise-across-andhra-pradesh-seeks-14-items-in-ration-shops/article71799193.ece",
+  "title": "CPI(M) protests against price rise across Andhra Pradesh, seeks 14 items in ration shops",
+  "outlet": "The Hindu",
+  "published": "2026-12-11",
+  "collected": "2026-12-12",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "price rise"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2056,
+    "fetch_note": null,
+    "drafted": "2026-12-13",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "CPI(M) staged protests in Andhra Pradesh against rising prices of essentials, demanding subsidised supply of 14 items through ration shops.",
+    "facts": [
+      {
+        "claim": "CPI(M) staged protests across Andhra Pradesh against the rising prices of rice and other essential commodities",
+        "quote": "The CPI(M) staged protests across Andhra Pradesh against the rising prices of rice and other essential commodities on Thursday (December 10, 2026)"
+      },
+      {
+        "claim": "CPI(M) leaders and activists staged a demonstration near the ward secretariat buildings 257 and 258 at Shantinagar in Payakapuram, Vijayawada",
+        "quote": "As part of the agitation, CPI(M) leaders and activists staged a demonstration near the ward secretariat buildings 257 and 258 at Shantinagar in Payakapuram, Vijayawada."
+      },
+      {
+        "claim": "CPI(M) State secretariat member Ch. Babu Rao took part in the protest",
+        "quote": "CPI(M) State secretariat member Ch. Babu Rao took part in the protest."
+      },
+      {
+        "claim": "The protesters displayed rice, onions, red gram and tamarind to highlight the burden of rising prices on households",
+        "quote": "Carrying banners and placards, the protesters displayed rice, onions, red gram and tamarind to highlight the burden of rising prices on households."
+      },
+      {
+        "claim": "A large number of women raised slogans against the government’s failure to control prices",
+        "quote": "A large number of women raised slogans against the government’s failure to control prices."
+      },
+      {
+        "claim": "Mr. Babu Rao alleged that the government had failed to check prices at a time when people’s incomes remained stagnant",
+        "quote": "Addressing the protesters, Mr. Babu Rao alleged that the government had failed to check prices at a time when people’s incomes remained stagnant."
+      },
+      {
+        "claim": "He claimed that poor-quality rice supplied through ration shops was being sold to middlemen, creating a scope for large-scale irregularities in the public distribution system",
+        "quote": "He claimed that poor-quality rice supplied through ration shops was being sold to middlemen, creating a scope for large-scale irregularities in the public distribution system."
+      },
+      {
+        "claim": "He said red gram, earlier supplied at ₹40 a kg through ration shops, was now selling at about ₹100 a kg",
+        "quote": "He said red gram, earlier supplied at ₹40 a kg through ration shops, was now selling at about ₹100 a kg"
+      },
+      {
+        "claim": "and palm oil prices had increased from ₹50 to ₹125",
+        "quote": "and palm oil prices had increased from ₹50 to ₹125"
+      },
+      {
+        "claim": "He asked why red gram and palm oil had not been supplied through ration shops even after the government announced that distribution would resume in November and December",
+        "quote": "He asked why red gram and palm oil had not been supplied through ration shops even after the government announced that distribution would resume in November and December."
+      },
+      {
+        "claim": "He also criticised Chief Minister N. Chandrababu Naidu’s reported remarks about beneficiaries receiving pensions and meals but not voting for the ruling party",
+        "quote": "He also criticised Chief Minister N. Chandrababu Naidu’s reported remarks about beneficiaries receiving pensions and meals but not voting for the ruling party"
+      },
+      {
+        "claim": "CPI(M) leaders demanded that red gram and palm oil be supplied at ₹40 and ₹50 respectively",
+        "quote": "The CPI(M) leaders demanded that red gram and palm oil be supplied at ₹40 and ₹50 respectively"
+      },
+      {
+        "claim": "quality commodities be distributed and black marketing be curbed",
+        "quote": "quality commodities be distributed and black marketing be curbed"
+      },
+      {
+        "claim": "Mr. Babu Rao warned of intensified protests if the demands were not met",
+        "quote": "Mr. Babu Rao warned of intensified protests if the demands were not met."
+      },
+      {
+        "claim": "The leaders later submitted representations to the civil supplies officials, highlighting complaints about irregular sugar distribution and alleged pressure on beneficiaries to accept money instead of rice",
+        "quote": "The leaders later submitted representations to the civil supplies officials, highlighting complaints about irregular sugar distribution and alleged pressure on beneficiaries to accept money instead of rice."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI(M) protests against price rise in Andhra Pradesh, demanding subsidised supply of 14 essential items through ration shops.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "15/15",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "a179be76b7",
+  "url": "https://www.thehindu.com/news/national/kerala/loco-pilots-conduct-dharna-at-railway-divisional-office/article71795668.ece",
+  "title": "Loco pilots conduct dharna at railway divisional office",
+  "outlet": "The Hindu",
+  "published": "2026-12-09",
+  "collected": "2026-12-10",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 770,
+    "fetch_note": null,
+    "drafted": "2026-12-10",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Loco pilots in Thiruvananthapuram held a dharna at the railway divisional office demanding 46 hours of weekly rest.",
+    "facts": [
+      {
+        "claim": "Loco pilots under the aegis of the All India Loco Running Staff Association (AILRSA) held a dharna in front of the Divisional Railway Manager’s Office, Thiruvananthapuram",
+        "quote": "The loco pilots under the aegis of the All India Loco Running Staff Association (AILRSA) held a dharna in front of the Divisional Railway Manager’s Office, Thiruvananthapuram, on Wednesday raising various demands of the loco running staff."
+      },
+      {
+        "claim": "The march and dharna conducted under the leadership of the Thiruvananthapuram Divisional Committee were part of the preparatory campaign for the nationwide movement being organised across Indian Railways",
+        "quote": "The march and dharna conducted under the leadership of the Thiruvananthapuram Divisional Committee were part of the preparatory campaign for the nationwide movement being organised across Indian Railways, following the struggle conducted by the Association in Southern Railway from June 1 to June 28, 2024, to secure the basic rights of loco running staff."
+      },
+      {
+        "claim": "The demands raised during the protest included granting 46 hours of weekly rest by combining periodic rest with normal rest hours",
+        "quote": "The demands raised during the protest included granting 46 hours of weekly rest by combining periodic rest with normal rest hours."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Loco pilots in Thiruvananthapuram are part of a nationwide movement for 46 hours of weekly rest for railway staff, following a 2024 struggle in Southern Railway.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

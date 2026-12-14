@@ -1,0 +1,47 @@
+{
+  "id": "3dbdb5aeac",
+  "url": "https://www.ndtv.com/india-news/year-of-its-done-bro-salman-khans-twitter-post-spawns-multiverse-in-2026-dharmendra-pradhan-to-gyanesh-kumar-rahul-gandhi-and-bjp-delimitation-victory-12454955",
+  "title": "The Year Of 'It's Done, Bro': How Salman Khan's Post Spawned A Multiverse",
+  "outlet": "NDTV",
+  "published": "2026-12-12",
+  "collected": "2026-12-12",
+  "suggested_movement": "anti-sir-2026",
+  "score": 2.0,
+  "matched": [
+    "chief election commissioner",
+    "Election Commission"
+  ],
+  "alternatives": [
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-12",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The headline mentions Salman Khan's post spawning a multiverse, but no protest details are provided in the article text.",
+    "facts": [],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.0,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

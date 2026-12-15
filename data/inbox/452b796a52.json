@@ -1,0 +1,56 @@
+{
+  "id": "452b796a52",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/model-rhiya-ahir-gets-fir-registered-over-rape-death-threats-on-social-media-101797189839897.html",
+  "title": "Model Rhiya Ahir, who stopped police van during NEET leak protest, files for FIR over rape, death threats on social media",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-14",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "NEET"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2133,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "neet-jantar-mantar-2026",
+    "new_movement": null,
+    "summary": "Model Rhiya Ahir filed an FIR after receiving rape and death threats online following student protests over NEET paper leaks in July 2026.",
+    "facts": [
+      {
+        "claim": "Model Rhiya Ahir filed an FIR after receiving rape and death threats online following student protests over NEET paper leaks in July 2026.",
+        "quote": "The Mumbai police on Saturday registered a case based on the complaint of model Rhiya Ahir, who came into the spotlight during student protests in the city in July after standing in front of a police van carrying detained protesters, alleging that she had been receiving rape and death threats from several individuals through social media."
+      },
+      {
+        "claim": "The NEET paper leak protests occurred in July 2026.",
+        "quote": "Following the July 2026 demonstration, Ahir began receiving abusive messages on social media, which allegedly escalated into rape and death threats."
+      },
+      {
+        "claim": "The police have booked two individuals and several social media accounts under Sections 79, 356, 352, and 3(5) of the Bharatiya Nyaya Sanhita.",
+        "quote": "The MIDC police have now booked two individuals and several social media accounts on X, formerly Twitter, and Instagram under Sections 79 (word, gesture or act intended to insult the modesty of a woman), 356 (defamation), 352 (intentional insult with intent to provoke a breach of peace) and 3(5) (common intention) of the Bharatiya Nyaya Sanhita (BNS)."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Model Rhiya Ahir gained attention in July 2026 by standing in front of a police van during student protests related to the NEET paper leak, which led to online abuse and threats.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

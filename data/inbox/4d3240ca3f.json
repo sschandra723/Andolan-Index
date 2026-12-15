@@ -1,0 +1,78 @@
+{
+  "id": "4d3240ca3f",
+  "url": "https://newsable.asianetnews.com/india/chandigarh-traffic-police-issues-advisory-ahead-of-kmm-dharna-protest-articleshow-496h0li",
+  "title": "Chandigarh Traffic Police Issues Advisory Ahead of KMM Dharna Protest",
+  "outlet": "Asianet Newsable",
+  "published": "2026-12-14",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Chandigarh"
+  ],
+  "alternatives": [
+    "pu-bachao-morcha-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2368,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "panjab-university-staff-2026",
+    "new_movement": null,
+    "summary": "Chandigarh Traffic Police issued traffic advisory for December 15, 2026, to manage congestion during Kisan Majdoor Morcha protest in the city.",
+    "facts": [
+      {
+        "claim": "Chandigarh Traffic Police issued an advisory regarding traffic regulation on border roads for December 15, 2026, due to the Kisan Majdoor Morcha protest",
+        "quote": "Chandigarh Traffic Police issued an advisory regarding traffic regulation on border roads for December 15, 2026, due to the Kisan Majdoor Morcha protest"
+      },
+      {
+        "claim": "advising commuters to use alternative routes for smooth traffic flow",
+        "quote": "advising commuters to use alternative routes for smooth traffic flow"
+      },
+      {
+        "claim": "traffic movement on border roads leading to Chandigarh may be regulated between 9 am and 5 pm",
+        "quote": "traffic movement on border roads leading to Chandigarh may be regulated between 9 am and 5 pm"
+      },
+      {
+        "claim": "The affected stretches include Zirakpur Barrier, Faidan Barrier, the dividing road of Sector 48/49, Sector 49/50, Sector 50/51 (Jail Road), Sector 51/52 (Mattaur Barrier), Sector 52/53 (Kajheri Chowk), Sector 53/54 (Furniture Market), Sector 54/55 (Badheri Barrier), Sector 55/56 (Palsora Barier), Naya Gaon Barrier and Mullanpur Barrier",
+        "quote": "The affected stretches include Zirakpur Barrier, Faidan Barrier, the dividing road of Sector 48/49, Sector 49/50, Sector 50/51 (Jail Road), Sector 51/52 (Mattaur Barrier), Sector 52/53 (Kajheri Chowk), Sector 53/54 (Furniture Market), Sector 54/55 (Badheri Barrier), Sector 55/56 (Palsora Barier), Naya Gaon Barrier and Mullanpur Barrier"
+      },
+      {
+        "claim": "special arrangements are being made to ensure smooth vehicular movement and public safety during the protest",
+        "quote": "special arrangements are being made to ensure smooth vehicular movement and public safety during the protest"
+      },
+      {
+        "claim": "emergency vehicles would be facilitated during the traffic restrictions",
+        "quote": "emergency vehicles would be facilitated during the traffic restrictions"
+      },
+      {
+        "claim": "For real-time traffic updates and alternate route suggestions, the public is requested to follow the official social media handles of Chandigarh Traffic Police on X (@trafficchd), Instagram (@trafficchd) and Facebook (@ChandigarhTrafficPolice)",
+        "quote": "For real-time traffic updates and alternate route suggestions, the public is requested to follow the official social media handles of Chandigarh Traffic Police on X (@trafficchd), Instagram (@trafficchd) and Facebook (@ChandigarhTrafficPolice)"
+      },
+      {
+        "claim": "Inconvenience caused to the general public on account of these regulatory measures is regretted. The general public is requested to cooperate with the police",
+        "quote": "Inconvenience caused to the general public on account of these regulatory measures is regretted. The general public is requested to cooperate with the police"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kisan Majdoor Morcha is organising the dharna largely over unfulfilled commitments by the Punjab government and a broader charter of demands concerning farmers and agricultural labourers.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

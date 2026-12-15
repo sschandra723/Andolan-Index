@@ -1,0 +1,66 @@
+{
+  "id": "ad547bcb86",
+  "url": "https://www.greaterkashmir.com/national/altaf-bukhari-condemns-alleged-disrespectful-remarks-against-prophet-muhammad-pbuh-at-punjab-college-12907272",
+  "title": "Altaf Bukhari condemns alleged disrespectful remarks against Prophet Muhammad (PBUH) at Punjab college",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-14",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1762,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Apni Party president Altaf Bukhari condemned alleged disrespectful remarks about Prophet Muhammad at a Punjab college, urging legal action against perpetrators and peaceful student protests.",
+    "facts": [
+      {
+        "claim": "Altaf Bukhari condemned alleged disrespectful remarks against Prophet Muhammad (SAW)",
+        "quote": "Apni Party president Altaf Bukhari on Monday condemned the alleged disrespectful remarks against Prophet Muhammad (SAW), saying those responsible should face strict legal action while urging protesting students to maintain peace."
+      },
+      {
+        "claim": "Bukhari said it is very unfortunate that in an institution where education is imparted and people are taught about humanity, such disrespectful remarks have been made about our Prophet (PBUH)",
+        "quote": "It is very unfortunate that in an institution where education is imparted and people are taught about humanity, such disrespectful remarks have been made about our Prophet (PBUH). No amount of condemnation would be enough."
+      },
+      {
+        "claim": "Bukhari called for strict legal action against those responsible",
+        "quote": "Bukhari said he expected the government to have taken note of the matter and called for the strictest possible legal action against those responsible."
+      },
+      {
+        "claim": "Bukhari urged protesting students to maintain peace",
+        "quote": "He appealed to the protesting students to ensure that their demonstrations remained peaceful, saying disrespectful remarks against the Prophet should be answered with dignity."
+      },
+      {
+        "claim": "Bukhari said dialogue and debate were necessary to explain the faith",
+        "quote": "He said dialogue and debate were necessary to explain the faith, particularly when people used disrespectful language."
+      },
+      {
+        "claim": "Bukhari said it was the responsibility of the government concerned to ensure remarks against any religion did not hurt religious sentiments",
+        "quote": "Bukhari said it was the responsibility of the government concerned, including the Punjab Government in this case, to ensure that remarks against any religion did not hurt the religious sentiments of its followers."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

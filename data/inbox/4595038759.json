@@ -1,0 +1,62 @@
+{
+  "id": "4595038759",
+  "url": "https://www.greaterkashmir.com/kashmir/mmu-urges-probe-into-alleged-blasphemy-at-punjab-college-12905756",
+  "title": "MMU urges probe into alleged blasphemy at Punjab college",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-14",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1413,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Mutahida Majlis-e-Ulema (MMU) in Jammu and Kashmir has condemned reported derogatory remarks at a Punjab college, urging the Punjab government to investigate and protect Kashmiri students.",
+    "facts": [
+      {
+        "claim": "MMU has strongly condemned reported derogatory remarks at a college in Punjab",
+        "quote": "Mutahida Majlis-e-Ulema (MMU) Jammu and Kashmir, headed by Mirwaiz-e-Kashmir Dr Moulvi Mohammad Umar Farooq, has strongly condemned the reported derogatory remarks during an event held at a college in Punjab."
+      },
+      {
+        "claim": "MMU said such remarks deeply hurt religious sentiments of Muslims and are disturbing at educational institutions",
+        "quote": "Issuing a statement on Sunday, MMU said that such remarks deeply hurt the religious sentiments of Muslims and are particularly disturbing when made at an educational institution, where values of tolerance, mutual respect and communal harmony are expected to be inculcated."
+      },
+      {
+        "claim": "MMU noted Kashmiri students often study in Punjab, which is traditionally safe for them",
+        "quote": "MMU pointed out that a large number of Kashmiri students pursue their education in Punjab, a place traditionally considered safe and welcoming to students from Kashmir."
+      },
+      {
+        "claim": "MMU urged Punjab government to investigate and protect Kashmiri students",
+        "quote": "Expressing concern over reports of intimidation and harassment of protesting Kashmiri students, MMU urged the Punjab government to ensure their safety and dignity, conduct an impartial investigation and take appropriate legal action against those responsible."
+      },
+      {
+        "claim": "MMU called on J&K government to take up the matter with Punjab government",
+        "quote": "MMU also called upon the J&K government to immediately take up the matter with the Punjab Government and ensure the safety and well-being of Kashmiri students."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "MMU is urging the Punjab government to investigate alleged blasphemy at a college where Kashmiri students study, highlighting concerns about their safety and the impact on religious sentiments.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

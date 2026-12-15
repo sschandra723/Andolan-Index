@@ -1,0 +1,60 @@
+{
+  "id": "cc8b5ab66e",
+  "url": "https://www.greaterkashmir.com/opinion/high-density-apple-kashmirs-next-horticultural-revolution-12905684",
+  "title": "High-Density Apple: Kashmir’s Next Horticultural Revolution",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-14",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kashmir's shift to high-density apple orchards promises higher yields and economic benefits but raises concerns about biosecurity and the need for local planting material production.",
+    "facts": [
+      {
+        "claim": "Kashmir has close to 5,000 hectares under high-density and ultra-high-density apple",
+        "quote": "Kashmir has close to 5,000 hectares under high-density and ultra-high-density apple."
+      },
+      {
+        "claim": "A well-managed high-density orchard can yield over 50 tonnes per hectare at maturity",
+        "quote": "A well-managed high-density orchard, on the right rootstocks and with scientific canopy management and fertigation, can yield over 50 tonnes per hectare at maturity."
+      },
+      {
+        "claim": "Premium fruit has touched ₹115 per kg in local mandis this season",
+        "quote": "Premium fruit has touched ₹115 per kg in local mandis this season."
+      },
+      {
+        "claim": "An estimated 85–90 per cent of the planting material going into Kashmir’s high-density orchards comes from outside the region",
+        "quote": "An estimated 85–90 per cent of the planting material going into Kashmir’s high-density orchards comes from outside the region."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kashmir's high-density apple orchards could significantly boost the region's agricultural output but require local production of planting material to avoid biosecurity risks.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

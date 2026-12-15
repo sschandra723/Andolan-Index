@@ -1,0 +1,56 @@
+{
+  "id": "640c27d267",
+  "url": "https://nagalandpost.com/thousands-protest-as-netanyahu-vows-fight/",
+  "title": "Thousands protest as Netanyahu vows fight",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-14",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2143,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Thousands of right-wing demonstrators in Tel Aviv blocked a highway overnight, with police detaining 30 people and injuring five officers, following Netanyahu's call to protest against Israel's new government.",
+    "facts": [
+      {
+        "claim": "Thousands of right-wing demonstrators in Tel Aviv blocked a highway overnight",
+        "quote": "Thousands of right-wing demonstrators rallied in Tel Aviv against Israel’s new government, and dozens were arrested as they blocked a highway overnight into Sunday"
+      },
+      {
+        "claim": "Police detained 30 people",
+        "quote": "Police said 30 people detained"
+      },
+      {
+        "claim": "Police injured five officers",
+        "quote": "Police said five officers had been injured"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Police said 30 people detained”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

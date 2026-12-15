@@ -8,5 +8,53 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1361,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Karnataka State Handicrafts Development Corporation is hosting live handicraft demonstrations during National Handicrafts Week 2026 to showcase traditional crafts and encourage artisans.",
+    "facts": [
+      {
+        "claim": "Karnataka State Handicrafts Development Corporation (KSHDC) is organising demonstration of the making of various handicrafts on December 12 and 13",
+        "quote": "Karnataka State Handicrafts Development Corporation (KSHDC) is organising demonstration of the making of various handicrafts on December 12 and 13, in KSHDC showrooms across the State."
+      },
+      {
+        "claim": "This demonstration is being organised as part of the National Handicrafts Week 2026 hosted by the Ministry of Textiles, Government of India",
+        "quote": "This demonstration is being organised as part of the National Handicrafts Week 2026 hosted by the Ministry of Textiles, Government of India."
+      },
+      {
+        "claim": "In Bengaluru, four different art or handicraft making will be demonstrated. It includes terracotta jewellery making, block painting on textiles, Channapatna toy making and leather puppets",
+        "quote": "In Bengaluru, four different art or handicraft making will be demonstrated. It includes terracotta jewellery making, block painting on textiles, Channapatna toy making and leather puppets."
+      },
+      {
+        "claim": "KSHDC will be felicitating 30 senior artisans from across the state who have excelled and contributed to this field",
+        "quote": "he said, “KSHDC will be felicitating 30 senior artisans from across the state who have excelled and contributed to this field.”"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “he said, “KSHDC will be felicitating 30 senior artisans from across the state wh”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

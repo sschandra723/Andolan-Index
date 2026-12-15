@@ -1,0 +1,72 @@
+{
+  "id": "ed944d4247",
+  "url": "https://www.thehindu.com/news/national/kerala/sfi-stagesprotest-against-health-minister-at-law-college/article71814213.ece",
+  "title": "SFI stages protest against Health Minister at Law College",
+  "outlet": "The Hindu",
+  "published": "2026-12-14",
+  "collected": "2026-12-14",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1374,
+    "fetch_note": null,
+    "drafted": "2026-12-14",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "SFI activists protested Health Minister K. Muraleedharan at Thiruvananthapuram Law College during a festival, criticizing his health policies and handling, while KSU supported the minister.",
+    "facts": [
+      {
+        "claim": "SFI activists staged a black flag protest against Health Minister K. Muraleedharan at the Thiruvananthapuram Government Law College during a college festival",
+        "quote": "Students’ Federation of India (SFI) activists staged a black flag protest against Health Minister K. Muraleedharan at the Thiruvananthapuram Government Law College during a college festival on Monday."
+      },
+      {
+        "claim": "The protest took place when the Minister was leaving the campus after attending a programme organised as part of an intercollegiate law festival, Fathima Beevi Nyayotsavam",
+        "quote": "The protest took place when the Minister was leaving the campus after attending a programme organised as part of an intercollegiate law festival, Fathima Beevi Nyayotsavam."
+      },
+      {
+        "claim": "SFI activists put up flex boards on the campus, in which they criticised him over his certain contentious remarks made earlier and his handling of the health sector",
+        "quote": "Ahead of the Minister’s arrival, SFI activists put up flex boards on the campus, in which they criticised him over his certain contentious remarks made earlier and his handling of the health sector."
+      },
+      {
+        "claim": "Although there was no major protest when the Minister arrived, SFI activists raised black flags and shouted slogans as he was leaving the campus",
+        "quote": "Although there was no major protest when the Minister arrived, SFI activists raised black flags and shouted slogans as he was leaving the campus."
+      },
+      {
+        "claim": "Kerala Students Union (KSU) activists countered the protest with slogans supporting the Minister",
+        "quote": "Kerala Students Union (KSU) activists countered the protest with slogans supporting the Minister."
+      },
+      {
+        "claim": "The protest remained largely peaceful, with no major untoward incidents reported, the police stated",
+        "quote": "The protest remained largely peaceful, with no major untoward incidents reported, the police stated."
+      },
+      {
+        "claim": "Responding to the protest, Mr. Muraleedharan alleged during his address that the previous 10 years of governance had left several systems in a damaged condition and said his government was working to repair them",
+        "quote": "Responding to the protest, Mr. Muraleedharan alleged during his address that the previous 10 years of governance had left several systems in a damaged condition and said his government was working to repair them."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "SFI activists protested Health Minister K. Muraleedharan at Thiruvananthapuram Law College during a festival, criticizing his health policies and handling, while KSU supported the minister.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": [
+        "name “Thiruvananthapuram Law College” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

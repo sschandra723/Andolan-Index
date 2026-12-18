@@ -1,0 +1,72 @@
+{
+  "id": "d7edc78b47",
+  "url": "https://nenow.in/north-east-news/assam/assam-attsa-protests-in-doomdooma-against-proposed-fully-liquor-in-tea-gardens.html",
+  "title": "Assam: ATTSA protests in Doomdooma against proposed ‘FULLY’ liquor in tea gardens",
+  "outlet": "Northeast Now",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=ATTSA"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1559,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Assam Tea Tribes Students Association protesters opposed the state government's plan to introduce low-cost alcoholic beverage 'FULLY' in tea garden areas, burning an effigy of the Excise Minister.",
+    "facts": [
+      {
+        "claim": "Assam Tea Tribes Students Association (ATTSA) staged a protest near the ASTC bus stand along NH-37 in Doomdooma, Tinsukia district of Upper Assam",
+        "quote": "Doomdooma: The Assam Tea Tribes Students Association (ATTSA) on Thursday evening staged a protest near the ASTC bus stand along NH-37 in Doomdooma, Tinsukia district of Upper Assam, opposing the state government’s proposed introduction of the low-cost alcoholic beverage ‘FULLY’ in tea garden areas."
+      },
+      {
+        "claim": "Hundreds of activists, including members of tea garden communities, took part in the demonstration",
+        "quote": "Hundreds of activists, including members of tea garden communities, took part in the demonstration, raising slogans against the government’s move and holding placards to register their opposition."
+      },
+      {
+        "claim": "The protesters burnt an effigy of Assam Excise Minister Atul Bora",
+        "quote": "The protesters also burnt an effigy of Assam Excise Minister Atul Bora."
+      },
+      {
+        "claim": "ATTSA’s Doomdooma regional committee president Irot Tanti, general secretary Joygeswar Nanda and Tinsukia district president Jagat Nayak were among those present at the demonstration",
+        "quote": "ATTSA’s Doomdooma regional committee president Irot Tanti, general secretary Joygeswar Nanda and Tinsukia district president Jagat Nayak were among those present at the demonstration."
+      },
+      {
+        "claim": "The government should be concerned about the welfare and future of tea garden communities rather than introducing another alcoholic beverage",
+        "quote": "The government should be concerned about the welfare and future of tea garden communities rather than introducing another alcoholic beverage. Such a move could aggravate the existing social problems associated with alcohol consumption,"
+      },
+      {
+        "claim": "The protesters questioned the government’s rationale for introducing ‘FULLY’",
+        "quote": "The protesters questioned the government’s rationale for introducing ‘FULLY’, arguing that making the alcoholic beverage available could adversely affect economically vulnerable families in tea garden areas."
+      },
+      {
+        "claim": "The government must prioritise education, employment, healthcare and the economic development of tea garden workers instead of encouraging the availability of alcohol",
+        "quote": "We strongly oppose this decision. The government must prioritise education, employment, healthcare and the economic development of tea garden workers instead of encouraging the availability of alcohol,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Assam Tea Tribes Students Association (ATTSA) has been protesting against government policies affecting tea garden communities, including the proposed introduction of low-cost alcoholic beverage 'FULLY' in tea garden areas.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ef91269e2d",
+  "url": "https://timesofindia.indiatimes.com/india/watch-tribal-protesters-storm-chhattisgarh-assembly-vandalise-premises-police-use-tear-gas-water-cannons/articleshow/136756189.cms",
+  "title": "Watch: Tribal protesters storm Chhattisgarh assembly, vandalise premises; police use tear gas, water cannons",
+  "outlet": "Times of India",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 907,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters stormed Chhattisgarh state assembly during winter session, vandalising premises by breaking windows and hurling objects; they demand PESA, FRA implementation, displaced people's return, and tribal land rights.",
+    "facts": [
+      {
+        "claim": "Tribal protesters stormed Chhattisgarh state assembly during winter session",
+        "quote": "Members of a tribal group stormed into the Chhattisgarh state assembly during the winter session on Tuesday and vandalised the property."
+      },
+      {
+        "claim": "vandalised the property by breaking windows and hurling objects",
+        "quote": "the protesters jumped on the walls and barricades to enter the premises and broke glass windows. They also pelted stones and hurled sticks, eyewitnesses said."
+      },
+      {
+        "claim": "demanding effective implementation of the Panchayats (Extension to Scheduled Areas) Act (PESA) and the Forest Rights Act (FRA)",
+        "quote": "The members of Sarva Adivasi Samaj are demanding effective implementation of the Panchayats (Extension to Scheduled Areas) Act (PESA) and the Forest Rights Act (FRA)"
+      },
+      {
+        "claim": "a time-bound plan for the return of people displaced by Salwa Judum",
+        "quote": "and a time-bound plan for the return of people displaced by Salwa Judum"
+      },
+      {
+        "claim": "legislation to protect tribal land rights",
+        "quote": "and legislation to protect tribal land rights"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal groups in Chhattisgarh have been protesting for land rights and displacement issues related to Salwa Judum, a state-level anti-NGO vigilance group that operated from 2014 to 2018.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “and a time-bound plan for the return of people displaced by Salwa Judum”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

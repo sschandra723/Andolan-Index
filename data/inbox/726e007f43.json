@@ -1,0 +1,58 @@
+{
+  "id": "726e007f43",
+  "url": "https://www.outlookindia.com/national/chhattisgarh-assembly-protest-tribal-rights-32-percent-st-quota-pesa-forest-rights",
+  "title": "Tribal Protesters Storm Chhattisgarh Assembly: When The Fight For Adivasi Rights Reached The House",
+  "outlet": "Outlook India",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters stormed Chhattisgarh Assembly during a mobilisation over reservation, land, and forest rights, occupying legislators' seats and raising a flag. Chief Minister Vishnu Deo Sai ordered an inquiry into the breach and a committee to examine their demands.",
+    "facts": [
+      {
+        "claim": "Tribal protesters stormed the Chhattisgarh Assembly during a mobilisation over reservation, land, and forest rights",
+        "quote": "- Tribal protesters stormed the Chhattisgarh Assembly during a mobilisation over reservation, land, forest rights and Adivasi self-governance."
+      },
+      {
+        "claim": "Organised under the banner of Sarva Adivasi Samaj, the protesters occupied legislators' seats and raised a flag inside the Assembly complex",
+        "quote": "Organised under the banner of Sarva Adivasi Samaj, the protesters occupied legislators' seats and raised a flag inside the Assembly complex."
+      },
+      {
+        "claim": "The government responded with an inquiry into the breach, the removal of three senior officials from their posts and a separate committee to examine the protesters' demands",
+        "quote": "The government responded with an inquiry into the breach, the removal of three senior officials from their posts and a separate committee to examine the protesters' demands."
+      },
+      {
+        "claim": "Chief Minister Vishnu Deo Sai ordered an inquiry into the Assembly breach and a separate committee to examine the protesters' demands",
+        "quote": "CM Vishnu Deo Sai ordered an inquiry into the Assembly breach and a separate committee to examine the protesters' demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters stormed Chhattisgarh Assembly during a mobilisation over reservation, land, and forest rights, occupying legislators' seats and raising a flag. Chief Minister Vishnu Deo Sai ordered an inquiry into the breach and a separate committee to examine their demands.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

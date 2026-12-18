@@ -1,0 +1,60 @@
+{
+  "id": "d2e8703d47",
+  "url": "https://www.hindustantimes.com/india-news/ima-backs-pg-doctors-indefinite-strike-from-dec-18-101797306937778.html",
+  "title": "IMA backs PG doctors' indefinite strike from Dec 18",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "PG doctors"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2426,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "jk-gmc-staff-2026",
+    "new_movement": null,
+    "summary": "The Indian Medical Association in Keralam has backed postgraduate students' indefinite strike starting December 18, demanding a 20% stipend hike, immediate senior residency appointments for 2022-2023 batches, and a permanent stipend revision committee.",
+    "facts": [
+      {
+        "claim": "IMA backs PG doctors' indefinite strike from Dec 18",
+        "quote": "Thiruvananthapuram, The Indian Medical Association in Keralam has extended support to the proposed indefinite statewide strike by medical postgraduate students from December 18, urging the government to urgently address their demands through discussions."
+      },
+      {
+        "claim": "The key demands include a minimum 20 per cent hike in PG stipends",
+        "quote": "The key demands include a minimum 20 per cent hike in PG stipends, immediate appointment of qualified students from the 2022 and 2023 batches as senior residents, and setting up a permanent committee for periodic revision of stipends, according to an IMA statement."
+      },
+      {
+        "claim": "The students have also sought creation of senior residency posts in proportion to the increase in PG seats",
+        "quote": "The students have also sought creation of senior residency posts in proportion to the increase in PG seats and relaxation of bond service requirements to address difficulties arising from delays in senior residency appointments, it said."
+      },
+      {
+        "claim": "The IMA expressed concern over the proposed indefinite agitation affecting healthcare system",
+        "quote": "Expressing concern over the proposed indefinite agitation, the IMA said it could affect the functioning of the healthcare system, including emergency medical services."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Postgraduate students in Kerala are striking for higher stipends and better senior residency appointments after the state government delayed their implementation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

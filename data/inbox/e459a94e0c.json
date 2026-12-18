@@ -1,0 +1,66 @@
+{
+  "id": "e459a94e0c",
+  "url": "https://www.greaterkashmir.com/health/gmc-anantnag-gets-rs-16-crore-icmr-project-to-fight-4-cancers-12916500",
+  "title": "GMC Anantnag gets Rs 1.6 crore ICMR project to fight 4 cancers",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Ladakh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4871,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "gmc-doda-doctors-2026",
+    "new_movement": null,
+    "summary": "Government Medical College Anantnag secured a second ICMR project with Rs 1.6 crore for cancer prevention and early detection, focusing on breast, gastric, oral and cervical cancers, amid concerns over late diagnosis in Kashmir.",
+    "facts": [
+      {
+        "claim": "Government Medical College (GMC) Anantnag has secured a second project from the Indian Council of Medical Research (ICMR), with Rs 1.6 crore exclusively allocated to the institution to strengthen cancer prevention and early detection",
+        "quote": "Government Medical College (GMC) Anantnag has secured a second project from the Indian Council of Medical Research (ICMR), with Rs 1.6 crore exclusively allocated to the institution to strengthen cancer prevention and early detection."
+      },
+      {
+        "claim": "The four-year implementation research project will cover breast, gastric (stomach), oral and cervical cancers",
+        "quote": "The four-year implementation research project will cover breast, gastric (stomach), oral and cervical cancers."
+      },
+      {
+        "claim": "ICMR's National Cancer Registry Programme projected 938 new breast cancer cases and 403 deaths from the disease in Jammu and Kashmir in 2025",
+        "quote": "ICMR's National Cancer Registry Programme projected 938 new breast cancer cases and 403 deaths from the disease in Jammu and Kashmir in 2025."
+      },
+      {
+        "claim": "Dr Rouf Hussain Rather, Assistant Professor in the Department of Community Medicine at GMC Anantnag and Principal Investigator for Anantnag district, said the study would identify gaps in screening services and examine why people were not accessing them",
+        "quote": "Dr Rouf Hussain Rather, Assistant Professor in the Department of Community Medicine at GMC Anantnag and Principal Investigator for Anantnag district, said the study would identify gaps in screening services and examine why people were not accessing them."
+      },
+      {
+        "claim": "The project assumes significance amid concerns over late diagnosis of breast and gastric cancers in Kashmir. A review of regional clinical studies found that more than 70 percent of breast cancer patients presented at advanced stages. Gastric cancers are also frequently diagnosed at advanced stages",
+        "quote": "The project assumes significance amid concerns over late diagnosis of breast and gastric cancers in Kashmir. A review of regional clinical studies found that more than 70 percent of breast cancer patients presented at advanced stages. Gastric cancers are also frequently diagnosed at advanced stages."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "GMC Anantnag secured a second ICMR project with Rs 1.6 crore for cancer prevention and early detection, focusing on breast, gastric, oral and cervical cancers, amid concerns over late diagnosis in Kashmir.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “Government Medical College Anantnag” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

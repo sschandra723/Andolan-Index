@@ -1,0 +1,66 @@
+{
+  "id": "78f23b90ea",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/noida-protest-cases-allahabad-high-court-questions-evidence-against-activists-flag-police-lapses/article71824662.ece",
+  "title": "Noida protest cases: Allahabad High Court questions evidence against activists, flag police lapses",
+  "outlet": "The Hindu",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "Allahabad High Court quashed NSA charges against two Noida protest activists, citing lack of specific evidence linking them to violence during April protests. Police relied on witness statements and digital activity but failed to provide concrete proof of their roles in instigating violence.",
+    "facts": [
+      {
+        "claim": "Allahabad High Court quashed NSA charges against Satyam Verma",
+        "quote": "The Allahabad High Court recently quashed NSA charges against Satyam Verma, one of the activists arrested in Noida protest cases."
+      },
+      {
+        "claim": "Aditya Anand granted bail in all 11 FIRs",
+        "quote": "Another activist, Aditya Anand, was granted bail in all 11 FIRs registered against him."
+      },
+      {
+        "claim": "Police relied on witness statements and digital activity",
+        "quote": "The Uttar Pradesh Police have relied on witness statements, alleged WhatsApp and Telegram group activity, material recovered during searches and financial transactions to accuse activists Aditya Anand and Satyam Verma of conspiring to instigate violence during the workers’ protests in Noida in April."
+      },
+      {
+        "claim": "Lack of specific evidence for violence",
+        "quote": "bail orders passed in cases against the two have flagged gaps in the material linking them to specific acts of violence or incitement."
+      },
+      {
+        "claim": "No incriminating WhatsApp chat or CCTV footage",
+        "quote": "the court described the allegations as vague and general and noted that no incriminating WhatsApp chat, video clip or CCTV footage connecting him with the alleged offences had been brought on record with the counter-affidavit."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Allahabad High Court quashed NSA charges against two Noida protest activists, citing insufficient evidence to link them to specific acts of violence during April protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

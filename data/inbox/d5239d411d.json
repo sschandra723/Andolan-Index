@@ -1,0 +1,72 @@
+{
+  "id": "d5239d411d",
+  "url": "https://www.thehindu.com/news/national/karnataka/single-women-to-hold-state-level-protest-at-freedom-park-in-bengaluru-on-december-22-23/article71817890.ece",
+  "title": "Single women to hold State-level protest at Freedom Park in Bengaluru on December 22-23",
+  "outlet": "The Hindu",
+  "published": "2026-12-15",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Freedom Park"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2385,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Karnataka State Single Women’s Protection Association plans a two-day protest at Bengaluru's Freedom Park on December 22-23 demanding ₹5,000 monthly assistance, ₹5-lakh remarriage incentive, free housing, and employment opportunities for single women.",
+    "facts": [
+      {
+        "claim": "Karnataka State Single Women’s Protection Association will stage a two-day State-level protest at Freedom Park in Bengaluru on December 22 and 23",
+        "quote": "Demanding a monthly assistance of ₹5,000, a ₹5-lakh incentive for remarriage, free housing and employment opportunities, the Karnataka State Single Women’s Protection Association will stage a two-day State-level protest at Freedom Park in Bengaluru on December 22 and 23."
+      },
+      {
+        "claim": "The protest highlights discrimination, social exclusion and economic hardships faced by single women",
+        "quote": "Addressing a press conference in Hubballi on Tuesday (December 15), State convener of the Association B. Malamma said the protest would highlight the discrimination, social exclusion and economic hardships faced by women who had been abandoned by their husbands, widowed, divorced or remained unmarried for various reasons."
+      },
+      {
+        "claim": "Single women face denial of property rights, restrictions on widows, inadequate livelihood opportunities, and vulnerability to exploitation and violence",
+        "quote": "She said single women faced multiple forms of discrimination, including denial of property rights, restrictions imposed on widows and inadequate livelihood opportunities. Many were also vulnerable to exploitation and violence owing to their economic dependence and lack of social support."
+      },
+      {
+        "claim": "The association seeks employment or a monthly unemployment allowance of ₹10,000 for educated single women",
+        "quote": "The association has also sought employment or a monthly unemployment allowance of ₹10,000 for educated single women, free housing with a house site, and priority in education, employment and political representation."
+      },
+      {
+        "claim": "District honorary president Mahesh Pattar demands ₹5,000 monthly assistance and ₹5-lakh remarriage incentive for eligible women below 45",
+        "quote": "District honorary president Mahesh Pattar said the government should conduct a comprehensive census of single women and formulate a rehabilitation policy to address their specific needs. He demanded a monthly assistance of ₹5,000 for every single woman and an incentive of ₹5 lakh for remarriage of eligible women below 45 years."
+      },
+      {
+        "claim": "The association demands 75% subsidy for self-employment activities, interest-free loans, irrigated agricultural land for farming, and government-run old-age homes with free food, accommodation and clothing",
+        "quote": "The association has also demanded 75% subsidy for self-employment activities, interest-free loans for the remaining amount, and irrigated agricultural land for women willing to take up farming. It has sought government-run old-age homes with free food, accommodation and clothing, preferably one in every gram panchayat."
+      },
+      {
+        "claim": "The association wants 33% of women’s welfare funds in Union and State budgets earmarked for single women’s rehabilitation",
+        "quote": "Another major demand of the association is 33% of the funds allocated for women’s welfare in the Union and State budgets be earmarked for the rehabilitation of single women."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka State Single Women’s Protection Association is demanding ₹5,000 monthly assistance, ₹5-lakh remarriage incentive, free housing, and employment opportunities for single women through a two-day protest at Bengaluru's Freedom Park.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

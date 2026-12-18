@@ -1,0 +1,54 @@
+{
+  "id": "3c17f27219",
+  "url": "https://www.theweek.in/wire-updates/national/2026/12/17/punjab-cong-leader-murder-cong-holds-dharna-alleges-jungle-raj.html",
+  "title": "Punjab Cong leader murder Cong holds ' dharna' alleges 'jungle raj'",
+  "outlet": "The Week",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2722,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "blo-sir-workload-2025",
+    "new_movement": null,
+    "summary": "Punjab Congress leaders staged a dharna in Kharar after the murder of their Mohali unit chief Kamal Kishore Sharma, accusing the AAP government of creating a 'jungle raj' and claiming police knew about threats but failed to protect him.",
+    "facts": [
+      {
+        "claim": "Punjab Congress leaders staged a 'dharna' in Kharar after the murder of their Mohali unit chief Kamal Kishore Sharma",
+        "quote": "Kharar, Dec 17 (PTI) Punjab Congress leaders on Thursday staged a 'dharna' here against the murder of the party's Mohali unit chief Kamal Kishore Sharma, saying that the AAP government has turned the state into a \"jungle raj\"."
+      },
+      {
+        "claim": "accusing the AAP government of creating a 'jungle raj'",
+        "quote": "Punjab Congress leaders on Thursday staged a 'dharna' here against the murder of the party's Mohali unit chief Kamal Kishore Sharma, saying that the AAP government has turned the state into a \"jungle raj\"."
+      },
+      {
+        "claim": "claiming police knew about threats but failed to protect him",
+        "quote": "Pargat Singh further said Punjab police had specific information concerning a threat to Sharma. \"If, despite Punjab Police knowing everything, Sharma was murdered, then either the police were hand-in-glove or the Mann government has no control over it,\" he claimed."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab Congress leaders accused the AAP government of creating a 'jungle raj' following the murder of their Mohali unit chief Kamal Kishore Sharma, who was shot dead by two assailants after leaving a party meeting.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

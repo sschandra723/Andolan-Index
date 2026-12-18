@@ -1,0 +1,50 @@
+{
+  "id": "192ce38372",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/kharar-observes-bandh-after-congress-leader-s-killing-101797537065843.html",
+  "title": "Kharar observes bandh after Congress leader’s killing",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1117,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents, Congress workers, and supporters staged protests in Kharar demanding justice for Congress leader Kamal Kishore Sharma, who was shot dead in Chandigarh the previous day. Senior Congress leaders joined the demonstration, calling for continued agitation.",
+    "facts": [
+      {
+        "claim": "Residents, Congress workers, and supporters staged protests in Kharar demanding justice for Congress leader Kamal Kishore Sharma, who was shot dead in Chandigarh the previous day.",
+        "quote": "Shops remained shut across Kharar on Thursday even as residents, Congress workers, and supporters staged protests to demand justice for slain party leader Kamal Kishore Sharma, who was shot dead a day earlier in Chandigarh."
+      },
+      {
+        "claim": "Senior Congress leaders joined the demonstration, calling for continued agitation.",
+        "quote": "Senior Congress leaders visited the bereaved family and joined the protest, calling on party workers to continue the agitation in Kharar on Friday."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

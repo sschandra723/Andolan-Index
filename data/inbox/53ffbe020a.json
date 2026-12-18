@@ -1,0 +1,72 @@
+{
+  "id": "53ffbe020a",
+  "url": "https://www.thehindu.com/news/national/telangana/tpcc-chief-alleges-ktrs-links-to-human-egg-trafficking-racket-seeks-action-against-accused/article71818807.ece",
+  "title": "TPCC chief alleges KTR’s links to human egg trafficking racket, seeks action against accused",
+  "outlet": "The Hindu",
+  "published": "2026-12-15",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1835,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "TPCC chief alleges KTR's links to human egg trafficking racket, seeking action against accused and criticizing BJP's delimitation bill approach.",
+    "facts": [
+      {
+        "claim": "TPCC chief alleges KTR's links to human egg trafficking racket",
+        "quote": "Telangana Pradesh Congress Committee (TPCC) president B. Mahesh Kumar Goud on Tuesday alleged that Bharat Rashtra Samithi (BRS) working president K.T. Rama Rao had indirect links to the alleged human egg trafficking racket unearthed in Hyderabad, and sought action against those involved in it."
+      },
+      {
+        "claim": "TPCC chief urged Chief Minister to ensure action against those responsible",
+        "quote": "Alleging the involvement of influential persons in the racket, the TPCC chief urged Chief Minister A. Revanth Reddy to ensure stringent action against those responsible."
+      },
+      {
+        "claim": "TPCC chief said Mahila Congress will protest against illegal procurement of human eggs",
+        "quote": "He said the Mahila Congress would organise protests against the illegal procurement of human eggs."
+      },
+      {
+        "claim": "TPCC chief criticized BJP's delimitation bill approach",
+        "quote": "On delimitation, Mr. Goud said the PCC executive committee had extensively discussed the issue and accused the BJP of attempting to remain in power permanently by bringing the delimitation Bill under the guise of women’s reservation."
+      },
+      {
+        "claim": "TPCC chief criticized absence of Backward Classes provision",
+        "quote": "He also criticised the absence of any provision for Backward Classes (BCs)."
+      },
+      {
+        "claim": "AICC Telangana in-charge accused BJP of hidden agenda through delimitation",
+        "quote": "AICC Telangana in-charge B.M. Sandeep Kumar accused the BJP of pursuing a hidden agenda through delimitation and recalled the initiatives taken during former Prime Minister Rajiv Gandhi’s tenure to provide reservation for women in local bodies."
+      },
+      {
+        "claim": "TPCC chief called for SIR of electoral rolls and 'Vote Bachao, Desh Bachao' programs",
+        "quote": "Mr. Sandeep also asked party leaders to take the Special Intensive Revision (SIR) of electoral rolls seriously and facilitate the enrolment of eligible voters. He called for organising ‘Vote Bachao, Desh Bachao’ programmes across the State."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "TPCC chief alleges KTR's links to human egg trafficking racket, seeking action against accused and criticizing BJP's delimitation bill approach.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

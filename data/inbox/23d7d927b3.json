@@ -1,0 +1,60 @@
+{
+  "id": "23d7d927b3",
+  "url": "https://www.hindustantimes.com/india-news/sanjay-nishad-reiterates-support-to-nda-amid-sc-quota-protest-akhilesh-alleges-crocodile-tears-101797511992087.html",
+  "title": "Sanjay Nishad’s quota protest, Akhilesh Yadav’s ‘open doors’ offer: High drama in UP",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "UP fisheries minister Sanjay Nishad called off his party's march for SC status for fishing communities but staged a protest near the state assembly demanding reservation benefits, while opposition leaders offered support and political drama escalated ahead of UP elections.",
+    "facts": [
+      {
+        "claim": "UP fisheries minister Sanjay Kumar Nishad called off his party's march for SC status for fishing communities",
+        "quote": "Uttar Pradesh fisheries minister and Nishad Party president Sanjay Kumar Nishad on Thursday reiterated support to the BJP-led NDA, even as he called off the Nishad Party's march to the UP Assembly to demand Scheduled Caste (SC) status for traditional fishing and boatmen communities."
+      },
+      {
+        "claim": "Sanjay Nishad staged a protest near the state assembly demanding reservation benefits",
+        "quote": "Sanjay Nishad, along with his supporters, staged a protest in Lucknow demanding reservation benefits for the Nishad community."
+      },
+      {
+        "claim": "Opposition leaders offered support to Nishad",
+        "quote": "SP chief Akhilesh Yadav reportedly said his party's doors were open to Nishad, and senior Congress leader Salman Khurshid also invited the minister to join the Congress, provided he embraced its ideology."
+      },
+      {
+        "claim": "Nishad demanded the NDA uphold rights of people",
+        "quote": "I am going to raise this issue—the public is the ultimate authority. If they want votes, they must deliver a decision that upholds the rights of the people,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Nishad Party's protest over SC status for fishing communities has intensified ahead of UP Assembly elections, with political offers from opposition parties.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “SP chief Akhilesh Yadav reportedly said his party's doors were open to Nishad, a”"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "6 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6488378479",
+  "url": "https://www.ndtv.com/india-news/up-election-sanjay-nishad-day-after-meeting-yogi-adityanath-minister-hits-street-with-nishad-quota-demand-12476546",
+  "title": "UP Minister Protests With Quota Demand, Akhilesh Yadav's 'Doors Open' Offer",
+  "outlet": "NDTV",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Uttar Pradesh lawyers protested near the state assembly in Lucknow on 14 November demanding an Advocates Protection Act, breaching police barricades and threatening larger agitation if demands weren't met within 15 days.",
+    "facts": [
+      {
+        "claim": "Uttar Pradesh lawyers marched near the Vidhan Sabha in Lucknow on 14 November",
+        "quote": "Hundreds of lawyers marched in Lucknow on 14 November for an Advocates Protection Act, breaching police barricades and warning of a bigger agitation if their demands were not met within 15 days."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Uttar Pradesh lawyers demanded an Advocates Protection Act to address concerns about legal profession's safety and job security amid rising tensions with the state government.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

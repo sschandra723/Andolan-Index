@@ -1,0 +1,56 @@
+{
+  "id": "d9b16e7a2c",
+  "url": "https://www.hindustantimes.com/india-news/bsf-kills-pakistani-intruder-along-international-border-in-punjab-ferozepur-lodges-strong-protest-with-pak-rangers-101797497970743.html",
+  "title": "BSF kills Pakistani intruder along International Border in Punjab's Ferozepur; lodges strong protest with Pak Rangers",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4980,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Border Security Force (BSF) neutralised an armed Pakistani intruder near the India-Pakistan border in Ferozepur, Punjab, on 17 December 2026, finding a Pakistani ID and 16,650 rupees. The BSF lodged a strong protest with Pakistan Rangers over the attempted infiltration.",
+    "facts": [
+      {
+        "claim": "The Border Security Force (BSF) neutralised an armed Pakistani intruder near the India-Pakistan border in Ferozepur, Punjab, on 17 December 2026",
+        "quote": "The BSF said on Thursday it has foiled a major infiltration bid along Indo-Pakistan border in Punjab's Ferozepur, neutralising one armed intruder during the encounter."
+      },
+      {
+        "claim": "The BSF found a Pakistani national identity card and 16,650 rupees of Pakistani currency",
+        "quote": "The BSF found a Pakistani national identity card on the intruder along with Rupees 16,650 of Pakistani currency."
+      },
+      {
+        "claim": "The BSF lodged a strong protest with Pakistan Rangers over the attempted infiltration",
+        "quote": "BSF said it lodged a strong protest with Pakistan Rangers through the established channel, conveying serious concern over the attempted infiltration."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The BSF said on Thursday it has foiled a major infiltration bid along Indo-Pakis”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

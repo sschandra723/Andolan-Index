@@ -1,0 +1,56 @@
+{
+  "id": "669573702d",
+  "url": "https://www.hindustantimes.com/cities/noida-news/btech-students-suicide-triggers-massive-protest-at-a-private-university-in-greater-noida-101797407726476.html",
+  "title": "B.Tech student's death triggers protest at private university in Greater Noida",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2053,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A 21-year-old B.Tech student died at a private university in Greater Noida, sparking campus protests over broken handrails and safety measures after a similar incident months earlier. The university suspended December 16 exams to allow students to take special exams in January 2027.",
+    "facts": [
+      {
+        "claim": "A 21-year-old second-year engineering student was found dead at a private university in Greater Noida",
+        "quote": "A 21-year-old second-year engineering student was found dead at a private university in Greater Noida on Tuesday, triggering protests on the campus, officials said on Wednesday."
+      },
+      {
+        "claim": "No suicide note was recovered from the spot",
+        "quote": "Police said no suicide note was recovered from the spot."
+      },
+      {
+        "claim": "The university suspended December 16 exams",
+        "quote": "the university agreed to the demand and made the examination scheduled for Wednesday optional."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "A 21-year-old B.Tech student died at a private university in Greater Noida, sparking campus protests over broken handrails and safety measures after a similar incident months earlier.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

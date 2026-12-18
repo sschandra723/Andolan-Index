@@ -1,0 +1,60 @@
+{
+  "id": "a8acad1b88",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-protest-against-land-acquisition-in-cuddalore/article71814018.ece",
+  "title": "Farmers protest against land acquisition in Cuddalore",
+  "outlet": "The Hindu",
+  "published": "2026-12-14",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 922,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tamil Nadu farmers protested at Cuddalore Collectorate demanding the state government halt land acquisition plans for SIPCOT industrial estate expansion, citing unused farmland from previous acquisitions.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu Vivasayigal Sangam staged a protest at Cuddalore Collectorate",
+        "quote": "Members of the Tamil Nadu Vivasayigal Sangam on Monday staged a protest at the Cuddalore Collectorate demanding the State government to drop plans to acquire 1,283 acres of farmland for the expansion of the SIPCOT industrial estate."
+      },
+      {
+        "claim": "S. Dakshinamoorthy, Union Secretary of All India Kisan Sabha and D. Ravindran, State president of Tamil Nadu Vivasayigal Sangam led the protest",
+        "quote": "The protesters led by S. Dakshinamoorthy, Union Secretary of All India Kisan Sabha and D. Ravindran, State president of the Tamil Nadu Vivasayigal Sangam submitted a petition to District Collector Sibi Adhithya Senthil Kumar."
+      },
+      {
+        "claim": "Farmers accused state government of handing over fertile land to corporates for SIPCOT industrial estate expansion",
+        "quote": "Leading the demonstration, Mr. Dakshinamoorthy accused the State government and the district administration of trying to hand over fertile land to corporates in the name of land acquisition."
+      },
+      {
+        "claim": "2,625 acres were acquired for SIPCOT industrial estate up to 2015 with major portion unused",
+        "quote": "Around 2,625 acres were acquired for the SIPCOT industrial estate up to 2015, and a major portion of the land parcel has remained unused, he said."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tamil Nadu farmers have been protesting against land acquisition for industrial estates, with this protest specifically targeting the expansion of SIPCOT industrial estate in Cuddalore.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

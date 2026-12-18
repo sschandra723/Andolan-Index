@@ -1,0 +1,74 @@
+{
+  "id": "0c25cd9b0e",
+  "url": "https://scroll.in/latest/1097754/gujarat-apologises-to-akal-takht-for-mehsana-gurdwara-demolition-amid-protests",
+  "title": "Gujarat apologises to Akal Takht for Mehsana gurdwara demolition amid protests",
+  "outlet": "Scroll.in",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3549,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Gujarat government apologised to Sikh community after demolishing a 50-year-old gurdwara in Mehsana, which Sikh groups said violated Guru Granth Sahib's sanctity, triggering protests and political criticism ahead of Punjab's assembly elections.",
+    "facts": [
+      {
+        "claim": "Gujarat government apologised to Akal Takht for demolition of gurdwara and alleged sacrilege of Guru Granth Sahib",
+        "quote": "The Gujarat government on Monday apologised to the Akal Takht for the demolition of a gurdwara and the alleged sacrilege of the Guru Granth Sahib in Mehsana district, following days of protest by Sikh groups, The Indian Express reported."
+      },
+      {
+        "claim": "Demolition occurred during anti-encroachment drive",
+        "quote": "On December 8, the authorities demolished a nearly 50-year-old gurdwara, along with a temple and a house, during an anti-encroachment drive by the Visnagar municipality."
+      },
+      {
+        "claim": "Sikh groups alleged violation of Guru Granth Sahib's sanctity",
+        "quote": "The demolition triggered protests by Sikh organisations, who alleged that the sanctity of the Guru Granth Sahib was violated."
+      },
+      {
+        "claim": "Protests erupted in Punjab and faced criticism from religious leaders and opposition parties",
+        "quote": "The demonstrations condemning the incident erupted in Punjab, and several religious leaders and Opposition parties criticised the Gujarat government for the demolition."
+      },
+      {
+        "claim": "Gujarat Deputy Chief Minister Harsh Sanghavi and BJP leader Tarun Chugh met Akal Takht's Jathedar for apology",
+        "quote": "Gujarat’s Deputy Chief Minister Harsh Sanghavi and Tarun Chugh, a leader of the ruling Bharatiya Janata Party, met Akal Takht’s Jathedar Giani Kuldeep Singh Gargajj to seek forgiveness over the incident and submit a letter of apology on behalf of the state government."
+      },
+      {
+        "claim": "Gujarat Police registered FIR under Bharatiya Naya Sanhita",
+        "quote": "The Gujarat Police have registered a first information report under sections of the Bharatiya Naya Sanhita pertaining to injuring or defiling a place of worship with the intent to insult a religion, mischief causing property damage, and joint liability in cases where a criminal act is committed by several persons with a common intention."
+      },
+      {
+        "claim": "Municipal chief officer suspended and four arrested",
+        "quote": "Meanwhile, the municipal chief officer in charge of the demolition was suspended and four persons were arrested in connection with the matter, The Indian Express reported."
+      },
+      {
+        "claim": "Gujarat Cabinet Minister announced gurdwara reconstruction by January 15",
+        "quote": "On Saturday, Gujarat Cabinet Minister and Visnagar MLA Rushikesh Patel announced that construction of the new gurdwara would be completed by January 15, which coincides with Guru Gobind Singh’s birth anniversary."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Gujarat government demolished a 50-year-old gurdwara in Mehsana, triggering Sikh protests and political backlash ahead of Punjab's assembly elections.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

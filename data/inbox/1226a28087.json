@@ -1,0 +1,58 @@
+{
+  "id": "1226a28087",
+  "url": "https://www.greaterkashmir.com/opinion/how-not-to-study-indian-philosophy-12919604",
+  "title": "How not to study Indian Philosophy",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses the importance of experiential understanding over academic study in Indian philosophy, emphasizing transformative wisdom over technical knowledge.",
+    "facts": [
+      {
+        "claim": "True philosophy is not about information, but formation; it is less concerned with nomenclature and more emphatic about how truths transform us.",
+        "quote": "True philosophy is not about information, but formation; it is less concerned with nomenclature and more emphatic about how truths transform us."
+      },
+      {
+        "claim": "In the Indian tradition, philosophy is termed darśana—not merely a conceptual system, but a transformative “vision” or “seeing” that demands inner realization.",
+        "quote": "In the Indian tradition, this is precisely why philosophy is termed darśana—not merely a conceptual system, but a transformative “vision” or “seeing” that demands inner realization"
+      },
+      {
+        "claim": "The Upanishads distinguish between aparā vidyā (lower, bookish knowledge) and parā vidyā (higher, liberating wisdom).",
+        "quote": "the Upanishads distinguish between aparā vidyā (lower, bookish knowledge) and parā vidyā (higher, liberating wisdom)."
+      },
+      {
+        "claim": "Philosophy is compared to the ancient Greek pharmakon, a word that simultaneously signifies both “remedy” and “poison.”",
+        "quote": "John D. Caputo—known for his work on Weak Theology and hermeneutics—compared philosophy to the ancient Greek pharmakon, a word that simultaneously signifies both “remedy” and “poison.”"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

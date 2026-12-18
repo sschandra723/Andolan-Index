@@ -1,0 +1,50 @@
+{
+  "id": "73b4ae4c3d",
+  "url": "https://www.indiatoday.in/india/video/debate-on-tribal-protests-and-assembly-storming-in-chhattisgarh-ytvd-3062815-2026-12-16",
+  "title": "BJP and Congress leaders debate tribal protests and land rights in Chhattisgarh assembly",
+  "outlet": "India Today",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3120,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress and BJP leaders debated tribal protests and land rights in Chhattisgarh assembly over forest land diversion, mining in Hasdeo Arand, reservation quotas, and PESA Act implementation.",
+    "facts": [
+      {
+        "claim": "Congress and BJP leaders debated tribal protests and land rights in Chhattisgarh assembly",
+        "quote": "A debate between BJP National Spokesperson Pradeep Bhandari and Adivasi Congress Chairman Dr Vikrant Bhuria addressed tribal protests and the storming of the Chhattisgarh Assembly by the Sarva Adivasi Samaj."
+      },
+      {
+        "claim": "The discussion focused on tribal demands related to forest land diversion, mining in Hasdeo Arand, reservation quotas, and PESA Act implementation",
+        "quote": "The discussion focused on tribal demands related to forest land diversion, mining in Hasdeo Arand, reservation quotas, and PESA Act implementation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protests in Chhattisgarh over land rights and forest policies have escalated, leading to political debates between Congress and BJP on tribal demands and governance.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

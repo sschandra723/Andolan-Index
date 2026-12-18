@@ -1,0 +1,60 @@
+{
+  "id": "702918ba48",
+  "url": "https://www.deccanherald.com/india/karnataka/karnataka-congress-to-hold-protest-against-centres-stepmotherly-treatment-on-december-18-4257926",
+  "title": "Karnataka Congress to hold protest against Centre's 'stepmotherly' treatment on December 18",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3935,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "karnataka-price-rise-2026",
+    "new_movement": null,
+    "summary": "Karnataka Congress plans protest on December 18 against Centre's alleged 'stepmotherly' treatment regarding drought relief, fund allocation and development projects, demanding Rs 22,400 crore in pending grants and a special drought package.",
+    "facts": [
+      {
+        "claim": "Karnataka Congress plans protest on December 18",
+        "quote": "The Karnataka Pradesh Congress Committee (KPCC) will hold a protest at Freedom Park here on December 18"
+      },
+      {
+        "claim": "Centre's 'stepmotherly' treatment",
+        "quote": "what it termed as the Centre's \"stepmotherly treatment\" of the State"
+      },
+      {
+        "claim": "Rs 22,400 crore in pending grants",
+        "quote": "the party has demanded the release of Rs 22,400 crore in pending grants"
+      },
+      {
+        "claim": "Special drought package",
+        "quote": "a special package of Rs 25,000 crore for drought-hit states in the Union Budget"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka Congress demands Rs 22,400 crore in pending grants and a special drought package from Centre amid drought crisis.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Karnataka Congress” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

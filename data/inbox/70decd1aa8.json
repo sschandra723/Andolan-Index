@@ -1,0 +1,64 @@
+{
+  "id": "70decd1aa8",
+  "url": "https://timesofindia.indiatimes.com/india/proud-to-be-dimagi-naxal-rahul-slams-chhattisgarh-cm-over-remark-on-tribal-protesters/articleshow/136794862.cms",
+  "title": "'Proud to be Dimagi Naxal': Rahul slams Chhattisgarh CM over remark on tribal protesters",
+  "outlet": "Times of India",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5829,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Rahul Gandhi criticized Chhattisgarh CM Vishnu Deo Sai for calling tribal protesters 'Dimagi Naxals', stating they are fighting for land, livelihoods and rights amid alleged electoral irregularities in the state government.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi criticized Chhattisgarh CM Vishnu Deo Sai for calling tribal protesters 'Dimagi Naxals'",
+        "quote": "Rahul Gandhi on Wednesday launched a sharp attack on Chhattisgarh chief minister Vishnu Deo Sai over his 'Dimagi Naxal' remark against tribal protesters."
+      },
+      {
+        "claim": "Gandhi stated tribal protesters are fighting for land, livelihoods and rights",
+        "quote": "Rahul defended the tribal protesters, alleging that their actions were driven by the government's failure to address their concerns over land, livelihoods, education and employment."
+      },
+      {
+        "claim": "Gandhi accused BJP of branding those opposing Adani as 'Dimagi Naxals'",
+        "quote": "Accusing the BJP government of branding those opposed to Adani as 'Dimagi Naxals', the Congress leader said those accepting money from the industrialist were instead portrayed as contributing to the country's development."
+      },
+      {
+        "claim": "Gandhi claimed tribal protesters have been trying to meet CM for six months",
+        "quote": "Rahul claimed that members of the tribal community had been trying to meet the Chief Minister for the past six months."
+      },
+      {
+        "claim": "Gandhi alleged Chhattisgarh government is illegitimate due to electoral irregularities",
+        "quote": "He also questioned the legitimacy of the state government, alleging that the tribal protesters viewed it as an imposed government that had come to power through electoral irregularities."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters in Chhattisgarh have been demanding land, livelihoods and rights for six months, with the state government accused of electoral irregularities and failure to implement forest rights laws.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Rahul claimed that members of the tribal community had been trying to meet the C”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

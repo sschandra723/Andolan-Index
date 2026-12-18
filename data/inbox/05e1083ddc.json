@@ -1,0 +1,58 @@
+{
+  "id": "05e1083ddc",
+  "url": "https://kashmirobserver.net/2026/12/16/i-am-proud-to-be-dimagi-naxal-rahul/",
+  "title": "‘I Am Proud to be Dimagi Naxal’: Rahul",
+  "outlet": "Kashmir Observer",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2015,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Congress leader Rahul Gandhi called for tribal resistance against Chhattisgarh's government after tribal protesters stormed the state assembly, accusing the CM of using the term 'Dimagi Naxal' to describe them and linking tribal land rights to businessman Gautam Adani.",
+    "facts": [
+      {
+        "claim": "tribal protesters stormed the Chhattisgarh assembly",
+        "quote": "thousands of tribal protesters stormed the assembly in Raipur"
+      },
+      {
+        "claim": "Rahul Gandhi called for resistance against Chhattisgarh's government",
+        "quote": "I am proud to be Dimagi Naxal"
+      },
+      {
+        "claim": "Gandhi accused Chhattisgarh CM of using 'Dimagi Naxal' term",
+        "quote": "Chhattisgarh Chief Minister Vishnu Deo Sai for using the term"
+      },
+      {
+        "claim": "Gandhi linked tribal land rights to businessman Gautam Adani",
+        "quote": "the rights of the adivasis were being attacked in different parts of the country to benefit people like businessman Gautam Adani"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress leader Rahul Gandhi accused Chhattisgarh's government of using the term 'Dimagi Naxal' to describe tribal protesters after they stormed the state assembly, linking tribal land rights to businessman Gautam Adani.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

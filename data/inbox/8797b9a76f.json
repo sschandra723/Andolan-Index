@@ -1,0 +1,70 @@
+{
+  "id": "8797b9a76f",
+  "url": "https://kashmirobserver.net/2026/12/16/morocco-names-first-ever-ambassador-to-israel/",
+  "title": "Morocco Names First-ever Ambassador to Israel",
+  "outlet": "Kashmir Observer",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2031,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Morocco appointed its first ambassador to Israel, drawing criticism from pro-Palestinian groups in Morocco, as part of diplomatic normalization under the Abraham Accords.",
+    "facts": [
+      {
+        "claim": "Morocco’s nomination of its first-ever ambassador to Israel",
+        "quote": "Morocco’s nomination of its first-ever ambassador to Israel marks a milestone in diplomatic relations in the region — and has drawn condemnation from pro-Palestinian groups in the kingdom and some calls for new protests."
+      },
+      {
+        "claim": "King Mohammed VI appointed diplomat Zineb Bentahila as Morocco’s ambassador to Israel",
+        "quote": "King Mohammed VI appointed diplomat Zineb Bentahila as Morocco’s ambassador to Israel, the royal palace said in a statement late Monday."
+      },
+      {
+        "claim": "The decision stems from Morocco’s decision to fully normalise ties with Israel as part of the US-brokered Abraham Accords in 2020",
+        "quote": "The decision stems from Morocco’s decision to fully normalise ties with Israel as part of the US-brokered Abraham Accords in 2020."
+      },
+      {
+        "claim": "The two countries finally agreed this September to deepen diplomatic ties, exchange ambassadors and boost trade",
+        "quote": "The two countries finally agreed this September to deepen diplomatic ties, exchange ambassadors and boost trade."
+      },
+      {
+        "claim": "Eisenkot said that the appointment of a Moroccan ambassador would \"contribute greatly to strengthening the diplomatic, economic and civil ties between the countries.\"",
+        "quote": "Eisenkot said that the appointment of a Moroccan ambassador would \"contribute greatly to strengthening the diplomatic, economic and civil ties between the countries.\""
+      },
+      {
+        "claim": "Eisenkot’s parents were born in Morocco, and his last name derives from an Amazigh word meaning \"antelope\"",
+        "quote": "Eisenkot’s parents were born in Morocco, and his last name derives from an Amazigh word meaning \"antelope,\""
+      },
+      {
+        "claim": "Morocco’s king said that Eisenkot’s appointment carried a \"particular significance\" for the kingdom",
+        "quote": "Morocco’s king said that Eisenkot’s appointment carried a \"particular significance\" for the kingdom."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

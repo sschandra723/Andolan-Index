@@ -1,0 +1,66 @@
+{
+  "id": "18f3edda1c",
+  "url": "https://www.outlookindia.com/national/chhattisgarh-assembly-vandalism-unfortunate-bjp-govt-failed-to-address-protesters-demands-gehlot",
+  "title": "Chhattisgarh Assembly Vandalism Unfortunate, BJP Govt Failed To Address Protesters' Demands: Ashok Gehlot",
+  "outlet": "Outlook India",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3677,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress leader Ashok Gehlot criticized BJP government for failing to address tribal protesters' demands before they vandalized Chhattisgarh Assembly, which they stormed to oppose Uniform Civil Code.",
+    "facts": [
+      {
+        "claim": "tribal protesters entered Chhattisgarh Assembly",
+        "quote": "Thousands of tribal protesters, under the banner of Sarva Adivasi Samaj, stormed the Chhattisgarh Assembly in Raipur on Tuesday during the winter session, ransacking the building and climbing onto the speaker's podium to oppose the Uniform Civil Code (UCC), among other things."
+      },
+      {
+        "claim": "protesters had been submitting memorandums since November",
+        "quote": "The Sarva Adivasi Samaj had been submitting memorandums to the chief minister and ministers since November."
+      },
+      {
+        "claim": "protesters beat drums outside MLAs' residences on Dec 1",
+        "quote": "The protesters beat drums outside the residences of MLAs on December 1 and held a demonstration on December 11."
+      },
+      {
+        "claim": "protesters called for gherao the assembly on Dec 15",
+        "quote": "The call to gherao the assembly on December 15 had also been given several weeks ago, he said."
+      },
+      {
+        "claim": "government formed 15-member committee after incident",
+        "quote": "Shortly after, the government constituted a 15-member committee headed by Tribal Development Minister Ramvichar Netam to look into their grievances."
+      },
+      {
+        "claim": "Gehlot accused BJP of gross negligence",
+        "quote": "Despite this, the state government did not take any serious initiative. This shows gross negligence on the part of the government."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters from Sarva Adivasi Samaj stormed Chhattisgarh Assembly in Raipur on December 15, 2026, to oppose Uniform Civil Code and other issues, leading to vandalism and climbing onto the speaker's podium.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

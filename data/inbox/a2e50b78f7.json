@@ -1,0 +1,79 @@
+{
+  "id": "a2e50b78f7",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/low-farmers-protest-turnout-in-chandigarh-but-traffic-curbs-stay-put-101797360570554.html",
+  "title": "Low farmers’ protest turnout in Chandigarh, but traffic curbs stay put",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "panjab-university-staff-2026",
+    "pu-bachao-morcha-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1782,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Police confirmed the farmers' protest call remains indefinite with personnel deployed at borders; traffic curbs stay in effect for Wednesday despite low turnout at Chandigarh.",
+    "facts": [
+      {
+        "claim": "Police confirmed the farmers’ protest call is indefinite and that personnel will remain deployed at the borders",
+        "quote": "Police confirmed that the farmers’ protest call is indefinite and that personnel will remain deployed at the borders"
+      },
+      {
+        "claim": "With the Punjab vidhan sabha session starting on Wednesday, police will remain on high alert",
+        "quote": "With the Punjab vidhan sabha session starting on Wednesday, police will remain on high alert"
+      },
+      {
+        "claim": "The traffic advisory issued for Tuesday will also stay in effect on Wednesday",
+        "quote": "The traffic advisory issued for Tuesday will also stay in effect on Wednesday"
+      },
+      {
+        "claim": "Around 4,800 police personnel will be deployed along with 24 Central Reserve Police Force (CRPF) companies",
+        "quote": "Around 4,800 police personnel will be deployed along with 24 Central Reserve Police Force (CRPF) companies"
+      },
+      {
+        "claim": "Trucks and buses will be used to block the roads",
+        "quote": "Trucks and buses will be used to block the roads"
+      },
+      {
+        "claim": "Senior police officials confirmed that no permission had been given to the farmers to protest in the city",
+        "quote": "Senior police officials confirmed that no permission had been given to the farmers to protest in the city"
+      },
+      {
+        "claim": "The southern borders towards Mohali, eastern borders towards Zirakpur, and borders towards Mullanpur all remained barricaded",
+        "quote": "The southern borders towards Mohali, eastern borders towards Zirakpur, and borders towards Mullanpur all remained barricaded"
+      },
+      {
+        "claim": "On Monday, the SKM gave a call to gherao Punjab chief minister Bhagwant Mann’s residence in support of its demands, including a minimum support price for all crops",
+        "quote": "On Monday, the SKM gave a call to gherao Punjab chief minister Bhagwant Mann’s residence in support of its demands, including a minimum support price for all crops"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of the Haryana sugarcane agitation where farmers demand higher prices for sugarcane.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "465d34aeac",
+  "url": "https://www.thehindu.com/news/national/karnataka/private-transport-associations-to-stage-protest-in-bengaluru-on-december-19-women-drivers-to-lead-broom-agitation/article71826758.ece",
+  "title": "Private transport associations to stage protest in Bengaluru on December 19; women drivers to lead broom agitation",
+  "outlet": "The Hindu",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1420,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Karnataka private transport associations plan a December 19 protest in Bengaluru demanding a bike taxi ban, One City One Fare policy, and limits on VinFast and Green SM cab services, with women drivers leading a broom protest against transport department corruption.",
+    "facts": [
+      {
+        "claim": "Karnataka private transport associations plan a December 19 protest in Bengaluru",
+        "quote": "The Federation of Karnataka State Private Transport Associations will stage a massive protest at Freedom Park in Bengaluru on December 19, demanding government intervention in issues affecting private transport drivers, vehicle owners and workers across Karnataka."
+      },
+      {
+        "claim": "demanding a bike taxi ban, One City One Fare policy, and limits on VinFast and Green SM cab services",
+        "quote": "the federation has put forward five major demands, including a complete ban on bike taxi services across Karnataka, implementation of the ‘One City, One Fare’ policy and restrictions on the operations and vehicle registrations of VinFast and Green SM cab services to a maximum of 100 vehicles."
+      },
+      {
+        "claim": "with women drivers leading a broom protest against transport department corruption",
+        "quote": "Women working in the transport sector will lead a ‘Broom Protest Movement’ to express their opposition to alleged corruption in the Transport Department and injustices faced by drivers."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka private transport associations have demanded a bike taxi ban, One City One Fare policy, and limits on VinFast and Green SM cab services to address financial distress in the sector.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “One City One Fare” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

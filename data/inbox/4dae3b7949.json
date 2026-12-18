@@ -1,0 +1,58 @@
+{
+  "id": "4dae3b7949",
+  "url": "https://www.cnbctv18.com/india/chhattisgarh-tribal-protest-turns-violent-groups-demand-32-reservation-and-pesa-act-watch-20055786.htm",
+  "title": "Chhattisgarh tribal protest turns violent, groups demand 32% reservation and PESA Act | Watch",
+  "outlet": "CNBCTV18",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5584,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters in Chhattisgarh breached security at the state assembly, vandalizing buildings and demanding 32% reservation restoration and PESA Act implementation.",
+    "facts": [
+      {
+        "claim": "Tribal protesters breached security at the state assembly",
+        "quote": "Demonstrators breached security during the assembly's winter session, ransacking offices and clashing with police over a charter demanding quota restoration and local governance rights."
+      },
+      {
+        "claim": "Vandalizing buildings",
+        "quote": "The protesters vandalised parts of the building, including Chief Minister Vishnu Deo Sai's chamber, while raising demands related to reservation, land rights and employment."
+      },
+      {
+        "claim": "Demanding 32% reservation restoration",
+        "quote": "The protesters are demanding the restoration of 32% reservation for Scheduled Tribes in Chhattisgarh, which they allege has been reduced to 20%."
+      },
+      {
+        "claim": "Demanding PESA Act implementation",
+        "quote": "They are also seeking the implementation of the PESA Act, which aims to strengthen the role of gram sabhas in governing Scheduled Areas."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Chhattisgarh tribal groups have been protesting for 32% reservation and PESA Act implementation since the state reduced ST reservation to 20%.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "2036d7dd8a",
+  "url": "https://www.greaterkashmir.com/business/us-apple-imports-to-squeeze-kashmir-growers-hit-storage-season-prices-aiks-chief-12920123",
+  "title": "US apple imports to squeeze Kashmir growers, hit storage-season prices: AIKS chief",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "farmers-india-us-trade-2026",
+    "new_movement": null,
+    "summary": "AIKS National President Rajan Kshirsagar warned that US apple imports under the India-US trade agreement could threaten Kashmiri apple growers' premium prices during storage season, as American apples compete directly with high-grade Kashmiri produce.",
+    "facts": [
+      {
+        "claim": "proposed reduction in import duty on American apples under the India-US interim bilateral trade agreement",
+        "quote": "The proposed reduction in import duty on American apples under the India-US interim bilateral trade agreement could put additional pressure on Kashmir’s apple industry"
+      },
+      {
+        "claim": "American apples would be allowed into India at 25 per cent customs duty against the existing 50 per cent",
+        "quote": "Under the proposed arrangement, American apples would be allowed into India at 25 per cent customs duty against the existing 50 per cent"
+      },
+      {
+        "claim": "Kashmir produces around 21 lakh tonnes of apples annually, supporting nearly seven lakh families and approximately 35 lakh people",
+        "quote": "Kashmir produces around 21 lakh tonnes of apples annually, supporting nearly seven lakh families and approximately 35 lakh people"
+      },
+      {
+        "claim": "American fruit does not compete with C-grade fruit going to a juice plant. It competes with our best A-grade produce",
+        "quote": "American fruit does not compete with C-grade fruit going to a juice plant. It competes with our best A-grade produce"
+      },
+      {
+        "claim": "Kashmir has scientific storage capacity for around four lakh tonnes against an estimated requirement of eight lakh tonnes",
+        "quote": "Kashmir has scientific storage capacity for around four lakh tonnes against an estimated requirement of eight lakh tonnes"
+      },
+      {
+        "claim": "AIKS observed December 14 as an All India Protest Day and December 16 as a Black Day against the proposed trade agreement",
+        "quote": "The AIKS president said the organisation observed December 14 as an All India Protest Day and December 16 as a Black Day against the proposed trade agreement"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AIKS is demanding withdrawal of the apple import concession, higher import duties, minimum import prices, expansion of cold-storage capacity, and public/cooperative fruit-processing units to protect Kashmiri apple growers from US competition.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

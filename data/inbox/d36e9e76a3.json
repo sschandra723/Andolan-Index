@@ -1,0 +1,66 @@
+{
+  "id": "d36e9e76a3",
+  "url": "https://www.hindustantimes.com/india-news/sanjay-nishad-party-protest-live-updates-lucknow-news-nishad-quota-sc-obc-reservation-up-assembly-sp-bjp-nda-cm-yogi-101797486047817.html",
+  "title": "Lucknow protest news: Sanjay Nishad reaffirms support for NDA amid UP reservation row, praises CM Yogi",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Lucknow"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "up-nhm-staff-2026",
+    "new_movement": null,
+    "summary": "UP fisheries minister Sanjay Nishad and Nishad Party supporters were stopped from marching to the state assembly in Lucknow on 17 December 2026 to demand reservation benefits for the Nishad community, which they claim is excluded from the OBC list despite being listed as SC in 2016.",
+    "facts": [
+      {
+        "claim": "UP fisheries minister and Nishad Party president Sanjay Nishad, along with his supporters, were stopped from march towards the Vidhan Sabha in Lucknow on Thursday, demanding reservation benefits for the Nishad community.",
+        "quote": "Lucknow protest news: UP fisheries minister and Nishad Party president Sanjay Nishad, along with his supporters, were stopped from march towards the Vidhan Sabha in Lucknow on Thursday, demanding reservation benefits for the Nishad community."
+      },
+      {
+        "claim": "Sanjay Nishad reaffirms support for NDA amid UP reservation row, praises CM Yogi",
+        "quote": "Sanjay Nishad reaffirms support for NDA amid UP reservation row, praises Yogi Adityanath"
+      },
+      {
+        "claim": "The agitation comes ahead of Uttar Pradesh Assembly elections that are due early next year.",
+        "quote": "The agitation comes ahead of Uttar Pradesh Assembly elections that are due early next year."
+      },
+      {
+        "claim": "Nishad has been pressing for Scheduled Caste (SC) status for traditional fishing and boatmen communities (Nishad, Kewat, Mallah, Kashyap and related groups).",
+        "quote": "Nishad has been pressing for Scheduled Caste (SC) status for traditional fishing and boatmen communities (Nishad, Kewat, Mallah, Kashyap and related groups)."
+      },
+      {
+        "claim": "Sanjay Nishad said his party wanted to put their demands forward peacefully by submitting a memorandum.",
+        "quote": "Sanjay Nishad said his party wanted to put their demands forward peacefully by submitting a memorandum."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Nishad Party has been with the NDA since 2019 and won six seats in the 2022 polls, pressing for SC status for the Nishad community which they claim is excluded from the OBC list despite being listed as SC in 2016.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

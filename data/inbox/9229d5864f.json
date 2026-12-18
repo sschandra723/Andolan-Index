@@ -1,0 +1,90 @@
+{
+  "id": "9229d5864f",
+  "url": "https://nenow.in/north-east-news/manipur/manipur-jac-announces-indefinite-economic-blockade-along-nh-02-over-delayed-land-compensation.html",
+  "title": "Manipur: JAC announces indefinite economic blockade along NH-02 over delayed land compensation",
+  "outlet": "Northeast Now",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": "manipur-protests-2026",
+  "score": 3.0,
+  "matched": [
+    "Manipur",
+    "Imphal",
+    "Kangpokpi"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1870,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "The Joint Action Committee (JAC) of Package-4A, NH-02 in Manipur has announced an indefinite economic blockade from midnight on December 18 to protest delayed land compensation orders after arbitration concluded in October 2025.",
+    "facts": [
+      {
+        "claim": "The Joint Action Committee (JAC) of Package-4A, NH-02, representing affected landowners, has announced an indefinite economic blockade from midnight on December 18",
+        "quote": "Imphal: The Joint Action Committee (JAC) of Package-4A, NH-02, representing affected landowners, has announced an indefinite economic blockade from midnight on December 18 to protest the prolonged delay in issuing the official order for enhanced land compensation."
+      },
+      {
+        "claim": "to protest the prolonged delay in issuing the official order for enhanced land compensation",
+        "quote": "to protest the prolonged delay in issuing the official order for enhanced land compensation."
+      },
+      {
+        "claim": "Package-4A, NH-02, is a road-widening and four-lane expansion project along National Highway 2 in Manipur’s Senapati–Kangpokpi corridor",
+        "quote": "Package-4A, NH-02, is a road-widening and four-lane expansion project along National Highway 2 in Manipur’s Senapati–Kangpokpi corridor."
+      },
+      {
+        "claim": "It is part of the broader Trans Asian Highway 1 network",
+        "quote": "It is part of the broader Trans Asian Highway 1 network."
+      },
+      {
+        "claim": "The committee stated that the blockade would continue until the competent authority issues the official order confirming the enhanced compensation rate determined through the completed arbitration process",
+        "quote": "The committee stated that the blockade would continue until the competent authority issues the official order confirming the enhanced compensation rate determined through the completed arbitration process."
+      },
+      {
+        "claim": "According to the JAC, the agitation follows the failure to meet a December 15 deadline set in a formal representation submitted on December 2 through the Naga People’s Organisation (NPO), Senapati, to the Manipur Chief Minister",
+        "quote": "According to the JAC, the agitation follows the failure to meet a December 15 deadline set in a formal representation submitted on December 2 through the Naga People’s Organisation (NPO), Senapati, to the Manipur Chief Minister."
+      },
+      {
+        "claim": "Copies of the representation were also sent to Deputy Chief Minister L. Dikho and the Deputy Commissioner of Kangpokpi district",
+        "quote": "Copies of the representation were also sent to Deputy Chief Minister L. Dikho and the Deputy Commissioner of Kangpokpi district."
+      },
+      {
+        "claim": "The committee said it had initially planned to launch the agitation immediately after the December 15 deadline passed without a response. It later deferred the protest to avoid causing inconvenience during the ongoing 5th State Level Barak Festival",
+        "quote": "The committee said it had initially planned to launch the agitation immediately after the December 15 deadline passed without a response. It later deferred the protest to avoid causing inconvenience during the ongoing 5th State Level Barak Festival."
+      },
+      {
+        "claim": "Tracing the history of the dispute, the JAC said landowners had accepted the initial compensation in 2021 at the request of the then Deputy Commissioner, based on a signed agreement that the rates would be revised after arbitration",
+        "quote": "Tracing the history of the dispute, the JAC said landowners had accepted the initial compensation in 2021 at the request of the then Deputy Commissioner, based on a signed agreement that the rates would be revised after arbitration."
+      },
+      {
+        "claim": "The arbitration process concluded on October 10, 2025, after more than five years and three different arbitrators",
+        "quote": "The arbitration process concluded on October 10, 2025, after more than five years and three different arbitrators."
+      },
+      {
+        "claim": "The committee alleged that the authorities had still not issued the final compensation order more than a year later",
+        "quote": "The committee alleged that the authorities had still not issued the final compensation order more than a year later."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Landowners in Manipur accepted initial compensation in 2021 under a signed agreement for revised rates after arbitration, but the final compensation order remains pending over a year after arbitration concluded in October 2025.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "11/11",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

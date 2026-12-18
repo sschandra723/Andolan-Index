@@ -1,0 +1,47 @@
+{
+  "id": "6502b65e8f",
+  "url": "https://www.ndtv.com/video/chhattisgarh-assembly-protest-tribal-protesters-storm-chhattisgarh-assembly-vandalise-offices-1209743",
+  "title": "Chhattisgarh Assembly Protest: Tribal Protesters Storm Chhattisgarh Assembly, Vandalise Offices",
+  "outlet": "NDTV",
+  "published": "2026-12-15",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters stormed and vandalised Chhattisgarh Assembly offices on December 15, 2026, according to the headline.",
+    "facts": [
+      {
+        "claim": "Tribal protesters stormed and vandalised Chhattisgarh Assembly offices",
+        "quote": "Chhattisgarh Assembly Protest: Tribal Protesters Storm Chhattisgarh Assembly, Vandalise Offices"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

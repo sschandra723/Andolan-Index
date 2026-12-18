@@ -1,0 +1,53 @@
+{
+  "id": "5d9b9c269d",
+  "url": "https://nenow.in/north-east-news/assam/assam-aamta-renews-protest-calls-48-hour-strike-from-december-22-over-vehicle-device-rules.html",
+  "title": "Assam: AAMTA renews protest, calls 48-hour strike from December 22 over vehicle device rules",
+  "outlet": "Northeast Now",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "All Assam Motor Transport Association"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "TimeoutError: The read operation timed out",
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Assam transport workers renewed their strike demanding better conditions, planning a 48-hour strike starting December 22 against vehicle device rules.",
+    "facts": [
+      {
+        "claim": "Assam transport workers renewed their strike",
+        "quote": "AAMTA renews protest"
+      },
+      {
+        "claim": "planning a 48-hour strike starting December 22",
+        "quote": "calls 48-hour strike from December 22"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Assam transport workers previously held a 48-hour chakka bandh from 20 November over rising operating costs, then an indefinite strike from 26 November that they suspended a day later, giving the government until 11 December to address their demands.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

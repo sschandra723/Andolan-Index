@@ -1,0 +1,60 @@
+{
+  "id": "c21a9b2821",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/students-death-triggers-protest-at-national-sanskrit-university-in-tirupati/article71814881.ece",
+  "title": "Student’s death triggers protest at National Sanskrit University in Tirupati",
+  "outlet": "The Hindu",
+  "published": "2026-12-14",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Sanskrit University"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1259,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "sanskrit-university-kalady-2026",
+    "new_movement": null,
+    "summary": "Students at National Sanskrit University in Tirupati protested after a fourth-year B.Ed. student died from dengue in a hospital, leading to clashes with security and injuries.",
+    "facts": [
+      {
+        "claim": "Students at National Sanskrit University in Tirupati protested after a fourth-year B.Ed. student died from dengue in a hospital",
+        "quote": "Tension prevailed on the National Sanskrit University (NSU) campus in Tirupati early on Monday as students protested the death of a fourth-year integrated B.Ed. student, Sanjaya Bhoi (22), in a hospital."
+      },
+      {
+        "claim": "The student died from dengue",
+        "quote": "Mr. Bhoi, a hostel inmate and native of Bargarh district in Odisha, was admitted to the SVRR Government General Hospital with symptoms of dengue, where he died."
+      },
+      {
+        "claim": "Students clashed with security and injured security personnel",
+        "quote": "The situation turned violent when some members of the group clashed with security personnel and smashed windowpanes by hurling boulders."
+      },
+      {
+        "claim": "Security personnel sustained injuries",
+        "quote": "Security Officer Ramanjaneyula Reddy and on-duty security guard Kiran Kumar, who tried to pacify the protesters, were allegedly assaulted and sustained injuries."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Students at National Sanskrit University in Tirupati protested after a fourth-year B.Ed. student died from dengue in a hospital, leading to clashes with security and injuries.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

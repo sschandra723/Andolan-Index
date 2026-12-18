@@ -1,0 +1,64 @@
+{
+  "id": "58e84ade57",
+  "url": "https://www.sentinelassam.com/breakingnews/guwahati-youth-climbs-mobile-tower-on-gs-road-announces-hunger-strike-over-3-demands",
+  "title": "Guwahati: Youth Climbs Mobile Tower on GS Road, Announces Hunger Strike Over 3 Demands",
+  "outlet": "The Sentinel",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3111,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A youth in Guwahati climbed a mobile tower to announce an indefinite hunger strike demanding road repairs in Morigaon, action against allegedly corrupt transport officials, and improved food quality in Morigaon District Jail.",
+    "facts": [
+      {
+        "claim": "A youth identified as Biswajyoti Nath climbed a high-rise mobile tower atop the Mega Plaza building in Christian Basti on GS Road",
+        "quote": "Guwahati witnessed a dramatic protest on Thursday, 17th December , at around 2 PM, after a youth identified as Biswajyoti Nath climbed a high-rise mobile tower atop the Mega Plaza building in Christian Basti on GS Road, carrying the national flag and announcing an indefinite hunger strike over three major demands."
+      },
+      {
+        "claim": "He demanded the improvement of roads throughout Morigaon constituency",
+        "quote": "Nath demanded the improvement of roads throughout Morigaon constituency. He claimed that nearly 90 per cent of the roads in the constituency were in poor condition."
+      },
+      {
+        "claim": "He demanded the arrest and imprisonment of 31 Motor Vehicle Inspectors (MVIs) in Assam, along with the concerned District Transport Officers (DTOs), alleging corruption within the transport administration",
+        "quote": "He demanded the arrest and imprisonment of 31 Motor Vehicle Inspectors (MVIs) in Assam, along with the concerned District Transport Officers (DTOs), alleging corruption within the transport administration."
+      },
+      {
+        "claim": "He demanded action against the Assistant Jailor and Jailor of Morigaon District Jail, alleging that inmates were being provided with poor-quality food",
+        "quote": "Nath also demanded action against the Assistant Jailor and Jailor of Morigaon District Jail, alleging that inmates were being provided with poor-quality food."
+      },
+      {
+        "claim": "Nath announced that his hunger strike would continue until Chief Minister Himanta Biswa Sarma personally visited the location and accepted his demands",
+        "quote": "Nath announced that his hunger strike would continue until Chief Minister Himanta Biswa Sarma personally visited the location and accepted his demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "A youth in Guwahati climbed a mobile tower to announce an indefinite hunger strike demanding road repairs in Morigaon, action against allegedly corrupt transport officials, and improved food quality in Morigaon District Jail.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

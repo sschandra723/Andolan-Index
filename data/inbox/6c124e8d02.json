@@ -1,0 +1,58 @@
+{
+  "id": "6c124e8d02",
+  "url": "https://theprint.in/health/cadbury-coca-cola-pepsico-and-more-brands-protest-against-indias-near-school-food-ban/3128670/",
+  "title": "Cadbury, Coca-Cola, PepsiCo and more brands protest against India’s near-school food ban",
+  "outlet": "The Print",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5093,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Global confectionery brands including Cadbury and PepsiCo have opposed India's proposed ban on selling high-fat, high-sugar foods within 50 meters of schools, arguing it violates constitutional rights and is ineffective.",
+    "facts": [
+      {
+        "claim": "Global confectionery brands including Cadbury and PepsiCo have opposed India's proposed ban on selling high-fat, high-sugar foods within 50 meters of schools",
+        "quote": "A lobby group representing global confectionery brands like Cadbury and Mentos has told India it would be unconstitutional to ban the sale of sugary and fatty food to children within 50 metres of schools, a letter shows, the first major industry protest against the proposal."
+      },
+      {
+        "claim": "The proposed ban aims to control rising child obesity rates",
+        "quote": "India has been deliberating a ban on the sale of high fat, sugar and salt (HFSS) foods near all its 1.5 million schools as it looks to control rising rates of child obesity."
+      },
+      {
+        "claim": "Maharashtra has already banned shops within 50 meters of schools from carrying HFSS products",
+        "quote": "the western state of Maharashtra, home to Mumbai, has formed its own stricter approach – it has already banned shops within 50 metres (55 yards) of schools from carrying such products and officials there have ordered dozens of outlets to shut down, Reuters has reported."
+      },
+      {
+        "claim": "The Indian Confectionery Manufacturers Association argued the ban would be a constitutional breach",
+        "quote": "The Constitution of India guarantees the right to … carry on any occupation, trade, or business. A sweeping, spatial ban on selling legally approved, safe, packaged food items is an ‘unreasonable restriction’ that fails the test of proportionality,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The proposed ban on HFSS foods near schools is part of India's food safety drive to address child obesity, with Maharashtra already implementing a stricter 50-meter rule.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

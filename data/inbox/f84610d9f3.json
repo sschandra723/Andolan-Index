@@ -1,0 +1,49 @@
+{
+  "id": "f84610d9f3",
+  "url": "https://www.ndtv.com/india-news/manipur-cm-inspects-myanmar-border-fencing-in-churachandpur-amid-kuki-zo-protest-12474851",
+  "title": "Manipur Chief Minister Inspects Myanmar Border Fencing In Churachandpur Amid Kuki-Zo Protest",
+  "outlet": "NDTV",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Manipur"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Manipur's chief minister inspected Myanmar border fencing in Churachandpur amid ongoing Kuki-Zo protests.",
+    "facts": [
+      {
+        "claim": "Manipur's chief minister inspected Myanmar border fencing in Churachandpur",
+        "quote": "Manipur Chief Minister Inspects Myanmar Border Fencing In Churachandpur Amid Kuki-Zo Protest"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kuki-Zo protests in Manipur have centered on killings and displacement since 2023, with demands including an NRC and ending the SoO pact.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

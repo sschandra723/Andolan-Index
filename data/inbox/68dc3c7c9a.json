@@ -1,0 +1,58 @@
+{
+  "id": "68dc3c7c9a",
+  "url": "https://www.hindustantimes.com/india-news/four-firs-filed-over-tribal-protest-violence-in-chhattisgarh-101797519845963.html",
+  "title": "Four FIRs filed over tribal protest violence in Chhattisgarh",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4246,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chhattisgarh police filed four FIRs after tribal protesters allegedly resorted to violence during an assembly gherao on December 15, with 18 people questioned; the Sarva Adivasi Samaj opposed the arrests, stating the government should address their demands instead of increasing resentment.",
+    "facts": [
+      {
+        "claim": "Four FIRs filed by Chhattisgarh police",
+        "quote": "Four first information reports (FIR) were filed by the Chhattisgarh police in connection with the violence during a tribal protest in Raipur on December 15"
+      },
+      {
+        "claim": "18 people being questioned",
+        "quote": "18 people were being questioned in connection with the violence"
+      },
+      {
+        "claim": "Sarva Adivasi Samaj opposed arrests",
+        "quote": "We will oppose them and fight on behalf of the community"
+      },
+      {
+        "claim": "Violence during assembly gherao",
+        "quote": "The violence took place during the assembly gherao call given by the Sarva Adivasi Samaj on December 15"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters in Chhattisgarh conducted an assembly gherao on December 15, leading to violence that resulted in police injuries and damage to government property, prompting police to file four FIRs and question 18 individuals.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

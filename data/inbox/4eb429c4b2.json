@@ -1,0 +1,72 @@
+{
+  "id": "4eb429c4b2",
+  "url": "https://www.greaterkashmir.com/business/enhanced-rail-connectivity-will-strengthen-kashmirs-tourism-economy-kcci-12920154",
+  "title": "Enhanced rail connectivity will strengthen Kashmir’s tourism, economy: KCCI",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3339,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kashmir Chamber of Commerce and Industry welcomed the third Vande Bharat Express service between Jammu Tawi and Srinagar, calling it a boost for tourism and economic growth in Kashmir.",
+    "facts": [
+      {
+        "claim": "Kashmir Chamber of Commerce and Industry welcomed the third Vande Bharat Express service between Jammu Tawi and Srinagar",
+        "quote": "The Kashmir Chamber of Commerce and Industry (KCCI) has welcomed the introduction of the third Vande Bharat Express service between Jammu Tawi and Srinagar, flagged off by Union Railway Minister Ashwini Vaishnaw today, describing it as a significant development for the region’s connectivity, tourism and economic growth."
+      },
+      {
+        "claim": "The additional service would provide greater travel capacity and convenience to residents, tourists, business travellers and pilgrims",
+        "quote": "The Chamber said the additional service, coming in response to growing passenger demand, would provide greater travel capacity and convenience to residents, tourists, business travellers and pilgrims."
+      },
+      {
+        "claim": "Improved rail connectivity could have a positive impact on Kashmir’s tourism industry",
+        "quote": "KCCI observed that improved rail connectivity could have a particularly positive impact on Kashmir’s tourism industry, which has often been constrained by high airfares, especially during peak tourist seasons."
+      },
+      {
+        "claim": "The additional capacity would help accommodate growing demand during holiday periods and peak tourist seasons",
+        "quote": "The additional capacity would also help accommodate growing demand during holiday periods and peak tourist seasons."
+      },
+      {
+        "claim": "Dependable rail connectivity is important for Kashmir due to weather-related disruptions to road and air travel",
+        "quote": "The Chamber said dependable rail connectivity throughout the year assumes particular importance for Kashmir, where weather-related disruptions to road and air travel can affect the movement of tourists and residents."
+      },
+      {
+        "claim": "Improved railway connectivity could reduce logistics and transportation costs for local businesses",
+        "quote": "KCCI highlighted that improved railway connectivity could contribute to reducing logistics and transportation costs for local businesses, traders, manufacturers and horticulturists."
+      },
+      {
+        "claim": "KCCI urged the Union Ministry of Railways to consider introducing a direct Vande Bharat Express service connecting New Delhi with Srinagar",
+        "quote": "The Kashmir Chamber of Commerce and Industry (KCCI) has also urged the Union Ministry of Railways to consider introducing a direct Vande Bharat Express service connecting New Delhi with Srinagar."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “KCCI highlighted that improved railway connectivity could contribute to reducing”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

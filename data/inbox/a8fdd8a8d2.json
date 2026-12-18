@@ -1,0 +1,58 @@
+{
+  "id": "a8fdd8a8d2",
+  "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-police-detain-hundreds-of-students-heading-to-ranchi-for-protests/article71827207.ece",
+  "title": "Jharkhand Police detain hundreds of students heading to Ranchi for protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jharkhand"
+  ],
+  "alternatives": [
+    "jharkhand-exam-protests-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4390,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-exam-protests-2026",
+    "new_movement": null,
+    "summary": "Jharkhand police detained hundreds of students heading to Ranchi for protests against alleged irregularities in state competitive exams after the government canceled 22 exams in August 2026, which were later quashed by the court.",
+    "facts": [
+      {
+        "claim": "Jharkhand police detained hundreds of students heading to Ranchi for protests",
+        "quote": "Jharkhand Police on Thursday (December 17, 2026) stopped protesters and students marching towards the Morabadi ground to take part in the latest round of student protests against alleged irregularities in competitive exams in the State."
+      },
+      {
+        "claim": "The government canceled 22 exams in August 2026",
+        "quote": "Following those protests by the students, Jharkhand Chief Minister Hemant Soren on August 17 had agreed to most of the demands made by students, except the Central Bureau of Investigation (CBI) probe. The State government had cancelled 22 exams over irregularities."
+      },
+      {
+        "claim": "The court quashed the State government decision to cancel the exams",
+        "quote": "Later, the court also quashed the State government decision to cancel the exams."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Students in Jharkhand have been protesting since July 2026 over alleged irregularities in competitive exams, leading to the government canceling 22 exams in August 2026, which were later quashed by the court.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

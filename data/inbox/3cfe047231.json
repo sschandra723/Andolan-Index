@@ -1,0 +1,70 @@
+{
+  "id": "3cfe047231",
+  "url": "https://www.thehindu.com/news/national/karnataka/with-written-assurance-from-minister-government-schools-development-forum-withdraws-protest/article71827813.ece",
+  "title": "With written assurance from Minister, Government Schools Development Forum withdraws protest",
+  "outlet": "The Hindu",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1404,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "karnataka-school-mergers-2026",
+    "new_movement": null,
+    "summary": "The Government Schools Development Forum temporarily withdrew its 21-day protest at Bengaluru's Freedom Park after receiving a written assurance from School Education Minister Madhu Bangarappa that government schools would not be handed over to private entities.",
+    "facts": [
+      {
+        "claim": "The Government Schools Development Forum temporarily withdrew its indefinite protest at Freedom Park in Bengaluru after 21 days",
+        "quote": "The Government Schools Development Forum has temporarily withdrawn its indefinite protest at Freedom Park in Bengaluru after 21 days, following a written assurance from School Education Minister Madhu Bangarappa that government schools would not be handed over to private individuals or institutions."
+      },
+      {
+        "claim": "following a written assurance from School Education Minister Madhu Bangarappa that government schools would not be handed over to private individuals or institutions",
+        "quote": "following a written assurance from School Education Minister Madhu Bangarappa that government schools would not be handed over to private individuals or institutions."
+      },
+      {
+        "claim": "the forum’s two demands",
+        "quote": "a meeting chaired by the School Education Minister had reached a consensus on the forum’s two demands."
+      },
+      {
+        "claim": "One of the demands was that the Chief Minister should announce the comprehensive implementation of the Right to Education (RTE) Act, 2009, in the upcoming State Budget",
+        "quote": "One of the demands was that the Chief Minister should announce the comprehensive implementation of the Right to Education (RTE) Act, 2009, in the upcoming State Budget."
+      },
+      {
+        "claim": "the forum’s other key demand, opposing the handover of government schools to private school managements, corporate entities, or other private organisations, had been addressed during its meeting with the Chief Minister",
+        "quote": "the forum’s other key demand, opposing the handover of government schools to private school managements, corporate entities, or other private organisations, had been addressed during its meeting with the Chief Minister."
+      },
+      {
+        "claim": "The Chief Minister himself gave a definitive clarification that the government would not hand over any government school to private entities",
+        "quote": "The Chief Minister himself gave a definitive clarification that the government would not hand over any government school to private entities."
+      },
+      {
+        "claim": "the agitation would resume if the Department of School Education and Literacy failed to formulate a clear action plan within two months to implement the seven points agreed upon during the discussions",
+        "quote": "However, he warned that the agitation would resume if the Department of School Education and Literacy failed to formulate a clear action plan within two months to implement the seven points agreed upon during the discussions."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Government Schools Development Forum, which has been protesting against the potential privatization of government schools, withdrew its protest after receiving assurances from the School Education Minister and Chief Minister that government schools would not be handed over to private entities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

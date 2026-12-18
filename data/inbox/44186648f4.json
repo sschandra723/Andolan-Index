@@ -1,0 +1,68 @@
+{
+  "id": "44186648f4",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/100-residents-of-andheri-gated-complex-protest-water-shortage-101797447585507.html",
+  "title": "100 residents of Andheri gated complex protest water shortage",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3465,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Nearly 100 residents of a Mumbai gated community protested water shortage after years of complaints, demanding their right to water and a solution to the reduced municipal supply.",
+    "facts": [
+      {
+        "claim": "Nearly 100 residents of Lodha Eternis, most of them women, assembled outside the K-South ward office",
+        "quote": "Nearly 100 residents of Lodha Eternis, most of them women, assembled outside the K-South ward office, holding placards and banners to demand their right to water"
+      },
+      {
+        "claim": "They chanted for over an hour, 'Humko paani kab milega? Abhi milega, abhi milega'; 'Tanker ka bojh hatao, nal mein paani lao'",
+        "quote": "With slogans such as 'Water is our right' and 'Zero KL for four years', they chanted for over an hour, 'Humko paani kab milega? Abhi milega, abhi milega'; 'Tanker ka bojh hatao, nal mein paani lao'."
+      },
+      {
+        "claim": "The society, comprising 12 buildings, 350 flats and 1,300 residents, was first hit by a water shortage in mid-2023",
+        "quote": "The society, comprising 12 buildings, 350 flats and 1,300 residents, was first hit by a water shortage in mid-2023."
+      },
+      {
+        "claim": "Water supply has since reduced to a trickle",
+        "quote": "Water supply has since reduced to a trickle, they said."
+      },
+      {
+        "claim": "Residents require around 20 tankers every day",
+        "quote": "Stanley Quadros, treasurer of the housing society, told HT they require around 20 tankers every day."
+      },
+      {
+        "claim": "The BMC asked residents to initiate the process of applying for a change in their water connection",
+        "quote": "A senior official with the BMC’s hydraulic engineering department said the BMC asked residents to initiate the process of applying for a change in their water connection on Wednesday but would have to work out the funding for the project."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “With slogans such as 'Water is our right' and 'Zero KL for four years', they cha”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

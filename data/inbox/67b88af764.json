@@ -1,0 +1,60 @@
+{
+  "id": "67b88af764",
+  "url": "https://www.hindustantimes.com/india-news/salman-khurshid-invites-sanjay-nishad-to-join-congress-amid-protest-over-sc-status-there-is-room-here-101797495073638.html",
+  "title": "Salman Khurshid invites Nishad Party to join Opposition bloc amid protest over SC status: ‘There is room here’",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Senior Congress leader Salman Khurshid invited Nishad Party to join the Opposition bloc amid protests in Uttar Pradesh over Scheduled Caste status demands for fishing communities, stating there is room for them to move ahead in society if they embrace Congress ideology.",
+    "facts": [
+      {
+        "claim": "Salman Khurshid invited the Nishad Party to join the Opposition bloc amid protests in Uttar Pradesh over Scheduled Caste status demands for fishing communities",
+        "quote": "Senior Congress leader Salman Khurshid on Thursday invited the BJP-led NDA ally Nishad Party to join the Opposition bloc amid protests in Uttar Pradesh."
+      },
+      {
+        "claim": "Salman Khurshid stated there is room for them to move ahead in society if they embrace Congress ideology",
+        "quote": "We can offer them opportunities here as well. There is room here for those who are backward and need to move ahead in society. We are very liberal,"
+      },
+      {
+        "claim": "Nishad Party workers attempted to march towards the Uttar Pradesh Legislative Assembly",
+        "quote": "Nishad Party workers gathered outside party chief and minister Sanjay Nishad's residence on Vikramaditya Marg and attempted to march towards the Uttar Pradesh Legislative Assembly, where the winter session is underway."
+      },
+      {
+        "claim": "Nishad Party seeks Scheduled Caste status for traditional fishing and boatmen communities",
+        "quote": "Sanjay Nishad has been seeking Scheduled Caste (SC) status for traditional fishing and boatmen communities, including Nishad, Kewat, Mallah and Kashyap groups."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Nishad Party, a BJP-led NDA ally in Uttar Pradesh, has been seeking Scheduled Caste status for fishing communities and has been part of the NDA since 2019. The protest has triggered reactions from opposition leaders ahead of the 2027 Uttar Pradesh Assembly elections.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Sanjay Nishad has been seeking Scheduled Caste (SC) status for traditional fishi”"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

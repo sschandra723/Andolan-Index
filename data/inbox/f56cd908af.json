@@ -1,0 +1,54 @@
+{
+  "id": "f56cd908af",
+  "url": "https://www.greaterkashmir.com/education/silent-achievers-with-less-celebrations-government-school-students-shine-in-class-10-exams-12920110",
+  "title": "Silent achievers: With less celebrations, government school students shine in Class 10 exams",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3318,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Government school students in Kashmir achieved high pass rates in Class 10 exams with 81% pass percentage, outperforming private schools' 96% in terms of candidate numbers despite lower pass rates, while receiving less media attention than private school students.",
+    "facts": [
+      {
+        "claim": "government schools pass percentage",
+        "quote": "the pass percentage for government schools was 81 percent, as 51,178 out of 63,186 students who appeared in the examination qualified."
+      },
+      {
+        "claim": "private schools pass percentage",
+        "quote": "the pass percentage for private schools was 96 percent, as 33,180 out of 34,445 students who appeared in the exams qualified."
+      },
+      {
+        "claim": "student performance comparison",
+        "quote": "Government school students, many of them from rural and economically disadvantaged backgrounds showed performance close to that of private school students despite a significantly higher number of candidates."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

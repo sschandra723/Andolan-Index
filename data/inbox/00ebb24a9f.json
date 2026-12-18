@@ -1,0 +1,94 @@
+{
+  "id": "00ebb24a9f",
+  "url": "https://www.thehindu.com/news/national/karnataka/bjp-stages-protest-in-belagavi-against-cong-govt-decision-to-repeal-anti-conversion-law/article71823699.ece",
+  "title": "BJP stages protest in Belagavi against Cong. govt. decision to repeal anti-conversion law",
+  "outlet": "The Hindu",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2359,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BJP staged a protest in Belagavi against the Congress government's decision to repeal the anti-conversion law and modify anti-cow slaughter and public premises laws, demanding the bills be withdrawn and the original laws retained.",
+    "facts": [
+      {
+        "claim": "BJP staged a protest in Belagavi against the Congress government's decision to repeal the anti-conversion law and modify anti-cow slaughter and public premises laws",
+        "quote": "BJP members took out a rally in protest in Belagavi on Wednesday against the State government’s move to repeal the anti-conversion law and to modify the anti-cow slaughter Act and also, the newly introduced public premises law."
+      },
+      {
+        "claim": "They demanded that the three bills be withdrawn and the Anti-Conversion Act and the Anti-Cow Slaughter Act be retained as brought by the erstwhile BJP government",
+        "quote": "They demanded that the three bills be withdrawn and the Anti-Conversion Act and the Anti-Cow Slaughter Act be retained as brought by the erstwhile BJP government."
+      },
+      {
+        "claim": "Activists staged a mock funeral procession for Chief Minister D.K. Shivakumar",
+        "quote": "Activists staged a mock funeral procession for Chief Minister D.K. Shivakumar."
+      },
+      {
+        "claim": "They said that the Congress has insulted the sentiments of Hindus and that the Congress will have to pay a price for this",
+        "quote": "They said that the Congress has insulted the sentiments of Hindus and that the Congress will have to pay a price for this."
+      },
+      {
+        "claim": "The police stopped them when they tried to burn the Chief Minister in an effigy",
+        "quote": "The police stopped them when they tried to burn the Chief Minister in an effigy."
+      },
+      {
+        "claim": "Lok Sabha member Jagadish Shettar said that Mr. Shivakumar is a lair",
+        "quote": "Lok Sabha member Jagadish Shettar said that Mr. Shivakumar is a lair, as he is providing false information to the people of the State about the bills."
+      },
+      {
+        "claim": "The Chief Minister has claimed that India is the fourth biggest beef exporter and that most of the biggest beef exporters are Hindus and Jains",
+        "quote": "The Chief Minister has claimed that India is the fourth biggest beef exporter and that most of the biggest beef exporters are Hindus and Jains."
+      },
+      {
+        "claim": "The Union government took steps to halt beef exports back in 2023. Currently, only the meat of buffaloes is being exported",
+        "quote": "The Union government took steps to halt beef exports back in 2023. Currently, only the meat of buffaloes is being exported."
+      },
+      {
+        "claim": "The Chief Minister claims that the Anti-Cow Slaughter Act was wrong and that he has introduced a Cow Protection Act, instead",
+        "quote": "He claims that the Anti-Cow Slaughter Act was wrong and that he has introduced a Cow Protection Act, instead."
+      },
+      {
+        "claim": "For the sake of his votebank, he has betrayed Gomata",
+        "quote": "For the sake of his votebank, he has betrayed Gomata,"
+      },
+      {
+        "claim": "Mr. Shivakumar, you will be taught a fitting lesson for this betrayal of the people of the State",
+        "quote": "Mr. Shivakumar, you will be taught a fitting lesson for this betrayal of the people of the State."
+      },
+      {
+        "claim": "The laws introduced by the BJP government must not be withdrawn under any circumstances",
+        "quote": "The laws introduced by the BJP government must not be withdrawn under any circumstances,"
+      },
+      {
+        "claim": "BJP district unit president Murughendra Patil, the former MLA Sanjay Patil and other leaders and party workers participated",
+        "quote": "BJP district unit president Murughendra Patil, the former MLA Sanjay Patil and other leaders and party workers participated."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress government in Belagavi repealed anti-conversion law and modified anti-cow slaughter and public premises laws, prompting BJP protest.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "13/13",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

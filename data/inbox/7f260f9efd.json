@@ -1,0 +1,58 @@
+{
+  "id": "7f260f9efd",
+  "url": "https://www.cnbctv18.com/india/india-tops-global-protest-chart-in-2026-with-nearly-24000-demonstrations-report-20056392.htm",
+  "title": "India tops global protest chart in 2026 with nearly 24,000 demonstrations: Report",
+  "outlet": "CNBCTV18",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4191,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India recorded nearly 24,000 public demonstrations in 2026, the highest globally, according to ACLED's Civil Unrest Index, driven by economic distress, unemployment, labour disputes and political issues.",
+    "facts": [
+      {
+        "claim": "India recorded nearly 24,000 public demonstrations in 2026",
+        "quote": "India recorded more public demonstrations than any other country in 2026. The country witnessed nearly 24,000 demonstrations during the year, according to the 2026 Civil Unrest Index released by the Armed Conflict Location and Event Data Project (ACLED)."
+      },
+      {
+        "claim": "The highest number of protests in India in 2026",
+        "quote": "ACLED recorded 23,709 demonstrations in India by mid-October, marking a 13.6% increase compared with the previous year."
+      },
+      {
+        "claim": "Economic distress, unemployment, labour disputes and political issues contributed to nearly 24,000 protests across India in 2026",
+        "quote": "Economic distress, unemployment, labour disputes and political issues contributed to nearly 24,000 protests across India in 2026, the highest number recorded by any country, according to a report."
+      },
+      {
+        "claim": "Punjab recorded the highest number of protests among states",
+        "quote": "According to the ACLED report, covered from December 1, 2025, to November 30, 2026, Punjab recorded the highest number of protests among states and Union Territories, with 2,324 events."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "India recorded nearly 24,000 public demonstrations in 2026, the highest globally, according to ACLED's Civil Unrest Index, driven by economic distress, unemployment, labour disputes and political issues.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

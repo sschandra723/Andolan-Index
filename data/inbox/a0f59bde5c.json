@@ -1,0 +1,108 @@
+{
+  "id": "a0f59bde5c",
+  "url": "https://theshillongtimes.com/2026/12/16/indefinite-strike-revives-gorkhaland-statehood-demand-in-darjeeling-hills/",
+  "title": "Indefinite strike revives Gorkhaland statehood demand in Darjeeling hills",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2579,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "An indefinite strike began in West Bengal's northern hills on Dec 16, reviving demands for a separate Gorkhaland state comprising Darjeeling, Kurseong, and Kalimpong subdivisions. The strike, led by social activist Bikramadi Rai, continues until key political figures commit to a statehood roadmap.",
+    "facts": [
+      {
+        "claim": "An indefinite strike began in the northern hills of West Bengal at 6 a.m. on Wednesday",
+        "quote": "An indefinite strike began in the northern hills of West Bengal at 6 a.m. on Wednesday"
+      },
+      {
+        "claim": "reviving the decades-old demand for a separate Gorkhaland state comprising the hill subdivisions of Darjeeling, Kurseong, and Kalimpong, along with the Terai and Dooars regions in the plains",
+        "quote": "reviving the decades-old demand for a separate Gorkhaland state comprising the hill subdivisions of Darjeeling, Kurseong, and Kalimpong, along with the Terai and Dooars regions in the plains"
+      },
+      {
+        "claim": "The strike call was given by the hill-based Gorkhaland Naulo Sangharsh Samiti, headed by social activist Bikramadi Rai",
+        "quote": "The strike call was given by the hill-based Gorkhaland Naulo Sangharsh Samiti, headed by social activist Bikramadi Rai"
+      },
+      {
+        "claim": "Bikramadi Rai is already on a fast-unto-death agitation demanding statehood",
+        "quote": "who is already on a fast-unto-death agitation demanding statehood"
+      },
+      {
+        "claim": "The indefinite strike has been opposed by the Bharatiya Janata Party (BJP) and the Indian Gorkha Janshakti Front (IGJF)",
+        "quote": "The indefinite strike has been opposed by the Bharatiya Janata Party (BJP) and the Indian Gorkha Janshakti Front (IGJF)"
+      },
+      {
+        "claim": "three other prominent hill-based political outfits, the Gorkha Janmukti Morcha (GJM), the Gorkha National Liberation Front (GNLF), and the Bharatiya Gorkha Prajatantrik Morcha (BGPM), have maintained silence on the issue",
+        "quote": "three other prominent hill-based political outfits, the Gorkha Janmukti Morcha (GJM), the Gorkha National Liberation Front (GNLF), and the Bharatiya Gorkha Prajatantrik Morcha (BGPM), have maintained silence on the issue"
+      },
+      {
+        "claim": "Speaking to the media on Wednesday morning, Rai said the agitation would continue until the Darjeeling Lok Sabha MP, five Gorkha MLAs in the West Bengal Assembly, and the state BJP leadership came forward with a clear roadmap for the formation of a separate Gorkhaland state",
+        "quote": "Speaking to the media on Wednesday morning, Rai said the agitation would continue until the Darjeeling Lok Sabha MP, five Gorkha MLAs in the West Bengal Assembly, and the state BJP leadership came forward with a clear roadmap for the formation of a separate Gorkhaland state"
+      },
+      {
+        "claim": "Kurseong BJP MLA Sonum Lama said his party was completely opposed to the strike and appealed to residents of the hills not to support the shutdown",
+        "quote": "Kurseong BJP MLA Sonum Lama said his party was completely opposed to the strike and appealed to residents of the hills not to support the shutdown"
+      },
+      {
+        "claim": "He urged people to cooperate in maintaining normalcy. 'This strike call is intended to mislead people and incite unrest in the hills again,' Lama said",
+        "quote": "He urged people to cooperate in maintaining normalcy. 'This strike call is intended to mislead people and incite unrest in the hills again,' Lama said"
+      },
+      {
+        "claim": "Darjeeling BJP MLA Raju Bista said he respected the sentiments of the people in the hills but did not support an indefinite strike of this nature",
+        "quote": "Darjeeling BJP MLA Raju Bista said he respected the sentiments of the people in the hills but did not support an indefinite strike of this nature"
+      },
+      {
+        "claim": "A strike can never bring out any solution,",
+        "quote": "A strike can never bring out any solution,"
+      },
+      {
+        "claim": "The strike had a mixed impact across the hills during the morning hours. While some shops remained closed in the Kalimpong and Kurseong subdivisions, vehicular movement was largely normal",
+        "quote": "The strike had a mixed impact across the hills during the morning hours. While some shops remained closed in the Kalimpong and Kurseong subdivisions, vehicular movement was largely normal"
+      },
+      {
+        "claim": "However, the number of passenger vehicles travelling from the plains to the hills witnessed a noticeable decline after the strike began",
+        "quote": "However, the number of passenger vehicles travelling from the plains to the hills witnessed a noticeable decline after the strike began"
+      },
+      {
+        "claim": "No incidents of violence, tension or attempts to forcibly enforce the strike were reported during the morning hours",
+        "quote": "No incidents of violence, tension or attempts to forcibly enforce the strike were reported during the morning hours"
+      },
+      {
+        "claim": "The police administration remained on alert and maintained close surveillance to prevent any untoward incident",
+        "quote": "The police administration remained on alert and maintained close surveillance to prevent any untoward incident"
+      },
+      {
+        "claim": "Meanwhile, a Public Interest Litigation (PIL) was filed before a Division Bench of the Calcutta High Court, comprising Chief Justice Ravindra Vithalrao Ghuge and Justice Om Narayan Rai, seeking judicial intervention to end the indefinite strike in the hills",
+        "quote": "Meanwhile, a Public Interest Litigation (PIL) was filed before a Division Bench of the Calcutta High Court, comprising Chief Justice Ravindra Vithalrao Ghuge and Justice Om Narayan Rai, seeking judicial intervention to end the indefinite strike in the hills"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Gorkhaland movement seeks a separate state for the hill subdivisions of Darjeeling, Kurseong, and Kalimpong, which have historically been part of West Bengal but have cultural and linguistic ties to Nepal.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "15/16",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He urged people to cooperate in maintaining normalcy. 'This strike call is inten”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

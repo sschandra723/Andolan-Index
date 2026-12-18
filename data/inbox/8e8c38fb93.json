@@ -1,0 +1,62 @@
+{
+  "id": "8e8c38fb93",
+  "url": "https://www.news9live.com/india/chaos-at-chhattisgarh-assembly-sarva-adivasi-samaj-protesters-breach-security-vandalise-premises-3033291",
+  "title": "Chaos at Chhattisgarh Assembly: Sarva Adivasi Samaj protesters breach security, vandalise premises",
+  "outlet": "News9Live",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2412,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Sarva Adivasi Samaj protesters breached security and vandalised Chhattisgarh Legislative Assembly premises during a protest over 15 demands, causing injuries to officials and police.",
+    "facts": [
+      {
+        "claim": "Sarva Adivasi Samaj protesters breached security and vandalised the Chhattisgarh Legislative Assembly premises",
+        "quote": "Workers of the Sarva Adivasi Samaj breached security and vandalised the Chhattisgarh Legislative Assembly premises during a protest over various pending demands, sparking major uproar in the state."
+      },
+      {
+        "claim": "The agitation, organised to press for a 15-point charter of demands",
+        "quote": "The agitation, organised to press for a 15-point charter of demands, escalated sharply when protesters marching to Gherao the Vidhan Sabha, forced their way inside the building."
+      },
+      {
+        "claim": "Protesters allege firing, warn of nationwide agitation",
+        "quote": "During the chaos, demonstrators also alleged that police opened fire on the crowd—a claim that has not been independently verified."
+      },
+      {
+        "claim": "Several senior government and police officials were caught in the violence and sustained injuries, with some suffering severe head wounds",
+        "quote": "Several senior government and police officials were caught in the violence and sustained injuries, with some suffering severe head wounds."
+      },
+      {
+        "claim": "Chhattisgarh’s Intelligence Chief was also injured during the ruckus",
+        "quote": "Reports indicate that Chhattisgarh’s Intelligence Chief was also injured during the ruckus."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Sarva Adivasi Samaj is an organisation that represents tribal communities in Chhattisgarh. They have been demanding 15 points related to tribal rights and welfare, including land rights and better representation in government.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

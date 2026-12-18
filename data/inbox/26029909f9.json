@@ -1,0 +1,62 @@
+{
+  "id": "26029909f9",
+  "url": "https://www.indianewsnetwork.com/en/rahul-gandhi-labels-chhattisgarh-cm-coward-over-adivasi-protest-response-20261217",
+  "title": "Rahul Gandhi Labels Chhattisgarh CM 'Coward' Over Adivasi Protest Response",
+  "outlet": "India News Network",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2765,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Rahul Gandhi criticized Chhattisgarh CM for calling tribal protesters 'dimagi Naxals' after they broke into the state assembly, demanding tribal rights restoration and opposing the Uniform Civil Code.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi criticized Chhattisgarh CM for calling tribal protesters 'dimagi Naxals'",
+        "quote": "Rahul Gandhi, the leader of the opposition in the Lok Sabha, has criticised Chhattisgarh Chief Minister Vishnu Deo Sai for describing hundreds of tribal protesters as 'dimagi Naxals' after the chief minister left the state legislature on Tuesday."
+      },
+      {
+        "claim": "protesters broke into the state assembly",
+        "quote": "protesters from the Sarva Adivasi Samaj broke into the Chhattisgarh Legislative Assembly in Nava Raipur, Raipur district"
+      },
+      {
+        "claim": "protesters demanded restoration of tribal seats and opposed the Uniform Civil Code",
+        "quote": "The protesters' rally on December 15 was organised to demand a permanent legal solution to restore 32 percent reservation for Scheduled Tribes in Chhattisgarh, to retain the old name of the Tribal Welfare Department, and to oppose the imposition of the Uniform Civil Code in the state."
+      },
+      {
+        "claim": "Gandhi said CM did not use the term while inside assembly",
+        "quote": "'As long as the chief minister was inside the assembly, he did not call the Adivasis dimagi Naxals but after fleeing in a car, he called the Adivasis dimagi Naxals,' Gandhi said."
+      },
+      {
+        "claim": "Gandhi supported protesters' demand",
+        "quote": "Gandhi said that he supported the protesters' demand and accused the BJP government of taking away the land, forests, and water rights of the Adivasi community."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Chhattisgarh's tribal community has been protesting for tribal rights restoration and opposing the Uniform Civil Code since December 15, 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

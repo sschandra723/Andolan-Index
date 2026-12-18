@@ -1,0 +1,94 @@
+{
+  "id": "ced43675d4",
+  "url": "https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-vandalism-18-suspects-detained-four-firs-registered/articleshow/136827600.cms",
+  "title": "Chhattisgarh assembly vandalism: 18 suspects detained; four FIRs registered",
+  "outlet": "Times of India",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2177,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chhattisgarh police detained 18 suspects for vandalizing the state assembly on December 15, following protests by tribal group Sarva Adivasi Samaj demanding PESA, FRA implementation, and tribal land rights.",
+    "facts": [
+      {
+        "claim": "Chhattisgarh police detained 18 suspects for questioning in connection with the storming and vandalism of the Chhattisgarh assembly on December 15",
+        "quote": "Chhattisgarh police on Thursday detained 18 suspects for questioning in connection with the storming and vandalism of the Chhattisgarh assembly on December 15."
+      },
+      {
+        "claim": "The organisation is Sarva Adivasi Samaj",
+        "quote": "Members of the tribal organisation Sarva Adivasi Samaj had stormed the assembly premises during the winter session on Tuesday"
+      },
+      {
+        "claim": "The protesters demanded the effective implementation of the Panchayats (Extension to Scheduled Areas) Act (PESA) and the Forest Rights Act (FRA)",
+        "quote": "The protesters were demanding the effective implementation of the Panchayats (Extension to Scheduled Areas) Act (PESA) and the Forest Rights Act (FRA)"
+      },
+      {
+        "claim": "The protesters also demanded a time-bound plan for the return of people displaced during Salwa Judum and legislation to protect tribal land rights",
+        "quote": "The protesters were demanding the effective implementation of the Panchayats (Extension to Scheduled Areas) Act (PESA) and the Forest Rights Act (FRA), along with a time-bound plan for the return of people displaced during Salwa Judum and legislation to protect tribal land rights."
+      },
+      {
+        "claim": "The organisation is also opposing the implementation of a Uniform Civil Code (UCC) in Chhattisgarh",
+        "quote": "The organisation is also opposing the implementation of a Uniform Civil Code (UCC) in Chhattisgarh"
+      },
+      {
+        "claim": "The organisation sought assured permanent participation of local tribal communities in industries operating in Scheduled Areas",
+        "quote": "and seeking assured permanent participation of local tribal communities in industries operating in Scheduled Areas."
+      },
+      {
+        "claim": "The organisation demanded 32% reservation for Scheduled Tribes",
+        "quote": "Its demands include a permanent settlement on 32% reservation for Scheduled Tribes"
+      },
+      {
+        "claim": "The organisation demanded stronger safeguards for tribal land",
+        "quote": "and stronger safeguards for tribal land."
+      },
+      {
+        "claim": "The protest was the third phase of an agitation launched on December 1 over a 15-point charter of demands",
+        "quote": "Tuesday's protest was the third phase of an agitation launched on December 1 over a 15-point charter of demands."
+      },
+      {
+        "claim": "The organisation had earlier announced a gherao of the assembly",
+        "quote": "The organisation had earlier announced a gherao of the assembly."
+      },
+      {
+        "claim": "Deputy chief minister Vijay Sharma condemned the vandalism, calling it a 'cowardly act' by those opposed to the state's development",
+        "quote": "Deputy chief minister Vijay Sharma had condemned the vandalism, calling it a \"cowardly act\" by those opposed to the state's development."
+      },
+      {
+        "claim": "Sharma alleged that people troubled by the government's efforts to eliminate Maoism were orchestrating such incidents",
+        "quote": "He alleged that people troubled by the government's efforts to eliminate Maoism were orchestrating such incidents."
+      },
+      {
+        "claim": "Sharma said the state government had made it clear that tribal communities would remain outside the purview of the UCC",
+        "quote": "Sharma also said the state government had made it clear that tribal communities would remain outside the purview of the UCC."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal group Sarva Adivasi Samaj stormed Chhattisgarh assembly demanding PESA, FRA implementation, tribal land rights, and 32% reservation for Scheduled Tribes.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "13/13",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

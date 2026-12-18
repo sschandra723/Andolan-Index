@@ -1,0 +1,74 @@
+{
+  "id": "ee353ba95c",
+  "url": "https://nenow.in/north-east-news/meghalaya/meghalaya-government-rules-out-scrapping-or-shifting-ropeway-project-offers-fresh-talks-with-protesters.html",
+  "title": "Meghalaya: Government rules out scrapping or shifting ropeway project, offers fresh talks with protesters",
+  "outlet": "Northeast Now",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "ropeway"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3150,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "shillong-ropeway-2026",
+    "new_movement": null,
+    "summary": "Meghalaya government says Shillong Ropeway Project will not be scrapped or moved despite protests, citing lack of evidence on water impact, but remains open to talks with protesters.",
+    "facts": [
+      {
+        "claim": "Meghalaya government ruled out scrapping or relocating the Rs 151-crore Shillong Ropeway Project",
+        "quote": "The Meghalaya government has ruled out scrapping or relocating the Rs 151-crore Shillong Ropeway Project despite ongoing protests"
+      },
+      {
+        "claim": "Government says any change in proposed site would require clear evidence of adverse impact on local water sources",
+        "quote": "Guwahati: The Meghalaya government has ruled out scrapping or relocating the Rs 151-crore Shillong Ropeway Project despite ongoing protests, maintaining that any change in the proposed site would require clear evidence of an adverse impact on local water sources."
+      },
+      {
+        "claim": "Cabinet Minister Wailadmiki Shylla said government invested considerable time and resources in project",
+        "quote": "Meghalaya Democratic Alliance (MDA) spokesperson and Cabinet Minister Wailadmiki Shylla said on Wednesday that the government had invested considerable time and resources in taking the project forward"
+      },
+      {
+        "claim": "Government secured agreements, MoUs and NOCs from stakeholders during 3-year preparation",
+        "quote": "Shylla pointed out that the project had taken around three years of preparation, during which the government secured agreements, memorandums of understanding (MoUs) and No Objection Certificates (NOCs) from relevant stakeholders."
+      },
+      {
+        "claim": "President Droupadi Murmu laid foundation stone for project on January 16, 2024",
+        "quote": "He said President Droupadi Murmu had laid the foundation stone for the project on January 16, 2024"
+      },
+      {
+        "claim": "Government remains open to further discussions with Joint Action Committee",
+        "quote": "Despite maintaining its position on the project, Shylla said the government remained willing to hold further discussions with the Joint Action Committee (JAC), which is leading the opposition to the ropeway project."
+      },
+      {
+        "claim": "Anita Kharmawphlang completed 10 days of hunger strike",
+        "quote": "Anita Kharmawphlang has completed 10 days of hunger strike, according to the supplied information, with the Health Department monitoring her vital signs."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Meghalaya government maintains Shillong Ropeway Project will proceed despite protests, citing lack of water impact evidence, but remains open to talks with protesters.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He said President Droupadi Murmu had laid the foundation stone for the project o”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

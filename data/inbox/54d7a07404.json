@@ -1,0 +1,70 @@
+{
+  "id": "54d7a07404",
+  "url": "https://www.sentinelassam.com/cities/guwahati-city/youth-stages-tower-protest-in-guwahati-demands-action-on-morigaon-issues",
+  "title": "Youth Stages Tower Protest in Guwahati, Demands Action on Morigaon Issues",
+  "outlet": "The Sentinel",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1224,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A youth from Morigaon district climbed a mobile tower in Guwahati demanding government action on road infrastructure and the imprisonment of 31 alleged corrupt Motor Vehicle Inspectors.",
+    "facts": [
+      {
+        "claim": "A youth from Morigaon district staged an unusual protest by climbing a mobile tower atop Mega Plaza in Christian Basti, Guwahati, demanding government intervention over several long-pending issues.",
+        "quote": "A youth from Morigaon district staged an unusual protest by climbing a mobile tower atop Mega Plaza in Christian Basti, Guwahati, demanding government intervention over several long-pending issues."
+      },
+      {
+        "claim": "The protester, identified as Biswajit Nath, had reportedly raised concerns about various problems affecting Morigaon district and its Assembly constituency for a considerable period.",
+        "quote": "The protester, identified as Biswajit Nath, had reportedly raised concerns about various problems affecting Morigaon district and its Assembly constituency for a considerable period."
+      },
+      {
+        "claim": "Nath took the step after alleging that the government had ignored his demands despite repeated protests.",
+        "quote": "Nath took the step after alleging that the government had ignored his demands despite repeated protests."
+      },
+      {
+        "claim": "His demands included improvements to road infrastructure across Morigaon district and its Assembly constituency to ensure better connectivity.",
+        "quote": "His demands included improvements to road infrastructure across Morigaon district and its Assembly constituency to ensure better connectivity."
+      },
+      {
+        "claim": "He also demanded the imprisonment of 31 Motor Vehicle Inspectors (MVIs), whom he accused of corruption, along with the concerned District Transport Officers (DTOs).",
+        "quote": "He also demanded the imprisonment of 31 Motor Vehicle Inspectors (MVIs), whom he accused of corruption, along with the concerned District Transport Officers (DTOs)."
+      },
+      {
+        "claim": "The allegations have not been independently verified.",
+        "quote": "The allegations have not been independently verified."
+      },
+      {
+        "claim": "Additionally, Nath called for strict action against those allegedly involved in theft and illegal business activities inside prisons across Assam.",
+        "quote": "Additionally, Nath called for strict action against those allegedly involved in theft and illegal business activities inside prisons across Assam."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "aca565bd6b",
+  "url": "https://www.indiatoday.in/india/story/28000-apply-for-900-jharkhand-home-guard-posts-2600-forms-rejected-protests-erupt-3062149-2026-12-16",
+  "title": "28,000 apply for 900 posts in Jharkhand, 2,600 forms rejected; protests erupt",
+  "outlet": "India Today",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jharkhand"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1551,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-108-ambulance-2026",
+    "new_movement": null,
+    "summary": "Over 26,000 candidates applied for 900 Home Guard posts in Jharkhand's Garhwa district, but 2,600 were rejected despite meeting eligibility criteria, sparking protests against the district administration.",
+    "facts": [
+      {
+        "claim": "28,000 apply for 900 posts in Jharkhand",
+        "quote": "A recruitment drive for 900 Home Guard positions in Jharkhand's Garhwa district has drawn around 28,000 applicants"
+      },
+      {
+        "claim": "2,600 forms rejected",
+        "quote": "the rejection of nearly 2,600 applications"
+      },
+      {
+        "claim": "protests erupt",
+        "quote": "protests erupt"
+      },
+      {
+        "claim": "candidates approached district administration",
+        "quote": "Nearly 2,600 rejected Home Guard applicants approached the Garhwa administration over their exclusion"
+      },
+      {
+        "claim": "candidates claimed they followed all rules",
+        "quote": "They claimed they had followed all the stipulated rules and submitted the required documents but were still declared ineligible"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Jharkhand's Home Guard recruitment process has faced significant public backlash over perceived unfair rejections, leading to protests by applicants who believe they were wrongly excluded despite meeting eligibility criteria.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "number 26000 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

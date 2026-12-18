@@ -1,0 +1,52 @@
+{
+  "id": "25841483c5",
+  "url": "https://www.ndtv.com/india-news/jharkhand-students-to-launch-indefinite-protest-from-tomorrow-over-recruitment-exams-12473718",
+  "title": "Jharkhand Students To Launch Indefinite Protest From Tomorrow Over Recruitment Exams",
+  "outlet": "NDTV",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": "jharkhand-exam-protests-2026",
+  "score": 2.0,
+  "matched": [
+    "=JPSC",
+    "=JSSC"
+  ],
+  "alternatives": [
+    "jharkhand-108-ambulance-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-exam-protests-2026",
+    "new_movement": null,
+    "summary": "Jharkhand students plan to launch an indefinite protest starting tomorrow against recruitment exams.",
+    "facts": [
+      {
+        "claim": "Jharkhand students plan to launch an indefinite protest starting tomorrow",
+        "quote": "Jharkhand Students To Launch Indefinite Protest From Tomorrow Over Recruitment Exams"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

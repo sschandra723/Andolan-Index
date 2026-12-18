@@ -1,0 +1,66 @@
+{
+  "id": "2613c225db",
+  "url": "https://www.greaterkashmir.com/national/bengal-mine-blast-2-officials-of-private-firm-arrested-for-negligence-51-feared-trapped-12909867",
+  "title": "Bengal mine blast: 2 officials of private firm arrested for negligence, 51 feared trapped",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jharkhand"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2472,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Police arrested two private coal mine officials in West Bengal for negligence after a blast trapped 51 workers, with 2 dead and rescue efforts ongoing.",
+    "facts": [
+      {
+        "claim": "Police arrested two officials of a private company operating a coal mine in West Bengal’s Paschim Bardhaman district in connection with the explosion that killed two workers and left 51 others trapped",
+        "quote": "Asansol, Dec 14: Police have arrested two officials of a private company operating a coal mine in West Bengal’s Paschim Bardhaman district in connection with the explosion that killed two workers and left 51 others trapped, officials said on Monday."
+      },
+      {
+        "claim": "The two officials were arrested by Kulti police on charges of negligence, while the company’s owner, Alok Agarwal, is yet to be apprehended",
+        "quote": "The two officials were arrested by Kulti police on charges of negligence, while the company’s owner, Alok Agarwal, is yet to be apprehended, they said."
+      },
+      {
+        "claim": "According to ECL officials, a total of 58 workers had entered the mine on Sunday afternoon. Of them, 13 were from West Bengal, while the others hailed from Jharkhand, Maharashtra and several other states. Two workers have been confirmed dead, though their identities are yet to be ascertained.",
+        "quote": "According to ECL officials, a total of 58 workers had entered the mine on Sunday afternoon. Of them, 13 were from West Bengal, while the others hailed from Jharkhand, Maharashtra and several other states. Two workers have been confirmed dead, though their identities are yet to be ascertained."
+      },
+      {
+        "claim": "State minister Ajay Kumar Poddar said 51 people remained trapped inside the mine. He said 29 workers from Jharkhand, 13 from West Bengal, six each from Madhya Pradesh and Chhattisgarh, and one each from Odisha and Bihar were inside the mine when the explosion took place.",
+        "quote": "State minister Ajay Kumar Poddar said 51 people remained trapped inside the mine. He said 29 workers from Jharkhand, 13 from West Bengal, six each from Madhya Pradesh and Chhattisgarh, and one each from Odisha and Bihar were inside the mine when the explosion took place."
+      },
+      {
+        "claim": "ECL chairman-cum-managing director Satish Jha also said 56 people were inside the mine when the explosion occurred.",
+        "quote": "ECL chairman-cum-managing director Satish Jha also said 56 people were inside the mine when the explosion occurred."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "A coal mine explosion in West Bengal's Paschim Bardhaman district killed two workers and trapped 51 others, prompting rescue operations and arrests of officials.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "number 2 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

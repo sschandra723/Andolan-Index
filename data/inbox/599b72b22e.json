@@ -1,0 +1,54 @@
+{
+  "id": "599b72b22e",
+  "url": "https://www.indiatoday.in/india/story/tear-gas-fired-as-adivasi-protesters-vandalise-chhattisgarh-assembly-during-march-over-various-demands-3061752-2026-12-15",
+  "title": "Tribal protesters storm Chhattisgarh Assembly over demands linked to quota, land",
+  "outlet": "India Today",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4324,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters under Sarva Adivasi Samaj stormed Chhattisgarh Legislative Assembly, vandalizing parts of the building and demanding 32% ST quota, separate tribal religion code in census, and other tribal rights.",
+    "facts": [
+      {
+        "claim": "Tribal protesters under Sarva Adivasi Samaj stormed Chhattisgarh Legislative Assembly",
+        "quote": "In an unprecedented security breach, hundreds of tribal protesters under the banner of Sarva Adivasi Samaj stormed the Chhattisgarh Legislative Assembly premises in Raipur on Tuesday"
+      },
+      {
+        "claim": "vandalizing parts of the building and demanding 32% ST quota, separate tribal religion code in census",
+        "quote": "The 15-point charter submitted by Sarva Adivasi Samaj seeks the restoration of 32 per cent reservation for Scheduled Tribes in government recruitment and promotions, along with a separate recruitment policy to ensure employment opportunities for local people in Fifth Schedule areas."
+      },
+      {
+        "claim": "and other tribal rights",
+        "quote": "The protesters have also sought the release of innocent Adivasis lodged in jails in Naxal-related cases, protection of indigenous languages, customs and traditions, and an end to privatisation in education, healthcare, mining, forests and public services."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters under Sarva Adivasi Samaj stormed Chhattisgarh Legislative Assembly, demanding 32% ST quota, separate tribal religion code in census, and other tribal rights.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

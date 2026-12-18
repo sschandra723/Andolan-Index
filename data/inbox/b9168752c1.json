@@ -1,0 +1,60 @@
+{
+  "id": "b9168752c1",
+  "url": "https://factly.in/unrelated-video-from-manchester-england-shared-as-canadian-police-arrest-man-who-waved-khalistani-flag-during-pm-modis-address-in-toronto/",
+  "title": "Unrelated video from Manchester, England, shared as Canadian police arrest man who waved Khalistani flag during PM Modi’s address in Toronto",
+  "outlet": "Factly",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2943,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A video shared online claims Canadian police arrested a man waving a Khalistani flag during PM Modi's Toronto speech, but the video shows a Sikh man being arrested by Greater Manchester Police in England in November 2026, predating the Toronto incident.",
+    "facts": [
+      {
+        "claim": "The video shows Canadian police arresting a man for waving a Khalistani flag during PM Modi’s address in Toronto in December 2026.",
+        "quote": "Claim: The video shows Canadian police arresting a man for waving a Khalistani flag during PM Modi’s address in Toronto in December 2026."
+      },
+      {
+        "claim": "The video predates the incident involving a man waving a Khalistani flag during PM Modi’s address in Toronto in December 2026.",
+        "quote": "Fact: The video predates the incident involving a man waving a Khalistani flag during PM Modi’s address in Toronto in December 2026."
+      },
+      {
+        "claim": "It shows a Sikh man being arrested by Greater Manchester Police in Manchester, England.",
+        "quote": "It shows a Sikh man being arrested by Greater Manchester Police in Manchester, England."
+      },
+      {
+        "claim": "The video was shared on social media in November 2026.",
+        "quote": "We then conducted a reverse image search of keyframes from the viral video, which led us to several social media posts (here, here) dated 18 November 2026 featuring the same visuals, confirming that the video predates the incident and is unrelated to the man waving a Khalistani flag during PM Modi’s December 2026 address in Toronto."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “We then conducted a reverse image search of keyframes from the viral video, whic”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "7f62059026",
+  "url": "https://www.thehindu.com/news/national/karnataka/bjp-stages-protest-with-cattle-against-four-bills-in-shivamogga/article71826939.ece",
+  "title": "BJP stages protest with cattle against four Bills in Shivamogga",
+  "outlet": "The Hindu",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1705,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BJP in Shivamogga staged a protest against four Karnataka state bills, including one repealing a cow protection law enacted during BJP rule, by offering puja to cattle and submitting a memorandum to the Governor.",
+    "facts": [
+      {
+        "claim": "BJP in Shivamogga staged a protest against four Karnataka state bills",
+        "quote": "The Shivamogga district unit of the Bharatiya Janata Party (BJP) on Thursday staged a protest condemning the four Bills passed by the State Legislature during the Winter Session in Belagavi"
+      },
+      {
+        "claim": "including one repealing a cow protection law enacted during BJP rule",
+        "quote": "the new Bill passed by the State Legislature in the Winter Session would allow slaughter. Similarly, the government has repealed the law that prevented forced religious conversions"
+      },
+      {
+        "claim": "by offering puja to cattle and submitting a memorandum to the Governor",
+        "quote": "Leaders of the party began the protest by offering puja to the cows. The cows were covered with banners carrying slogans highlighting the party’s views on the new Bills. Shivamogga MP B.Y. Raghavendra, addressing the gathering, said the Congress government had passed the Bills with the intention of appeasing a particular community for votes."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP in Shivamogga staged a protest against four Karnataka state bills, including one repealing a cow protection law enacted during BJP rule, by offering puja to cattle and submitting a memorandum to the Governor.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

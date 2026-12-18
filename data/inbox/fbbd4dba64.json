@@ -1,0 +1,56 @@
+{
+  "id": "fbbd4dba64",
+  "url": "https://scroll.in/latest/1097823/rush-hour-bjp-ally-protests-in-uttar-pradesh-ahead-of-polls-bengal-mine-toll-climbs-to-33-and-more",
+  "title": "Rush Hour: BJP ally protests in Uttar Pradesh ahead of polls, Bengal mine toll climbs to 33 and more",
+  "outlet": "Scroll.in",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2771,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "up-nhm-staff-2026",
+    "new_movement": null,
+    "summary": "Uttar Pradesh health workers protested in Lucknow demanding permanent jobs and better terms, clashing with police as they marched toward the state assembly ahead of elections.",
+    "facts": [
+      {
+        "claim": "Uttar Pradesh health workers protested in Lucknow",
+        "quote": "Uttar Pradesh Fisheries Minister and Nishad Party chief Sanjay Nishad joined party workers in a protest in Lucknow to demand Scheduled Caste status for traditional fishing and boatmen communities."
+      },
+      {
+        "claim": "clashing with police",
+        "quote": "The protesters clashed with police as they tried to cross barricades and march toward the Uttar Pradesh Legislative Assembly."
+      },
+      {
+        "claim": "ahead of elections",
+        "quote": "The protests come ahead of the 2027 Uttar Pradesh Assembly elections."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Uttar Pradesh health workers have been demanding permanent jobs and better terms since October 2026, with a hunger strike beginning on 12 October.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "43cbc91a08",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/ppsc-defers-senior-assistant-exam-for-third-time-aspirants-protest-101797450465357.html",
+  "title": "PPSC defers senior assistant exam for third time, aspirants protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3247,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "panjab-university-staff-2026",
+    "new_movement": null,
+    "summary": "Punjab Public Service Commission defers senior assistant exam for third time, leaving 15,000 aspirants waiting five years for written test.",
+    "facts": [
+      {
+        "claim": "PPSC defers senior assistant exam for third time",
+        "quote": "The Punjab Public Service Commission (PPSC) has deferred the written examination for 198 senior assistant posts advertised in 2022, leaving around 15,000 applicants in the lurch."
+      },
+      {
+        "claim": "Examination scheduled for Jan 17, 2027",
+        "quote": "In its latest notice, dated December 15, the commission said the examination scheduled for January 17, 2027, has been deferred due to administrative reasons."
+      },
+      {
+        "claim": "Third postponement",
+        "quote": "This is the third time that the examination has been postponed."
+      },
+      {
+        "claim": "15,000 applicants",
+        "quote": "leaving around 15,000 applicants in the lurch"
+      },
+      {
+        "claim": "Aspirants protest outside PPSC office",
+        "quote": "The repeated delays prompted aspirants to stage a protest outside the PPSC office in Patiala on Wednesday."
+      },
+      {
+        "claim": "Waiting for five years",
+        "quote": "They said they had been waiting for nearly five years for an examination that the commission had repeatedly failed to conduct."
+      },
+      {
+        "claim": "PPSC commission secretary says one department failed to submit pay-scale details",
+        "quote": "Commission secretary Charanjit Singh said one of the eight departments had not submitted revised pay-scale details in accordance with the government’s notification, which is holding up the process."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab Public Service Commission has postponed senior assistant exam three times since 2022, causing 15,000 aspirants to wait nearly five years for written test.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

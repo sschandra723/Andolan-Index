@@ -1,0 +1,61 @@
+{
+  "id": "2b184de9ca",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-bjp-to-take-up-three-agitations-against-congress-government-in-january/article71828289.ece",
+  "title": "Karnataka: BJP to launch three agitations against Congress government in January",
+  "outlet": "The Hindu",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2247,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "karnataka-price-rise-2026",
+    "new_movement": null,
+    "summary": "The BJP plans three agitations in January targeting Congress government policies in Karnataka, including a Hindu Janajagruti convention in Udupi with over 100,000 participants, a women's convention in Belagavi for women's reservation with over 200,000 attendees, and a convention in Koppal against farmer policies and price rises.",
+    "facts": [
+      {
+        "claim": "The BJP plans three agitations in January targeting Congress government policies in Karnataka",
+        "quote": "Alleging that the Congress government had once again demonstrated its anti-Hindu approach by adopting four controversial Bills at the recent legislature session in Belagavi, the Opposition BJP on Thursday said it would take up three agitations in January to create awareness in this regard, including the Hindu Janajagruti convention in Udupi."
+      },
+      {
+        "claim": "A Hindu Janajagruti convention in Udupi with over 100,000 participants",
+        "quote": "More than one lakh Hindu activists are expected to participate in the Udupi convention."
+      },
+      {
+        "claim": "A women's convention in Belagavi for women's reservation with over 200,000 attendees",
+        "quote": "More than two lakh women are expected to participate and Union Home Minister Amit Shah is likely to attend"
+      },
+      {
+        "claim": "A convention in Koppal against farmer policies and price rises",
+        "quote": "A convention would be organised in Koppal against the Congress government’s alleged anti-farmer policies, price rise, neglect of irrigation projects and discriminatory approach towards the development of North Karnataka in the last week of January"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The BJP is planning three agitations in January targeting Congress government policies in Karnataka, including a Hindu Janajagruti convention in Udupi with over 100,000 participants, a women's convention in Belagavi for women's reservation with over 200,000 attendees, and a convention in Koppal against farmer policies and price rises.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "number 100000 in the summary does not appear in the article",
+        "number 200000 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

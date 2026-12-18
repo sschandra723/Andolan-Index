@@ -1,0 +1,62 @@
+{
+  "id": "4362d6b2f9",
+  "url": "https://theprint.in/india/chhattisgarh-assembly-vandalism-unfortunate-bjp-govt-failed-to-address-protesters-demands-gehlot/3128750/",
+  "title": "Chhattisgarh Assembly vandalism unfortunate, BJP govt failed to address protesters’ demands: Gehlot",
+  "outlet": "ThePrint",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jaipur"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3817,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress leader Ashok Gehlot criticized BJP government for failing to address tribal protesters' demands, which led to vandalism of Chhattisgarh Assembly. He accused the state of gross negligence and called for dialogue on tribal rights.",
+    "facts": [
+      {
+        "claim": "tribal protesters entered Chhattisgarh Assembly",
+        "quote": "Thousands of tribal protesters, under the banner of Sarva Adivasi Samaj, stormed the Chhattisgarh Assembly in Raipur on Tuesday during the winter session, ransacking the building and climbing onto the speaker’s podium to oppose the Uniform Civil Code (UCC), among other things."
+      },
+      {
+        "claim": "Gehlot accused BJP government of failing to address demands",
+        "quote": "Gehlot said, 'Whatever happened in the Chhattisgarh Assembly yesterday was unfortunate. But the biggest question is why such a situation arose in the first place.'"
+      },
+      {
+        "claim": "Sarva Adivasi Samaj had been submitting memorandums since November",
+        "quote": "The Sarva Adivasi Samaj had been submitting memorandums to the chief minister and ministers since November."
+      },
+      {
+        "claim": "Gehlot called for dialogue on tribal rights",
+        "quote": "Gehlot said dialogue, sensitivity and mutual trust should form the basis of the country’s development policy."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters under Sarva Adivasi Samaj stormed Chhattisgarh Assembly in Raipur on December 15, 2026, vandals and demanding opposition to Uniform Civil Code (UCC).",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Gehlot said, 'Whatever happened in the Chhattisgarh Assembly yesterday was unfor”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

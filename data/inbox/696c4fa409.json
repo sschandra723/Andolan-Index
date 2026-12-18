@@ -1,0 +1,81 @@
+{
+  "id": "696c4fa409",
+  "url": "https://www.greaterkashmir.com/jammu/3-women-terror-victims-among-5-nominated-by-lg-sinha-as-jk-mlas-12913048",
+  "title": "3 women terror victims among 5 nominated by LG Sinha as J&K MLAs",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": "jk-statehood-2026",
+  "score": 2.0,
+  "matched": [
+    "National Conference",
+    "Jammu and Kashmir Pradesh Congress"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Lieutenant Governor Manoj Sinha nominated five individuals, including three women terror victims, as J&K MLAs, sparking political backlash from Congress and National Conference over pending court challenges.",
+    "facts": [
+      {
+        "claim": "Lieutenant Governor Manoj Sinha nominated five individuals, including three women terror victims, as Members of Legislative Assembly (MLAs) of Jammu and Kashmir Union Territory",
+        "quote": "Jammu, Dec 15: Lieutenant Governor Manoj Sinha on Tuesday nominated five individuals, including three women terror victims, as Members of Legislative Assembly (MLAs) of Jammu and Kashmir Union Territory."
+      },
+      {
+        "claim": "The nominations were made through three separate notifications issued by J&K Department of Law, Justice and Parliamentary Affairs Commissioner Secretary Achal Sethi, on behalf of the Lieutenant Governor",
+        "quote": "The nominations, aimed at giving representation to women (two), Kashmiri migrants (two including a woman) and displaced persons from Pak occupied Jammu and Kashmir (one), were made through three separate notifications issued by J&K Department of Law, Justice and Parliamentary Affairs Commissioner Secretary Achal Sethi, on behalf of the Lieutenant Governor."
+      },
+      {
+        "claim": "All three women (MLA) nominees are terror victims",
+        "quote": "All three women (MLA) nominees are terror victims."
+      },
+      {
+        "claim": "Neelam Devi, a terror victim from Gundana in Doda district, lost her father, who was a retired army soldier Sheash Ram, in terrorist violence in 1999",
+        "quote": "Neelam Devi, a terror victim from Gundana in Doda district, lost her father, who was a retired army soldier Sheash Ram, in terrorist violence in 1999."
+      },
+      {
+        "claim": "Chiter Rekha Katoch was hardly three years old when terrorists killed her father Mohan Singh Katoch in their village in Doda on Shivratri in 1993 after brutally torturing him",
+        "quote": "Chiter Rekha Katoch was hardly three years old when terrorists killed her father Mohan Singh Katoch in their village in Doda on Shivratri in 1993 after brutally torturing him."
+      },
+      {
+        "claim": "Rechata Tikoo was a small child when terrorists kidnapped her mother, Girija Tikoo, a lab assistant at a school",
+        "quote": "Rechata Tikoo was a small child when terrorists kidnapped her mother, Girija Tikoo, a lab assistant at a school."
+      },
+      {
+        "claim": "Rajinder KaulPremi from Anantnag is also a terror victim",
+        "quote": "Rajinder KaulPremi from Anantnag is also a terror victim."
+      },
+      {
+        "claim": "Sudden move has created a flutter in the J&K politics as the case related to nomination of MLAs is pending before the Jammu and Kashmir High Court",
+        "quote": "Sudden move has created a flutter in the J&K politics as the case related to nomination of MLAs is pending before the Jammu and Kashmir High Court."
+      },
+      {
+        "claim": "Both the Congress and the National Conference have cried foul",
+        "quote": "Both the Congress and the National Conference have cried foul."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Lieutenant Governor's nomination of terror victims as MLAs has triggered legal challenges and political opposition from Congress and National Conference, as the case remains pending in the Jammu and Kashmir High Court.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

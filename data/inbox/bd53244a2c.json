@@ -1,0 +1,54 @@
+{
+  "id": "bd53244a2c",
+  "url": "https://www.greaterkashmir.com/sports/asmita-league-100-girls-take-part-in-kayaking-canoeing-competition-in-srinagar-12913180",
+  "title": "ASMITA League: 100 girls take part in Kayaking, Canoeing Competition in Srinagar",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2038,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The ASMITA League-2026 organized a kayaking and canoeing competition in Srinagar with 100 girls participating, aiming to encourage women's involvement in water sports.",
+    "facts": [
+      {
+        "claim": "100 girls participated in the ASMITA League-2026 kayaking and canoeing competition",
+        "quote": "The event, as per a statement issued witnessed enthusiastic participation of 100 girls"
+      },
+      {
+        "claim": "The ASMITA League is an initiative of the Ministry of Youth Affairs and Sports, Government of India",
+        "quote": "The ASMITA League is an initiative of the Ministry of Youth Affairs and Sports, Government of India, being implemented through the Sports Authority of India (SAI)"
+      },
+      {
+        "claim": "The competition was organized by the Jammu & Kashmir Water Sports Kayaking and Canoeing Association under the supervision of Water Sports Icon Bilquis Mir",
+        "quote": "The Jammu & Kashmir Water Sports Kayaking and Canoeing Association successfully organised the First Round of the ASMITA League-2026 at Pokhribal Water Sports Club, Srinagar, under the supervision of Water Sports Icon Bilquis Mir"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

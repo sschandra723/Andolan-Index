@@ -1,0 +1,66 @@
+{
+  "id": "5e277c5876",
+  "url": "https://www.indiatoday.in/india/south/story/karnataka-congress-protest-drought-relief-pending-central-funds-stepmotherly-treatment-december-18-ptag-3063326-2026-12-17",
+  "title": "Karnataka Congress to protest Centre's 'step-motherly treatment' on December 18",
+  "outlet": "India Today",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4155,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "karnataka-price-rise-2026",
+    "new_movement": null,
+    "summary": "Karnataka Congress plans protest on December 18 over drought relief and pending Central funds, accusing the Centre of 'step-motherly treatment' despite Karnataka contributing second-highest GST.",
+    "facts": [
+      {
+        "claim": "Karnataka Congress will protest in Bengaluru on December 18 over drought relief and pending Central funds",
+        "quote": "Karnataka Congress will protest in Bengaluru on December 18 over drought relief and pending Central funds"
+      },
+      {
+        "claim": "The protest will be held at Freedom Park in Bengaluru",
+        "quote": "The protest will be held at Freedom Park in Bengaluru"
+      },
+      {
+        "claim": "Karnataka is the state that contributes the second-highest GST in the country",
+        "quote": "Karnataka is the state that contributes the second-highest GST in the country"
+      },
+      {
+        "claim": "The Centre is treating Karnataka in a step-motherly manner",
+        "quote": "The Centre is treating Karnataka in a step-motherly manner"
+      },
+      {
+        "claim": "Hariprasad said the party had demanded the release of Rs 22,400 crore in pending grants and a special package of Rs 25,000 crore for drought-hit states in the Union Budget",
+        "quote": "Hariprasad said the party had demanded the release of Rs 22,400 crore in pending grants and a special package of Rs 25,000 crore for drought-hit states in the Union Budget"
+      },
+      {
+        "claim": "The party's other demands include a Rs 26,000-crore package for Bengaluru's infrastructure",
+        "quote": "The party's other demands include a Rs 26,000-crore package for Bengaluru's infrastructure"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka Congress demands immediate release of drought relief funds and infrastructure projects from the Centre, citing the state's fiscal grievances and the Centre's 'step-motherly treatment'.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

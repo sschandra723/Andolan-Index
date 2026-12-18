@@ -1,0 +1,70 @@
+{
+  "id": "e0ca96bd80",
+  "url": "https://www.thehindu.com/news/national/kerala/protests-escalate-in-keralams-kottiyam-over-tar-mixing-plant-residents-allege-corruption-regulatory-negligence/article71817139.ece",
+  "title": "Protests escalate in Keralam’s Kottiyam over tar-mixing plant; residents allege corruption, regulatory negligence",
+  "outlet": "The Hindu",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3465,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents in Kottiyam, Kerala allege a tar-mixing plant operates with official collusion despite causing health emergencies and violating environmental norms, leading to protests over corruption and regulatory negligence.",
+    "facts": [
+      {
+        "claim": "Residents say a tar-mixing plant operates with the tacit support of authorities despite causing repeated public health emergencies",
+        "quote": "Serious allegations of official corruption and regulatory negligence have surfaced in Kottiyam’s Chooralpoyka area, where residents say a tar-mixing plant is operating with the tacit support of authorities despite causing repeated public health emergencies."
+      },
+      {
+        "claim": "The plant is less than 250 meters from a 40-year-old school with nearly a thousand students, an anganwadi, an elderly care home for nuns, and hundreds of residential households",
+        "quote": "Ananthapuri Traders is situated less than 250 meters from a 40-year-old school with nearly a thousand students, an anganwadi, an elderly care home for nuns, and hundreds of residential households."
+      },
+      {
+        "claim": "Central environmental norms strictly mandate a 500-meter buffer zone from populated areas for such units, but the Kerala State Pollution Control Board (PCB) granted operational clearance",
+        "quote": "Although Central environmental norms strictly mandate a 500-meter buffer zone from populated areas for such units, the Kerala State Pollution Control Board (PCB) granted operational clearance to the plant"
+      },
+      {
+        "claim": "Initially cleared to produce just five tonnes daily, the plant now manufactures hundreds of tonnes a day",
+        "quote": "Initially cleared through the State government’s K-SWIFT system to produce just five tonnes daily, the management deceived authorities from the beginning by manufacturing hundreds of tonnes a day."
+      },
+      {
+        "claim": "The PCB increased the plant’s daily production limit to 1,400 tonnes after the plant was found to be operating illegally",
+        "quote": "Rather than penalising the operators for these illegal operations and recurring pollution complaints, the PCB later increased the plant’s daily production limit to a staggering 1,400 tonnes, completely disregarding the safety of the surrounding community"
+      },
+      {
+        "claim": "On June 9, 2026, severe smoke from the plant left around 20 schoolchildren hospitalised with coughing, breathing difficulties, and vomiting",
+        "quote": "On June 9, 2026, severe smoke from the plant left around 20 schoolchildren hospitalised with coughing, breathing difficulties, and vomiting."
+      },
+      {
+        "claim": "On November 18, thick smoke and a pungent odour engulfed the school premises, sending 54 students and some teachers to the hospital with respiratory distress",
+        "quote": "A second major incident occurred on November 18, when thick smoke and a pungent odour engulfed the school premises, sending 54 students and some teachers to the hospital with respiratory distress, eye irritation, headaches, and nausea."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Residents in Kottiyam, Kerala have been protesting a tar-mixing plant that allegedly operates with official collusion, causing repeated health emergencies and violating environmental norms, leading to demands for an independent investigation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

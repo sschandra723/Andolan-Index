@@ -1,0 +1,102 @@
+{
+  "id": "ea3eb8a198",
+  "url": "https://theprint.in/india/aap-bjp-workers-come-face-to-face-in-ludhiana-over-demolition-of-gurdwara-in-gujarat/3126645/",
+  "title": "AAP, BJP workers come face to face in Ludhiana over demolition of gurdwara in Gujarat",
+  "outlet": "ThePrint",
+  "published": "2026-12-14",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3252,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "AAP and BJP workers protested in Ludhiana over alleged demolition of a gurdwara in Gujarat, with both sides shouting slogans near Grain Market and marching to BJP office. Police prevented clashes.",
+    "facts": [
+      {
+        "claim": "AAP and BJP workers came face to face near Grain Market in Ludhiana during a protest over alleged demolition of a gurdwara in Gujarat’s Visanagar",
+        "quote": "Ludhiana, Dec 14 (PTI) Workers of the Aam Aadmi Party and the BJP on Monday came face to face near Grain Market here during a protest over the alleged sacrilege and demolition of a gurdwara in Gujarat’s Visanagar."
+      },
+      {
+        "claim": "The two sides raised slogans against each other for nearly an hour",
+        "quote": "The two sides raised slogans against each other for nearly an hour, creating a highly charged atmosphere in the area."
+      },
+      {
+        "claim": "The demonstration was led by AAP district president Jatinder Singh Khangura",
+        "quote": "The demonstration was led by AAP district president Jatinder Singh Khangura."
+      },
+      {
+        "claim": "A large number of party workers, along with MLAs Kulwant Singh Sidhu, Ashok Parashar Pappi and Daljit Singh Grewal Bhola, Jagraon MLA Sarabjit Kaur Manuke and Mayor Principal Inderjit Kaur, first gathered at Grain Market and then marched towards the BJP office",
+        "quote": "A large number of party workers, along with MLAs Kulwant Singh Sidhu, Ashok Parashar Pappi and Daljit Singh Grewal Bhola, Jagraon MLA Sarabjit Kaur Manuke and Mayor Principal Inderjit Kaur, first gathered at Grain Market and then marched towards the BJP office."
+      },
+      {
+        "claim": "The city police had put up several layers of barricading. However, the protesters managed to push through the barricades and reached the main entrance of the BJP office",
+        "quote": "The city police had put up several layers of barricading. However, the protesters managed to push through the barricades and reached the main entrance of the BJP office"
+      },
+      {
+        "claim": "On the other side, BJP workers had already taken positions on the rooftop of their office. Waving party flags, they too raised slogans against the AAP government",
+        "quote": "On the other side, BJP workers had already taken positions on the rooftop of their office. Waving party flags, they too raised slogans against the AAP government."
+      },
+      {
+        "claim": "The tension escalated further when a group of BJP workers, led by district president Sunil Moudgil, suddenly came out of the office through a side gate",
+        "quote": "The tension escalated further when a group of BJP workers, led by district president Sunil Moudgil, suddenly came out of the office through a side gate."
+      },
+      {
+        "claim": "After about an hour of slogan-shouting and a show of strength from both sides, the AAP protesters dispersed peacefully",
+        "quote": "After about an hour of slogan-shouting and a show of strength from both sides, the AAP protesters dispersed peacefully."
+      },
+      {
+        "claim": "AAP leaders demanded a fair and impartial probe into the Gujarat incident and stern legal action against those responsible",
+        "quote": "Speaking on the occasion, the AAP leaders demanded a fair and impartial probe into the Gujarat incident and stern legal action against those responsible."
+      },
+      {
+        "claim": "They said religious harmony, communal brotherhood and respect for all faiths must be safeguarded at all costs",
+        "quote": "They said religious harmony, communal brotherhood and respect for all faiths must be safeguarded at all costs."
+      },
+      {
+        "claim": "BJP general secretary Rajnesh Dhiman accused AAP of trying to gain political mileage from a sensitive religious issue",
+        "quote": "Reacting to the protest, BJP general secretary Rajnesh Dhiman accused AAP of trying to gain political mileage from a sensitive religious issue."
+      },
+      {
+        "claim": "He claimed that the Gujarat government had acted swiftly after the demolition and that work for the reconstruction of the gurdwara was already in progress",
+        "quote": "He claimed that the Gujarat government had acted swiftly after the demolition and that work for the reconstruction of the gurdwara was already in progress."
+      },
+      {
+        "claim": "Congress leader and former Punjab Chief Minister Amarinder Singh condemned the demolition of the gurdwara in Gujarat, alleging disrespect to the holy Guru Granth Sahib",
+        "quote": "Congress leader and former Punjab Chief Minister Amarinder Singh on Monday condemned the demolition of the gurdwara in Gujarat, alleging disrespect to the holy Guru Granth Sahib."
+      },
+      {
+        "claim": "Demanding strict action against those responsible, he said responsibility must be fixed at the top, as to who ordered the demolition of the gurdwara",
+        "quote": "Demanding strict action against those responsible, he said responsibility must be fixed at the top, as to who ordered the demolition of the gurdwara."
+      },
+      {
+        "claim": "Gujarat Deputy Chief Minister Harsh Sanghavi appeared before the Akal Takht Jathedar in Amritsar and tendered an apology for razing the Sikh shrine and the alleged sacrilege of Guru Granth Sahib in Mehsana district",
+        "quote": "Facing mounting criticism over the demolition of the gurdwara, Gujarat Deputy Chief Minister Harsh Sanghavi on Monday appeared before the Akal Takht Jathedar in Amritsar and tendered an apology for razing the Sikh shrine and the alleged sacrilege of Guru Granth Sahib in Mehsana district."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AAP and BJP workers protested in Ludhiana over alleged demolition of a gurdwara in Gujarat, with both sides shouting slogans near Grain Market and marching to BJP office. Police prevented clashes.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "15/15",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

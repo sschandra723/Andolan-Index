@@ -1,0 +1,58 @@
+{
+  "id": "4fbecf6fc1",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/sanjay-nishad-leads-quota-stir-for-sc-status-but-reaffirms-nda-allegiance-101797520802052.html",
+  "title": "Sanjay Nishad leads quota stir for SC status, but reaffirms NDA allegiance",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "up-nhm-staff-2026",
+    "new_movement": null,
+    "summary": "Uttar Pradesh fisheries minister Sanjay Nishad led a protest march demanding SC status for riverine communities after meeting the chief minister, who reaffirmed NDA allegiance despite police detentions and barricades.",
+    "facts": [
+      {
+        "claim": "Sanjay Nishad led a protest march",
+        "quote": "Uttar Pradesh fisheries minister and NDA ally Nishad Party chief Sanjay Nishad on Thursday created ripples in the state capital by skipping the Cabinet meeting and leading hundreds of supporters in a march towards Vidhan Bhavan over his long-pending demand for Scheduled Caste (SC) status for the Nishad and other riverine communities."
+      },
+      {
+        "claim": "Nishad met the chief minister",
+        "quote": "The protest, marked by minor scuffles and scaling of barricades amid a heavy police presence, came a day after Nishad met chief minister Yogi Adityanath, expressed satisfaction with the discussions and reaffirmed that his party remained with the NDA."
+      },
+      {
+        "claim": "Police detained supporters",
+        "quote": "Some protesters tried to climb the barricades, leading to brief scuffles with personnel and the detention of several supporters."
+      },
+      {
+        "claim": "Nishad vowed to continue the struggle",
+        "quote": "He vowed to continue the struggle even if it cost him his ministerial position or assembly seat, while reiterating his party’s commitment to the NDA."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Nishad Party seeks SC status for riverine communities currently classified as OBCs, aiming for more assembly seats in 2027 elections amid NDA internal dynamics.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

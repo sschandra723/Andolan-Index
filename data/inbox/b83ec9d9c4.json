@@ -1,0 +1,58 @@
+{
+  "id": "b83ec9d9c4",
+  "url": "https://www.thehindu.com/news/national/kerala/clash-rocks-thrissur-corporation-council-mayor-councillors-injured/article71818555.ece",
+  "title": "Clash rocks Thrissur Corporation council; Mayor, councillors injured",
+  "outlet": "The Hindu",
+  "published": "2026-12-15",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3697,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Opposition LDF councillors disrupted a Thrissur Corporation council meeting, injuring Mayor Niji Justin and several councillors, with conflicting accusations of assault between political groups.",
+    "facts": [
+      {
+        "claim": "Opposition LDF councillors disrupted a Thrissur Corporation council meeting",
+        "quote": "A heated protest by Opposition LDF councillors over alleged irregularities in property tax collection plunged the Thrissur Corporation council meeting into chaos on Tuesday, leaving Mayor Niji Justin and several councillors injured and triggering a fierce political war of words among the three fronts."
+      },
+      {
+        "claim": "Mayor Niji Justin and several councillors injured",
+        "quote": "The ensuing scuffle left the Mayor with an injury to her finger. The ruling front councillor Princy Rojan too was injured after falling and hitting her head on the floor. Both were admitted to the Thrissur General Hospital. The Opposition also reported injuries among its members. LDF councillors T.R. Hiran, Lumna Manoj and Dr Keerthana were allegedly injured in the confrontation and admitted to the hospital, according to CPI(M) district committee secretary K.V. Abdul Khader."
+      },
+      {
+        "claim": "Conflicting accusations of assault between political groups",
+        "quote": "Deputy Mayor A. Prasad and Congress leaders accused LDF councillors of attacking the Mayor. The Deputy Mayor alleged that Opposition members stormed the dais and targeted the woman Mayor. He claimed she left the council hall with bleeding injuries and that councillor Princy Rojan was knocked down with a chair."
+      },
+      {
+        "claim": "LDF denies assault charge",
+        "quote": "The LDF councillors denied attacking the Mayor, describing the allegations as fabricated. They maintained that their protest had remained peaceful for nearly an hour and that none of them had approached the Mayor."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

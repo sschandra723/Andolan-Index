@@ -1,0 +1,56 @@
+{
+  "id": "fd3999d1c2",
+  "url": "https://www.deccanherald.com/india/shortest-ever-congress-to-raise-chhattisgarh-protest-ecs-functioning-during-upcoming-winter-session-4259177",
+  "title": "‘Shortest ever’: Congress to raise Chhattisgarh protest, EC’s functioning during upcoming Winter session",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 467,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress plans to protest in Chhattisgarh over the Election Commission's functioning during the upcoming Winter session, with the decision made by their Parliamentary Strategy Group.",
+    "facts": [
+      {
+        "claim": "Congress plans to protest in Chhattisgarh over the Election Commission's functioning during the upcoming Winter session",
+        "quote": "‘Shortest ever’: Congress to raise Chhattisgarh protest, EC’s functioning during upcoming Winter session"
+      },
+      {
+        "claim": "The decision on 'core issues' to be raised during the session was taken at a meeting of Congress Parliamentary Strategy Group headed by Parliamentary Party chairperson Sonia Gandhi",
+        "quote": "The decision on 'core issues' to be raised during the session was taken at a meeting of Congress Parliamentary Strategy Group headed by Parliamentary Party chairperson Sonia Gandhi."
+      },
+      {
+        "claim": "Congress President Mallikarjun Kharge, Congress Parliamentary Party Chairperson Sonia Gandhi, party leader Ambika Soni and others during a Congress Working Committee (CWC) meeting",
+        "quote": "Congress President Mallikarjun Kharge, Congress Parliamentary Party Chairperson Sonia Gandhi, party leader Ambika Soni and others during a Congress Working Committee (CWC) meeting"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress has decided to raise protests in Chhattisgarh regarding the Election Commission's operations during the Winter session of Parliament.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": [
+        "name “Election Commission” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

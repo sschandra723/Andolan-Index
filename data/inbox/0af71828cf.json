@@ -1,0 +1,92 @@
+{
+  "id": "0af71828cf",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/bku-ekta-ugrahan-protests-in-sangrur-against-us-trade-pact-101797278895168.html",
+  "title": "BKU (Ekta Ugrahan) protests in Sangrur against US trade pact",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Bharatiya Kisan Union"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1637,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "farmers-india-us-trade-2026",
+    "new_movement": null,
+    "summary": "The Bharatiya Kisan Union (BKU Ekta Ugrahan) protested in Sangrur against the India-US free trade deal following a call from the Samyukt Kisan Morcha (SKM).",
+    "facts": [
+      {
+        "claim": "The Bharatiya Kisan Union (BKU Ekta Ugrahan) staged a protest outside the administrative complex in Sangrur on Monday against the India–US free trade deal",
+        "quote": "The Bharatiya Kisan Union (BKU Ekta Ugrahan) staged a protest outside the administrative complex in Sangrur on Monday against the India–US free trade deal."
+      },
+      {
+        "claim": "The Bharatiya Kisan Union (BKU Ekta Ugrahan) staged a protest outside the administrative complex in Sangrur on Monday against the India–US free trade deal, following a call from the Samyukt Kisan Morcha (SKM)",
+        "quote": "The Bharatiya Kisan Union (BKU Ekta Ugrahan) staged a protest outside the administrative complex in Sangrur on Monday against the India–US free trade deal, following a call from the Samyukt Kisan Morcha (SKM)."
+      },
+      {
+        "claim": "Addressing the farmers, state president of the organisation Joginder Singh Ugrahan alleged that Prime Minister Narendra Modi has long been implementing pro-imperialist and anti-people policies",
+        "quote": "Addressing the farmers, state president of the organisation Joginder Singh Ugrahan alleged that Prime Minister Narendra Modi has long been implementing pro-imperialist and anti-people policies."
+      },
+      {
+        "claim": "He claimed that all public institutions are being privatised",
+        "quote": "He claimed that all public institutions are being privatised."
+      },
+      {
+        "claim": "He said the PM is now expected to sign a tax-free trade agreement with the United States during his upcoming visit",
+        "quote": "He said the PM is now expected to sign a tax-free trade agreement with the United States during his upcoming visit."
+      },
+      {
+        "claim": "Even before this, the central government had been trying to implement this agreement for a long time but failed due to protests in the country",
+        "quote": "Even before this, the central government had been trying to implement this agreement for a long time but failed due to protests in the country."
+      },
+      {
+        "claim": "If the PM signs this agreement during his US visit, it will prove to be a death warrant for the common man in the country",
+        "quote": "If the PM signs this agreement during his US visit, it will prove to be a death warrant for the common man in the country."
+      },
+      {
+        "claim": "Therefore, the SKM decided to pressure the government to stop this agreement by protesting in front of all deputy commissioners’ offices nationwide",
+        "quote": "Therefore, the SKM decided to pressure the government to stop this agreement by protesting in front of all deputy commissioners’ offices nationwide,"
+      },
+      {
+        "claim": "No vote-seeking party objects to implementing these anti-people agreements",
+        "quote": "No vote-seeking party objects to implementing these anti-people agreements,"
+      },
+      {
+        "claim": "These parties only object until they gain power",
+        "quote": "These parties only object until they gain power."
+      },
+      {
+        "claim": "After gaining power, all political parties implement policies that favour capitalists",
+        "quote": "After gaining power, all political parties implement policies that favour capitalists."
+      },
+      {
+        "claim": "If these anti-people policies are to be stopped and previously implemented ones repealed, the country’s people must participate in large numbers in sit-ins and protests",
+        "quote": "If these anti-people policies are to be stopped and previously implemented ones repealed, the country’s people must participate in large numbers in sit-ins and protests,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The BKU Ekta Ugrahan, a farmer group, protested against the India-US free trade deal following a call from the Samyukt Kisan Morcha (SKM).",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

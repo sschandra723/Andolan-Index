@@ -1,0 +1,66 @@
+{
+  "id": "182f73c2c9",
+  "url": "https://www.thehindu.com/news/cities/bangalore/tribal-communities-in-nagarahole-to-go-on-indefinite-strike-seeking-national-park-declaration-documents/article71826836.ece",
+  "title": "Tribal communities in Nagarahole to go on indefinite strike seeking National Park declaration documents",
+  "outlet": "The Hindu",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3197,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal communities in Nagarahole will start an indefinite strike on December 19, demanding documents related to Nagarahole's declaration as a National Park and Tiger Reserve from 2007 and 2012.",
+    "facts": [
+      {
+        "claim": "Tribal communities in Nagarahole will launch an indefinite strike from December 19",
+        "quote": "Members of the tribal communities in Nagarahole who are part of the Nagarahole Adivasi Jamma Paale Hakku Sthapana Samiti (NAJPHSS) will launch an indefinite strike from December 19, demanding documents pertaining to the declaration of Nagarahole as a National Park and Tiger Reserve, and the notification of its Core/Critical Tiger Habitat (CTH) and buffer zone."
+      },
+      {
+        "claim": "Around 600 people from the tribal communities of approximately 15 villages in Nagarahole are expected to take part in the strike",
+        "quote": "Around 600 people from the tribal communities of approximately 15 villages in Nagarahole are expected to take part in the strike."
+      },
+      {
+        "claim": "The Forest Rights Committees of more than 15 villages have been demanding certified copies of all documents pertaining to the statutory and legal procedures followed in the declaration of Nagarahole as a National Park and Tiger Reserve, and the notification of its CTH in 2007 and buffer zone in 2012",
+        "quote": "The Forest Rights Committees of more than 15 villages have been demanding certified copies of all documents pertaining to the statutory and legal procedures followed in the declaration of Nagarahole as a National Park and Tiger Reserve, and the notification of its CTH in 2007 and buffer zone in 2012."
+      },
+      {
+        "claim": "The strike will continue until they are released, Mr. Rajan said",
+        "quote": "Given that the documents have not been provided even after a year, the strike will continue until they are released, Mr. Rajan said."
+      },
+      {
+        "claim": "Among the demanded documents are certified copies of initial Government Gazette notification and Government Orders declaring the intention to constitute Nagarahole National Park, public proclamations by the Deputy Commissioner in the local language inviting claims and objections concerning existing rights within the proposed national park",
+        "quote": "Among the demanded documents are certified copies of initial Government Gazette notification and Government Orders declaring the intention to constitute Nagarahole National Park, public proclamations by the Deputy Commissioner in the local language inviting claims and objections concerning existing rights within the proposed national park"
+      },
+      {
+        "claim": "Some of the documents date all the way back to 1975",
+        "quote": "Some of the documents date all the way back to 1975."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal communities in Nagarahole have been demanding documents related to Nagarahole's declaration as a National Park and Tiger Reserve since 2025, leading to an indefinite strike starting December 19, 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

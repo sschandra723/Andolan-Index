@@ -1,0 +1,56 @@
+{
+  "id": "da1ccad797",
+  "url": "https://www.wionews.com/india-news/rahul-gandhi-backs-tribal-protest-slams-chhattisgarh-cm-over-dimagi-naxal-remark-against-adivasis-1797425244139",
+  "title": "Rahul Gandhi backs tribal protest, slams Chhattisgarh CM over 'dimagi naxal' remark against Adivasis",
+  "outlet": "WION",
+  "published": "2026-12-15",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3677,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress leader Rahul Gandhi criticized Chhattisgarh CM Vishnu Deo Sai for calling tribal protesters 'Dimagi Naxal', claiming the government is illegal and supporting Adivasi movements demanding implementation of PESA, Forest Rights Act, and other laws.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi criticized Chhattisgarh CM Vishnu Deo Sai for calling tribal protesters 'Dimagi Naxal'",
+        "quote": "Rahul Gandhi slammed Chhattisgarh Chief Minister Vishnu Deo Sai over his 'Dimagi Naxal' remark against tribal protesters"
+      },
+      {
+        "claim": "Gandhi claimed the Chhattisgarh government is illegal",
+        "quote": "Gandhi said the protesters had not entered the Legislative Assembly without reason, alleging that the government's actions had pushed them to take such a step"
+      },
+      {
+        "claim": "Gandhi supported Adivasi movements demanding implementation of PESA, Forest Rights Act, and other laws",
+        "quote": "Gandhi said the movement was primarily about securing the implementation of existing laws and provisions rather than seeking new concessions"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Rahul Gandhi supports Adivasi movements demanding implementation of PESA, Forest Rights Act, and other laws, claiming the Chhattisgarh government is illegal and the BJP is eroding tribal safeguards.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Rahul Gandhi slammed Chhattisgarh Chief Minister Vishnu Deo Sai over his 'Dimagi”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

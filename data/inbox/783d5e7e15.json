@@ -1,0 +1,54 @@
+{
+  "id": "783d5e7e15",
+  "url": "https://theprint.in/india/assembly-under-siege-protesters-moved-forward-despite-barricades-water-cannons/3127696/",
+  "title": "Assembly under siege: Protesters moved forward despite barricades, water cannons",
+  "outlet": "ThePrint",
+  "published": "2026-12-15",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3145,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters breached police barricades and entered Chhattisgarh Assembly complex, damaging property and briefly taking control before leaving after government formed a committee to address their demands.",
+    "facts": [
+      {
+        "claim": "Tribal protesters breached police barricades and entered Chhattisgarh Assembly complex",
+        "quote": "Neither barricades nor water cannons could stop the thousands of tribal protesters as they proceeded towards the Chhattisgarh Assembly complex in Nava Raipur on Tuesday afternoon, briefly bringing the high-security premises under their control."
+      },
+      {
+        "claim": "Protesters damaged property and briefly took control",
+        "quote": "As the protesters held the legislature virtually under siege for two hours and ransacked parts of it, it was clear that the police had been outnumbered and overwhelmed."
+      },
+      {
+        "claim": "Government formed committee to address demands",
+        "quote": "The protesters finally left around 6 pm after the state government announced the formation of a committee to look into their demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters from Chhattisgarh breached security at state assembly, causing damage and briefly taking control before government formed committee to address demands.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

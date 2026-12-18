@@ -1,0 +1,58 @@
+{
+  "id": "30e752cfd8",
+  "url": "https://www.hindustantimes.com/india-news/chhattisgarh-assembly-premises-vandalised-amid-massive-protests-by-tribal-groups-in-raipur-101797333585333.html",
+  "title": "Chhattisgarh Assembly premises vandalised amid massive protests by tribal groups in Raipur",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4306,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters under Sarva Adivasi Samaj vandalised Chhattisgarh Assembly premises during winter session, demanding implementation of PESA and FRA, and protection of tribal land rights.",
+    "facts": [
+      {
+        "claim": "Tribal protesters under Sarva Adivasi Samaj vandalised Chhattisgarh Assembly premises during winter session",
+        "quote": "The protesters, agitating under the banner of Sarva Adivasi Samaj, reportedly pelted stones and hurled sticks at the Assembly, news agency PTI reported."
+      },
+      {
+        "claim": "demands included safeguarding the powers of Gram Sabhas, tribal reservation and forest rights",
+        "quote": "Rajeshwari Thakur, a writer who took part in the protest, told news agency PTI that their demands included safeguarding the powers of Gram Sabhas, tribal reservation and forest rights."
+      },
+      {
+        "claim": "demands included a time-bound plan to bring back people displaced by Salwa Judum",
+        "quote": "The protesters sought proper implementation of the Panchayats (Extension to Scheduled Areas) Act (PESA) and the Forest Rights Act (FRA). Their other demands included a time-bound plan to bring back people displaced by Salwa Judum and a law to safeguard tribal land rights."
+      },
+      {
+        "claim": "opposed the introduction of a Uniform Civil Code (UCC) in Chhattisgarh",
+        "quote": "They also opposed the introduction of a Uniform Civil Code (UCC) in Chhattisgarh and called for guaranteed, permanent participation of local tribal communities in industries operating in Scheduled Areas."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal groups in Chhattisgarh are demanding implementation of PESA and FRA, and protection of tribal land rights, amid opposition to Salwa Judum displacements and UCC.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

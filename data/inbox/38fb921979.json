@@ -1,0 +1,70 @@
+{
+  "id": "38fb921979",
+  "url": "https://www.greaterkashmir.com/srinagar/kashmir-handicrafts-showcased-in-schools-itis-during-national-handicrafts-week-12909891",
+  "title": "Kashmir handicrafts showcased in schools, ITIs during National Handicrafts Week",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1690,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Handicrafts Service Centres in Kashmir organised craft demonstrations in schools and ITIs during National Handicrafts Week to promote traditional crafts and their cultural significance.",
+    "facts": [
+      {
+        "claim": "Handicrafts Service Centres (HSCs) at Baramulla, Srinagar, Pulwama and Anantnag organised craft demonstration and awareness programmes in schools and Industrial Training Institutes (ITIs) across Kashmir during National Handicrafts Week, observed from December 8 to 14.",
+        "quote": "Handicrafts Service Centres (HSCs) at Baramulla, Srinagar, Pulwama and Anantnag organised craft demonstration and awareness programmes in schools and Industrial Training Institutes (ITIs) across Kashmir during National Handicrafts Week, observed from December 8 to 14."
+      },
+      {
+        "claim": "The programmes, organised under the Office of the Development Commissioner (Handicrafts), Ministry of Textiles, Government of India, aimed to familiarise students and trainees with Kashmir’s traditional crafts and highlight the importance of preserving the region’s craft heritage.",
+        "quote": "The programmes, organised under the Office of the Development Commissioner (Handicrafts), Ministry of Textiles, Government of India, aimed to familiarise students and trainees with Kashmir’s traditional crafts and highlight the importance of preserving the region’s craft heritage."
+      },
+      {
+        "claim": "During the sessions, skilled artisans demonstrated various traditional crafts and explained the techniques and processes involved in producing handicraft items.",
+        "quote": "During the sessions, skilled artisans demonstrated various traditional crafts and explained the techniques and processes involved in producing handicraft items."
+      },
+      {
+        "claim": "Students and trainees were also briefed on the cultural significance of these crafts, the traditional knowledge associated with them and the employment and entrepreneurship opportunities available in the sector.",
+        "quote": "Students and trainees were also briefed on the cultural significance of these crafts, the traditional knowledge associated with them and the employment and entrepreneurship opportunities available in the sector."
+      },
+      {
+        "claim": "Dr Waseem Hussain, Assistant Director, Handicrafts Service Centre, Baramulla, said the initiative was aimed at connecting younger generations with traditional skills.",
+        "quote": "Dr Waseem Hussain, Assistant Director, Handicrafts Service Centre, Baramulla, said the initiative was aimed at connecting younger generations with traditional skills."
+      },
+      {
+        "claim": "Our traditional handicrafts are an important part of Kashmir’s cultural identity and heritage. By taking these crafts into schools and ITIs, we aim to familiarise young minds with traditional skills and encourage them to explore opportunities in the handicrafts sector",
+        "quote": "Our traditional handicrafts are an important part of Kashmir’s cultural identity and heritage. By taking these crafts into schools and ITIs, we aim to familiarise young minds with traditional skills and encourage them to explore opportunities in the handicrafts sector"
+      },
+      {
+        "claim": "The outreach programme forms part of the initiatives of the Office of the Development Commissioner (Handicrafts) to promote awareness of traditional crafts among students in educational and vocational institutions and familiarise them with potential career and livelihood opportunities in the sector.",
+        "quote": "The outreach programme forms part of the initiatives of the Office of the Development Commissioner (Handicrafts) to promote awareness of traditional crafts among students in educational and vocational institutions and familiarise them with potential career and livelihood opportunities in the sector."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

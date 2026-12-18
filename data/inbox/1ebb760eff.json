@@ -1,0 +1,62 @@
+{
+  "id": "1ebb760eff",
+  "url": "https://www.greaterkashmir.com/pir-panjal/bgsbu-concludes-three-day-youth-festival-takeover-2026-on-a-high-note-masoom-sharma-mesmerises-audience-12919414",
+  "title": "BGSBU concludes three-day youth festival 'Takeover 2026' on a high note; Masoom Sharma mesmerises audience",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2944,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Baba Ghulam Shah Badshah University in Rajouri concluded its three-day Youth Festival 'Takeover 2026' on December 17, 2026, celebrating its 23rd Foundation Day with cultural events, sports, and a performance by singer Masoom Sharma.",
+    "facts": [
+      {
+        "claim": "Baba Ghulam Shah Badshah University (BGSBU) concluded its three-day Youth Festival 'Takeover 2026'",
+        "quote": "Baba Ghulam Shah Badshah University (BGSBU), Rajouri, today concluded its three-day Youth Festival ‘Takeover 2026’ with great enthusiasm and fanfare, marking the grand culmination of celebrations commemorating the University's 23rd Foundation Day."
+      },
+      {
+        "claim": "The festival featured cultural performances, literary activities, sports, and entertainment",
+        "quote": "The festival witnessed an impressive confluence of cultural performances, literary activities, sports, entertainment and youthful energy, providing students with a vibrant platform to showcase their talent and creativity."
+      },
+      {
+        "claim": "Major General Munesh Chandra Tamang was the Chief Guest",
+        "quote": "The concluding ceremony was graced by Major General Munesh Chandra Tamang, YSM, VSM, General Officer Commanding (GOC), Counter Insurgency Force (Rashtriya), as the Chief Guest."
+      },
+      {
+        "claim": "Vice Chancellor Prof. Jawaid Iqbal, MLA Rajouri Iftkar Ahmed, Deputy Commissioner Rajouri Dr. Devansh Yadav, and SSP Rajouri Naresh Singh attended",
+        "quote": "Vice Chancellor Prof. Jawaid Iqbal, MLA Rajouri Iftkar Ahmed, Deputy Commissioner Rajouri Dr. Devansh Yadav, and SSP Rajouri Naresh Singh, were also present on the occasion."
+      },
+      {
+        "claim": "Masoom Sharma performed at the festival",
+        "quote": "The highlight of the concluding evening was a spectacular musical performance by renowned singer Masoom Sharma, who enthralled the audience with his energetic stage presence and popular songs."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

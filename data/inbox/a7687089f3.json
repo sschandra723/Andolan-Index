@@ -1,0 +1,54 @@
+{
+  "id": "a7687089f3",
+  "url": "https://theprint.in/india/three-farmers-climb-bsnl-tower-in-nagpur-climb-down-after-13-hour-standoff/3128741/",
+  "title": "Three farmers climb BSNL tower in Nagpur, climb down after 13-hour standoff",
+  "outlet": "ThePrint",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1667,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Three farmers climbed a BSNL tower in Nagpur for 13 hours to protest with the state government, ending after farmer leader Ravindra Tupkar assured them their demands would reach Chief Minister Devendra Fadnavis.",
+    "facts": [
+      {
+        "claim": "Three farmers climbed a BSNL tower in Nagpur for 13 hours to protest with the state government",
+        "quote": "Shriram Chalawat, Santoshi Chalawat and Vitthal Khedekar climbed the tower around 7 am to draw the state government’s attention to farmers’ problems."
+      },
+      {
+        "claim": "ending after farmer leader Ravindra Tupkar assured them their demands would reach Chief Minister Devendra Fadnavis",
+        "quote": "Tupkar arrived at the spot around 8 pm and spoke to the protesters. \"He informed them that he had placed their demands before Chief Minister Devendra Fadnavis. Following his assurance, all three agreed to climb down.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "1/2",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Tupkar arrived at the spot around 8 pm and spoke to the protesters. \"He informed”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

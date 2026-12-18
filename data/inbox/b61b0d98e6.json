@@ -1,0 +1,58 @@
+{
+  "id": "b61b0d98e6",
+  "url": "https://www.thehindu.com/news/national/kerala/action-council-warns-of-protests-if-any-move-is-made-to-relocate-zoo/article71822525.ece",
+  "title": "Action council warns of protests if any move is made to relocate zoo",
+  "outlet": "The Hindu",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3059,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "manaveeyam-veedhi-2026",
+    "new_movement": null,
+    "summary": "The action council for Thiruvananthapuram zoo protection warned of protests if the zoo is relocated, citing concerns about animal welfare and the need for a conservation-focused facility rather than a city square.",
+    "facts": [
+      {
+        "claim": "The action council formed to protect the city zoo would organise protests if any move to relocate the facility was made",
+        "quote": "Former Mayor V.K. Prasanth said the action council formed to protect the city zoo would organise protests if any move to relocate the facility was made. \"We are not against a new zoo coming up elsewhere, but the existing facility should not be shifted.\""
+      },
+      {
+        "claim": "A decision on whether to shift a zoo should be made by a multi-disciplinary expert committee rather than be driven by other considerations",
+        "quote": "Former zoo veterinarian Jacob Alexander said a decision on whether to shift a zoo should be made by a multi-disciplinary expert committee rather than be driven by other considerations."
+      },
+      {
+        "claim": "Shifting the zoo closer to forests could lead to spread of diseases from zoo animals to wild animals and vice versa",
+        "quote": "Shifting the zoo closer to forests could lead to spread of diseases from zoo animals to wild animals and vice versa."
+      },
+      {
+        "claim": "Some of the best zoos in the world such as those in Singapore, London, and New York were located in the middle of the cities",
+        "quote": "Dr. Alexander pointed out that some of the best zoos in the world such as those in Singapore, London, and New York were located in the middle of the cities."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The action council for Thiruvananthapuram zoo protection warned of protests if the zoo is relocated, citing concerns about animal welfare and the need for a conservation-focused facility rather than a city square.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "c18c75fff3",
+  "url": "https://www.sentinelassam.com/cities/guwahati-city/cpim-protests-rising-prices-land-revenue-hike-in-guwahati-demands-rollback",
+  "title": "CPI(M) Protests Rising Prices, Land Revenue Hike in Guwahati, Demands Rollback",
+  "outlet": "The Sentinel",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1803,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "CPI(M) staged protests in Guwahati against rising essential commodity prices and Assam's land revenue hike, demanding government withdraw increased land revenue rates.",
+    "facts": [
+      {
+        "claim": "CPI(M) staged a protest at Narengi Tiniali in Guwahati",
+        "quote": "The Communist Party of India (Marxist) (CPI-M) staged a protest at Narengi Tiniali in Guwahati"
+      },
+      {
+        "claim": "opposing the rising prices of essential commodities and the state government's decision to sharply increase land revenue",
+        "quote": "opposing the rising prices of essential commodities and the state government's decision to sharply increase land revenue"
+      },
+      {
+        "claim": "Organised by the party's Guwahati Central Regional Committee",
+        "quote": "Organised by the party's Guwahati Central Regional Committee"
+      },
+      {
+        "claim": "accused the Himanta Biswa Sarma-led government of placing additional financial burdens on ordinary citizens to cover up its economic failures",
+        "quote": "accused the Himanta Biswa Sarma-led government of placing additional financial burdens on ordinary citizens to cover up its economic failures"
+      },
+      {
+        "claim": "The party also criticised the alleged transfer of land to corporate groups, including Ambani, Adani and Ramdev, at concessional rates",
+        "quote": "The party also criticised the alleged transfer of land to corporate groups, including Ambani, Adani and Ramdev, at concessional rates"
+      },
+      {
+        "claim": "CPI(M) leaders Biren Deka, Bhupendra Barman, Rita Dutta and Binapani Bora addressed the protesters",
+        "quote": "CPI(M) leaders Biren Deka, Bhupendra Barman, Rita Dutta and Binapani Bora addressed the protesters"
+      },
+      {
+        "claim": "blamed government policies, rising fuel and cooking gas prices, inadequate market regulation and artificial shortages for the escalating cost of essential goods",
+        "quote": "blamed government policies, rising fuel and cooking gas prices, inadequate market regulation and artificial shortages for the escalating cost of essential goods"
+      },
+      {
+        "claim": "They also alleged corruption in the Civil Supplies Department, illegal collections from goods-carrying vehicles and the growing influence of syndicates had worsened the situation",
+        "quote": "They also alleged corruption in the Civil Supplies Department, illegal collections from goods-carrying vehicles and the growing influence of syndicates had worsened the situation"
+      },
+      {
+        "claim": "The party demanded strict action against syndicate operators, effective price controls and affordable supplies of essential commodities through the public distribution system",
+        "quote": "The party demanded strict action against syndicate operators, effective price controls and affordable supplies of essential commodities through the public distribution system"
+      },
+      {
+        "claim": "Opposing the land revenue hike, CPI(M) leaders said the decision threatened farmers, middle-income families and indigenous businesses, potentially forcing people to sell their land and homesteads",
+        "quote": "Opposing the land revenue hike, CPI(M) leaders said the decision threatened farmers, middle-income families and indigenous businesses, potentially forcing people to sell their land and homesteads"
+      },
+      {
+        "claim": "The party claimed that rising prices had made life increasingly difficult for low-income households and urged people across Assam to unite against the government's policies",
+        "quote": "The party claimed that rising prices had made life increasingly difficult for low-income households and urged people across Assam to unite against the government's policies"
+      },
+      {
+        "claim": "CPI(M) said its statewide agitation would continue until the government withdrew the increased land revenue rates",
+        "quote": "CPI(M) said its statewide agitation would continue until the government withdrew the increased land revenue rates"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI(M) is protesting Assam's land revenue hike and rising essential commodity prices, demanding the government withdraw increased land revenue rates.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

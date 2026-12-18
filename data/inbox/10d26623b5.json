@@ -1,0 +1,56 @@
+{
+  "id": "10d26623b5",
+  "url": "https://timesofindia.indiatimes.com/india/attempt-to-finish-adivasis-by-erasing-their-history-rahul-gandhi-hits-out-at-centre-over-chhattisgarh-tribal-protest/articleshow/136789200.cms",
+  "title": "'Attempt to finish Adivasis by erasing their history': Rahul Gandhi hits out at Centre over Chhattisgarh tribal protest; BJP reacts",
+  "outlet": "Times of India",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5202,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Rahul Gandhi accused BJP and RSS of replacing 'Adivasi' with 'Vanvasi' to erase tribal identity, while BJP blamed Congress for violence at Chhattisgarh assembly. Tribal protesters demanded constitutional safeguards and land rights.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi accused BJP and RSS of replacing 'Adivasi' with 'Vanvasi' to erase tribal identity",
+        "quote": "BJP-Narendra Modi-RSS have brought in a new concept to erase the term 'Adivasi', the new term brought by them is 'Vanvasi'. 'Adivasi' refers to the original owners of the land, whereas 'Vanvasi' denotes people who live in the forest. The logic is quite straightforward: if you label 'Adivasis' as 'Vanvasis' — implying they are merely people who live in the forest — then, once you clear the forests or hand them over to the likes of Adani or Ambani, there will be no place left for these 'Vanvasis'"
+      },
+      {
+        "claim": "Tribal protesters demanded constitutional safeguards and land rights",
+        "quote": "The tribal organisation has raised a series of demands concerning reservation, land and forest rights, constitutional safeguards and the protection of tribal customs and identity."
+      },
+      {
+        "claim": "BJP blamed Congress for violence at Chhattisgarh assembly",
+        "quote": "Patra alleged that Rahul was attempting to create anarchy in the country in his bid to become prime minister. ... Patra alleged that the Congress was \"involved in the attack carried out at the Chhattisgarh assembly to spread anarchy in the country\"."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal protesters in Chhattisgarh demanded restoration of 32% reservation for Scheduled Tribes, implementation of constitutional safeguards like Fifth Schedule, PESA, and Forest Rights Act, and protection of tribal land from illegal occupation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Patra alleged that Rahul was attempting to create anarchy in the country in his ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

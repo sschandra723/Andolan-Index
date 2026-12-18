@@ -1,0 +1,56 @@
+{
+  "id": "e7fb82c7ca",
+  "url": "https://www.indiatoday.in/india/video/nishad-party-ends-agitation-over-scheduled-caste-reservation-demand-in-uttar-pradesh-ytvd-3063775-2026-12-18",
+  "title": "Nishad Party ends agitation over Scheduled Caste reservation in Uttar Pradesh, plans meeting with CM",
+  "outlet": "India Today",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1506,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Nishad Party has ended its agitation in Uttar Pradesh over Scheduled Caste reservation for the Nishad community, citing a social justice committee report that deemed their categorization as backward inappropriate, and plans to meet Chief Minister Yogi Adityanath.",
+    "facts": [
+      {
+        "claim": "The Nishad Party has ended its agitation in Uttar Pradesh over Scheduled Caste reservation for the Nishad community",
+        "quote": "The Nishad Party has withdrawn its protest in Uttar Pradesh regarding the Scheduled Caste reservation demand for the Nishad community."
+      },
+      {
+        "claim": "citing a social justice committee report on Scheduled Caste groups and stated that categorising his community as backward was not appropriate",
+        "quote": "He cited a social justice committee report on Scheduled Caste groups and stated that categorising his community as backward was not appropriate."
+      },
+      {
+        "claim": "plans to meet Chief Minister Yogi Adityanath",
+        "quote": "announced plans to meet Chief Minister Yogi Adityanath."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Nishad Party, representing the Nishad community, previously demanded Scheduled Caste reservation in Uttar Pradesh but has now withdrawn its protest after a social justice committee report indicated their community should not be categorized as backward.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

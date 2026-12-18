@@ -1,0 +1,60 @@
+{
+  "id": "324d429646",
+  "url": "https://www.thehindu.com/news/cities/chennai/project-launched-to-protect-street-vendors-from-weather-risks-in-chennai/article71818260.ece",
+  "title": "Project launched to protect street vendors from weather risks in Chennai",
+  "outlet": "The Hindu",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Chennai"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2646,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chennai Resilience Centre launched pilot projects in Besant Nagar and Kasturba Nagar to protect street vendors from weather risks with solar lights, umbrellas, and climate-resilient kiosks.",
+    "facts": [
+      {
+        "claim": "Chennai Resilience Centre launched pilot projects in Besant Nagar and Kasturba Nagar",
+        "quote": "To build their climate resilience, the Chennai Resilience Centre (CRC), a voluntary organisation along with various stakeholders, has launched pilot initiatives in Besant Nagar and Kasturba Nagar."
+      },
+      {
+        "claim": "The pilot projects include climate-resilient kiosks and model vending zones",
+        "quote": "We have designed a model vending zone on Second Avenue in Besant Nagar, with weather-resilient infrastructure that could address weather vagaries and improve functionality."
+      },
+      {
+        "claim": "Vendors were provided with solar lights, solar fans or umbrellas",
+        "quote": "Vendors were provided with solar lights, solar fans or umbrellas to manage immediate needs."
+      },
+      {
+        "claim": "Temperatures within vendor working environments can reach 50 degrees Celsius",
+        "quote": "Measurements by Okapi Research and Advisory, one of the collaborating partners, found that temperatures within the vendor’s working environment could reach 50 degrees Celsius."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

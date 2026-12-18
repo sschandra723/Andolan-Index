@@ -1,0 +1,58 @@
+{
+  "id": "12cebc9097",
+  "url": "https://www.hindustantimes.com/cities/ranchi-news/jharkhand-prohibitory-orders-clamped-ahead-of-job-aspirants-protest-in-ranchi-101797309426404.html",
+  "title": "Jharkhand: Prohibitory orders clamped ahead of job aspirants' protest in Ranchi",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jharkhand"
+  ],
+  "alternatives": [
+    "jharkhand-exam-protests-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2169,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-exam-protests-2026",
+    "new_movement": null,
+    "summary": "Job aspirants in Jharkhand announced an indefinite protest ahead of the winter assembly session, prompting authorities to impose prohibitory orders in Ranchi to ban demonstrations and public meetings.",
+    "facts": [
+      {
+        "claim": "Job aspirants in Jharkhand announced an indefinite protest ahead of the winter assembly session",
+        "quote": "The JPSC-JSSC Reform Manch, an organisation of job aspirants seeking reforms in Jharkhand government recruitment examinations, recently announced an indefinite agitation, Anodalan 2.0, from December 17 at Ranchi's Morabadi ground."
+      },
+      {
+        "claim": "Authorities imposed prohibitory orders in Ranchi to ban demonstrations and public meetings",
+        "quote": "In the interest of maintaining law and order and for the convenience of the general public in the vicinity of Bapu Vatika and Morabadi Ground, the Sub-Divisional Magistrate has issued prohibitory orders under Section 163 of the Bharatiya Nagarik Suraksha Sanhita"
+      },
+      {
+        "claim": "The prohibitory orders ban public meetings, rallies, dharnas, demonstrations and gatherings of five or more people",
+        "quote": "The prohibitory orders ban public meetings, rallies, dharnas, demonstrations and gatherings of five or more people within the Morabadi and Bapu Vatika areas."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Job aspirants in Jharkhand previously protested in July-August 2026 over alleged irregularities in recruitment exams, leading to the cancellation of several tests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "38e558f25f",
+  "url": "https://www.hindustantimes.com/india-news/reached-out-to-chhattisgarh-government-got-no-response-say-protest-leaders-101797471529631.html",
+  "title": "Reached out to Chhattisgarh government, got no response, say protest leaders",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-17",
+  "collected": "2026-12-17",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3940,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters in Chhattisgarh stormed the state assembly on December 15 after months of unaddressed demands, claiming the government failed to respond to their 15-point charter of demands since June.",
+    "facts": [
+      {
+        "claim": "tribal protesters stormed the Chhattisgarh assembly on December 15",
+        "quote": "Thousands gathered at the Chhattisgarh Assembly on December 15, and some stormed the premises."
+      },
+      {
+        "claim": "protesters had been trying to communicate with the government since June",
+        "quote": "tribal organisations had been approaching the government since June with a 15-point charter of demands but received no satisfactory response."
+      },
+      {
+        "claim": "the 15-point charter of demands included a separate religious code for tribals in the Census",
+        "quote": "The demands included a separate religious code for tribals in the Census, protection of tribal identity and traditional beliefs, safeguards for political representation in Scheduled Areas during future delimitation, and priority for local tribal youth in government jobs."
+      },
+      {
+        "claim": "the government formed an inquiry panel to investigate the violence",
+        "quote": "The Chhattisgarh government has constituted a three-member committee headed by additional chief secretary Manoj Kumar Pingua to investigate the violence and vandalism in the assembly"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal groups in Chhattisgarh have been protesting for months over unmet demands related to tribal rights, including census representation, land rights, and political safeguards, escalating to a violent storming of the state assembly on December 15.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

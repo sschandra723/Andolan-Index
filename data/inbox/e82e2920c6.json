@@ -1,0 +1,52 @@
+{
+  "id": "e82e2920c6",
+  "url": "https://www.indiatoday.in/india/story/gorkhaland-demand-hits-darjeeling-at-peak-tourist-season-bjp-slams-bandh-call-3062153-2026-12-16",
+  "title": "Gorkhaland demand hits Darjeeling at peak tourist season, BJP slams bandh call",
+  "outlet": "India Today",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2134,
+    "fetch_note": null,
+    "drafted": "2026-12-17",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Gorkhaland activist Bikramadi Rai called an indefinite bandh in Darjeeling over Gorkhaland statehood demands, while BJP opposed the shutdown and urged residents not to support it.",
+    "facts": [
+      {
+        "claim": "Gorkhaland activist Bikramadi Rai called an indefinite bandh in Darjeeling over Gorkhaland statehood demands",
+        "quote": "Gorkhaland activist Bikramadi Rai has called an indefinite bandh in Darjeeling over the demand for a separate state, while the BJP has opposed the shutdown and urged residents of the hills not to support it."
+      },
+      {
+        "claim": "BJP opposed the shutdown and urged residents not to support it",
+        "quote": "The BJP has opposed the bandh, describing it as illegal and urging people in the hills not to support it."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Gorkhaland movement seeks a separate state for the Gorkha ethnic group in West Bengal, with ongoing agitation since 2023.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "1/2",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The BJP has opposed the bandh, describing it as illegal and urging people in the”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

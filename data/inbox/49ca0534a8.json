@@ -1,0 +1,77 @@
+{
+  "id": "49ca0534a8",
+  "url": "https://www.greaterkashmir.com/national/christian-body-moves-supreme-court-against-madras-hc-remarks-on-christianity-12909827",
+  "title": "Christian body moves Supreme Court against Madras HC remarks on Christianity",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-15",
+  "collected": "2026-12-15",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3514,
+    "fetch_note": null,
+    "drafted": "2026-12-15",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The National Council of Churches in India (NCCI) challenged Madras High Court remarks about Christianity in a Supreme Court petition, calling them 'abominable and unconstitutional'. The court had distinguished Hinduism from Abrahamic religions in a judgment on FCRA registration for a Zen meditation trust.",
+    "facts": [
+      {
+        "claim": "The National Council of Churches in India (NCCI) has approached the Supreme Court challenging certain observations made by the Madras High Court about Christianity and Abrahamic religions",
+        "quote": "The National Council of Churches in India (NCCI) has approached the Supreme Court challenging certain observations made by the Madras High Court about Christianity and Abrahamic religions in a judgment delivered in October this year, Br & Bench reported."
+      },
+      {
+        "claim": "The petitioner has termed the observations made by the High Court as 'abominable and unconstitutional remarks against the Christian community'",
+        "quote": "The petitioner, a national organisation representing Protestant and Orthodox Christian churches and other Christian bodies in India, has termed the observations made by the High Court as “abominable and unconstitutional remarks against the Christian community”."
+      },
+      {
+        "claim": "The plea seeks the expunction of the remarks from judicial records, arguing that they were unnecessary for deciding the case and amounted to stigmatising an entire religious community",
+        "quote": "The plea seeks the expunction of the remarks from judicial records, arguing that they were unnecessary for deciding the case and amounted to stigmatising an entire religious community."
+      },
+      {
+        "claim": "Among the observations challenged are the High Court’s remarks that Christianity, being a messianic religion, seeks to 'bring everyone within the fold of Jesus Christ' and that 'a leopard will not change its spots'",
+        "quote": "Among the observations challenged are the High Court’s remarks that Christianity, being a messianic religion, seeks to 'bring everyone within the fold of Jesus Christ' and that 'a leopard will not change its spots'."
+      },
+      {
+        "claim": "The petition has also objected to the court’s observation that 'radical Christian Institutions are notorious for indulging in (conversion) activities'",
+        "quote": "The petition has also objected to the court’s observation that 'radical Christian Institutions are notorious for indulging in (conversion) activities'."
+      },
+      {
+        "claim": "The NCCI has argued that they reflect an outdated understanding of Christianity and undermine the secular credentials of the judiciary",
+        "quote": "Describing the remarks as unwarranted, the NCCI has argued that they reflect an outdated understanding of Christianity and undermine the secular credentials of the judiciary."
+      },
+      {
+        "claim": "The controversy stems from an October 6 judgment of the Madras High Court dismissing a petition filed by Kanzeon Public Charitable Trust",
+        "quote": "The controversy stems from an October 6 judgment of the Madras High Court dismissing a petition filed by Kanzeon Public Charitable Trust, which runs a Zen meditation centre in Kodaikanal."
+      },
+      {
+        "claim": "The High Court observed that organisations involved in religious conversion could not be granted FCRA registration under Section 12(4)(a)(ii) of the Act",
+        "quote": "The High Court observed that organisations involved in religious conversion could not be granted FCRA registration under Section 12(4)(a)(ii) of the Act."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The NCCI challenged Madras High Court remarks about Christianity in a Supreme Court petition, calling them 'abominable and unconstitutional remarks against the Christian community'. The court had distinguished Hinduism from Abrahamic religions in a judgment on FCRA registration for a Zen meditation trust.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Among the observations challenged are the High Court’s remarks that Christianity”",
+        "quote not in article: “The petition has also objected to the court’s observation that 'radical Christia”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

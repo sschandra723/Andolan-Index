@@ -1,0 +1,62 @@
+{
+  "id": "1c946c4407",
+  "url": "https://www.indiatoday.in/india/west-bengal/story/west-bengal-asansol-mine-chinakuri-mine-tragedy-bodies-recovered-families-protest-workers-trapped-3062173-2026-12-16",
+  "title": "Is my son still alive? Families of trapped Asansol miners protest, confront top cop",
+  "outlet": "India Today",
+  "published": "2026-12-16",
+  "collected": "2026-12-16",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-16",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Families of 50 missing Asansol coal mine workers protest outside police office demanding answers as rescue efforts face delays due to toxic gases and debris, with 18 deaths reported.",
+    "facts": [
+      {
+        "claim": "50 workers still unaccounted for",
+        "quote": "Relatives of 50 workers still unaccounted for after the blast at Asansol coal mine staged a protest"
+      },
+      {
+        "claim": "death toll climbed to 18",
+        "quote": "The death toll climbed to 18, three days after a methane explosion collapsed the mine on December 13"
+      },
+      {
+        "claim": "7 bodies recovered",
+        "quote": "seven bodies were recovered"
+      },
+      {
+        "claim": "rescue teams entered mine",
+        "quote": "21 rescue teams had entered the mine during the operation"
+      },
+      {
+        "claim": "rescue teams reached 1,190 metres",
+        "quote": "Rescue personnel had reached approximately 1,190 metres inside the mine from its entrance"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Families of trapped Asansol coal mine workers are protesting for answers after a methane explosion collapsed the mine on December 13, with 18 deaths reported and 50 workers still missing.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

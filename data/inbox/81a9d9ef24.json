@@ -1,0 +1,63 @@
+{
+  "id": "81a9d9ef24",
+  "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+  "title": "Bengal mine explosion LIVE updates: Leftist trade unions, including CITU and AITUC, take out protest march",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": "labour-codes-strike-2025",
+  "score": 2.0,
+  "matched": [
+    "=CITU",
+    "=AITUC"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Leftist trade unions in Kolkata marched demanding compensation and punishment for the Chinakuri coal mine explosion that killed 42 workers, with rescue operations ongoing for trapped miners.",
+    "facts": [
+      {
+        "claim": "Leftist trade unions, including CITU and AITUC, took out a march in Kolkata demanding adequate compensation for the affected families of the Chinakuri coal mine explosion and stringent punishment to those responsible.",
+        "quote": "Leftist trade unions, including CITU and AITUC, took out a protest march in Kolkata demanding adequate compensation for the affected families of the Chinakuri coal mine explosion and stringent punishment to those responsible."
+      },
+      {
+        "claim": "The explosion took place around 7 p.m. on Sunday (December 13, 2026) at Chinakuri No. 3 underground coal mine.",
+        "quote": "The explosion took place around 7 p.m. on Sunday (December 13, 2026) at Chinakuri No. 3 underground coal mine."
+      },
+      {
+        "claim": "The families of each worker killed in the blast would receive a total compensation of ₹99 lakh, with Eastern Coalfields Limited paying ₹77 lakh, the West Bengal government ₹20 lakh and ₹2 lakh from the Prime Minister’s Relief Fund.",
+        "quote": "The families of each worker killed in the blast would receive a total compensation of ₹99 lakh, with Eastern Coalfields Limited paying ₹77 lakh, the West Bengal government ₹20 lakh and ₹2 lakh from the Prime Minister’s Relief Fund."
+      },
+      {
+        "claim": "Rescue operations at the blast-hit Chinakuri coal mine resumed after a 12-hour break caused by a ventilation fan malfunction, with the toll rising to 42 and at least 20 workers still feared trapped for six days.",
+        "quote": "Rescue operations at the blast-hit Chinakuri coal mine resumed after a 12-hour break caused by a ventilation fan malfunction, with the toll rising to 42 and at least 20 workers still feared trapped for six days."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Leftist trade unions in Kolkata have demanded compensation and punishment for the Chinakuri coal mine explosion that killed 42 workers, with rescue operations ongoing for trapped miners.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Leftist trade unions, including CITU and AITUC, took out a protest march in Kolk”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

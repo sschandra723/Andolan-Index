@@ -1,0 +1,73 @@
+{
+  "id": "49117f0364",
+  "url": "https://factly.in/video-of-zulu-cultural-procession-in-south-africa-shared-as-tribal-protesters-marching-towards-chhattisgarh-assembly/",
+  "title": "Video of Zulu cultural procession in South Africa shared as tribal protesters march towards Chhattisgarh Assembly",
+  "outlet": "Factly",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2849,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal protesters under Sarva Adivasi Samaj marched towards Chhattisgarh Assembly demanding 32% ST reservation, but the video shared as evidence was actually of a South African Zulu cultural festival.",
+    "facts": [
+      {
+        "claim": "Thousands of tribal protesters under the banner of Sarva Adivasi Samaj marched towards the Chhattisgarh Legislative Assembly in Nava Raipur on 15 December 2026, demanding the restoration of 32% reservation for Scheduled Tribes.",
+        "quote": "Thousands of tribal protesters under the banner of Sarva Adivasi Samaj marched towards the Chhattisgarh Legislative Assembly in Nava Raipur on 15 December 2026, demanding the restoration of 32% reservation for Scheduled Tribes."
+      },
+      {
+        "claim": "The protest turned violent after demonstrators broke through police barricades and entered the Assembly premises, damaging property",
+        "quote": "The protest turned violent after demonstrators broke through police barricades and entered the Assembly premises, damaging property"
+      },
+      {
+        "claim": "A video showing a large crowd of people dressed in traditional attire marching along an open road while carrying shields, traditional weapons, and sticks is being shared on social media",
+        "quote": "A video showing a large crowd of people dressed in traditional attire marching along an open road while carrying shields, traditional weapons, and sticks is being shared on social media"
+      },
+      {
+        "claim": "The video shows participants in the Umkhosi WeLembe (Shaka Day) celebrations in South Africa, dressed in traditional Zulu attire and carrying shields, spears, and sticks",
+        "quote": "The video shows participants in the Umkhosi WeLembe (Shaka Day) celebrations in South Africa, dressed in traditional Zulu attire and carrying shields, spears, and sticks"
+      },
+      {
+        "claim": "The video was filmed on Griffiths Mxenge Highway in Umlazi, Durban, KwaZulu-Natal, South Africa",
+        "quote": "The video was filmed on Griffiths Mxenge Highway in Umlazi, Durban, KwaZulu-Natal, South Africa"
+      },
+      {
+        "claim": "The video was posted on a Facebook page called OneMagiic Marketing",
+        "quote": "The video was posted on a Facebook page called OneMagiic Marketing"
+      },
+      {
+        "claim": "The video shows the Umkhosi WeLembe celebrations in South Africa, rather than tribal protesters marching towards the Chhattisgarh Assembly",
+        "quote": "the video shows the Umkhosi WeLembe celebrations in South Africa, rather than tribal protesters marching towards the Chhattisgarh Assembly"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The article clarifies that a viral video falsely claimed to show tribal protesters marching towards Chhattisgarh Assembly was actually from a South African Zulu cultural festival.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The video was posted on a Facebook page called OneMagiic Marketing”",
+        "name “South African Zulu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

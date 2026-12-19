@@ -1,0 +1,65 @@
+{
+  "id": "76b7679db9",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/aisf-protests-ap-governments-inaction-against-issues-in-education-sector/article71835022.ece",
+  "title": "AISF protests A.P. government’s inaction against issues in education sector",
+  "outlet": "The Hindu",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1820,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Andhra Pradesh State committee of the All India Students' Federation continued a two-day protest accusing the state government of neglecting education sector issues, demanding fee reimbursements, reversal of medical college privatization moves, and scrapping GO No. 77.",
+    "facts": [
+      {
+        "claim": "continued two-day 'Aggrieved Students' Protest'",
+        "quote": "The Andhra Pradesh State committee of the All India Students’ Federation (AISF) continued its two-day ‘Aggrieved Students’ Protest’ for the second consecutive day"
+      },
+      {
+        "claim": "accusing the State government of apathy toward pressing issues in the education sector",
+        "quote": "accusing the State government of apathy toward pressing issues in the education sector"
+      },
+      {
+        "claim": "demanded immediate release of pending fee reimbursement dues",
+        "quote": "demanded the immediate release of pending fee reimbursement dues"
+      },
+      {
+        "claim": "demanded rollback of moves to privatise government medical colleges",
+        "quote": "demanded a rollback of moves to privatise government medical colleges"
+      },
+      {
+        "claim": "demanded scrapping of GO No. 77",
+        "quote": "demanded the scrapping of GO No. 77"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The AISF in Andhra Pradesh is protesting against the state government's education policies, specifically focusing on fee reimbursement delays, medical college privatization, and GO No. 77 which they claim restricts student access to higher education.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “demanded a rollback of moves to privatise government medical colleges”",
+        "quote not in article: “demanded the scrapping of GO No. 77”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

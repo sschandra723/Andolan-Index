@@ -1,0 +1,72 @@
+{
+  "id": "66c3b75116",
+  "url": "https://www.thehindu.com/news/national/jharkhand/protesting-students-in-jharkhand-released-from-police-detention-after-24-hours-vow-to-continue-stir/article71832124.ece",
+  "title": "Protesting students in Jharkhand released from police detention after 24 hours, vow to continue stir",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jharkhand"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3115,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-exam-protests-2026",
+    "new_movement": null,
+    "summary": "Jharkhand students released after 24 hours of police detention following protests against alleged exam irregularities, vow to continue hunger strike until demands for recruitment reform and CBI inquiry are met.",
+    "facts": [
+      {
+        "claim": "Jharkhand police released protesting students after nearly 24 hours of detention",
+        "quote": "Jharkhand police on Friday (December 18, 2026) released protesting students after nearly 24 hours of detention at Khelgaon Stadium."
+      },
+      {
+        "claim": "Over 100 protesters detained on December 17",
+        "quote": "On December 17, 2026, police had detained more than 100 protesters when they were on way to the Morabadi ground in Ranchi from different districts to launch a fresh round of student protests against alleged irregularities in competitive exams in the State."
+      },
+      {
+        "claim": "Student leaders detained including Jharkhand Public Service Commission-Jharkhand Staff Selection Commission Reform Manch convener Ravindra Paswan and Jharkhand Loktantrik Krantikari Morcha leader Devendra Nath Mahto",
+        "quote": "The Jharkhand Public Service Commission (JPSC)-Jharkhand Staff Selection Commission (JSSC) Reform Manch convener Ravindra Paswan and Jharkhand Loktantrik Krantikari Morcha (JLKM) leader Devendra Nath Mahto were also detained along with the other students."
+      },
+      {
+        "claim": "Students announced indefinite hunger strike in support of demands",
+        "quote": "Earlier in the day, the student leaders announced an indefinite hunger strike unto death in support of their demands."
+      },
+      {
+        "claim": "Students claim pressurised to sign PR Bond for release",
+        "quote": "He had also claimed that they were pressurised to sign a PR Bond or Peace Bond, pledging not to protest against the government for a year, in exchange for their release."
+      },
+      {
+        "claim": "Students demand examination reforms, filling vacancies, and CBI inquiry into recruitment exam irregularities",
+        "quote": "Students are now arguing that no concrete action was taken and no clarity on new appointments has been made so far. They are also demanding examination reforms, the filling of vacancies in various departments, and a CBI inquiry into alleged irregularities in recruitment exams."
+      },
+      {
+        "claim": "Students plan to resume protest from December 22 after three-day pause for minister's tribute",
+        "quote": "One Minister [Deepak Birua] of the Jharkhand government has passed away, and to pay tribute to him, we have decided to halt the protest for three days till December 21, the day we had decided to gherao the Jharkhand Legislative Assembly"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Jharkhand students have been protesting since July 2026 over alleged irregularities in competitive exams, demanding recruitment reforms and a CBI inquiry.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "7 outlets in the last 48 hours."
+  }
+}

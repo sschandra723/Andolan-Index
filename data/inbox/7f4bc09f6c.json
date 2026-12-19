@@ -1,0 +1,50 @@
+{
+  "id": "7f4bc09f6c",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/hc-scraps-2007-fir-against-congress-worker-over-protest-outside-mannat-101797611784671.html",
+  "title": "HC scraps 2007 FIR against Congress worker over protest outside Mannat",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3310,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bombay High Court quashed a 2007 FIR against a Congress worker for protesting outside Shah Rukh Khan's Bandra residence, citing unexplained delays and missing police records.",
+    "facts": [
+      {
+        "claim": "Bombay High Court quashed a 2007 FIR against a Congress worker for protesting outside Shah Rukh Khan's Bandra residence",
+        "quote": "MUMBAI: Nearly 19 years after an FIR was registered against a Congress worker for protesting outside Shah Rukh Khan’s Bandra residence, the Bombay High Court has now quashed the case, citing an unexplained delay in investigation, missing police records and the death of the original investigating officer."
+      },
+      {
+        "claim": "The court cited unexplained delay in investigation and missing police records",
+        "quote": "The high court noted that the long delay and missing records had made it extremely unlikely that the case would proceed to trial, and quashed the FIR and consequential proceedings."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

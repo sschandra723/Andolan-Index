@@ -1,0 +1,70 @@
+{
+  "id": "4c101f9c91",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/students-stage-protest-over-pending-fee-reimbursement-dues-in-andhra-pradesh/article71832196.ece",
+  "title": "Students stage protest over pending fee reimbursement dues in Andhra Pradesh",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2524,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Students in Andhra Pradesh protested at Vijayawada demanding release of ₹4,600 crore in pending fee reimbursement dues, withdrawal of government medical colleges privatization plans, and better funding for public universities.",
+    "facts": [
+      {
+        "claim": "Students staged a protest at Dharna Chowk in Vijayawada",
+        "quote": "A large number of students from across the State staged a protest at Dharna Chowk in Vijayawada on Friday"
+      },
+      {
+        "claim": "The protest was organized by the All India Students’ Federation (AISF) Andhra Pradesh State committee",
+        "quote": "The protest, organised by the All India Students’ Federation (AISF) Andhra Pradesh State committee"
+      },
+      {
+        "claim": "Students demanded release of ₹4,600 crore in pending fee reimbursement dues",
+        "quote": "He insisted that the pending fee reimbursement dues of ₹4,600 crore in the State be released within a week"
+      },
+      {
+        "claim": "The government was attempting to hand over government medical colleges to private organizations under PPP model",
+        "quote": "Contrary to its promises to make government medical colleges accessible to the public, the State government was attempting to hand them over to private organisations under the Public-Private Partnership (PPP) model"
+      },
+      {
+        "claim": "Students demanded repeal of G.O.Ms.No.77 for horizontal reservation in Mega DSC-2025",
+        "quote": "The protesters also demanded the repeal of G.O.Ms.No.77, which calls for horizontal reservation in Mega DSC-2025"
+      },
+      {
+        "claim": "Students demanded end to fee exploitation by private and corporate educational institutions",
+        "quote": "He also criticised the government for failing to regulate private and corporate educational institutions, which were collecting exorbitant fees from students from the LKG level to universities"
+      },
+      {
+        "claim": "Students demanded immediate completion of Nadu-Nedu works to improve government schools",
+        "quote": "The protesters also demanded the repeal of G.O.Ms.No.77, which calls for horizontal reservation in Mega DSC-2025, and an end to fee exploitation by private and corporate educational institutions, and the immediate completion of Nadu-Nedu works to improve government schools."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Students in Andhra Pradesh are protesting over pending fee reimbursement dues, government medical colleges privatization plans, and underfunding of public universities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

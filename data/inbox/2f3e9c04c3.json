@@ -1,0 +1,50 @@
+{
+  "id": "2f3e9c04c3",
+  "url": "https://www.hindustantimes.com/india-news/delhi-lawyers-protest-new-traffic-challan-mechanism-near-karkardooma-court-101797671683636.html",
+  "title": "Delhi lawyers protest new traffic challan mechanism near Karkardooma court",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1765,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Delhi lawyers protested near Karkardooma court against new traffic challan adjudication rules, demanding restoration of judicial handling for contested fines and opposing 50% deposit requirements.",
+    "facts": [
+      {
+        "claim": "Delhi lawyers protested near Karkardooma court",
+        "quote": "Lawyers from various district courts in Delhi on Saturday held a protest near the Karkardooma court complex against changes in the mechanism for adjudication and disposal of traffic challans under the amended Central Motor Vehicles Rules, 1989."
+      },
+      {
+        "claim": "They demanded restoration of judicial handling for contested fines",
+        "quote": "The lawyers demanded that the adjudication of contested traffic challans be restored to regular judicial courts, opposing the delegation of judicial powers to administrative authorities and the requirement of depositing 50 per cent of the challan amount to challenge a fine."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "89eb5fec84",
+  "url": "https://www.wionews.com/india-news/up-nda-rift-akhilesh-congress-invite-bjp-ally-sanjay-nishad-to-opposition-bloc-amid-quota-demand-protest-1797501429208",
+  "title": "UP NDA rift? Akhilesh, Congress invite BJP ally Sanjay Nishad to Opposition bloc amid quota demand protest",
+  "outlet": "WION",
+  "published": "2026-12-17",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Lucknow"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1846,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "up-nhm-staff-2026",
+    "new_movement": null,
+    "summary": "Uttar Pradesh Nishad Party leader Sanjay Nishad was detained after protesting for reservation benefits for his community near Lucknow's Vidhan Sabha, with Samajwadi and Congress leaders welcoming him into their alliance.",
+    "facts": [
+      {
+        "claim": "Sanjay Nishad was detained after protesting for reservation benefits for his community near Lucknow's Vidhan Sabha",
+        "quote": "Nishad Party’s protest in Lucknow was held near the Vidhan Sabha, and protesters tried to march towards the Assembly, jumped barricades and clashed with police. Nishad said the community had been demanding inclusion in the Scheduled Caste (SC) category."
+      },
+      {
+        "claim": "Samajwadi and Congress leaders welcomed him into their alliance",
+        "quote": "Akhilesh said, 'I welcome him. Our gates are open, our doors are open' while Khurshid said, 'They should come here. Who is stopping them? We can offer them opportunities here as well.'"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "1/2",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Akhilesh said, 'I welcome him. Our gates are open, our doors are open' while Khu”",
+        "name “Uttar Pradesh Nishad Party” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

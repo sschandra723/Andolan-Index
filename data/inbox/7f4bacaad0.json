@@ -1,0 +1,68 @@
+{
+  "id": "7f4bacaad0",
+  "url": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
+  "title": "Govt. to bring Bill to raise FDI limit in public sector banks",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=SIR"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5283,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government plans to introduce a bill raising foreign direct investment limits in public sector banks from 20% to 49%, which Congress opposes as a step toward privatizing state banks.",
+    "facts": [
+      {
+        "claim": "The government is looking to introduce seven Bills, including one that proposes to increase the foreign direct investment (FDI) limit in public sector banks from 20% to 49%",
+        "quote": "The government is looking to introduce seven Bills, including one that proposes to increase the foreign direct investment (FDI) limit in public sector banks from 20% to 49%, in the upcoming Winter Session of Parliament."
+      },
+      {
+        "claim": "Congress said it would oppose the banking Bill, calling it “a prelude to privatisation of existing public sector banks”",
+        "quote": "The Congress said it would oppose the banking Bill, calling it “a prelude to privatisation of existing public sector banks”."
+      },
+      {
+        "claim": "The government has called an all-party meeting on Sunday (December 20, 2026) ahead of the session",
+        "quote": "The government has called an all-party meeting on Sunday (December 20, 2026) ahead of the session."
+      },
+      {
+        "claim": "The Banking Corporate Governance Reforms Bill, 2026 seeks to strengthen the governance framework of public sector banks, align the statutory provisions with international best practices, and enable public sector banks to access global capital",
+        "quote": "The government said the Banking Corporate Governance Reforms Bill, 2026 seeks to strengthen the governance framework of public sector banks, align the statutory provisions with international best practices, and enable public sector banks to access global capital."
+      },
+      {
+        "claim": "The Bill also seeks to “bring gender inclusivity to bank boards” by mandating the appointment of at least one woman independent director",
+        "quote": "The Bill also seeks to “bring gender inclusivity to bank boards” by mandating the appointment of at least one woman independent director."
+      },
+      {
+        "claim": "Not content with capitulating to the US on what is clearly a one-sided trade deal, the Modi Govt will soon be introducing a Bill in the Lok Sabha that proposes to increase the ceiling for foreign investment in existing public sector banks from 20% to 49%",
+        "quote": "Not content with capitulating to the US on what is clearly a one-sided trade deal, the Modi Govt will soon be introducing a Bill in the Lok Sabha that proposes to increase the ceiling for foreign investment in existing public sector banks from 20% to 49%"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government plans to introduce a bill raising FDI limits in public sector banks from 20% to 49% during the Winter Session of Parliament, which Congress opposes as a step toward privatizing state banks.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

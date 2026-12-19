@@ -1,0 +1,56 @@
+{
+  "id": "a50e1aa593",
+  "url": "https://www.hindustantimes.com/cities/others/maratha-quota-jarange-launches-fresh-hunger-strike-vows-to-continue-till-demands-are-met-101797668091550.html",
+  "title": "Maratha quota: Jarange launches fresh hunger strike, vows to continue till demands are met",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4749,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Maratha activist Manoj Jarange launched an indefinite hunger strike in Beed district, demanding caste certificates for 58 lakh records and other quota-related assurances after the government's three-month window ended.",
+    "facts": [
+      {
+        "claim": "Maratha activist Manoj Jarange launched an indefinite hunger strike in Beed district",
+        "quote": "Chhatrapati Sambhajinagar, Maratha activist Manoj Jarange on Saturday launched an indefinite hunger strike in Beed district over pending quota demands as the three-month window he granted the government ended"
+      },
+      {
+        "claim": "demanding caste certificates for 58 lakh records",
+        "quote": "There are 58 lakh records, and the government has given this to us in writing"
+      },
+      {
+        "claim": "after the government's three-month window ended",
+        "quote": "The activist had halted his previous stir on September 17 after a delegation, including ministers Radhakrishna Vikhe Patil and Dada Bhuse, and MLAs Suresh Dhas and Prasad Lad, assured him they would meet his demands within 90 days."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Maratha community has been protesting for quota reservations since 2025, demanding recognition under OBC category and caste certificates for 58 lakh records.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

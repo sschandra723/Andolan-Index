@@ -1,0 +1,56 @@
+{
+  "id": "ddca05e95a",
+  "url": "https://www.thehindu.com/news/cities/chennai/farmers-stage-road-blockade-against-tiruvannamalai-collector/article71831441.ece",
+  "title": "Farmers stage road blockade against Tiruvannamalai Collector",
+  "outlet": "The Hindu",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2236,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "farmers-india-us-trade-2026",
+    "new_movement": null,
+    "summary": "Farmers in Tiruvannamalai blocked roads after District Collector Vandana Garg skipped a grievance meeting, demanding redressal for their issues.",
+    "facts": [
+      {
+        "claim": "Farmers staged a road blockade",
+        "quote": "Tension prevailed in Tiruvannamalai on Friday as farmers staged a road blockade protesting against District Collector Vandana Garg’s absence from a district-level farmers’ grievance redressal meeting and pressing for various demands."
+      },
+      {
+        "claim": "District Collector Vandana Garg skipped the grievance meeting",
+        "quote": "Farmers questioned the Collector’s absence, pointing out that she had also skipped the previous meeting."
+      },
+      {
+        "claim": "Farmers demanded grievance redressal at taluk level",
+        "quote": "They alleged that the district administration was not taking appropriate action on petitions submitted during the grievance redressal meetings. They also said their repeated demands for grievance redressal meetings at the taluk level had not been addressed."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Farmers in Tiruvannamalai are part of the broader farmers' protests against the US trade deal, which includes demands for higher tariffs on US farm goods and lower tariffs on Indian exports.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

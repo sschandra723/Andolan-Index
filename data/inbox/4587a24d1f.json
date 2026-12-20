@@ -1,0 +1,70 @@
+{
+  "id": "4587a24d1f",
+  "url": "https://www.thehindu.com/news/national/kerala/fci-workers-body-to-stage-protest-against-closure-of-godowns-digital-food-currency-project/article71831998.ece",
+  "title": "FCI workers’ body to stage protest against closure of godowns, digital food currency project",
+  "outlet": "The Hindu",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1233,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "mgnrega-bachao-2026",
+    "new_movement": null,
+    "summary": "FCI workers' union plans nationwide protest against closing foodgrain godowns and halting ration distribution via digital food currency project, citing job losses and ration system destruction.",
+    "facts": [
+      {
+        "claim": "FCI Workers Association (CITU) announced a State-wide protest on December 22, 2026",
+        "quote": "The Food Corporation of India (FCI) Workers Association (CITU) has announced a State-wide protest on December 22, 2026, against the moves to close down foodgrain warehouses and to stop the distribution of ration with the digital food currency project."
+      },
+      {
+        "claim": "Union leaders said a sit-in would be staged in front of all FCI godowns",
+        "quote": "Addressing the media here on Friday (December 18, 2026), the union leaders said a sit-in would be staged in front of all FCI godowns against the Union government’s policies that cause job loss and destruction of the ration distribution system."
+      },
+      {
+        "claim": "CPI(M) leader M.V. Jayarajan, also the president of the union, said the scheme of giving cash instead of rice will be implemented in Thiruvananthapuram and Alappuzha",
+        "quote": "It has been announced that the scheme of giving cash instead of rice will be implemented in Thiruvananthapuram and Alappuzha."
+      },
+      {
+        "claim": "The direct benefit transfer scheme was earlier implemented in Puducherry",
+        "quote": "The direct benefit transfer scheme was earlier implemented in Puducherry."
+      },
+      {
+        "claim": "The government will not pay cash instead of rice as per the price in the market",
+        "quote": "The government will not pay cash instead of rice as per the price in the market."
+      },
+      {
+        "claim": "Currently, the price of one kilogram of rice is between ₹68 and ₹72",
+        "quote": "Currently, the price of one kilogram of rice is between ₹68 and ₹72."
+      },
+      {
+        "claim": "The State government is not doing anything to stop price hike",
+        "quote": "The State government is not doing anything to stop price hike,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "FCI workers' union is protesting against the Union government's policy to replace physical ration with digital cash transfers, which they claim undermines food security and causes job losses.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "9c6f0c8a1a",
+  "url": "https://www.greaterkashmir.com/education/remote-baramulla-school-records-9090-pass-rate-in-class-10th-examinations-12926943",
+  "title": "Remote Baramulla school records 90.90% pass rate in Class 10th examinations",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1573,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "jk-gmc-staff-2026",
+    "new_movement": null,
+    "summary": "Government Boys Higher Secondary School Khaitangan in Baramulla district achieved 90.90% pass rate in Class 10th exams despite remote location and limited teaching staff.",
+    "facts": [
+      {
+        "claim": "Government Boys Higher Secondary School Khaitangan in Baramulla district recorded 90.90% pass rate in Class 10th Annual Regular Examination 2026",
+        "quote": "Government Boys Higher Secondary School (GBHSS) Khaitangan in Baramulla district has recorded an overall pass percentage of 90.90 in the class 10th Annual Regular Examination 2026, results of which were declared by the Jammu and Kashmir Board of School Education (JKBOSE) on December 15."
+      },
+      {
+        "claim": "50 out of 55 students who appeared in the examination qualified",
+        "quote": "According to the school's result statistics, 50 out of 55 students who appeared in the examination qualified, while five students were placed in the reappear/fail category."
+      },
+      {
+        "claim": "The school registered a pass percentage of 95 among boys (19 of 20 male candidates qualified)",
+        "quote": "The school registered a pass percentage of 95 among boys as 19 of the 20 male candidates qualified the examination."
+      },
+      {
+        "claim": "Among girls, 31 out of 35 candidates passed the class 10th examination with an overall pass percentage of 88.57",
+        "quote": "Among girls, 31 out of 35 candidates passed the class 10th examination with an overall pass percentage of 88.57."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Government Boys Higher Secondary School Khaitangan” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

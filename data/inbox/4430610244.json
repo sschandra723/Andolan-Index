@@ -1,0 +1,63 @@
+{
+  "id": "4430610244",
+  "url": "https://www.sentinelassam.com/north-east-india-news/arunachal-news/mha-joint-secretary-assures-siang-dam-protesters-of-briefing-amit-shah-on-community-concerns",
+  "title": "MHA Joint Secretary Assures Siang Dam Protesters of Briefing Amit Shah on Community Concerns",
+  "outlet": "The Sentinel",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": "siang-dam-protests",
+  "score": 3.0,
+  "matched": [
+    "Siang dam protest",
+    "Siang"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1737,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "siang-dam-protests",
+    "new_movement": null,
+    "summary": "MHA Joint Secretary assured Siang dam protesters he would brief Union Home Minister Amit Shah on their concerns regarding the proposed 11,200-MW Siang Upper Multipurpose Project, which indigenous communities oppose due to fears of displacement, land loss, environmental damage and livelihood disruption.",
+    "facts": [
+      {
+        "claim": "MHA Joint Secretary Assures Siang Dam Protesters of Briefing Amit Shah",
+        "quote": "Ministry of Home Affairs (MHA) Joint Secretary Anil Subramanian has assured protesters opposing the proposed Siang Upper Multipurpose Project (SUMP) in Arunachal Pradesh that he would personally brief Union Home Minister Amit Shah on their concerns."
+      },
+      {
+        "claim": "Siang River's cultural, historical, ecological and economic importance",
+        "quote": "The stakeholders highlighted the Siang River's cultural, historical, ecological and economic importance to indigenous communities."
+      },
+      {
+        "claim": "11,200-MW project",
+        "quote": "opposed over fears of large-scale displacement, loss of ancestral land, environmental damage and disruption of livelihoods."
+      },
+      {
+        "claim": "Project's strategic importance amid China's proposed mega dam",
+        "quote": "The Centre has highlighted the project's strategic importance amid China's proposed mega dam on the Yarlung Tsangpo in Tibet."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Siang Upper Multipurpose Project (SUMP) in Arunachal Pradesh faces opposition from indigenous communities over fears of displacement, land loss, environmental damage and livelihood disruption, with the Centre proposing consultations to address concerns.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “opposed over fears of large-scale displacement, loss of ancestral land, environm”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

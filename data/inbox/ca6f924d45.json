@@ -1,0 +1,64 @@
+{
+  "id": "ca6f924d45",
+  "url": "https://www.greaterkashmir.com/politics/bjp-undermining-democratic-rights-of-jk-people-sadhotra-12929107",
+  "title": "BJP undermining democratic rights of J&K people: Sadhotra",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-19",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "National Conference"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4260,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Senior National Conference leader Ajay Kumar Sadhotra criticized BJP's nomination of five J&K MLAs by Lieutenant Governor without consulting elected government, calling it an attempt to undermine democratic rights and constitutional autonomy of J&K.",
+    "facts": [
+      {
+        "claim": "BJP's nomination of five J&K MLAs by Lieutenant Governor without consulting elected government",
+        "quote": "Jammu, Dec 19: Senior National Conference leader and former Minister Ajay Kumar Sadhotra has strongly criticized the nomination of five Members to the Jammu and Kashmir Legislative Assembly by the Lieutenant Governor without taking the elected government into confidence, describing the move as another disturbing attempt to undermine the democratic mandate and constitutional rights of the people"
+      },
+      {
+        "claim": "BJP's record in J&K reflects disregard for democratic aspirations",
+        "quote": "Sadhotra, as per a statement, said that the BJP's record in Jammu and Kashmir reflects a consistent disregard for the democratic aspirations of its people."
+      },
+      {
+        "claim": "Unilateral abrogation of Articles 370 and 35A in August 2019",
+        "quote": "He stated that the unilateral abrogation of Articles 370 and 35A in August 2019, without the consent of the people of Jammu and Kashmir, marked a watershed moment in the erosion of the region's constitutional and political autonomy."
+      },
+      {
+        "claim": "Restoration of elected democratic government required Supreme Court intervention",
+        "quote": "Additional General Secretary recalled that even the restoration of an elected democratic government and the holding of Assembly elections had to be pursued through the intervention of the Supreme Court, as the people of Jammu and Kashmir were left waiting for the restoration of their democratic rights."
+      },
+      {
+        "claim": "Latest nomination raises questions about BJP's approach to democratic institutions",
+        "quote": "Former Minister observed that the latest nomination of five MLAs by the Lieutenant Governor, without meaningful consultation with the elected government, has once again raised serious questions about the BJP's approach towards democratic institutions."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP's nomination of five J&K MLAs by Lieutenant Governor without consulting elected government, following the 2019 abrogation of Articles 370 and 35A, has raised concerns about democratic rights in J&K.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

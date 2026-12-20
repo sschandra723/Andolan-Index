@@ -1,0 +1,73 @@
+{
+  "id": "aa9bfaa79c",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/kmm-to-march-towards-chandigarh-today-plans-indefinite-protest-101797706730465.html",
+  "title": "KMM to march towards Chandigarh today, plans indefinite protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "panjab-university-staff-2026",
+    "pu-bachao-morcha-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1768,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Kisan Mazdoor Morcha (KMM) plans an indefinite protest march to Chandigarh starting December 20, 2026, after failed talks with Punjab's Aam Aadmi Party-led government over minimum support prices and loan settlements.",
+    "facts": [
+      {
+        "claim": "KMM plans an indefinite protest march to Chandigarh starting December 20, 2026",
+        "quote": "Kisan Mazdoor Morcha (KMM) on Saturday announced a march towards Chandigarh on December 20, warning of an indefinite agitation if its demands remain unaddressed."
+      },
+      {
+        "claim": "KMM plans to start the march at 1pm",
+        "quote": "Farmer leader Sarwan Singh Pandher announced the decision at a gathering at the protest site in Amritsar, saying farmers would begin their march at 1pm."
+      },
+      {
+        "claim": "KMM accused Punjab's Aam Aadmi Party-led government of adopting delaying tactics",
+        "quote": "He accused the Aam Aadmi Party-led state government of adopting delaying tactics instead of addressing their longstanding concerns."
+      },
+      {
+        "claim": "KMM's key demands include a legal guarantee of minimum support price (MSP) for five crops — basmati, maize, moong, mustard and potato",
+        "quote": "The morcha’s key demands include a legal guarantee of minimum support price (MSP) for five crops — basmati, maize, moong, mustard and potato"
+      },
+      {
+        "claim": "KMM also seeks a one-time loan settlement and waiver scheme",
+        "quote": "It is also seeking remunerative sugarcane prices and the release of pending payments to growers."
+      },
+      {
+        "claim": "Police have stepped up security arrangements across Punjab",
+        "quote": "Police have stepped up security arrangements across Punjab, particularly at entry points along the Punjab-Chandigarh border, to prevent protesters from entering the city."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "KMM is a farmer collective that has previously called for a Chandigarh march on December 15, which was stopped by police. The group is demanding MSP guarantees and loan settlements for Punjab's farmers.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": [
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

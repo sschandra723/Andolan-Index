@@ -1,0 +1,72 @@
+{
+  "id": "445106156d",
+  "url": "https://www.outlookindia.com/national/over-100-jharkhand-students-detained-at-recruitment-exam-protest-bjp-accuses-soren-government-of-suppression",
+  "title": "100-Plus Detained At Jharkhand Recruitment Protests, BJP Accuses Soren Government Of 'Suppression'",
+  "outlet": "Outlook India",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": "jharkhand-exam-protests-2026",
+  "score": 3.0,
+  "matched": [
+    "=JPSC",
+    "=JSSC",
+    "Ranchi"
+  ],
+  "alternatives": [
+    "jharkhand-108-ambulance-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3865,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-exam-protests-2026",
+    "new_movement": null,
+    "summary": "Over 100 students and job aspirants detained in Ranchi for protesting alleged irregularities in Jharkhand's recruitment exams, with BJP accusing the state government of suppressing democratic rights.",
+    "facts": [
+      {
+        "claim": "More than 100 students and job aspirants, including JLKM leader Devendra Nath Mahto, were detained in Ranchi.",
+        "quote": "More than 100 students and job aspirants, including JLKM leader Devendra Nath Mahto, were detained in Ranchi."
+      },
+      {
+        "claim": "The agitation follows the government's cancellation of 22 recruitment examinations, some of which have since faced legal setbacks.",
+        "quote": "The agitation follows the government's cancellation of 22 recruitment examinations, some of which have since faced legal setbacks."
+      },
+      {
+        "claim": "The JPSC-JSSC Reforms Manch had called the demonstration, titled 'Student Maha Andolan 2.0', at Bapu Vatika in Morabadi.",
+        "quote": "The JPSC-JSSC Reforms Manch had called the demonstration, titled 'Student Maha Andolan 2.0', at Bapu Vatika in Morabadi."
+      },
+      {
+        "claim": "City DSP K V Raman confirmed that more than 100 people, including Mahto and the Reforms Manch convener, had been taken into custody.",
+        "quote": "City DSP K V Raman confirmed that more than 100 people, including Mahto and the Reforms Manch convener, had been taken into custody."
+      },
+      {
+        "claim": "The BJP had earlier criticised the district administration for refusing permission to hold the demonstration.",
+        "quote": "The BJP had earlier criticised the district administration for refusing permission to hold the demonstration."
+      },
+      {
+        "claim": "On December 9, the High Court set aside the state government's decision to cancel the recruitment process for forest range officers and assistant conservators of forests, directing it to proceed with appointments of successful candidates.",
+        "quote": "On December 9, the High Court set aside the state government's decision to cancel the recruitment process for forest range officers and assistant conservators of forests, directing it to proceed with appointments of successful candidates."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Jharkhand government canceled 22 recruitment exams in 2026 over alleged irregularities, leading to student protests and legal challenges that have continued into December.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "7 outlets in the last 48 hours."
+  }
+}

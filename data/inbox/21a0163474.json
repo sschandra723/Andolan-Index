@@ -1,0 +1,62 @@
+{
+  "id": "21a0163474",
+  "url": "https://www.hindustantimes.com/cities/jaipur-news/rajasthan-mp-beniwal-booked-for-abusing-police-constable-others-at-protest-101797667544151.html",
+  "title": "Rajasthan: MP Beniwal booked for abusing police constable, others at protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1921,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Rajasthan MP Beniwal was booked for allegedly abusing a police constable and others during a protest in Jaipur, where RLP has been demanding justice for a retired tehsildar who died by suicide in Ajmer.",
+    "facts": [
+      {
+        "claim": "Rajasthan MP Beniwal was booked for allegedly abusing a police constable and others during a protest in Jaipur",
+        "quote": "Rajasthan: MP Beniwal booked for abusing police constable, others at protest"
+      },
+      {
+        "claim": "RLP has been staging a dharna at Shaheed Smarak since December 17, demanding justice for retired tehsildar Mahesh Dutt Sharma, who allegedly died by suicide in Ajmer on October 15",
+        "quote": "The RLP has been staging a dharna at Shaheed Smarak since December 17, demanding justice for retired tehsildar Mahesh Dutt Sharma, who allegedly died by suicide in Ajmer on October 15."
+      },
+      {
+        "claim": "Beniwal joined the protest on Friday, during which he allegedly used abusive language against a police constable deployed for his security",
+        "quote": "Beniwal joined the protest on Friday, during which he allegedly used abusive language against a police constable deployed for his security."
+      },
+      {
+        "claim": "Rajasthan Police Service Council wrote to Chief Minister Bhajanlal Sharma on Friday and demanded the immediate withdrawal of Beniwal's security personnel and registration of a case against the MP",
+        "quote": "Rajasthan Police Service Council wrote to Chief Minister Bhajanlal Sharma on Friday and demanded the immediate withdrawal of Beniwal's security personnel and registration of a case against the MP."
+      },
+      {
+        "claim": "The case was against Beniwal under relevant sections of BNS for threatening a public servant, criminal intimidation, intentional insult with intent to provoke a breach of the public peace, among others",
+        "quote": "The case was against Beniwal under relevant sections of BNS for threatening a public servant, criminal intimidation, intentional insult with intent to provoke a breach of the public peace, among others"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "RLP has been demanding justice for retired tehsildar Mahesh Dutt Sharma, who allegedly died by suicide in Ajmer on October 15 after facing harassment by Nagaur SP Asharam Choudhary in a land-related case.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

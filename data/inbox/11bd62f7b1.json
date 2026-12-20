@@ -1,0 +1,64 @@
+{
+  "id": "11bd62f7b1",
+  "url": "https://www.greaterkashmir.com/jammu/pensioners-body-seeks-parity-for-pre-2026-retirees-amendments-to-8th-cpc-terms-of-reference-12926895",
+  "title": "Pensioners’ body seeks parity for pre-2026 retirees, amendments to 8th CPC terms of reference",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2809,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Central Government Pensioners’ Welfare Association in Jammu demanded amendments to the 8th Central Pay Commission's terms of reference to ensure pension parity for pre-2026 retirees, citing constitutional safeguards and the Supreme Court's ruling that pension is a right, not a bounty.",
+    "facts": [
+      {
+        "claim": "The Central Government Pensioners’ Welfare Association, Jammu (CGPWA) has demanded pension parity for pre-2026 retirees through amendments to the terms of reference (ToR) of the 8th Central Pay Commission",
+        "quote": "Jammu, Dec 18: The Central Government Pensioners’ Welfare Association, Jammu (CGPWA) has demanded pension parity for pre-2026 retirees through amendments to the terms of reference (ToR) of the 8th Central Pay Commission, a statement said on Friday."
+      },
+      {
+        "claim": "The association expressed concern over the omission of any specific mention of existing pre-2026 pensioners and family pensioners from the mandate of the 8th Pay Commission",
+        "quote": "The association expressed concern over the omission of any specific mention of existing pre-2026 pensioners and family pensioners from the mandate of the 8th Pay Commission, saying it could deprive them of the benefits of the forthcoming pay commission recommendations, it said."
+      },
+      {
+        "claim": "Recalling the Constitution Bench judgment in the D S Nakara case, the speakers said the Supreme Court had held that pension was a right and not a bounty, and that all pensioners constituted one homogeneous class, irrespective of their date of retirement",
+        "quote": "Recalling the Constitution Bench judgment in the D S Nakara case, the speakers said the Supreme Court had held that pension was a right and not a bounty, and that all pensioners constituted one homogeneous class, irrespective of their date of retirement."
+      },
+      {
+        "claim": "The association expressed concern that the government appeared to be contemplating a departure from these established principles through the 8th CPC’s Terms of Reference, notified on November 3, 2025",
+        "quote": "The association expressed concern that the government appeared to be contemplating a departure from these established principles through the 8th CPC’s Terms of Reference, notified on November 3, 2025, which, it said, omitted any specific reference to the revision of pensions and parity for existing pensioners."
+      },
+      {
+        "claim": "The protest resolution demanded amendment of the 8th CPC’s Terms of Reference to explicitly include pre-2026 pensioners and family pensioners, deletion of the 'unfunded cost' clause, repeal of the validation clause in the Finance Act, 2025, and non-discriminatory recommendations ensuring pension parity for all retirees",
+        "quote": "The protest resolution demanded amendment of the 8th CPC’s Terms of Reference to explicitly include pre-2026 pensioners and family pensioners, deletion of the 'unfunded cost' clause, repeal of the validation clause in the Finance Act, 2025, and non-discriminatory recommendations ensuring pension parity for all retirees."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The CGPWA is demanding constitutional parity for pre-2026 retirees through amendments to the 8th Central Pay Commission's terms of reference, citing Supreme Court rulings that pension is a right, not a bounty.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The protest resolution demanded amendment of the 8th CPC’s Terms of Reference to”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

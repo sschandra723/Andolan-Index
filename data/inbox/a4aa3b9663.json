@@ -1,0 +1,54 @@
+{
+  "id": "a4aa3b9663",
+  "url": "https://www.greaterkashmir.com/ladakh/protests-in-drass-after-pregnant-womans-death-12926813",
+  "title": "Protests in Drass after pregnant woman’s death",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2467,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents in Drass protested after a pregnant woman's death attributed to healthcare shortages, demanding a full-time gynaecologist, anaesthetist and improved emergency facilities. Authorities deployed six doctors and promised an inquiry.",
+    "facts": [
+      {
+        "claim": "Residents in Drass protested after a pregnant woman's death attributed to healthcare shortages",
+        "quote": "Srinagar, Dec 18: Massive protests broke out in Drass on Friday following the tragic death of a pregnant woman, which locals attributed to the acute shortage of gynaecologists and inadequate healthcare facilities at the local hospital."
+      },
+      {
+        "claim": "demanding a full-time gynaecologist, anaesthetist and improved emergency facilities",
+        "quote": "Protesters insisted that a full-time gynaecologist, anaesthetist and improved emergency diagnostic facilities were urgent necessities for the Drass hospital rather than temporary arrangements."
+      },
+      {
+        "claim": "Authorities deployed six doctors and promised an inquiry",
+        "quote": "As an immediate measure to address the staffing crisis at the facility, the administration also issued orders posting six doctors to the Drass hospital to strengthen round-the-clock medical services and emergency response."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Healthcare access crisis in Drass, a geographically isolated region with harsh weather, leading to protests over maternal health risks.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

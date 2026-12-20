@@ -1,0 +1,70 @@
+{
+  "id": "a1d4d95562",
+  "url": "https://www.thehindu.com/news/national/kerala/puthukkad-flyover-in-keralam-action-committee-to-intensify-protest-over-public-hardship/article71834194.ece",
+  "title": "Puthukkad flyover in Keralam: Action committee to intensify protest over public hardship",
+  "outlet": "The Hindu",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3217,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "keralam-lpst-rankholders-2026",
+    "new_movement": null,
+    "summary": "The Puthukkad Flyover Action Committee plans to intensify protests against Thrissur's national highway construction, claiming inadequate traffic arrangements and facilities for residents and traders.",
+    "facts": [
+      {
+        "claim": "The Puthukkad Flyover Action Committee has announced that it will intensify its agitation against the construction works on the national highway",
+        "quote": "The Puthukkad Flyover Action Committee has announced that it will intensify its agitation against the construction works on the national highway, alleging that the project in Thrissur, Keralam, is being carried out without adequate arrangements to address the hardships faced by residents, traders and commuters."
+      },
+      {
+        "claim": "The committee highlighted the disruption to daily life and business activities caused by the construction work",
+        "quote": "The committee highlighted the disruption to daily life and business activities caused by the construction work."
+      },
+      {
+        "claim": "Block Panchayat president T.N. Mukundan alleged that the construction activities appeared to prioritise the interests and profits of the company entrusted with the contract rather than the convenience and development needs of the local population",
+        "quote": "Block Panchayat president T.N. Mukundan alleged that the construction activities appeared to prioritise the interests and profits of the company entrusted with the contract rather than the convenience and development needs of the local population."
+      },
+      {
+        "claim": "Action committee chairman Sebi Kodiyan criticised the authorities for failing to address the concerns raised by the people",
+        "quote": "Action committee chairman Sebi Kodiyan criticised the authorities for failing to address the concerns raised by the people."
+      },
+      {
+        "claim": "Committee convener K.L. Jayson pointed out that the development project, which was originally expected to be completed in 2012, had already suffered considerable delays",
+        "quote": "Committee convener K.L. Jayson pointed out that the development project, which was originally expected to be completed in 2012, had already suffered considerable delays."
+      },
+      {
+        "claim": "The protesters particularly raised concerns over the absence of properly developed service roads and alternative traffic arrangements",
+        "quote": "The protesters particularly raised concerns over the absence of properly developed service roads and alternative traffic arrangements."
+      },
+      {
+        "claim": "The committee demanded that the authorities address the grievances of the public and put in place adequate traffic management systems, service roads and other essential facilities before proceeding with further construction activities",
+        "quote": "The committee demanded that the authorities address the grievances of the public and put in place adequate traffic management systems, service roads and other essential facilities before proceeding with further construction activities."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Puthukkad Flyover Action Committee is protesting against the national highway construction in Thrissur, Keralam, which has caused disruptions to daily life and business activities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

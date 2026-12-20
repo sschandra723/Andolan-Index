@@ -1,0 +1,54 @@
+{
+  "id": "af63dbb97b",
+  "url": "https://www.thehindu.com/news/national/telangana/aisf-activists-protest-in-khammam-against-move-to-invite-foreign-universities-to-telangana/article71831276.ece",
+  "title": "AISF activists protest in Khammam against move to invite foreign universities to Telangana",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 990,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "AISF activists protested in Khammam against Telangana government inviting foreign universities to establish campuses, claiming it would undermine public education and make higher education inaccessible to underprivileged students.",
+    "facts": [
+      {
+        "claim": "AISF activists staged a protest in front of University PG College in Khammam",
+        "quote": "Activists of the All-India Students’ Federation (AISF) district committee staged a protest in front of University PG College in Khammam on Friday"
+      },
+      {
+        "claim": "AISF leaders alleged the move would undermine public education and promote commercialisation",
+        "quote": "Addressing the protesters, AISF leaders alleged that the move would undermine public education and promote commercialisation"
+      },
+      {
+        "claim": "AISF State organising secretary Rehman demanded the government drop the move to invite foreign universities",
+        "quote": "Expressing concern over the absence of a university in Khammam district, he demanded that the government drop its move to invite foreign universities"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

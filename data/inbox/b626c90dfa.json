@@ -1,0 +1,55 @@
+{
+  "id": "b626c90dfa",
+  "url": "https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms",
+  "title": "'Like Jallianwala Bagh': Hasina warns 'counter-blow' as 8 die in Bangladesh violence",
+  "outlet": "Times of India",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-20",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bangladesh's Prime Minister Hasina warned of a counter-attack after eight people died in recent violence, drawing comparisons to the Jallianwala Bagh massacre.",
+    "facts": [
+      {
+        "claim": "eight people died in recent violence",
+        "quote": "8 die in Bangladesh violence"
+      },
+      {
+        "claim": "Bangladesh's Prime Minister Hasina warned of a counter-attack",
+        "quote": "Hasina warns 'counter-blow'"
+      },
+      {
+        "claim": "drawing comparisons to the Jallianwala Bagh massacre",
+        "quote": "Like Jallianwala Bagh"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

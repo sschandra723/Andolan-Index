@@ -1,0 +1,51 @@
+{
+  "id": "24b04fd3bf",
+  "url": "https://www.ndtv.com/india-news/with-rs-101-money-orders-congress-deal-dig-at-tejashwi-yadav-over-delimitation-support-12487613",
+  "title": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation Support",
+  "outlet": "NDTV",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [
+    "youth-congress-meta-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Youth Congress has criticized Tejashwi Yadav's support for delimitation bills, claiming it undermines their political strategy.",
+    "facts": [
+      {
+        "claim": "Youth Congress has criticized Tejashwi Yadav's support for delimitation bills",
+        "quote": "With Rs 101 Money Orders, Youth Congress' 'Deal' Dig At Tejashwi Yadav Over Delimitation Support"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

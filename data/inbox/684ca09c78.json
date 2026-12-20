@@ -1,0 +1,58 @@
+{
+  "id": "684ca09c78",
+  "url": "https://theprint.in/india/sabarimala-dig-urges-devotees-to-cooperate-with-police-to-ensure-smooth-pilgrimage/3129993/",
+  "title": "Sabarimala: DIG urges devotees to cooperate with police to ensure smooth pilgrimage",
+  "outlet": "ThePrint",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1635,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Police urge devotees to cooperate with authorities to manage heavy pilgrim rush at Sabarimala shrine during the 41-day Mandala pilgrimage season.",
+    "facts": [
+      {
+        "claim": "DIG Yathish Chandra GH urged devotees to cooperate with police for smooth pilgrimage",
+        "quote": "DIG Yathish Chandra GH, who is coordinating police activities at the hill shrine, on Friday urged devotees to cooperate with the authorities to ensure the smooth conduct of the pilgrimage season amid a heavy influx of pilgrims."
+      },
+      {
+        "claim": "Police manage 4,000 devotees ascending 18 holy steps per hour",
+        "quote": "We are sending more than 4,000 devotees to ascend 18 holy steps per hour. Things are moving smoothly."
+      },
+      {
+        "claim": "Police created buffer zones at Ernakulam, Kalady, Kottayam and Erumely",
+        "quote": "police had made arrangements to regulate the flow of pilgrims by creating several buffer zones at different locations, including Ernakulam, Kalady, Kottayam and Erumely."
+      },
+      {
+        "claim": "Pilgrimage season runs from November 17 to December 27",
+        "quote": "The 41-day annual Mandala pilgrimage, which began on November 17, will conclude on December 27 with the Mandala Puja."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Police are managing heavy pilgrim traffic at Sabarimala during the 41-day Mandala pilgrimage, which runs from November 17 to December 27.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

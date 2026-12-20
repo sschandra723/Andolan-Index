@@ -1,0 +1,94 @@
+{
+  "id": "a191b80da6",
+  "url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/former-mp-and-actor-ramya-stages-protest-in-bengaluru-demands-action-against-officials/article71832126.ece",
+  "title": "Former MP and actor Ramya stages protest in Bengaluru, demands action against officials",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2852,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Former MP and actor Ramya staged a protest in Bengaluru demanding action against Karnataka Forest Department officials allegedly responsible for the death of tusker Pencil Kore during a capture operation. She accused officials of negligence and encroachment, while the minister stated action would follow a postmortem report.",
+    "facts": [
+      {
+        "claim": "Former MP and actor Ramya staged a protest outside Aranya Bhavan in Bengaluru on Friday (December 18, 2026) demanding action against Karnataka Forest Department officials who were allegedly responsible for the death of tusker Pencil Kore.",
+        "quote": "Former MP and actor Ramya staged a protest outside Aranya Bhavan in Bengaluru on Friday (December 18, 2026) demanding action against Karnataka Forest Department officials who were allegedly responsible for the death of tusker Pencil Kore."
+      },
+      {
+        "claim": "The tusker had died during a capture and transport operation from Belur to Nagarahole.",
+        "quote": "The tusker had died during a capture and transport operation from Belur to Nagarahole."
+      },
+      {
+        "claim": "I will not stop my protest until those responsible for Pencil Kore’s death are suspended. It has been more than a week since Pencil Kore’s death and they have not taken any action",
+        "quote": "I will not stop my protest until those responsible for Pencil Kore’s death are suspended. It has been more than a week since Pencil Kore’s death and they have not taken any action"
+      },
+      {
+        "claim": "In the meeting today (Friday), the officers clearly said that they have received the postmortem report.",
+        "quote": "In the meeting today (Friday), the officers clearly said that they have received the postmortem report."
+      },
+      {
+        "claim": "A couple of days ago, the Minister (Ramalinga Reddy) said that the elephant died due to stress.",
+        "quote": "A couple of days ago, the Minister (Ramalinga Reddy) said that the elephant died due to stress."
+      },
+      {
+        "claim": "On what basis did he say this? When he had that information, he could have taken action against those responsible for the elephant’s death. Instead, he wants me to stop my protest",
+        "quote": "On what basis did he say this? When he had that information, he could have taken action against those responsible for the elephant’s death. Instead, he wants me to stop my protest"
+      },
+      {
+        "claim": "Today, four people have died and two people are there in the hospital. At the meeting, they told us that they have been tracking this elephant for two days.",
+        "quote": "Today, four people have died and two people are there in the hospital. At the meeting, they told us that they have been tracking this elephant for two days."
+      },
+      {
+        "claim": "We have changed the environment, the forests have shrunk, and the wild elephants have no place to go.",
+        "quote": "We have changed the environment, the forests have shrunk, and the wild elephants have no place to go."
+      },
+      {
+        "claim": "The Environment and Forest Minister Ramalinga Reddy said action would be taken against officials if the postmortem report established any negligence on their part in Pencil Kore’s death.",
+        "quote": "Responding to Ms. Ramya’s protest, Environment and Forest Minister Ramalinga Reddy said action would be taken against officials if the postmortem report established any negligence on their part in Pencil Kore’s death."
+      },
+      {
+        "claim": "The operation to relocate 22 elephants had been carried out as per plan.",
+        "quote": "He said the operation to relocate 22 elephants had been carried out as per plan."
+      },
+      {
+        "claim": "During the capture operation, the 23rd elephant escaped and collided with a tree after running for nearly three kilometres.",
+        "quote": "However, during the capture operation, the 23rd elephant escaped and collided with a tree after running for nearly three kilometres."
+      },
+      {
+        "claim": "A postmortem examination had been conducted, but the report was awaited.",
+        "quote": "A postmortem examination had been conducted, but the report was awaited."
+      },
+      {
+        "claim": "Around 60 elephants will be kept in camps, while the remaining will be released into forests.",
+        "quote": "Around 60 elephants will be kept in camps, while the remaining will be released into forests."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Former MP and actor Ramya staged a protest in Bengaluru demanding action against Karnataka Forest Department officials allegedly responsible for the death of tusker Pencil Kore during a capture operation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "13/13",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

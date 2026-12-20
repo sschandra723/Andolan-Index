@@ -1,0 +1,64 @@
+{
+  "id": "c789570c2f",
+  "url": "https://www.outlookindia.com/national/rohit-pawar-hospitalised-in-pune-with-fever-weakness-after-nagpur-protests",
+  "title": "Rohit Pawar Hospitalised In Pune With Fever, Weakness After Nagpur Protests",
+  "outlet": "Outlook India",
+  "published": "2026-12-19",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 998,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "NCP (SP) MLA Rohit Pawar was hospitalized in Pune after Nagpur protests involving farmers demanding financial relief for drought-hit areas.",
+    "facts": [
+      {
+        "claim": "NCP (SP) MLA Rohit Pawar was admitted to a private hospital in Pune early Saturday, December 19, 2026, after arriving from Nagpur at around 3 am with fever and weakness caused by exhaustion and continuous travel.",
+        "quote": "- NCP (SP) MLA Rohit Pawar was admitted to a private hospital in Pune early Saturday, December 19, 2026, after arriving from Nagpur at around 3 am with fever and weakness caused by exhaustion and continuous travel."
+      },
+      {
+        "claim": "His health deteriorated following gruelling farmers' protests during the Nagpur Winter Session—including a tractor rally and an overnight agitation on the steps of the Vidhan Bhavan on December 17 demanding financial relief for drought-hit farmers.",
+        "quote": "- His health deteriorated following gruelling farmers' protests during the Nagpur Winter Session—including a tractor rally and an overnight agitation on the steps of the Vidhan Bhavan on December 17 demanding financial relief for drought-hit farmers."
+      },
+      {
+        "claim": "Earlier, from December 7–9, Pawar had also led a three-day tractor march from Shegaon to Nagpur highlighting acute water scarcity and declining rabi sowing.",
+        "quote": "- Earlier, from December 7–9, Pawar had also led a three-day tractor march from Shegaon to Nagpur highlighting acute water scarcity and declining rabi sowing."
+      },
+      {
+        "claim": "NCP (SP) MLA Rohit Pawar was admitted to a private hospital in Pune on Saturday with fever and weakness after gruelling Nagpur protests that included a tractor rally and an overnight agitation on the steps of the Vidhan Bhavan.",
+        "quote": "NCP (SP) MLA Rohit Pawar was admitted to a private hospital in Pune on Saturday with fever and weakness after gruelling Nagpur protests that included a tractor rally and an overnight agitation on the steps of the Vidhan Bhavan."
+      },
+      {
+        "claim": "He was feeling feverish and weak due to exertion. Considering his condition, he was admitted to a hospital",
+        "quote": "\"He was feeling feverish and weak due to exertion. Considering his condition, he was admitted to a hospital,\" the MLA's aide Sunil Mane told PTI."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Nagpur protests focused on drought relief for farmers, with Pawar leading tractor marches to highlight water scarcity and declining rabi crop sowing.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

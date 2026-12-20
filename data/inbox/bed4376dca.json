@@ -1,0 +1,60 @@
+{
+  "id": "bed4376dca",
+  "url": "https://theprint.in/india/alleging-atrocities-against-tribals-in-mp-cong-to-gherao-guvs-residence-on-dec-21/3130988/",
+  "title": "Alleging atrocities against tribals in MP, Cong to ‘gherao’ Guv’s residence on Dec 21",
+  "outlet": "ThePrint",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3361,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress plans to encircle Madhya Pradesh governor's residence on Dec 21 to protest alleged tribal atrocities by BJP government, following murder of tribal leader Mahipal Singh Maravi and concerns over malnutrition, illegal mining and forest rights.",
+    "facts": [
+      {
+        "claim": "Congress plans to encircle Madhya Pradesh governor's residence on Dec 21",
+        "quote": "The Congress has said it will ‘gherao’ (encircle) the Madhya Pradesh governor’s residence on December 21 to protest against alleged atrocities against tribals in the BJP-ruled state."
+      },
+      {
+        "claim": "Murder of tribal leader Mahipal Singh Maravi",
+        "quote": "Maravi (41), a former Panna district panchayat member, was allegedly abducted on Tuesday while returning from the district court, where he had gone in connection with the bail proceedings of another tribal man."
+      },
+      {
+        "claim": "Tribal children malnutrition deaths in Balaghat",
+        "quote": "Rahul Gandhi had visited Balaghat in October after reports that at least 32 tribal children had died of malnutrition and malaria there."
+      },
+      {
+        "claim": "Concerns over illegal mining and forest rights",
+        "quote": "Atrocities are being committed against tribals across Madhya Pradesh. Our ‘Jal, Jangal, Zameen’ is being taken away. Our people are being beaten up, and crimes against us have increased. Tribals are being denied benefits of the Forest Rights Act and the PESA Act."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress delegation plans to submit memorandum to Madhya Pradesh governor on Dec 21 regarding tribal atrocities, following murder of tribal leader Mahipal Singh Maravi and concerns over malnutrition, illegal mining and forest rights in MP.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Atrocities are being committed against tribals across Madhya Pradesh. Our ‘Jal, ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

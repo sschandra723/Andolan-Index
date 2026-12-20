@@ -1,0 +1,78 @@
+{
+  "id": "029aadab23",
+  "url": "https://www.deccanchronicle.com/southern-states/telangana/cong-holds-protest-rally-demanding-probe-into-illegal-oocyte-racket-2015666",
+  "title": "Cong Holds Protest Rally Demanding Probe Into Illegal Oocyte Racket",
+  "outlet": "Deccan Chronicle",
+  "published": "2026-12-19",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1476,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "obc-caste-census-2026",
+    "new_movement": null,
+    "summary": "Congress workers held a protest rally in Telangana demanding an investigation into alleged illegal oocyte collection and accountability for those involved, with calls for BRS leader K.T. Rama Rao to address his alleged business links.",
+    "facts": [
+      {
+        "claim": "Congress workers held a protest rally in Telangana",
+        "quote": "Congress workers march from Gandhi Bhavan to Gun Park, seeking accountability and justice for women allegedly affected by illegal egg collection."
+      },
+      {
+        "claim": "Demanding a probe into the alleged illegal collection of eggs (oocytes) and stringent action against those responsible",
+        "quote": "Demanding a probe into the alleged illegal collection of eggs (oocytes) and stringent action against those responsible, Congress workers took out a protest rally from Gandhi Bhavan to Gun Park on Saturday."
+      },
+      {
+        "claim": "Led by Khairatabad DCC president Motha Rohit",
+        "quote": "Led by Khairatabad DCC president Motha Rohit, the rally was attended by Congress leaders, workers, women's wing representatives and youth leaders."
+      },
+      {
+        "claim": "Participants raised slogans demanding justice for the affected women and transparency over the alleged political and business links in the case",
+        "quote": "Participants raised slogans demanding justice for the affected women and transparency over the alleged political and business links in the case."
+      },
+      {
+        "claim": "The party demanded that BRS leader K.T. Rama Rao clarify his alleged business and personal links with those facing allegations in the case",
+        "quote": "The party demanded that BRS leader K.T. Rama Rao clarify his alleged business and personal links with those facing allegations in the case."
+      },
+      {
+        "claim": "Congress leaders insisted that action be taken against all those responsible, irrespective of their identity",
+        "quote": "Congress leaders insisted that action be taken against all those responsible, irrespective of their identity, and said the issue should not be reduced to a political controversy as it concerned women's dignity, rights and health."
+      },
+      {
+        "claim": "Addressing the rally, Rohit said the allegations in the Oasis Fertility case had raised serious concerns in Telangana",
+        "quote": "Addressing the rally, Rohit said the allegations in the Oasis Fertility case had raised serious concerns in Telangana."
+      },
+      {
+        "claim": "He demanded that KTR answer questions about his alleged links with those facing allegations and disclose details of any transactions if he maintained that he had done no wrong",
+        "quote": "He demanded that KTR answer questions about his alleged links with those facing allegations and disclose details of any transactions if he maintained that he had done no wrong."
+      },
+      {
+        "claim": "The Congress would continue its democratic protest until justice was delivered to the affected women and the truth established through a proper investigation",
+        "quote": "He said the Congress would continue its democratic protest until justice was delivered to the affected women and the truth established through a proper investigation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress workers in Telangana are protesting the alleged illegal oocyte collection linked to the Oasis Fertility case, demanding accountability for those involved and transparency regarding political and business connections.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

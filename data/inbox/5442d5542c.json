@@ -1,0 +1,78 @@
+{
+  "id": "5442d5542c",
+  "url": "https://www.greaterkashmir.com/business/govt-steps-up-gi-certification-drive-to-curb-counterfeit-handicrafts-12929392",
+  "title": "Govt steps up GI certification drive to curb counterfeit handicrafts",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5354,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kashmir's handicraft department expanded GI certification testing capacity to 200 samples daily to combat counterfeit products, urging consumers to verify GI labels for authentic Kashmiri crafts.",
+    "facts": [
+      {
+        "claim": "The Department of Handicrafts and Handloom, Kashmir, has stepped up efforts to strengthen the authentication and Geographical Indication (GI) certification of traditional Kashmiri crafts, installing another high-resolution digital microscope at the Pashmina Testing and Quality Certification Laboratory at the Craft Development Institute (CDI), Srinagar.",
+        "quote": "The Department of Handicrafts and Handloom, Kashmir, has stepped up efforts to strengthen the authentication and Geographical Indication (GI) certification of traditional Kashmiri crafts, installing another high-resolution digital microscope at the Pashmina Testing and Quality Certification Laboratory at the Craft Development Institute (CDI), Srinagar."
+      },
+      {
+        "claim": "The latest equipment, installed under the CAPEX programme for 2026-27, has increased the laboratory’s testing capacity to around 200 samples a day, with four testing teams deployed to handle the growing demand.",
+        "quote": "The latest equipment, installed under the CAPEX programme for 2026-27, has increased the laboratory’s testing capacity to around 200 samples a day, with four testing teams deployed to handle the growing demand."
+      },
+      {
+        "claim": "Director Handicrafts and Handloom, Kashmir, Mussarat-ul-Islam, said the department was working towards raising the capacity to 500 tests daily to bring more high-value handmade products under the GI certification framework.",
+        "quote": "Director Handicrafts and Handloom, Kashmir, Mussarat-ul-Islam, said the department was working towards raising the capacity to 500 tests daily to bring more high-value handmade products under the GI certification framework."
+      },
+      {
+        "claim": "Our target is to do 500 tests a day at the Pashmina Testing Lab so that all high-value handmade products like Pashmina, Kani and Sozni shawls are GI-tagged to gain customer confidence",
+        "quote": "Our target is to do 500 tests a day at the Pashmina Testing Lab so that all high-value handmade products like Pashmina, Kani and Sozni shawls are GI-tagged to gain customer confidence"
+      },
+      {
+        "claim": "The department has urged consumers purchasing Pashmina, Kani and Sozni shawls and hand-knotted carpets to insist on GI-labelled products, saying authentication was essential to distinguish genuine Kashmiri craftsmanship from machine-made and imitation goods.",
+        "quote": "The department has urged consumers purchasing Pashmina, Kani and Sozni shawls and hand-knotted carpets to insist on GI-labelled products, saying authentication was essential to distinguish genuine Kashmiri craftsmanship from machine-made and imitation goods."
+      },
+      {
+        "claim": "The GI certification mechanism is intended to establish the geographical identity and authenticity of registered products, helping consumers distinguish certified goods from products merely marketed under the name of Kashmir.",
+        "quote": "The GI certification mechanism is intended to establish the geographical identity and authenticity of registered products, helping consumers distinguish certified goods from products merely marketed under the name of Kashmir."
+      },
+      {
+        "claim": "The expansion of testing infrastructure assumes significance for Kashmir’s handicraft industry, where the sale of machine-made and imitation products as handmade goods has remained a challenge for traditional artisans and genuine manufacturers.",
+        "quote": "The expansion of testing infrastructure assumes significance for Kashmir’s handicraft industry, where the sale of machine-made and imitation products as handmade goods has remained a challenge for traditional artisans and genuine manufacturers."
+      },
+      {
+        "claim": "The laboratory’s infrastructure has witnessed successive upgrades as demand for testing and certification has increased.",
+        "quote": "The laboratory’s infrastructure has witnessed successive upgrades as demand for testing and certification has increased."
+      },
+      {
+        "claim": "In October, the department reported that the centre’s daily testing capacity had increased from around 40-45 tests in 2024-25 to approximately 170 in 2026-27.",
+        "quote": "In October, the department reported that the centre’s daily testing capacity had increased from around 40-45 tests in 2024-25 to approximately 170 in 2026-27."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

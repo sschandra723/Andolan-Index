@@ -1,0 +1,66 @@
+{
+  "id": "7983791384",
+  "url": "https://www.deccanherald.com/india/one-day-limit-10-day-notice-delhi-police-frames-new-sops-for-ramlila-maidan-protests-4260886",
+  "title": "One-day limit, 10-day notice: Delhi Police frames new SOPs for Ramlila Maidan protests",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2958,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Delhi Police introduced new SOPs for Ramlila Maidan protests, requiring 10-day notice, one-day demonstrations, and restrictions on weapons, flags, and crowd size.",
+    "facts": [
+      {
+        "claim": "Delhi Police has framed a new set of standard operating procedures (SOPs) to regulate protests and public events at the Ramlila Maidan",
+        "quote": "Delhi Police has framed a new set of standard operating procedures (SOPs) to regulate protests and public events at the Ramlila Maidan"
+      },
+      {
+        "claim": "organisers will have to apply to the concerned deputy commissioner of police at least 10 days in advance",
+        "quote": "organisers will have to apply to the concerned deputy commissioner of police at least 10 days in advance"
+      },
+      {
+        "claim": "restricting any organisation to a maximum of one day for holding a demonstration",
+        "quote": "restricting any organisation to a maximum of one day for holding a demonstration"
+      },
+      {
+        "claim": "The new guidelines state that permissions may be cancelled in special circumstances, including VIP security requirements or receipt of intelligence inputs",
+        "quote": "permissions may be cancelled in special circumstances, including VIP security requirements or receipt of intelligence inputs"
+      },
+      {
+        "claim": "The new rules prohibit participants from carrying lathis, firearms, spears, swords and other dangerous objects",
+        "quote": "The new rules prohibit participants from carrying lathis, firearms, spears, swords and other dangerous objects"
+      },
+      {
+        "claim": "Flags and banners will be restricted to a maximum of 9x6 feet",
+        "quote": "Flags and banners will be restricted to a maximum of 9x6 feet"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Delhi Police implemented new SOPs for Ramlila Maidan protests after a committee recommended alternative venues for demonstrations.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

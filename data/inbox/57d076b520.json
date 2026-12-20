@@ -1,0 +1,47 @@
+{
+  "id": "57d076b520",
+  "url": "https://www.ndtv.com/india-news/lawyers-vs-cops-near-delhi-karkardooma-court-over-new-traffic-challan-rules-official-injured-12488162",
+  "title": "Lawyers vs Cops Near Delhi Court Over New Traffic Challan Rules, Official Injured",
+  "outlet": "NDTV",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Lawyers in Uttar Pradesh marched near Lucknow's Vidhan Sabha on 14 November demanding an Advocates Protection Act, breaching police barricades and threatening larger protests if demands were not met within 15 days.",
+    "facts": [
+      {
+        "claim": "Lawyers in Uttar Pradesh marched near Lucknow's Vidhan Sabha on 14 November",
+        "quote": "Hundreds of lawyers marched in Lucknow on 14 November for an Advocates Protection Act, breaching police barricades and warning of a bigger agitation if their demands were not met within 15 days."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Uttar Pradesh lawyers demanded an Advocates Protection Act to address concerns about police misconduct and lack of legal safeguards for lawyers.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

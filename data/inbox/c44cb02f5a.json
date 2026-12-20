@@ -1,0 +1,68 @@
+{
+  "id": "c44cb02f5a",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/maratha-quota-activist-jarange-patil-resumes-hunger-strike-says-maha-govt-failed-to-keep-promises-101797708411287.html",
+  "title": "Maratha quota activist Jarange-Patil resumes hunger strike, says Maha govt failed to keep promises",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2803,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Maratha quota activist Manoj Jarange-Patil resumed his 12th hunger strike in Maharashtra's Beed district, claiming the state government failed to implement promises made during his previous fast to issue Kunbi caste certificates for Marathas to claim OBC reservation benefits.",
+    "facts": [
+      {
+        "claim": "Maratha quota activist Manoj Jarange-Patil began his 12th hunger strike in Maharashtra’s Beed district on Saturday",
+        "quote": "Maratha quota activist Manoj Jarange-Patil began his 12th hunger strike in Maharashtra’s Beed district on Saturday, demanding the implementation of the government’s promises on issuing Kunbi caste certificates to Marathas to enable them to claim reservation benefits under the Other Backward Classes (OBC) quota"
+      },
+      {
+        "claim": "demanding the implementation of the government’s promises on issuing Kunbi caste certificates to Marathas to enable them to claim reservation benefits under the Other Backward Classes (OBC) quota",
+        "quote": "Mumbai: Maratha quota activist Manoj Jarange-Patil began his 12th hunger strike in Maharashtra’s Beed district on Saturday, demanding the implementation of the government’s promises on issuing Kunbi caste certificates to Marathas to enable them to claim reservation benefits under the Other Backward Classes (OBC) quota."
+      },
+      {
+        "claim": "the government did nothing during the three months it had sought after his last fast",
+        "quote": "Addressing his supporters as he began his hunger strike at Patoda village at 10am, Jarange-Patil said the government did nothing during the three months it had sought after his last fast."
+      },
+      {
+        "claim": "he is now firm on continuing his hunger strike till the demands are fulfilled by the government",
+        "quote": "Jarange-Patil said he is now firm on continuing his hunger strike till the demands are fulfilled by the government."
+      },
+      {
+        "claim": "His demands include issuing Kunbi caste certificates to Marathas with documentary records linking them to the Kunbi community, enabling them to claim reservation under the OBC category",
+        "quote": "His demands include issuing Kunbi caste certificates to Marathas with documentary records linking them to the Kunbi community, enabling them to claim reservation under the OBC category."
+      },
+      {
+        "claim": "Patil had ended his 20-day hunger strike on September 17 after a delegation led by minister Radhakrishna Vikhe Patil met him and assured action on his demands within three months",
+        "quote": "Patil had ended his 20-day hunger strike on September 17 after a delegation led by minister Radhakrishna Vikhe Patil met him and assured action on his demands within three months."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Maratha quota activist Manoj Jarange-Patil resumed his hunger strike in Beed district, Maharashtra, after the state government failed to implement promises made during his previous fast to issue Kunbi caste certificates for Marathas to claim OBC reservation benefits.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

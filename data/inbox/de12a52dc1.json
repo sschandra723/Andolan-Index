@@ -1,0 +1,61 @@
+{
+  "id": "de12a52dc1",
+  "url": "https://www.greaterkashmir.com/opinion/prime-minister-at-ficci-annual-meeting-12925024",
+  "title": "Prime Minister at FICCI Annual Meeting",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": "mgnrega-bachao-2026",
+  "score": 2.0,
+  "matched": [
+    "=MGNREGA",
+    "MGNREGA"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026",
+    "labour-codes-strike-2025",
+    "noida-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Prime Minister Modi criticized businesses for insufficient job creation and domestic product quality at FICCI meeting, prompting CITU to announce a December 1 march to Parliament demanding policy changes.",
+    "facts": [
+      {
+        "claim": "Prime Minister Modi criticized businesses for insufficient job creation and domestic product quality at FICCI meeting",
+        "quote": "On November 19, 2026, Prime Minister Narendra Modi publicly admonished industry leaders for several economic challenges facing the country and its citizens."
+      },
+      {
+        "claim": "CITU announced a march to Parliament on December 1, 2026",
+        "quote": "leaders of the Centre of Indian Trade Unions (CITU) convened a press conference and announced a march to Parliament on December 1, 2026."
+      },
+      {
+        "claim": "CITU demanded policy changes including minimum wage of Rs 42,000 and wealth tax on super-rich families",
+        "quote": "JNU economist Prof. Jayati Ghosh, who called for a minimum wage of Rs 42,000 and a wealth tax on super-rich families."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CITU, representing trade unions, announced a march to Parliament on December 1, 2026, following PM Modi's FICCI speech criticizing business investment in jobs and domestic goods.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

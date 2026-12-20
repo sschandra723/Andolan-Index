@@ -1,0 +1,50 @@
+{
+  "id": "fe2849adac",
+  "url": "https://www.thehindu.com/news/national/kerala/quarrying-halted-at-chittaari-in-kozhikode-amid-protests/article71831478.ece",
+  "title": "Quarrying halted at Chittaari in Kozhikode amid protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1487,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Authorities temporarily halted quarrying in Chittaari, Kozhikode after local panchayat president warned of landslide risks and threats to Adivasi communities and schools.",
+    "facts": [
+      {
+        "claim": "Authorities temporarily halted quarrying in Chittaari, Kozhikode",
+        "quote": "Amid protests, the authorities have ordered a temporary halt to quarrying activities in the Chittaari hill region in Vanimel grama panchayat in Kozhikode."
+      },
+      {
+        "claim": "Local panchayat president warned of landslide risks and threats to Adivasi communities and schools",
+        "quote": "In his letter, Mr. Kumar said that quarrying activities had increased the risk of landslides in the area and posed a threat to nearby Adivasi families, the Chittaari Government Welfare L.P. School, and the natural water channels in the locality."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Local panchayat president T. Pradeep Kumar submitted a letter to District Collector M.S. Madhavikutty warning of landslide risks and threats to Adivasi communities and schools, prompting a temporary halt in quarrying operations.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

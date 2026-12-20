@@ -1,0 +1,47 @@
+{
+  "id": "419c233e44",
+  "url": "https://timesofindia.indiatimes.com/india/india-summons-pakistan-diplomat-after-intruder-attacks-bsf-patrol-in-punjab-conveys-strong-demarche/articleshow/136892552.cms",
+  "title": "India summons senior Pak diplomat, protests cross-border infiltration attempt",
+  "outlet": "Times of India",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India summoned a senior Pakistani diplomat following a reported cross-border infiltration attempt, sparking protests.",
+    "facts": [
+      {
+        "claim": "India summoned a senior Pakistani diplomat",
+        "quote": "India summons senior Pak diplomat, protests cross-border infiltration attempt"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

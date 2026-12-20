@@ -1,0 +1,60 @@
+{
+  "id": "7859e4ac1d",
+  "url": "https://www.thehindu.com/news/national/kerala/cardamom-traders-associations-boycott-disrupts-auction-in-keralams-idukki/article71831380.ece",
+  "title": "Cardamom traders’ association’s boycott disrupts auction in Keralam’s Idukki",
+  "outlet": "The Hindu",
+  "published": "2026-12-18",
+  "collected": "2026-12-18",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2314,
+    "fetch_note": null,
+    "drafted": "2026-12-18",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Cardamom traders in Kerala and Tamil Nadu boycotted auctions starting December 18, disrupting sales at Spices Park in Puttady after the Spices Board ordered payment to growers within 7-10 days, which traders called impractical due to long export payment cycles.",
+    "facts": [
+      {
+        "claim": "Cardamom traders in Kerala and Tamil Nadu boycotted auctions starting December 18",
+        "quote": "Cardamom auctions were disrupted at the Spices Park in Puttady here on Friday after the United Cardamom Traders’ Association of Kerala and Tamil Nadu boycotted all auctions starting December 18."
+      },
+      {
+        "claim": "The Spices Board ordered payment to growers within 7-10 days",
+        "quote": "Stakeholders said a crisis developed in the cardamom sector after the Spices Board issued a circular directing auctioneers to ensure payment to growers within seven to 10 days starting December 18."
+      },
+      {
+        "claim": "Traders called the order impractical due to long export payment cycles",
+        "quote": "The order sparked outrage among traders and the auctioneer community, who noted that due to the West Asia crisis, payments for cardamom exports take 60 to 90 days, making the directive impractical."
+      },
+      {
+        "claim": "Average cardamom price dropped from ₹3,200 to ₹2,450 in a month",
+        "quote": "According to farmers, the average price of cardamom dropped from ₹3,200 on November 16 to the season’s lowest of ₹2,450 on December 15 all within a month."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Cardamom traders in Kerala and Tamil Nadu boycotted auctions starting December 18 after the Spices Board ordered payment to growers within 7-10 days, which traders deemed impractical given long export payment cycles.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "number 7 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

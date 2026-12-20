@@ -1,0 +1,59 @@
+{
+  "id": "c07e6333fc",
+  "url": "https://www.oneindia.com/india/amritsar-farmers-protest-several-injured-as-police-use-lathicharge-sarwan-singh-pandher-detained-8294749.html",
+  "title": "Amritsar Farmers' Protest: Several Injured As Police Use Lathicharge, Sarwan Singh Pandher Detained",
+  "outlet": "Oneindia",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "panjab-university-staff-2026",
+    "pu-bachao-morcha-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2296,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Punjab farmers protested near Amritsar on 20 December, with police using lathicharge causing injuries and detaining Kisan Mazdoor Morcha leader Sarwan Singh Pandher and other farmer leaders.",
+    "facts": [
+      {
+        "claim": "Punjab farmers protested near Amritsar on 20 December",
+        "quote": "Several farmers have been injured after Punjab Police allegedly resorted to a lathicharge at Sathiala grain market in Baba Bakala, Amritsar, on Sunday, 20 December."
+      },
+      {
+        "claim": "police used lathicharge causing injuries",
+        "quote": "The police also detained Kisan Mazdoor Morcha (KMM) leader Sarwan Singh Pandher and several other farmer leaders as hundreds of protesters gathered for a planned march towards Chandigarh."
+      },
+      {
+        "claim": "Sarwan Singh Pandher detained",
+        "quote": "The police also detained Kisan Mazdoor Morcha (KMM) leader Sarwan Singh Pandher and several other farmer leaders as hundreds of protesters gathered for a planned march towards Chandigarh."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab farmers are protesting for MSP guarantees for five crops, loan settlements, and the withdrawal of Punjab's land pooling policy.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

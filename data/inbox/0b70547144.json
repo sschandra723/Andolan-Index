@@ -1,0 +1,70 @@
+{
+  "id": "0b70547144",
+  "url": "https://www.greaterkashmir.com/jammu/pyc-protests-against-bjp-on-delimitation-bill-12929458",
+  "title": "PYC protests against BJP on delimitation bill",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": "youth-congress-meta-2026",
+  "score": 3.0,
+  "matched": [
+    "Indian Youth Congress",
+    "Youth Congress",
+    "=IYC"
+  ],
+  "alternatives": [
+    "delimitation-bills-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1412,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "JKPYC held a protest march against the Delimitation Bill, calling it an attempt to undermine democratic rights in Jammu and Kashmir, but police stopped the march before reaching the BJP office.",
+    "facts": [
+      {
+        "claim": "JKPYC held a protest march against the Delimitation Bill",
+        "quote": "Jammu and Kashmir Pradesh Youth Congress (JKPYC) on Saturday held a protest march, opposing the proposed Delimitation Bill, by describing it as “an attempt to undermine the democratic rights and political representation of the people of Jammu and Kashmir.”"
+      },
+      {
+        "claim": "The protest march was led by contesting state president candidate Karandeep Singh",
+        "quote": "The protest march, which started from the J&K Pradesh Congress Committee (JKPCC) office towards the BJP office in Jammu, was led by contesting state president candidate Karandeep Singh, joined by other youth Congress leaders and workers."
+      },
+      {
+        "claim": "Police stopped the march before reaching the BJP office",
+        "quote": "However, the march was stopped by police personnel before reaching the BJP office."
+      },
+      {
+        "claim": "Youth Congress leaders and workers were detained briefly",
+        "quote": "Several Youth Congress leaders and workers were detained briefly. They were released later."
+      },
+      {
+        "claim": "Youth Congress leaders demanded justice, equality and protection of democratic rights",
+        "quote": "During the protest, Youth Congress leaders and workers raised strong slogans against the BJP, demanding justice, equality and protection of democratic rights of the people of Jammu and Kashmir."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The J&K Pradesh Youth Congress (JKPYC) opposes the Delimitation Bill, which aims to redraw constituencies and expand the Lok Sabha, arguing it undermines democratic rights in Jammu and Kashmir.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “During the protest, Youth Congress leaders and workers raised strong slogans aga”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

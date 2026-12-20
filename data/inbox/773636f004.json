@@ -1,0 +1,72 @@
+{
+  "id": "773636f004",
+  "url": "https://www.hindustantimes.com/cities/pune-news/vikhepatil-urges-jarange-patil-to-call-off-fresh-hunger-strike-101797708766666.html",
+  "title": "Vikhe-Patil urges Jarange-Patil to call off fresh hunger strike",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3571,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "blo-sir-workload-2025",
+    "new_movement": null,
+    "summary": "Maharashtra water resources minister Radhakrishna Vikhe-Patil urged Maratha quota activist Manoj Jarange-Patil to end his hunger strike, claiming government had addressed most demands, but Jarange-Patil resumed the strike accusing state government of failing to issue caste certificates and withdraw cases.",
+    "facts": [
+      {
+        "claim": "Minister Radhakrishna Vikhe-Patil has appealed to Maratha quota activist Manoj Jarange-Patil not to launch another hunger strike",
+        "quote": "Minister Radhakrishna Vikhe-Patil has appealed to Maratha quota activist Manoj Jarange-Patil not to launch another hunger strike"
+      },
+      {
+        "claim": "Vikhe-Patil said most of the demands raised by the Maratha community have been addressed at the government level",
+        "quote": "Most of the demands raised by the Maratha community have been addressed at the government level"
+      },
+      {
+        "claim": "Jarange-Patil began an indefinite hunger strike at Patoda in Beed district",
+        "quote": "Jarange-Patil resumes indefinite fast"
+      },
+      {
+        "claim": "Jarange-Patil accused the state government of failing to honour its assurances within the three-month deadline",
+        "quote": "accusing the state government of failing to honour its assurances within the three-month deadline"
+      },
+      {
+        "claim": "Jarange had called off his previous hunger strike on September 17 after a delegation of ministers and political leaders assured him that his demands would be addressed within 90 days",
+        "quote": "Jarange had called off his previous hunger strike on September 17 after a delegation of ministers and political leaders assured him that his demands would be addressed within 90 days"
+      },
+      {
+        "claim": "Jarange alleged that the government had failed to take promised steps to issue Kunbi caste certificates, publish government resolutions (GRs) related to reservation demands and withdraw cases registered during earlier protests",
+        "quote": "He alleged that the government had failed to take promised steps to issue Kunbi caste certificates, publish government resolutions (GRs) related to reservation demands and withdraw cases registered during earlier protests"
+      },
+      {
+        "claim": "Jarange said the agitation would continue until caste certificates were issued on the basis of the 58 lakh records mentioned in the government’s written assurance",
+        "quote": "We will not repeat our demands again and again. The government itself asked for three months to fulfil them. Now, the agitation will continue until caste certificates are issued on the basis of these records"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Maratha community has been protesting for caste certificates and reservation benefits since 2023, with repeated hunger strikes and government assurances that have not been fulfilled.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

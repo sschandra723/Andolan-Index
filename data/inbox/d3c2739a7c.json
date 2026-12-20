@@ -1,0 +1,62 @@
+{
+  "id": "d3c2739a7c",
+  "url": "https://kashmirlife.net/six-killed-over-50-injured-as-sheikh-hasinas-supporters-clash-with-security-forces-in-bangladesh-466110/",
+  "title": "Six Killed, Over 50 Injured as Sheikh Hasina’s Supporters Clash With Security Forces in Bangladesh",
+  "outlet": "Kashmir Life",
+  "published": "2026-12-19",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2961,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Clashes in Bangladesh between security forces and Sheikh Hasina supporters resulted in six deaths and over 50 injuries, as protests over her potential return from India intensified political tensions.",
+    "facts": [
+      {
+        "claim": "At least six people were killed and more than 50 injured in clashes between security forces and supporters of ousted Bangladesh Prime Minister Sheikh Hasina in the country’s central districts on Saturday",
+        "quote": "SRINAGAR: At least six people were killed and more than 50 injured in clashes between security forces and supporters of ousted Bangladesh Prime Minister Sheikh Hasina in the country’s central districts on Saturday, as protests over her possible return from India heightened political tensions."
+      },
+      {
+        "claim": "Police and doctors confirmed the casualties, with several injured people suffering gunshot wounds, while some remained in critical condition",
+        "quote": "Police and doctors confirmed the casualties, with several injured people suffering gunshot wounds, while some remained in critical condition, Reuters reported."
+      },
+      {
+        "claim": "The clashes erupted in Gopalganj, Hasina’s ancestral district, and neighbouring Madaripur, where protesters blocked highways in support of the former prime minister’s proposed return to Bangladesh",
+        "quote": "The clashes erupted in Gopalganj, Hasina’s ancestral district, and neighbouring Madaripur, where protesters blocked highways in support of the former prime minister’s proposed return to Bangladesh, according to local media reports."
+      },
+      {
+        "claim": "In Gopalganj’s Muksudpur area, local reports gave differing casualty figures. The United News of Bangladesh (UNB) reported that three people were killed and more than 50 injured in clashes during the shutdown programme. The report quoted Muksudpur Police Station Officer-in-Charge Md Mahmudur Rahman confirming the deaths.",
+        "quote": "In Gopalganj’s Muksudpur area, local reports gave differing casualty figures. The United News of Bangladesh (UNB) reported that three people were killed and more than 50 injured in clashes during the shutdown programme. The report quoted Muksudpur Police Station Officer-in-Charge Md Mahmudur Rahman confirming the deaths."
+      },
+      {
+        "claim": "In neighbouring Madaripur, two people were reported killed in clashes in Rajoir, while 33 others were injured, according to The Business Standard. The newspaper quoted Muksudpur Upazila Health and Family Planning Officer Dr Bhishmadeb Mondol as saying that most of the injured had sustained gunshot wounds and 30 were referred to Dhaka for advanced treatment.",
+        "quote": "In neighbouring Madaripur, two people were reported killed in clashes in Rajoir, while 33 others were injured, according to The Business Standard. The newspaper quoted Muksudpur Upazila Health and Family Planning Officer Dr Bhishmadeb Mondol as saying that most of the injured had sustained gunshot wounds and 30 were referred to Dhaka for advanced treatment."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Clashes in Bangladesh between security forces and supporters of ousted Bangladesh Prime Minister Sheikh Hasina resulted in six deaths and over 50 injuries, as protests over her potential return from India intensified political tensions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

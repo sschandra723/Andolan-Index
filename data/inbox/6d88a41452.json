@@ -1,0 +1,50 @@
+{
+  "id": "6d88a41452",
+  "url": "https://www.indianewsnetwork.com/en/delhi-halts-new-traffic-challan-system-after-lawyer-protests-20261219",
+  "title": "Delhi Halts New Traffic Challan System After Lawyer Protests",
+  "outlet": "India News Network",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2138,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Delhi government paused revised traffic challan system after lawyer protests over financial barriers to justice.",
+    "facts": [
+      {
+        "claim": "Delhi government paused revised traffic challan system",
+        "quote": "The Delhi government has paused the implementation of a revised traffic challan system after lawyers staged protests over the changes."
+      },
+      {
+        "claim": "Lawyers staged protests over financial barriers to justice",
+        "quote": "Lawyers had argued that this provision creates a financial barrier and makes access to justice more difficult, particularly for economically weaker sections."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Delhi government suspended traffic challan system revisions following lawyer protests over financial barriers to justice for low-income citizens.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

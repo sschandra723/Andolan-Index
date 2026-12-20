@@ -1,0 +1,58 @@
+{
+  "id": "b57b19190d",
+  "url": "https://www.tribuneindia.com/news/india/pakistan-summons-indian-envoy-lodges-strong-protest-over-killing-of-civilian-by-bsf/",
+  "title": "Pakistan summons Indian envoy, lodges strong protest over killing of 'civilian' by BSF",
+  "outlet": "The Tribune",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1655,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Pakistan summoned India's deputy high commissioner after claiming an armed Pakistani farmer was killed by BSF in Punjab's Ferozepur district, citing it as a civilian and demanding an investigation.",
+    "facts": [
+      {
+        "claim": "Pakistan summoned Indian deputy high commissioner",
+        "quote": "Pakistan on Sunday summoned the Indian deputy high commissioner to lodge a \"strong protest\" over the killing of a person, who it claimed was a civilian, in a firing by Indian security forces on the border."
+      },
+      {
+        "claim": "Pakistan claims the person was a civilian farmer",
+        "quote": "The Pakistani Foreign Office (FO) in a statement on Sunday identified the person as Aslam, a farmer and a resident of Nagar Amanpura village. Islamabad claimed that Aslam was unarmed and was engaged in his \"daily livelihood.\""
+      },
+      {
+        "claim": "BSF killed an armed Pakistani intruder",
+        "quote": "On December 17, India's Border Security Force (BSF) killed an armed Pakistani intruder along the international border in Punjab's Ferozepur district."
+      },
+      {
+        "claim": "Pakistan says it's the second such incident in less than three months",
+        "quote": "In its statement, it reminded the Indian diplomat that this is the \"second such incident in the same area in less than three months, following the killing of two Pakistani civilians by the BSF in October.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Pakistan claims an armed Pakistani farmer was killed by BSF in Punjab's Ferozepur district, citing it as a civilian and demanding an investigation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

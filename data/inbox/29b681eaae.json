@@ -1,0 +1,72 @@
+{
+  "id": "29b681eaae",
+  "url": "https://www.greaterkashmir.com/politics/bjp-mahila-morcha-felicitates-mp-khatana-12929097",
+  "title": "BJP Mahila Morcha felicitates MP Khatana",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-19",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3558,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BJP District Srinagar Mahila Morcha felicitated MP Er. Ghulam Ali Khatana for his support of the Women's Reservation Bill, highlighting Modi's initiatives for women's empowerment and criticizing Congress for obstructing the legislation.",
+    "facts": [
+      {
+        "claim": "BJP District Srinagar Mahila Morcha felicitated MP Er. Ghulam Ali Khatana",
+        "quote": "BJP senior leader and Rajya Sabha Member of Parliament Er. Ghulam Ali Khatana was felicitated by BJP District Srinagar Mahila Morcha during a special programme organised under the leadership of its District President, Sumaira Mir, in recognition of his support for the historic Women’s Reservation Bill."
+      },
+      {
+        "claim": "Khatana described the Women’s Reservation Bill as a historic milestone",
+        "quote": "Addressing the gathering, he described the Women’s Reservation Bill as a historic milestone towards ensuring the rightful representation of women, who constitute nearly 50 per cent of the country’s population."
+      },
+      {
+        "claim": "Khatana credited Prime Minister Narendra Modi’s leadership",
+        "quote": "He credited Prime Minister Narendra Modi’s leadership for taking decisive steps towards women’s empowerment"
+      },
+      {
+        "claim": "Khatana questioned Congress party’s intentions",
+        "quote": "Khatana said Congress brought the Bill but never made sincere efforts to get it passed. The Modi government, under the leadership of Prime Minister Narendra Modi, has demonstrated its commitment to delivering what others merely promised"
+      },
+      {
+        "claim": "Khatana highlighted Modi's initiatives for women's empowerment",
+        "quote": "He referred to the distribution of 13 crore LPG connections under the Ujjwala Yojana, the Ladli Beti initiative and the Lakhpati Didi programme, saying these initiatives have transformed women’s lives by promoting financial independence, dignity and economic empowerment."
+      },
+      {
+        "claim": "Khatana criticized Congress and INDIA bloc for creating obstacles",
+        "quote": "He criticised the Congress and INDIA bloc for creating obstacles in the path of women’s political empowerment"
+      },
+      {
+        "claim": "Khatana visited Government Medical College Srinagar",
+        "quote": "Meanwhile, in a separate engagement, MP Er. Ghulam Ali Khatana paid a surprise visit to Government Medical College (GMC) Srinagar and reviewed the functioning of its nine associated hospitals."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "BJP District Srinagar Mahila Morcha felicitated MP Er. Ghulam Ali Khatana for his support of the Women's Reservation Bill, highlighting Modi's initiatives for women's empowerment and criticizing Congress for obstructing the legislation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Khatana said Congress brought the Bill but never made sincere efforts to get it ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

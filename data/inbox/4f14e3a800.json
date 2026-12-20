@@ -1,0 +1,62 @@
+{
+  "id": "4f14e3a800",
+  "url": "https://www.tribuneindia.com/news/delhi/protests-at-delhis-ramlila-maidan-capped-at-one-day/",
+  "title": "Protests at Delhi’s Ramlila Maidan capped at one day",
+  "outlet": "The Tribune",
+  "published": "2026-12-19",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1932,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Delhi police introduced a new SOP limiting protests at Ramlila Maidan to one day, 10 am to 5 pm, to manage demonstrations after identifying alternative venues following a committee's recommendation that Jantar Mantar was no longer suitable.",
+    "facts": [
+      {
+        "claim": "Protests at Delhi’s Ramlila Maidan will be restricted to a maximum duration of one day and permitted only between 10 am and 5 pm under a new standard operating procedure (SOP) issued by the Delhi Police",
+        "quote": "Protests, dharnas and other demonstrations at Delhi’s Ramlila Maidan will be restricted to a maximum duration of one day and permitted only between 10 am and 5 pm under a new standard operating procedure (SOP) issued by the Delhi Police this week to regulate the use of the ground."
+      },
+      {
+        "claim": "The SOP comes amid a broader exercise to identify alternative venues for demonstrations in the national capital",
+        "quote": "The SOP comes amid a broader exercise to identify alternative venues for demonstrations in the national capital."
+      },
+      {
+        "claim": "On October 11, a committee constituted by the Union Home Ministry recommended that Jantar Mantar was no longer suitable for hosting protests and identified Ramlila Maidan, CBD Ground and Burari Ground as alternative venues",
+        "quote": "On October 11, a committee constituted by the Union Home Ministry recommended that Jantar Mantar was no longer suitable for hosting protests and identified Ramlila Maidan, CBD Ground and Burari Ground as alternative venues."
+      },
+      {
+        "claim": "Permissions will be granted on a first-come, first-served basis, subject to clearance from the Special Branch, traffic police and district police",
+        "quote": "Permissions will be granted on a first-come, first-served basis, subject to clearance from the Special Branch, traffic police and district police."
+      },
+      {
+        "claim": "The police will assess the likely impact of a demonstration on traffic movement, public safety and public tranquillity",
+        "quote": "the police will assess the likely impact of a demonstration on traffic movement, public safety and public tranquillity"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Delhi police implemented a new SOP to restrict protests at Ramlila Maidan to one day and specific hours after identifying alternative venues following a committee's recommendation that Jantar Mantar was no longer suitable for hosting protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

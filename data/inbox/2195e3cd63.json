@@ -1,0 +1,62 @@
+{
+  "id": "2195e3cd63",
+  "url": "https://www.newindianexpress.com/india/2026/Dec/19/chhattisgarh-protest-cpi-urges-pm-modi-to-convene-all-party-meeting-with-tribal-groups",
+  "title": "Chhattisgarh protest: CPI urges PM Modi to convene all-party meeting with tribal groups",
+  "outlet": "The New Indian Express",
+  "published": "2026-12-19",
+  "collected": "2026-12-19",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2655,
+    "fetch_note": null,
+    "drafted": "2026-12-19",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI urged PM Modi to hold all-party meeting with tribal groups to address Chhattisgarh's tribal concerns after protesters stormed the state assembly.",
+    "facts": [
+      {
+        "claim": "CPI urged PM Modi to hold all-party meeting with tribal groups",
+        "quote": "the Communist Party of India (CPI) on Saturday wrote to Prime Minister Narendra Modi, requesting him to convene an all-party meeting with representatives of tribal organisations and other relevant stakeholders to discuss the concerns of tribal communities."
+      },
+      {
+        "claim": "Tribal protesters stormed Chhattisgarh Legislative Assembly",
+        "quote": "Days after tribal protesters stormed the Chhattisgarh Legislative Assembly during the ongoing winter session"
+      },
+      {
+        "claim": "CPI Rajya Sabha member P Sandosh Kumar wrote to PM Modi",
+        "quote": "CPI Rajya Sabha member P Sandosh Kumar stated in his letter to the PM"
+      },
+      {
+        "claim": "CPI endorsed 15-point charter of demands by tribal communities",
+        "quote": "Endorsing the 15-point charter of demands put forward by tribal communities, the Left party leader said the demands deserved serious consideration and a constructive response from the government, rather than dismissal or confrontation."
+      },
+      {
+        "claim": "Tribal communities face common challenges including displacement, unemployment, discrimination and inadequate representation",
+        "quote": "Tribal communities across these states face common challenges, including displacement, unemployment, discrimination and inadequate representation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI called for all-party meeting with tribal groups to address Chhattisgarh's tribal concerns after protesters stormed the state assembly.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

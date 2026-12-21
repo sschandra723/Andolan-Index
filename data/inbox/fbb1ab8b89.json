@@ -1,0 +1,53 @@
+{
+  "id": "fbb1ab8b89",
+  "url": "https://timesofindia.indiatimes.com/india/evening-news-wrap-3-kuki-festival-shoppers-shot-at-in-manipur-8-killed-in-bangladesh-protest-and-more/articleshow/136895067.cms",
+  "title": "Evening news wrap: 3 Kuki festival shoppers shot at in Manipur, 8 killed in Bangladesh protest and more",
+  "outlet": "Times of India",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Manipur"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Three Kuki festival shoppers were shot in Manipur, and eight people died in a Bangladesh protest, according to the evening news wrap.",
+    "facts": [
+      {
+        "claim": "Three Kuki festival shoppers were shot in Manipur",
+        "quote": "3 Kuki festival shoppers shot at in Manipur"
+      },
+      {
+        "claim": "Eight people died in a Bangladesh protest",
+        "quote": "8 killed in Bangladesh protest"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

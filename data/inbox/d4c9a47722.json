@@ -1,0 +1,54 @@
+{
+  "id": "d4c9a47722",
+  "url": "https://thekanal.in/en-IN/details/ufbu-extends-full-support-to-idbi-bank-employees-dharna-in-delhi-on-december-24-against-privatisation-25310",
+  "title": "UFBU Extends Full Support to IDBI Bank Employees’ Dharna in Delhi on December 24 Against Privatisation",
+  "outlet": "thekanal",
+  "published": "2026-12-20",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2384,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The United Forum of Bank Unions (UFBU) announced full support for a dharna by IDBI Bank employees in Delhi on December 24, 2026, opposing the government's proposed sale of its stake in IDBI Bank to Canada's Fairfax Financial Holdings.",
+    "facts": [
+      {
+        "claim": "UFBU announced full support for a dharna by IDBI Bank employees in Delhi on December 24, 2026",
+        "quote": "The United Forum of Bank Unions (UFBU) has announced full support for a massive dharna organised by IDBI Bank officers and employees in Delhi on December 24, 2026, opposing the proposed sale of the government's stake in IDBI Bank to Canada's Fairfax Financial Holdings."
+      },
+      {
+        "claim": "The dharna will be held at Ramlila Grounds in Delhi from 11:00 AM to 5:00 PM during the Winter Session of Parliament",
+        "quote": "The protest will be held from 11:00 AM to 5:00 PM during the ongoing Winter Session of Parliament."
+      },
+      {
+        "claim": "The protest opposes the government's proposed sale of its stake in IDBI Bank to Canada's Fairfax Financial Holdings",
+        "quote": "opposing the proposed sale of the government's stake in IDBI Bank to Canada's Fairfax Financial Holdings."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest is part of ongoing opposition to the government's proposed sale of its stake in IDBI Bank to Canada's Fairfax Financial Holdings.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

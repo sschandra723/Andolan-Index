@@ -1,0 +1,52 @@
+{
+  "id": "0c14e968e3",
+  "url": "https://www.thehindu.com/news/national/karnataka/nagarhole-safari-suspended-as-tribals-intensify-agitation/article71838732.ece",
+  "title": "Nagarhole safari suspended as tribals intensify agitation",
+  "outlet": "The Hindu",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3198,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal communities in Karnataka blocked the Nanachi Gate of Nagarhole National Park to demand official records for the park's declaration, starting an indefinite agitation. A protester died during the march.",
+    "facts": [
+      {
+        "claim": "Tribal communities in Karnataka blocked the Nanachi Gate of Nagarhole National Park to demand official records for the park's declaration, starting an indefinite agitation.",
+        "quote": "Safari operations at Nagarhole National Park were suspended on Sunday after tribal communities, demanding the release of official records relating to the declaration of the National Park and Tiger Reserve, blocked the Nanachi Gate as part of their indefinite agitation."
+      },
+      {
+        "claim": "A protester died during the march.",
+        "quote": "the NAJHSS mourned the death of Rajesh, a 46-year-old Gram Sabha member of Malada Haadi in Mysuru district, who reportedly suffered a heatstroke during the protest march in Kutta town."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal communities in Nagarahole have been demanding official records related to the park's declaration since December 2025, citing alleged procedural violations in the park's establishment.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "name “Nanachi Gate of Nagarhole National Park” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "a863b5814a",
+  "url": "https://www.ndtv.com/india-news/amravati-eyes-global-quantum-tech-map-chandrababu-naidu-to-flag-off-exports-to-us-europe-12491192",
+  "title": "Amravati Eyes Global Quantum Tech Map, Chandrababu Naidu To Flag Off Exports To US, Europe",
+  "outlet": "NDTV",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-20",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Headline mentions Amravati planning global quantum tech exports with Chandrababu Naidu flagging off exports to US and Europe, but no protest activity described.",
+    "facts": [
+      {
+        "claim": "Amravati Eyes Global Quantum Tech Map",
+        "quote": "Amravati Eyes Global Quantum Tech Map"
+      },
+      {
+        "claim": "Chandrababu Naidu To Flag Off Exports To US, Europe",
+        "quote": "Chandrababu Naidu To Flag Off Exports To US, Europe"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

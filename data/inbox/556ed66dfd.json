@@ -1,0 +1,74 @@
+{
+  "id": "556ed66dfd",
+  "url": "https://www.nation.com.pk/20-Dec-2026/pakistan-india-exchange-diplomatic-protests-kasur-border-killing",
+  "title": "Pakistan, India exchange diplomatic protests over Kasur border killing",
+  "outlet": "The Nation",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1676,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Pakistan and India exchanged diplomatic protests over a border shooting near Kasur that killed a Pakistani farmer, with conflicting accounts of the incident and no independent verification.",
+    "facts": [
+      {
+        "claim": "Pakistan and India exchanged diplomatic protests",
+        "quote": "Pakistan and India separately summoned each other’s diplomatic representatives on Sunday to lodge protests over the killing of a Pakistani civilian in a border shooting near Kasur"
+      },
+      {
+        "claim": "killing of a Pakistani farmer",
+        "quote": "The Foreign Office had earlier identified the deceased as Aslam, a farmer from Nagar Amanpura village in Kasur district"
+      },
+      {
+        "claim": "Pakistan said no evidence of armed or border crossing",
+        "quote": "It said preliminary findings indicated that he had been engaged in his livelihood and that there was no evidence that he was armed or had crossed the border"
+      },
+      {
+        "claim": "Pakistan rejected allegations of infiltration",
+        "quote": "Islamabad rejected allegations of infiltration and maintained that lethal force against a civilian who posed no apparent threat was unjustifiable"
+      },
+      {
+        "claim": "Pakistan called for transparent investigation",
+        "quote": "Pakistan has called on India to conduct a transparent and impartial investigation, establish accountability and ensure that its border forces exercise restraint in accordance with international law"
+      },
+      {
+        "claim": "India said border personnel acted in self-defence",
+        "quote": "New Delhi maintained that its border personnel acted in self-defence"
+      },
+      {
+        "claim": "Pakistan disputed Indian account",
+        "quote": "Pakistan has disputed the Indian account"
+      },
+      {
+        "claim": "Conflicting details not independently established",
+        "quote": "The conflicting details of the incident have not been independently established"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Pakistan and India exchanged diplomatic protests over a border shooting near Kasur that killed a Pakistani farmer, with conflicting accounts of the incident and no independent verification.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

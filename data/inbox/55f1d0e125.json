@@ -1,0 +1,66 @@
+{
+  "id": "55f1d0e125",
+  "url": "https://swarajyamag.com/security/india-summons-pakistani-diplomat-after-armed-intruder-opens-fire-on-bsf-patrol-along-punjab-border",
+  "title": "India Summons Pakistani Diplomat After Armed Intruder Opens Fire On BSF Patrol Along Punjab Border",
+  "outlet": "Swarajya",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3035,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India summoned a Pakistani diplomat after an armed intruder opened fire on BSF patrol near Punjab border, leading to diplomatic protests over cross-border infiltration and smuggling.",
+    "facts": [
+      {
+        "claim": "India summoned a senior diplomat from the Pakistan High Commission in New Delhi",
+        "quote": "India on Sunday (20 December) summoned a senior diplomat from the Pakistan High Commission in New Delhi and lodged a strong diplomatic protest over a cross-border infiltration attempt in Punjab's Ferozepur district, during which an armed Pakistani intruder was shot dead by the Border Security Force (BSF)."
+      },
+      {
+        "claim": "An armed Pakistani intruder was shot dead by the Border Security Force (BSF)",
+        "quote": "India on Sunday (20 December) summoned a senior diplomat from the Pakistan High Commission in New Delhi and lodged a strong diplomatic protest over a cross-border infiltration attempt in Punjab's Ferozepur district, during which an armed Pakistani intruder was shot dead by the Border Security Force (BSF)."
+      },
+      {
+        "claim": "The intruder entered approximately 180 metres into Indian territory",
+        "quote": "The Pakistani diplomat was briefed about the 17 December incident, in which an armed intruder entered approximately 180 metres into Indian territory and opened fire on a BSF patrol, forcing personnel to retaliate in self-defence, news agency ANI reported, citing the MEA."
+      },
+      {
+        "claim": "The intruder was identified as Mohd Aslam, a resident of Pakistan's Kasur district",
+        "quote": "The deceased was identified as Mohd Aslam, a resident of Pakistan's Kasur district."
+      },
+      {
+        "claim": "Pakistan refused to identify the deceased or take custody of his body",
+        "quote": "The MEA also raised concerns over the Pakistan Rangers' refusal to identify the deceased or take custody of his body despite the BSF sharing his national identity card and other recovered material during two meetings following the incident."
+      },
+      {
+        "claim": "India urged Pakistan to respect the sanctity of the International Border",
+        "quote": "New Delhi urged Islamabad to respect the sanctity of the International Border, adhere to existing bilateral arrangements and ensure that its border-guarding forces prevent unauthorised movement into Indian territory."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

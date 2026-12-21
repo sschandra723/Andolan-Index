@@ -1,0 +1,62 @@
+{
+  "id": "8c1e84b6ab",
+  "url": "https://kashmirobserver.net/2026/12/20/india-summons-pakistani-dipplomat-over-infiltration-incident/",
+  "title": "India Summons Pakistani Dipplomat Over Infiltration Incident",
+  "outlet": "Kashmir Observer",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2962,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India summoned a Pakistani diplomat over cross-border infiltration attempts in Punjab, where an armed intruder died after firing on BSF troops. The MEA demanded Pakistan investigate smuggling networks and respect border sanctity.",
+    "facts": [
+      {
+        "claim": "India summoned a Pakistani diplomat over cross-border infiltration attempts in Punjab",
+        "quote": "New Delhi: India on Sunday summoned a senior Pakistani diplomat and lodged its protest over a recent incident of infiltration along the international border between the two countries in the Punjab sector."
+      },
+      {
+        "claim": "An armed Pakistani intruder died after firing on BSF troops",
+        "quote": "An armed Pakistani intruder had attempted to infiltrate into Ferozepur district on December 17 and was gunned down by the Border Security Force (BSF)."
+      },
+      {
+        "claim": "The intruder was armed with weapons and narcotics",
+        "quote": "It was further pointed out that the deceased Pakistani intruder was armed with weapons and ammunition, and had large quantities of narcotics, it said."
+      },
+      {
+        "claim": "Pakistan refused to identify the body or take custody",
+        "quote": "It was also pointed out that despite BSF sharing the deceased Pakistani intruder’s national identity card and other incriminating items during two post-incident meetings, Pakistan Rangers have refused to identify him or take custody of the body,"
+      },
+      {
+        "claim": "India demanded Pakistan investigate smuggling networks",
+        "quote": "Pakistan was further urged to investigate these repeated cross-border infiltration attempts and smuggling networks, including any complicity of its border-guarding forces,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "India accused Pakistan of repeated cross-border infiltration attempts and smuggling, with a Pakistani intruder dying after firing on BSF troops in Punjab on December 17.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "bb297169bc",
+  "url": "https://www.greaterkashmir.com/opinion/the-art-of-judging-and-advocacy-12931196",
+  "title": "The Art of Judging and Advocacy",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Ladakh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses the difference between knowing legal principles and the art of applying them effectively in court and advocacy, emphasizing that expertise requires more than just knowledge but also judgment, timing, and practical application.",
+    "facts": [
+      {
+        "claim": "There is a profound distinction between knowing the law and understanding the art of law",
+        "quote": "There is a profound distinction between knowing the law and understanding the art of law."
+      },
+      {
+        "claim": "Judgeship is not merely a position of authority, but it is an art of discovering the right question, appreciating the true controversy and arriving at a conclusion that is not only legally sound but judicially convincing",
+        "quote": "Judgeship is not merely a position of authority, but it is an art of discovering the right question, appreciating the true controversy and arriving at a conclusion that is not only legally sound but judicially convincing."
+      },
+      {
+        "claim": "Advocacy is not simply the ability to argue a case; it is the art of making the court see the case as it ought to be seen",
+        "quote": "Advocacy is not simply the ability to argue a case; it is the art of making the court see the case as it ought to be seen."
+      },
+      {
+        "claim": "The art of the profession is not a shortcut around knowledge; it is the highest practical expression of knowledge",
+        "quote": "The art of the profession is not a shortcut around knowledge; it is the highest practical expression of knowledge."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

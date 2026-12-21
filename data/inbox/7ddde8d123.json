@@ -1,0 +1,125 @@
+{
+  "id": "7ddde8d123",
+  "url": "https://www.thehindu.com/news/national/punjab/several-punjab-farmers-detained-lathicharged-ahead-of-march-allege-opposition-leaders/article71838497.ece",
+  "title": "Several Punjab farmers detained, lathicharged ahead of march, allege opposition leaders",
+  "outlet": "The Hindu",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "haryana-sugarcane-2026",
+    "karnataka-sugarcane-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3320,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Punjab opposition leaders accused police of detaining farmers and lathicharging protesters ahead of a march to Chandigarh over demands for MSP guarantees, sugarcane price hikes, loan waivers, and other agricultural benefits.",
+    "facts": [
+      {
+        "claim": "Punjab opposition leaders alleged that police detained farmers across the State ahead of Sunday's (December 20, 2026) march to Chandigarh over their demands",
+        "quote": "Punjab opposition leaders alleged that police detained farmers across the State ahead of Sunday's (December 20, 2026) march to Chandigarh over their demands."
+      },
+      {
+        "claim": "They also accused police of lathicharging protesters at the Sathiala grain market in Amritsar's Baba Bakala, injuring some",
+        "quote": "They also accused police of lathicharging protesters at the Sathiala grain market in Amritsar's Baba Bakala, injuring some."
+      },
+      {
+        "claim": "Kisan Mazdoor Morcha (KMM) leader Sarwan Singh Pandher was among several farmers detained by the Punjab Police",
+        "quote": "Kisan Mazdoor Morcha (KMM) leader Sarwan Singh Pandher was among several farmers detained by the Punjab Police."
+      },
+      {
+        "claim": "The farmers are demanding a legal guarantee of a minimum support price (MSP) for at least five crops, an increase in sugarcane prices, a loan waiver, among other demands",
+        "quote": "The farmers are demanding a legal guarantee of a minimum support price (MSP) for at least five crops, an increase in sugarcane prices, a loan waiver, among other demands."
+      },
+      {
+        "claim": "BJP Punjab State president Kewal Singh Dhillon condemned the alleged police action against farmers at Sathiala Mandi in Baba Bakala, alleging that it was carried out at the behest of the Aam Aadmi Party",
+        "quote": "BJP Punjab State president Kewal Singh Dhillon condemned the alleged police action against farmers at Sathiala Mandi in Baba Bakala, alleging that it was carried out at the behest of the Aam Aadmi Party."
+      },
+      {
+        "claim": "He said treating farmers who were raising their voices for their rights like aggressors was an insult to democracy and Punjab's traditions",
+        "quote": "He said treating farmers who were raising their voices for their rights like aggressors was an insult to democracy and Punjab's traditions."
+      },
+      {
+        "claim": "Punjab Congress chief Pargat Singh alleged that oppressive behaviour is the true picture of the AAP government",
+        "quote": "Punjab Congress chief Pargat Singh alleged that oppressive behaviour is the true picture of the AAP government."
+      },
+      {
+        "claim": "Shiromani Akali Dal president Sukhbir Singh Badal said, \"It is deeply distressing to see our farmers being lathi-charged, manhandled, and disrespected by police as though they were criminals. I vehemently condemn this ruthless act of violence. Our annadata does not deserve this intimidation. He deserves respect and empathy.\"",
+        "quote": "Shiromani Akali Dal president Sukhbir Singh Badal said, \"It is deeply distressing to see our farmers being lathi-charged, manhandled, and disrespected by police as though they were criminals. I vehemently condemn this ruthless act of violence. Our annadata does not deserve this intimidation. He deserves respect and empathy.\""
+      },
+      {
+        "claim": "Senior Congress leader Partap Singh Bajwa, who is Leader of Opposition, said from promising \"badlav\" to unleashing lathis on farmers at Sathiala in Baba Bakala, the AAP government has shown its real face",
+        "quote": "Senior Congress leader Partap Singh Bajwa, who is Leader of Opposition, said from promising \"badlav\" to unleashing lathis on farmers at Sathiala in Baba Bakala, the AAP government has shown its real face."
+      },
+      {
+        "claim": "Farmers who were once promised MSP, debt relief and dignity are now being beaten and their leaders detained for raising their voices",
+        "quote": "Farmers who were once promised MSP, debt relief and dignity are now being beaten and their leaders detained for raising their voices."
+      },
+      {
+        "claim": "Chief Minister Bhagwant Mann's \"betrayal of Punjab's farmers will not go unanswered\"",
+        "quote": "Chief Minister Bhagwant Mann's \"betrayal of Punjab's farmers will not go unanswered\""
+      },
+      {
+        "claim": "The people of Punjab will soon oust this anti-farmer government and bring an end to its politics of deceit, repression and broken promises",
+        "quote": "The people of Punjab will soon oust this anti-farmer government and bring an end to its politics of deceit, repression and broken promises"
+      },
+      {
+        "claim": "At Sirhind Mandi in Fatehgarh Sahib district, farmers of the Bharatiya Kisan Union (Azad) clashed with police when the latter tried to stop them from proceeding to Chandigarh to press their demands",
+        "quote": "At Sirhind Mandi in Fatehgarh Sahib district, farmers of the Bharatiya Kisan Union (Azad) clashed with police when the latter tried to stop them from proceeding to Chandigarh to press their demands."
+      },
+      {
+        "claim": "Police stopped farmers associated with the Bharatiya Kisan Union (Azad) from marching towards Chandigarh",
+        "quote": "Police stopped farmers associated with the Bharatiya Kisan Union (Azad) from marching towards Chandigarh."
+      },
+      {
+        "claim": "To bring the situation under control, police cordoned off the farmers from all sides and detained them",
+        "quote": "To bring the situation under control, police cordoned off the farmers from all sides and detained them."
+      },
+      {
+        "claim": "Following the incident, farmer leaders strongly condemned police action. They alleged that police personnel had used force against the farmers and prevented them from raising their voice in support of their legitimate demands",
+        "quote": "Following the incident, farmer leaders strongly condemned police action. They alleged that police personnel had used force against the farmers and prevented them from raising their voice in support of their legitimate demands."
+      },
+      {
+        "claim": "Deputy Superintendent of Police, Sirhind, Kulbir Singh said police initially tried to persuade the farmers to hold a peaceful protest. However, as the farmers did not agree to the request, they had to be detained",
+        "quote": "Deputy Superintendent of Police, Sirhind, Kulbir Singh said police initially tried to persuade the farmers to hold a peaceful protest. However, as the farmers did not agree to the request, they had to be detained."
+      },
+      {
+        "claim": "Punjab BJP chief Kewal Singh Dhillon said under the AAP government, farmers, employees, young people and every section of society demanding their rights were being met with police batons",
+        "quote": "Punjab BJP chief Kewal Singh Dhillon said under the AAP government, farmers, employees, young people and every section of society demanding their rights were being met with police batons."
+      },
+      {
+        "claim": "He said the government, led by Arvind Kejriwal, was formed on the promise of so-called 'badlav' (change), failed to provide farmers with a legal guarantee of MSP, yet quickly detained those protesting for their demands",
+        "quote": "He said the government, led by Arvind Kejriwal, was formed on the promise of so-called 'badlav' (change), failed to provide farmers with a legal guarantee of MSP, yet quickly detained those protesting for their demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab farmers are protesting for a legal guarantee of minimum support price (MSP) for at least five crops, higher sugarcane prices, loan waivers, and other agricultural benefits, alleging that the AAP government has failed to meet its promises and is detaining and lathicharging protesters.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "18/19",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Farmers who were once promised MSP, debt relief and dignity are now being beaten”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "e5064a9da9",
+  "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-congress-women-protest-rising-prices-and-alleged-illegal-syndicates",
+  "title": "Assam Congress Women Protest Rising Prices and Alleged Illegal Syndicates",
+  "outlet": "The Sentinel",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "syndicate"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1651,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Assam Congress women protested against rising prices, increased land revenue, and alleged illegal syndicates in Guwahati, demanding action on these issues.",
+    "facts": [
+      {
+        "claim": "Assam Congress women staged a protest at Beltola",
+        "quote": "The Assam Pradesh Mahila Congress staged a protest at Beltola on Sunday against rising prices, increased land revenue, alleged illegal syndicates and the financial burden on the public."
+      },
+      {
+        "claim": "The protest was led by state Mahila Congress president Mira Borthakur",
+        "quote": "Led by state Mahila Congress president Mira Borthakur, the protesters marched from Beltola Chariali to the Beltola Sunday Market and held a demonstration."
+      },
+      {
+        "claim": "They criticised rising cost of essential commodities, land revenue (khazana), toll gates and alleged transfer of Assam's land to corporate groups",
+        "quote": "They criticised the rising cost of essential commodities, land revenue (khazana), toll gates and the alleged transfer of Assam's land and natural resources to corporate groups, including the Adani Group."
+      },
+      {
+        "claim": "They raised concerns over unrestricted liquor sales and the state government's increasing borrowings",
+        "quote": "They also raised concerns over unrestricted liquor sales and the state government's increasing borrowings."
+      },
+      {
+        "claim": "Borthakur demanded action against alleged illegal syndicates involved in trade of stone, sand, coal and betel nuts",
+        "quote": "Addressing the gathering, Borthakur demanded action against alleged illegal syndicates involved in the trade of stone, sand, coal and betel nuts."
+      },
+      {
+        "claim": "Congress leaders said rising prices and increased taxes had placed middle-class and working-class families under severe financial pressure",
+        "quote": "Congress leaders said rising prices and increased taxes had placed middle-class and working-class families under severe financial pressure."
+      },
+      {
+        "claim": "Protesters wore specially designed outfits carrying messages criticising the government's policies",
+        "quote": "Protesters wore specially designed outfits carrying messages criticising the government's policies to draw public attention."
+      },
+      {
+        "claim": "Despite reported attempts by police to stop the demonstration, they continued their protest inside the market",
+        "quote": "Despite reported attempts by police to stop the demonstration, they continued their protest inside the market."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Assam Congress women protested against rising prices, increased land revenue, and alleged illegal syndicates in Guwahati, demanding action on these issues.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": [
+        "name “Assam Congress” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

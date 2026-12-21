@@ -1,0 +1,58 @@
+{
+  "id": "a896267e5b",
+  "url": "https://nenow.in/north-east-news/assam/congress-targets-assam-cm-over-land-grants-to-big-industrialists-revenue-hike-burden-on-common-people.html",
+  "title": "Congress targets Assam CM over land grants to big industrialists, revenue hike burden on common people",
+  "outlet": "Northeast Now",
+  "published": "2026-12-20",
+  "collected": "2026-12-20",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2317,
+    "fetch_note": null,
+    "drafted": "2026-12-20",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Congress staged protests in Guwahati targeting Assam CM over land grants to industrialists and revenue hikes, accusing the BJP government of failing to address public grievances.",
+    "facts": [
+      {
+        "claim": "Congress staged another protest in Guwahati",
+        "quote": "The Congress staged another protest in Guwahati on Sunday against the BJP-led Assam government, intensifying its statewide agitation over revised land revenue rates and rising prices."
+      },
+      {
+        "claim": "Protesters displayed placards targeting Chief Minister Himanta Biswa Sarma",
+        "quote": "Protesters displayed placards and banners targeting Chief Minister Himanta Biswa Sarma and the state government’s policies."
+      },
+      {
+        "claim": "Congress accused BJP government of promoting divisions between Hindus and Muslims",
+        "quote": "She also accused the BJP government of promoting divisions between Hindus and Muslims while invoking Sanatan Dharma in its public speeches."
+      },
+      {
+        "claim": "Congress claimed six lakh students dropped out of school",
+        "quote": "On education, Borthakur claimed that six lakh students had dropped out of school and around 9,000 schools had been shut down."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress is intensifying its statewide agitation against Assam government's land revenue policies and industrialist land grants.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

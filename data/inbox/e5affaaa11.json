@@ -1,0 +1,61 @@
+{
+  "id": "e5affaaa11",
+  "url": "https://nagalandpost.com/manipur-idps-stage-sit-in-in-imphal-demand-rehabilitation-voting-rights/",
+  "title": "Manipur IDPs stage sit-in in Imphal, demand rehabilitation, voting rights",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": "manipur-protests-2026",
+  "score": 2.0,
+  "matched": [
+    "Manipur",
+    "Imphal"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2034,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "manipur-protests-2026",
+    "new_movement": null,
+    "summary": "Elderly internally displaced persons in Manipur staged a sit-in in Imphal demanding rehabilitation, restoration of voting rights, and removal of buffer zone restrictions.",
+    "facts": [
+      {
+        "claim": "Elderly internally displaced persons in Manipur staged a sit-in in Imphal",
+        "quote": "Elderly internally displaced persons (IDPs) living in relief camps in Manipur staged a sit-in demonstration at Keishampat in Imphal, demanding rehabilitation in their native places, restoration of voting rights in their original constituencies and the removal of restrictions on movement imposed through buffer zones"
+      },
+      {
+        "claim": "demands rehabilitation in their native places",
+        "quote": "The protesters called on the state government to address their demands, saying displaced families should be able to return to their homes and exercise their democratic rights in the constituencies where they were originally registered as voters."
+      },
+      {
+        "claim": "restoration of voting rights",
+        "quote": "The protesters also demanded that IDPs be allowed to vote in their original constituencies instead of being required to exercise their franchise through postal ballots."
+      },
+      {
+        "claim": "removal of buffer zone restrictions",
+        "quote": "Another major demand concerned the removal of buffer zones, which continue to restrict movement between areas affected by the ethnic conflict. The protesters called for freedom of movement across the state, arguing that restrictions had further complicated the lives of displaced families."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest addresses the ongoing ethnic conflict in Manipur since May 2023, with IDPs seeking rehabilitation and electoral rights after displacement.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

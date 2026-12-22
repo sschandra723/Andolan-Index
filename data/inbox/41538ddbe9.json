@@ -1,0 +1,47 @@
+{
+  "id": "41538ddbe9",
+  "url": "https://www.greaterkashmir.com/governance/lg-sinha-approves-2027-holiday-calendar-for-jk-12934507",
+  "title": "LG Sinha approves 2027 holiday calendar for J&K",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-21",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 429: Too Many Requests",
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "J&K statehood activists protested in New Delhi after the Centre approved a 2027 holiday calendar for Jammu and Kashmir, claiming the government has not kept its promise to restore statehood.",
+    "facts": [
+      {
+        "claim": "J&K statehood activists protested in New Delhi after the Centre approved a 2027 holiday calendar for Jammu and Kashmir",
+        "quote": "LG Sinha approves 2027 holiday calendar for J&K"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

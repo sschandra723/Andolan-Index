@@ -1,0 +1,64 @@
+{
+  "id": "1e09d3b3fd",
+  "url": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece",
+  "title": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4106,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian Home Ministry banned foreign nationals and OCI residents from participating in anti-government protests, demonstrations, or strikes, effective December 21, 2026, under a new government notification.",
+    "facts": [
+      {
+        "claim": "The Ministry of Home Affairs prohibited foreign nationals, including Overseas Citizens of India (OCI), from participating in protests, demonstrations, strikes or agitations against the government or its development projects",
+        "quote": "The Ministry of Home Affairs (MHA) on Monday (December 21, 2026) prohibited foreign nationals, including Overseas Citizens of India (OCI), residing in India from participating in protests, demonstrations, strikes or agitations against the government or its development projects, according to a government notification."
+      },
+      {
+        "claim": "The amendment codifies new grounds on which a foreigner can be acted against, as earlier participating in protests or demonstrations by a foreigner was an implied violation of visa rules",
+        "quote": "The amendment codifies new grounds on which a foreigner can be acted against, as earlier participating in protests or demonstrations by a foreigner was an implied violation of visa rules."
+      },
+      {
+        "claim": "Under the amended rules, no foreigner shall participate in or organise any protest, march, picketing, strike or agitation against the state or development works undertaken by it",
+        "quote": "Under the amended rules, \"no foreigner shall participate in or organise any protest, march, picketing, strike or agitation against the state or development works undertaken by it.\""
+      },
+      {
+        "claim": "Foreign nationals have also been prohibited from participating in any movement, delivering speeches or engaging in activities considered prejudicial to the interests of the state, promoting class or communal hatred, or disturbing public tranquillity",
+        "quote": "Foreign nationals have also been prohibited from participating in any movement, delivering speeches or engaging in activities considered prejudicial to the interests of the state, promoting class or communal hatred, or disturbing public tranquillity."
+      },
+      {
+        "claim": "The MHA inserted a new chapter titled \"Prohibition on Employing or Accommodating an Illegal Migrant\" in the 2025 Order",
+        "quote": "The MHA inserted a new chapter titled \"Prohibition on Employing or Accommodating an Illegal Migrant\" in the 2025 Order."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Home Ministry's new rules explicitly ban foreign nationals and OCI residents from participating in anti-government protests, marking a significant restriction on foreign political engagement in India.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian Home Ministry” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

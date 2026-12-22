@@ -1,0 +1,64 @@
+{
+  "id": "cd9b383c7f",
+  "url": "https://ddnews.gov.in/en/centre-bars-foreign-nationals-from-protests-strikes-and-unlawful-assemblies-in-india/",
+  "title": "Centre bars foreign nationals from protests, strikes and unlawful assemblies in India",
+  "outlet": "DD News",
+  "published": "2026-12-20",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1699,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government has banned foreign nationals from participating in protests, strikes, and other agitations against the state or its development works, effective from December 21, 2026, under the Immigration and Foreigners (Second Amendment) Order, 2026.",
+    "facts": [
+      {
+        "claim": "The Indian government has banned foreign nationals from participating in protests, strikes, and other agitations against the state or its development works",
+        "quote": "The Ministry of Home Affairs (MHA) has prohibited foreign nationals from participating in protests, marches, picketing, strikes and other agitations against the state or its development works in India."
+      },
+      {
+        "claim": "The ban took effect from December 21, 2026",
+        "quote": "The order came into force with its publication in the Official Gazette."
+      },
+      {
+        "claim": "The ban is part of the Immigration and Foreigners (Second Amendment) Order, 2026",
+        "quote": "The restriction is part of the Immigration and Foreigners (Second Amendment) Order, 2026, issued through a gazette notification on December 21."
+      },
+      {
+        "claim": "The ban prohibits foreign nationals from participating in unlawful assemblies",
+        "quote": "The amended order also prohibits foreign nationals from participating in unlawful assemblies as defined under Section 189 of the Bharatiya Nyaya Sanhita (BNS), 2023."
+      },
+      {
+        "claim": "The ban covers activities prejudicial to the state, promoting hatred, or disturbing public order",
+        "quote": "Under the amended provisions, foreign nationals cannot participate in or cause participation in any movement, speech or activity considered prejudicial to the interests of the state, promoting class or communal hatred, or disturbing public tranquillity."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government introduced the ban to restrict foreign participation in domestic protests and agitations, aligning with broader efforts to control foreign influence in internal affairs.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

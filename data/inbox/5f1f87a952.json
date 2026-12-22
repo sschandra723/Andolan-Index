@@ -1,0 +1,64 @@
+{
+  "id": "5f1f87a952",
+  "url": "https://kashmirobserver.net/2026/12/21/protest-ban-tightened-foreigners-oci-holders-face-new-curbs/",
+  "title": "Protest Ban Tightened: Foreigners, OCI Holders Face New Curbs",
+  "outlet": "Kashmir Observer",
+  "published": "2026-12-21",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4595,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government banned foreigners and OCI cardholders from participating in protests, agitations, or activities prejudicial to state interests, effective immediately under new immigration rules.",
+    "facts": [
+      {
+        "claim": "The government notified sweeping amendments to immigration rules, explicitly barring foreigners and OCI cardholders from participating in protests, agitations, unlawful assemblies or any other activity in India prejudicial to the interests of the State",
+        "quote": "New Delhi – The government on Monday notified sweeping amendments to immigration rules, explicitly barring foreigners and Overseas Citizen of India (OCI) cardholders from participating in protests, agitations, unlawful assemblies or any other activity in India prejudicial to the interests of the State and prohibiting the employment or housing of illegal migrants."
+      },
+      {
+        "claim": "The Immigration and Foreigners (Second Amendment) Order, 2026 comes into force immediately",
+        "quote": "According to an extraordinary gazette notification issued by the Ministry of Home Affairs (MHA), the Immigration and Foreigners (Second Amendment) Order, 2026, comes into force immediately."
+      },
+      {
+        "claim": "Under the amended norms, no foreigner in India shall participate in or cause participation in any movement, speech, or activity that is prejudicial to the interests of the State, promotes class or communal hatred, or disturbs public tranquillity",
+        "quote": "Under the amended norms, no foreigner in India shall participate in or cause participation in any movement, speech, or activity that is prejudicial to the interests of the State, promotes class or communal hatred, or disturbs public tranquillity."
+      },
+      {
+        "claim": "The order brings OCI cardholders directly under this ambit, stating that they shall not engage in any activity other than those permissible under section 7B of the Citizenship Act, 1955",
+        "quote": "Significantly, the order brings OCI cardholders directly under this ambit, stating that they shall not engage in any activity other than those permissible under section 7B of the Citizenship Act, 1955."
+      },
+      {
+        "claim": "The amendments come against the backdrop of the recent high-profile case involving Bollywood actor Imran Khan, a US citizen and OCI cardholder, in the Bombay High Court",
+        "quote": "The amendments come against the backdrop of the recent high-profile case involving Bollywood actor Imran Khan, a US citizen and OCI cardholder, in the Bombay High Court."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government introduced new immigration rules to ban foreigners and OCI cardholders from participating in protests and activities prejudicial to state interests, effective immediately.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

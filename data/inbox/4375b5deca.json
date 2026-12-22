@@ -1,0 +1,50 @@
+{
+  "id": "4375b5deca",
+  "url": "https://www.oneindia.com/india/foreigners-face-protest-ban-in-india-rs-50-000-fine-for-employing-or-housing-illegal-migrants-8296223.html",
+  "title": "Foreigners Face Protest Ban In India, Rs 50,000 Fine For Employing Or Housing Illegal Migrants",
+  "outlet": "Oneindia",
+  "published": "2026-12-21",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5108,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Union Home Ministry introduced new rules banning foreigners and OCI cardholders from participating in protests, demonstrations, or strikes against the government, with a Rs 50,000 fine for employing illegal migrants.",
+    "facts": [
+      {
+        "claim": "The Union Home Ministry introduced new rules banning foreigners and OCI cardholders from participating in protests, demonstrations, or strikes against the government",
+        "quote": "The Union Home Ministry has introduced new immigration rules restricting foreigners and Overseas Citizen of India (OCI) cardholders from participating in certain protests, demonstrations and other activities while in India."
+      },
+      {
+        "claim": "The new rules impose a Rs 50,000 fine for each violation of employing or housing illegal migrants",
+        "quote": "In a separate provision, the Home Ministry has made it an offence to knowingly provide employment or accommodation to an illegal migrant. A person found violating this provision can face a fine of Rs 50,000 for each case."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The rules were introduced amid controversy over actor Imran Khan, an OCI cardholder, who was asked to leave India after participating in a demonstration supporting the Cockroach Janata Party's agitation for the resignation of Chief Election Commissioner Gyanesh Kumar over alleged irregularities in the Special Intensive Revision (SIR) of electoral rolls.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

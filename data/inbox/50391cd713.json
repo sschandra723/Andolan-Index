@@ -1,0 +1,65 @@
+{
+  "id": "50391cd713",
+  "url": "https://www.sentinelassam.com/breakingnews/25-lakh-assam-teachers-stage-statewide-half-day-protest-over-pending-da",
+  "title": "2.5 Lakh Assam Teachers Stage Statewide Half-Day Protest Over Pending DA",
+  "outlet": "The Sentinel",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2718,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Nearly 2.5 lakh Assam teachers staged a statewide half-day protest on December 21, 2026, demanding immediate release of pending Dearness Allowance payments under Seventh Pay Commission norms.",
+    "facts": [
+      {
+        "claim": "Nearly 2.5 lakh school teachers across Assam staged a statewide half-day cease-work protest from 11:00 am on Monday, December 21, 2026",
+        "quote": "Nearly 2.5 lakh school teachers across Assam staged a statewide half-day cease-work protest from 11:00 am on Monday, December 21, 2026"
+      },
+      {
+        "claim": "The protest was organised by the Sadou Asom Sanmilita Shikshak Mancha (SASSM) after the state government failed to respond to its ultimatum",
+        "quote": "The protest was organised by the Sadou Asom Sanmilita Shikshak Mancha (SASSM) after the state government failed to respond to its ultimatum"
+      },
+      {
+        "claim": "SASSM had earlier approached the state government with a deadline to resolve the pending payment issue. However, the organisation proceeded with the agitation after receiving no response within the stipulated period",
+        "quote": "SASSM had earlier approached the state government with a deadline to resolve the pending payment issue. However, the organisation proceeded with the agitation after receiving no response within the stipulated period"
+      },
+      {
+        "claim": "The teachers' organisation is seeking payment of pending DA in accordance with Seventh Pay Commission norms, making the financial demand the central issue behind Monday's cease-work agitation",
+        "quote": "The teachers' organisation is seeking payment of pending DA in accordance with Seventh Pay Commission norms, making the financial demand the central issue behind Monday's cease-work agitation"
+      },
+      {
+        "claim": "Nearly 2.5 lakh teachers reportedly participated in the protest, suspending academic duties from 11:00 am as part of the half-day programme",
+        "quote": "Nearly 2.5 lakh teachers reportedly participated in the protest, suspending academic duties from 11:00 am as part of the half-day programme"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Teachers in Assam staged a half-day protest on December 21, 2026, demanding immediate release of pending Dearness Allowance payments under Seventh Pay Commission norms after the state government failed to respond to a three-day deadline.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Nearly 2.5 lakh school teachers across Assam staged a statewide half-day cease-w”",
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

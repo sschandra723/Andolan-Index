@@ -1,0 +1,58 @@
+{
+  "id": "59b824cdfc",
+  "url": "https://theshillongtimes.com/2026/12/21/thousands-rally-in-beirut-as-hezbollah-demands-expulsion-of-us-envoy/",
+  "title": "Thousands rally in Beirut as Hezbollah demands expulsion of US envoy",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1964,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Hezbollah supporters held a large rally in Beirut for the 20th day of protests against Lebanese government policies, demanding the expulsion of the US ambassador.",
+    "facts": [
+      {
+        "claim": "Tens of thousands of Hezbollah supporters gathered in central Beirut for a mass rally, marking the 20th day of protests against the Lebanese government’s policies",
+        "quote": "Tens of thousands of Hezbollah supporters gathered in central Beirut for a mass rally, marking the 20th day of protests against the Lebanese government’s policies"
+      },
+      {
+        "claim": "Hezbollah leader Naim Qassem vowed that the group’s mobilisation would continue without a time limit until its demands were met and what he described as the government’s political course against Hezbollah was reversed",
+        "quote": "Hezbollah leader Naim Qassem vowed that the group’s mobilisation would continue without a time limit until its demands were met and what he described as the government’s political course against Hezbollah was reversed"
+      },
+      {
+        "claim": "Qassem called for the expulsion of US Ambassador to Lebanon Michel Issa, accusing him of interfering in Lebanese affairs, encouraging internal discord and pressuring Lebanese political authorities",
+        "quote": "Qassem called for the expulsion of US Ambassador to Lebanon Michel Issa, accusing him of interfering in Lebanese affairs, encouraging internal discord and pressuring Lebanese political authorities"
+      },
+      {
+        "claim": "The protests began on December 1 after the Lebanese government referred the case of a truck carrying around 780 kg of explosives, seized by security forces in the Dahr el-Baydar area on October 5, to the Judicial Council, which handles crimes affecting state security",
+        "quote": "The protests began on December 1 after the Lebanese government referred the case of a truck carrying around 780 kg of explosives, seized by security forces in the Dahr el-Baydar area on October 5, to the Judicial Council, which handles crimes affecting state security"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

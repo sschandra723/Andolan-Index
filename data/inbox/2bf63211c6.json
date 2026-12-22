@@ -1,0 +1,56 @@
+{
+  "id": "2bf63211c6",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/unions-scale-water-tanks-in-sangrur-dirba-to-mount-pressure-101797852913564.html",
+  "title": "Unions scale water tanks in Sangrur, Dirba to mount pressure",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "ASHA"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4330,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "panjab-university-staff-2026",
+    "new_movement": null,
+    "summary": "Unions in Sangrur and Dirba districts of Punjab scaled water tanks to protest pending government notifications for teacher and ASHA worker recruitment, demanding higher pay and job security.",
+    "facts": [
+      {
+        "claim": "Unions scaled water tanks in Sangrur and Dirba districts",
+        "quote": "Unions scale water tanks in Sangrur, Dirba to mount pressure"
+      },
+      {
+        "claim": "ETT TET-Pass Union demanded notification for 9,000 ETT posts",
+        "quote": "Fazilka said the union had held about 70 meetings with the government and concerned departments without a concrete outcome, and demanded an immediate notification for 9,000 ETT posts."
+      },
+      {
+        "claim": "ASHA workers demanded hike from ₹2,500 to ₹5,000",
+        "quote": "The two ASHA unions have been outside the deputy commissioner’s office for more than six days, seeking a hike in their monthly honorarium from ₹2,500 to ₹5,000."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Unions in Punjab's Sangrur and Dirba districts have escalated protests by scaling water tanks to demand government notifications for teacher and ASHA worker recruitment, with ongoing sit-ins and demands for higher pay and job security.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

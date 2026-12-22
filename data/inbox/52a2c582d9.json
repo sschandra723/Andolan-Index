@@ -1,0 +1,52 @@
+{
+  "id": "52a2c582d9",
+  "url": "https://www.greaterkashmir.com/opinion/food-safety-is-public-safety-12935141",
+  "title": "Food safety is public safety",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kashmir residents express growing concern over food safety issues including seized unfit meat, adulterated products, and expired commodities, highlighting vulnerabilities in the supply chain that risk public health.",
+    "facts": [
+      {
+        "claim": "1,600 kg of buffalo meat seized at Budgam Railway Station in November 2026",
+        "quote": "The recent seizure of approximately 1,600 kg of buffalo meat at Budgam Railway Station in November 2026, reportedly found unfit for consumption after serious violations of cold-chain and transportation requirements"
+      },
+      {
+        "claim": "Laboratory testing identified unsafe and non-standard samples among meat and cheese products",
+        "quote": "Laboratory testing also identified unsafe and non-standard samples among the meat and cheese products examined"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kashmir residents are raising concerns about food safety issues including seized unfit meat, adulterated products, and expired commodities, highlighting vulnerabilities in the supply chain that risk public health.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

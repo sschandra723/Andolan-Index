@@ -1,0 +1,56 @@
+{
+  "id": "ddef97bc2c",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-kodagu-observes-peaceful-bandh-over-rising-human-elephant-conflict/article71841196.ece",
+  "title": "Karnataka: Kodagu observes peaceful bandh over rising human-elephant conflict",
+  "outlet": "The Hindu",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "elephant"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3193,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "karnataka-elephant-protests-2026",
+    "new_movement": null,
+    "summary": "Kodagu district in Karnataka observed a peaceful bandh until noon on December 21, 2026, following four deaths in a wild elephant attack, with protesters demanding permanent solutions to human-elephant conflict.",
+    "facts": [
+      {
+        "claim": "Kodagu district in Karnataka observed a peaceful bandh until noon on December 21, 2026",
+        "quote": "A peaceful bandh was observed across Kodagu district in Karnataka until noon on Monday (December 21, 2026) following the death of four persons in a wild elephant attack at Beeluru village in Ponnampet taluk, with protesters demanding a permanent solution to the escalating human-elephant conflict in the region."
+      },
+      {
+        "claim": "four deaths in a wild elephant attack",
+        "quote": "death of four persons in a wild elephant attack at Beeluru village in Ponnampet taluk"
+      },
+      {
+        "claim": "protesters demanding permanent solutions to human-elephant conflict",
+        "quote": "protesters demanding a permanent solution to the escalating human-elephant conflict in the region"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Kodagu district in Karnataka observed a peaceful bandh until noon on December 21, 2026, following four deaths in a wild elephant attack, with protesters demanding permanent solutions to human-elephant conflict.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

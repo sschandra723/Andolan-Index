@@ -1,0 +1,54 @@
+{
+  "id": "6e35a825c2",
+  "url": "https://www.indiatoday.in/india/video/central-government-tightens-rules-on-foreign-nationals-and-oci-in-protests-ytvd-3066386-2026-12-22",
+  "title": "Central government restricts foreign nationals and OCI cardholders from protests and mandates stricter immigration rules",
+  "outlet": "India Today",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1339,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The central government banned foreign nationals and OCI cardholders from participating in protests, strikes, and agitations nationwide, requiring employers to verify legal documentation for employees to prevent illegal migrant employment.",
+    "facts": [
+      {
+        "claim": "The central government has imposed stricter immigration rules preventing foreign nationals and Overseas Citizen of India cardholders from taking part in protests, strikes, and agitations nationwide.",
+        "quote": "The central government has imposed stricter immigration rules preventing foreign nationals and Overseas Citizen of India cardholders from taking part in protests, strikes, and agitations nationwide."
+      },
+      {
+        "claim": "A gazette notification by the Ministry of Home Affairs states that participation in anti-government activities may result in denial of entry or stay and OCI card cancellations.",
+        "quote": "A gazette notification by the Ministry of Home Affairs states that participation in anti-government activities may result in denial of entry or stay and OCI card cancellations."
+      },
+      {
+        "claim": "Employers must also verify legal documentation for employees to avoid illegal migrant employment across all sectors.",
+        "quote": "Employers must also verify legal documentation for employees to avoid illegal migrant employment across all sectors."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government's move restricts foreign nationals and OCI cardholders from protest participation, requiring employers to verify legal documentation to prevent illegal migrant employment.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

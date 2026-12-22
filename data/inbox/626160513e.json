@@ -1,0 +1,82 @@
+{
+  "id": "626160513e",
+  "url": "https://www.greaterkashmir.com/world/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers-12935259",
+  "title": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5789,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bangladesh granted army officers serving with paramilitary BGB sweeping magistracy powers amid political unrest following Sheikh Hasina's proposed return from exile, which has led to clashes and deaths.",
+    "facts": [
+      {
+        "claim": "Bangladesh has granted executive magistracy powers to army officers serving with its paramilitary border force",
+        "quote": "Dhaka, Dec 21: Bangladesh has granted executive magistracy powers to army officers serving with its paramilitary border force, expanding the legal authority of security personnel deployed amid political unrest that has left nine people dead in last week’s clashes."
+      },
+      {
+        "claim": "The measure took effect on Sunday and will remain in force until June 19, 2027",
+        "quote": "The measure took effect on Sunday and will remain in force until June 19, 2027, the order said."
+      },
+      {
+        "claim": "Under Bangladesh’s Code of Criminal Procedure, 1898, executive magistrates can disperse unlawful assemblies, issue urgent orders restricting gatherings or movement, and arrest suspects",
+        "quote": "Under Bangladesh’s Code of Criminal Procedure, 1898, executive magistrates can disperse unlawful assemblies, issue urgent orders restricting gatherings or movement, and arrest suspects."
+      },
+      {
+        "claim": "The magistrates can also conduct summary trials through mobile courts for minor offences, which can carry fines or jail terms of up to two years upon confession",
+        "quote": "The magistrates can also conduct summary trials through mobile courts for minor offences, which can carry fines or jail terms of up to two years upon confession."
+      },
+      {
+        "claim": "They are also empowered to direct police or military personnel to use force, including opening fire, to disperse crowds",
+        "quote": "They are also empowered to direct police or military personnel to use force, including opening fire, to disperse crowds."
+      },
+      {
+        "claim": "Nine people were killed and more than 100 were injured in clashes between security forces and Awami League activists in the southern districts of Gopalganj and Madaripur on Saturday, police said",
+        "quote": "Nine people were killed and more than 100 were injured in clashes between security forces and Awami League activists in the southern districts of Gopalganj and Madaripur on Saturday, police said."
+      },
+      {
+        "claim": "Hasina had initially announced plans to return to Bangladesh on December 16, coinciding with Victory Day, which commemorates the country’s independence from Pakistan following the 1971 war. She later deferred her return to an unspecified date between December 16 and 31",
+        "quote": "Hasina had initially announced plans to return to Bangladesh on December 16, coinciding with Victory Day, which commemorates the country’s independence from Pakistan following the 1971 war. She later deferred her return to an unspecified date between December 16 and 31."
+      },
+      {
+        "claim": "Hasina was ousted on August 5, 2024, during a student-led uprising and fled to India",
+        "quote": "Hasina was ousted on August 5, 2024, during a student-led uprising and fled to India."
+      },
+      {
+        "claim": "A special tribunal under the interim government led by Muhammad Yunus later sentenced her to death in absentia over the crackdown on protesters",
+        "quote": "A special tribunal under the interim government led by Muhammad Yunus later sentenced her to death in absentia over the crackdown on protesters."
+      },
+      {
+        "claim": "The violence has included crude-bomb explosions and arson attacks on buses, railway infrastructure, police installations, homes and political offices, disrupting transport and businesses across several districts",
+        "quote": "The violence has included crude-bomb explosions and arson attacks on buses, railway infrastructure, police installations, homes and political offices, disrupting transport and businesses across several districts."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Bangladesh granted army officers serving with paramilitary BGB sweeping magistracy powers amid political unrest following Sheikh Hasina's proposed return from exile, which has led to clashes and deaths.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

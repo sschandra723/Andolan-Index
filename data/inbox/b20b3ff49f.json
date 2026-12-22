@@ -1,0 +1,64 @@
+{
+  "id": "b20b3ff49f",
+  "url": "https://www.indiatoday.in/india/story/foreigners-oci-cardholders-barred-from-protests-strikes-as-govt-amends-immigration-rules-3066251-2026-12-21",
+  "title": "Foreigners, OCI cardholders barred from protests as govt amends immigration rules",
+  "outlet": "India Today",
+  "published": "2026-12-21",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5264,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government has barred foreigners and OCI cardholders from participating in protests, marches, strikes, or agitations against the state or its development works under new immigration rules effective immediately.",
+    "facts": [
+      {
+        "claim": "The Centre has barred foreign nationals and Overseas Citizen of India (OCI) cardholders from participating in protests, marches, strikes and agitations against the State or its development works under new immigration rules notified on Monday.",
+        "quote": "The Centre has barred foreign nationals and Overseas Citizen of India (OCI) cardholders from participating in protests, marches, strikes and agitations against the State or its development works under new immigration rules notified on Monday."
+      },
+      {
+        "claim": "The Ministry of Home Affairs (MHA) has also prohibited foreigners from participating in unlawful assemblies and activities considered prejudicial to the interests of the State, promoting class or communal hatred or disturbing public tranquillity.",
+        "quote": "The Ministry of Home Affairs (MHA) has also prohibited foreigners from participating in unlawful assemblies and activities considered prejudicial to the interests of the State, promoting class or communal hatred or disturbing public tranquillity."
+      },
+      {
+        "claim": "The Immigration and Foreigners (Second Amendment) Order, 2026, issued through an extraordinary gazette notification, comes into force with immediate effect.",
+        "quote": "The Immigration and Foreigners (Second Amendment) Order, 2026, issued through an extraordinary gazette notification, comes into force with immediate effect."
+      },
+      {
+        "claim": "Under the amended rules, no foreigner in India shall participate in or cause participation in any movement, speech or activity that is prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquillity.",
+        "quote": "Under the amended rules, no foreigner in India shall participate in or cause participation in any movement, speech or activity that is prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquillity."
+      },
+      {
+        "claim": "It specifically lists participation in \"any protest, marches, picketing, strikes etc. or agitation against the State or development works of the State\" as grounds for refusing entry or continued stay.",
+        "quote": "It specifically lists participation in \"any protest, marches, picketing, strikes etc. or agitation against the State or development works of the State\" as grounds for refusing entry or continued stay."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government introduced new immigration rules effective immediately that bar foreigners and OCI cardholders from participating in protests, marches, strikes, or agitations against the state or its development works.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

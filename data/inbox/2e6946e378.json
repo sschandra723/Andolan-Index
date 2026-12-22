@@ -1,0 +1,61 @@
+{
+  "id": "2e6946e378",
+  "url": "https://indianexpress.com/article/india/centre-bars-foreigners-from-joining-protests-agitating-against-state-oci-card-holders-face-restrictions-too-11015721/",
+  "title": "Centre bars foreigners from protests against govt, curbs OCI activities",
+  "outlet": "The Indian Express",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3324,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government banned foreigners from participating in protests, marches, and strikes against the state or development works, and restricted OCI cardholders' activities under new immigration rules.",
+    "facts": [
+      {
+        "claim": "The Union Government barred foreigners from taking part in protests, marches, picketing, strikes and agitations against the state or development works of the state",
+        "quote": "The Union Government on Monday barred foreigners from taking part in protests, marches, picketing, strikes and agitations against the state or development works of the state,"
+      },
+      {
+        "claim": "The amendment restricts those holding Overseas Citizen of India (OCI) cards from \"any activity other than those permissible in terms of the rights specified under section 7B of the Citizenship Act, 1955\"",
+        "quote": "The amendment now restricts those holding Overseas Citizen of India (OCI) cards from \"any activity other than those permissible in terms of the rights specified under section 7B of the Citizenship Act, 1955.\""
+      },
+      {
+        "claim": "The amendment bars any activities by foreigners other than what is permitted by the category or sub-category of the visas they are on",
+        "quote": "The amendment also bars any activities by foreigners other than what is permitted by the category or sub-category of the visas they are on."
+      },
+      {
+        "claim": "The amendment provides for refusing entry to those foreigners who, while in India, are involved in any movement or make any speech or participate in any activity that is \"prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquility\"",
+        "quote": "The amendment also provides for refusing entry to those foreigners who, while in India, are involved in any movement or make any speech or participate in any activity that is \"prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquility\"."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government introduced new immigration rules to restrict foreign participation in protests and activities against the state, following the detention of actor Imran Khan, an OCI cardholder, for protesting against the Special Intensive Revision (SIR) of electoral rolls in Mumbai.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The amendment also bars any activities by foreigners other than what is permitte”",
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

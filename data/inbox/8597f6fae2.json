@@ -1,0 +1,72 @@
+{
+  "id": "8597f6fae2",
+  "url": "https://english.mathrubhumi.com/news/india/oci-cardholders-protest-india-new-immigration-rules-2026-e4ounktt",
+  "title": "Protests, jobs and rented homes: Why Centre is tightening immigration checks on foreigners in India",
+  "outlet": "Mathrubhumi English",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government has introduced new immigration rules restricting foreigners and OCI cardholders from participating in protests, marches, or strikes against government projects, and requiring employers and landlords to verify foreign nationals' documents.",
+    "facts": [
+      {
+        "claim": "The Centre has expanded rules governing public activities and made employers and landlords responsible for checking immigration documents.",
+        "quote": "From participating in protests to finding a job or renting a home, foreigners in India face new immigration restrictions. The Centre has expanded rules governing public activities and made employers and landlords responsible for checking immigration documents."
+      },
+      {
+        "claim": "The Ministry of Home Affairs (MHA) has introduced new rules barring foreign nationals and OCI cardholders from taking part in protests, marches or strikes against government projects.",
+        "quote": "The Ministry of Home Affairs (MHA) has introduced new rules barring foreign nationals and OCI cardholders from taking part in protests, marches or strikes against government projects."
+      },
+      {
+        "claim": "The Immigration and Foreigners (Second Amendment) Order, 2026, also imposes a ₹50,000 fine on those who employ or provide accommodation to illegal immigrants.",
+        "quote": "The Immigration and Foreigners (Second Amendment) Order, 2026, also imposes a ₹50,000 fine on those who employ or provide accommodation to illegal immigrants."
+      },
+      {
+        "claim": "The amended rules prohibit foreigners in India from participating in movements, speeches or activities that are prejudicial to the interests of the State, promote class or communal hatred, or disturb public tranquillity.",
+        "quote": "The amended rules prohibit foreigners in India from participating in movements, speeches or activities that are prejudicial to the interests of the State, promote class or communal hatred, or disturb public tranquillity."
+      },
+      {
+        "claim": "The notification specifically identifies protests, marches, picketing, strikes and agitations against the State or its development works.",
+        "quote": "The notification specifically identifies protests, marches, picketing, strikes and agitations against the State or its development works."
+      },
+      {
+        "claim": "The restrictions explicitly extend to OCI cardholders. They are required to limit their activities to those permitted under Section 7B of the Citizenship Act, 1955.",
+        "quote": "The restrictions explicitly extend to OCI cardholders. They are required to limit their activities to those permitted under Section 7B of the Citizenship Act, 1955."
+      },
+      {
+        "claim": "The new rules cover three important areas: public protests, employment and accommodation.",
+        "quote": "The changes cover three important areas: public protests, employment and accommodation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government introduced the Immigration and Foreigners (Second Amendment) Order, 2026, which restricts foreigners and OCI cardholders from participating in protests, marches, or strikes against government projects, and requires employers and landlords to verify foreign nationals' documents.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "3235a44127",
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-congress-women-protest-against-oocyte-racket-hit-out-at-brs-leaders/article71842445.ece",
+  "title": "Telangana Congress women protest against oocyte racket, hit out at BRS leaders",
+  "outlet": "The Hindu",
+  "published": "2026-12-21",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1487,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Women leaders of Telangana Congress protested at State Assembly demanding action against BRS leader KTR for alleged links to an illegal oocyte extraction racket, seeking a debate and measures for victims' medical care and rehabilitation.",
+    "facts": [
+      {
+        "claim": "Women leaders of the ruling Congress in Telangana protested on Monday in front of the State Assembly, demanding action against BRS leader K.T. Rama Rao for his alleged links to a firm involved in the 'illegal oocyte extraction racket'",
+        "quote": "Women leaders of the ruling Congress in Telangana protested on Monday in front of the State Assembly, demanding action against BRS leader K.T. Rama Rao for his alleged links to a firm involved in the 'illegal oocyte extraction racket'"
+      },
+      {
+        "claim": "Led by State Women and Child Welfare Minister Danasari Anasuya Seethakka and State Mahila Congress president Errabelli Swarna, the women workers gathered at Gun Park, ahead of the first day of the Winter Session Assembly proceedings",
+        "quote": "Led by State Women and Child Welfare Minister Danasari Anasuya Seethakka and State Mahila Congress president Errabelli Swarna, the women workers gathered at Gun Park, ahead of the first day of the Winter Session Assembly proceedings"
+      },
+      {
+        "claim": "Raising slogans against the alleged exploitation of poor women in the racket, they sought a debate in the Assembly and action against Rama Rao, also known as KTR",
+        "quote": "Raising slogans against the alleged exploitation of poor women in the racket, they sought a debate in the Assembly and action against Rama Rao, also known as KTR"
+      },
+      {
+        "claim": "Later, Ms. Seethakka and Congress women legislators submitted a memorandum to Speaker Gaddam Prasad Kumar seeking permission to raise the matter for discussion in the Assembly, enabling the government to explain the action taken against those responsible, inspection of fertility clinics and measures for the medical care, legal assistance, and rehabilitation of victims",
+        "quote": "Later, Ms. Seethakka and Congress women legislators submitted a memorandum to Speaker Gaddam Prasad Kumar seeking permission to raise the matter for discussion in the Assembly, enabling the government to explain the action taken against those responsible, inspection of fertility clinics and measures for the medical care, legal assistance, and rehabilitation of victims"
+      },
+      {
+        "claim": "Speaking to reporters, Ms. Seethakka alleged that BRS leaders have also been involved in running pubs and 'drug parties'",
+        "quote": "Speaking to reporters, Ms. Seethakka alleged that BRS leaders have also been involved in running pubs and 'drug parties'"
+      },
+      {
+        "claim": "She charged that KTR invested the income from IVF centres involved in the oocyte racket in his other businesses",
+        "quote": "She charged that KTR invested the income from IVF centres involved in the oocyte racket in his other businesses"
+      },
+      {
+        "claim": "She said the BRS cannot escape accountability by launching a counterattack",
+        "quote": "She said the BRS cannot escape accountability by launching a counterattack"
+      },
+      {
+        "claim": "Describing the oocyte racket as a 'problem of women', she demanded that BRS president K. Chandrasekhar Rao respond to the issue",
+        "quote": "Describing the oocyte racket as a 'problem of women', she demanded that BRS president K. Chandrasekhar Rao respond to the issue"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Telangana Congress women leaders have demanded action against BRS leader KTR for alleged involvement in an illegal oocyte extraction racket, seeking a debate in the State Assembly and measures for victims' medical care and rehabilitation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Describing the oocyte racket as a 'problem of women', she demanded that BRS pres”",
+        "name “Telangana Congress” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

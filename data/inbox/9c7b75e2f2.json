@@ -1,0 +1,52 @@
+{
+  "id": "9c7b75e2f2",
+  "url": "https://www.socialnews.xyz/2026/12/21/bengaluru-anganwadi-workers-and-assistants-stage-dharna-for-minimum-wages-gallery/",
+  "title": "Bengaluru: Anganwadi Workers And Assistants Stage Dharna For Minimum Wages #Gallery",
+  "outlet": "Social News XYZ",
+  "published": "2026-12-21",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "minimum wage"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1593,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "karnataka-asha-workers-2026",
+    "new_movement": null,
+    "summary": "Anganwadi workers in Karnataka staged an indefinite protest at Freedom Park in Bengaluru demanding higher wages and better pay, with one worker falling ill during the demonstration on December 21, 2026.",
+    "facts": [
+      {
+        "claim": "Anganwadi workers in Karnataka staged an indefinite protest at Freedom Park in Bengaluru",
+        "quote": "Members of the Karnataka State Anganwadi Workers and Assistants Association stage a dharna at Freedom Park demanding minimum wages and better remuneration in Bengaluru, Karnataka, on Monday, December 21, 2026."
+      },
+      {
+        "claim": "one worker fell ill during the demonstration",
+        "quote": "An unwell Anganwadi worker is assisted by fellow protesters after falling ill during an indefinite protest by members of the Karnataka State Anganwadi Workers and Assistants Association at Freedom Park in Bengaluru, Karnataka, on Monday, December 21, 2026."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka ASHA workers have been protesting for 13 days since November 17, 2026, demanding a monthly allowance of ₹15,000, ending the protest on November 29 after a written assurance of a ₹2,000 increase.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "75cbe0d4a9",
+  "url": "https://www.greaterkashmir.com/opinion/awakening-mathematical-minds-12935143",
+  "title": "Awakening Mathematical Minds",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses the National Day of Mathematics celebrated on December 22, highlighting Srinivasa Ramanujan's contributions and the importance of mathematics education in Jammu and Kashmir, where students face math phobia. It emphasizes the need to overcome this fear and encourage mathematical learning for future opportunities in technology and science.",
+    "facts": [
+      {
+        "claim": "The National Day of Mathematics is celebrated on December 22 to commemorate Srinivasa Ramanujan's birth anniversary",
+        "quote": "The National Day of Mathematics, celebrated every year on December 22 to commemorate the birth anniversary of the legendary Indian mathematician SrinivasaRamanujan"
+      },
+      {
+        "claim": "Ramanujan's contributions include infinite series, continued fractions, partition functions, highly composite numbers, number theory, modular equations, and mock theta functions",
+        "quote": "Ramanujan's mathematical genius was reflected in his exceptional ability to identify hidden patterns, establish unexpected relationships and develop remarkable results in areas that were often beyond the conventional mathematical understanding of his time. His contributions to infinite series, continued fractions, partition functions, highly composite numbers, number theory, modular equations and mock theta functions remain significant landmarks in mathematical research."
+      },
+      {
+        "claim": "Math phobia is widespread among students in Jammu and Kashmir after Class 10",
+        "quote": "In Jammu and Kashmir, where a considerable number of students appear apprehensive about choosing mathematics after qualifying Class 10th"
+      },
+      {
+        "claim": "Students with strong math skills can pursue careers in AI, data science, and software engineering",
+        "quote": "Students with a strong mathematical background can aspire to become software engineers, AI researchers, data scientists, computational experts, industry professionals and innovators."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The article reports on the National Day of Mathematics in Jammu and Kashmir, emphasizing the need to address math phobia among students to encourage STEM education and future technological opportunities.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “In Jammu and Kashmir, where a considerable number of students appear apprehensiv”",
+        "name “Srinivasa Ramanujan” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

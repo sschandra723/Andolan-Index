@@ -1,0 +1,64 @@
+{
+  "id": "de2d7a9d9a",
+  "url": "https://www.greaterkashmir.com/business/spicejet-staff-stage-protests-at-airlines-headquarters-demanding-pending-salaries-12935211",
+  "title": "SpiceJet staff stage protests at airline’s headquarters demanding pending salaries",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2284,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Over 100 SpiceJet employees protested at the airline's Gurugram headquarters demanding six months of unpaid salaries and arrears, with the airline struggling to raise funds and facing regulatory hurdles.",
+    "facts": [
+      {
+        "claim": "Over 100 employees staged protests at SpiceJet headquarters",
+        "quote": "More than 100 employees of grounded SpiceJet on Monday staged protests at the airline’s headquarters in Gurugram, demanding payment of salary dues and arrears."
+      },
+      {
+        "claim": "Salaries and provident fund payments pending for at least six months",
+        "quote": "Protesting employees on Monday said that salaries and provident fund payments for many of them have been pending for at least six months."
+      },
+      {
+        "claim": "Employee-related dues estimated at about Rs 450 crore",
+        "quote": "Employees have reportedly gone without salary for six months, with employee-related dues estimated at about Rs 450 crore, including unpaid salaries, Provident Fund contributions and TDS."
+      },
+      {
+        "claim": "ALPA India requested DGCA not to permit SpiceJet to resume operations until all salary dues to safety-critical staff are paid",
+        "quote": "ALPA India said in a letter... It requested the Directorate General of Civil Aviation (DGCA) not to permit SpiceJet to resume scheduled operations, and not to approve any revival or restart plan, until all salary dues to safety-critical staff are paid in their entirety, with proof of payment and of statutory Provident Fund (PF) and Tax Deduction at Source (TDS) deposits filed with the regulator."
+      },
+      {
+        "claim": "SpiceJet's board approved a proposal to raise up to Rs 5,500 crore",
+        "quote": "SpiceJet’s board, on November 18, approved a proposal to raise up to Rs 5,500 crore."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "SpiceJet, once India's second-largest domestic carrier, has grounded flights until December 31, 2026, with over 3,500 staff and pending employee dues estimated at Rs 450 crore.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “ALPA India said in a letter... It requested the Directorate General of Civil Avi”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "b6270c794d",
+  "url": "https://factly.in/video-showing-murder-accused-in-kota-falsely-linked-to-udaipurs-rahul-gayari-murder-case/",
+  "title": "Video showing murder accused in Kota falsely linked to Udaipur’s Rahul Gayari murder case",
+  "outlet": "Factly",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2730,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "A viral video falsely claimed to show Udaipur's Rahul Gayari murder suspects was traced to Kota police station, where four men were arrested for killing Rohan Jaga in Durga Basti.",
+    "facts": [
+      {
+        "claim": "Video shows police escorting the accused in the Rahul Gayari murder case in Udaipur, Rajasthan.",
+        "quote": "Claim: Video shows police escorting the accused in the Rahul Gayari murder case in Udaipur, Rajasthan."
+      },
+      {
+        "claim": "The viral video is not from Udaipur. It is from Jawahar Nagar Police Station in Kota, Rajasthan, and shows four men arrested in connection with the murder of a 22-year-old man named Rohan Jaga in Durga Basti.",
+        "quote": "The viral video is not from Udaipur. It is from Jawahar Nagar Police Station in Kota, Rajasthan, and shows four men arrested in connection with the murder of a 22-year-old man named Rohan Jaga in Durga Basti."
+      },
+      {
+        "claim": "A reverse image search of keyframes from the viral video led to posts uploaded on 15 December 2026 by local social media handles (here & here) identifying the footage as from Kota, Rajasthan.",
+        "quote": "A reverse image search of keyframes from the viral video led to posts uploaded on 15 December 2026 by local social media handles (here & here) identifying the footage as from Kota, Rajasthan."
+      },
+      {
+        "claim": "The board visible at the police station in the video clearly shows Jawahar Nagar Police Station, Kota City.",
+        "quote": "The board visible at the police station in the video clearly shows Jawahar Nagar Police Station, Kota City."
+      },
+      {
+        "claim": "According to regional media reports (here and here), 22-year-old Rohan Jaga was killed in Durga Basti on the night of 14 December 2026, allegedly over an old enmity.",
+        "quote": "According to regional media reports (here and here), 22-year-old Rohan Jaga was killed in Durga Basti on the night of 14 December 2026, allegedly over an old enmity."
+      },
+      {
+        "claim": "Police registered a case against five people and arrested four accused, while searching for the fifth.",
+        "quote": "Police registered a case against five people and arrested four accused, while searching for the fifth."
+      },
+      {
+        "claim": "Udaipur Police confirmed on X on 14 December 2026 that four accused were arrested and one minor was detained in connection with the murder.",
+        "quote": "Udaipur Police confirmed on X on 14 December 2026 that four accused were arrested and one minor was detained in connection with the murder."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "False claim about Udaipur murder suspects being shown in viral video from Kota police station; video shows suspects in Kota's Rohan Jaga murder case.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

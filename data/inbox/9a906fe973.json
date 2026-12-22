@@ -1,0 +1,66 @@
+{
+  "id": "9a906fe973",
+  "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-gives-adjournment-notice-on-adivasi-rights-unusual-move-for-lop-101797829625875.html",
+  "title": "Rahul Gandhi gives adjournment notice on Adivasi rights",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3824,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Rahul Gandhi submitted an adjournment motion in Parliament seeking urgent discussion on alleged erosion of Adivasi rights over land, forests, self-governance and political representation, citing recent protests in Chhattisgarh and ongoing agitations in other states.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi submitted an adjournment motion notice seeking an urgent discussion in Parliament on the alleged erosion of Adivasi rights over land, forests, self-governance and political representation",
+        "quote": "Rahul Gandhi cited the recent protests in Chhattisgarh and continuing agitations in other states, saying these reflected growing anger among tribal communities."
+      },
+      {
+        "claim": "The move is unusual for a Leader of the Opposition, as an adjournment motion seeks to set aside the House's pre-scheduled business to take up a matter of urgent public importance",
+        "quote": "Under Lok Sabha rules, an adjournment motion needs the Speaker's consent and the support of at least 50 members."
+      },
+      {
+        "claim": "Adivasis number about 10.45 crore, or 8.6 per cent of the population, as per Census 2011",
+        "quote": "Adivasis number about 10.45 crore, or 8.6 per cent of the population, as per Census 2011."
+      },
+      {
+        "claim": "Of the 543 Lok Sabha seats, 47 are reserved for Scheduled Tribes, which works out to about 8.7 per cent",
+        "quote": "Of the 543 Lok Sabha seats, 47 are reserved for Scheduled Tribes, which works out to about 8.7 per cent."
+      },
+      {
+        "claim": "Gandhi alleged that there was a systematic attack on Adivasi rights over their land, forests, self-governance and representation, resulting in \"deep anguish\" among these communities",
+        "quote": "He alleged that there was a systematic attack on Adivasi rights over their land, forests, self-governance and representation, resulting in \"deep anguish\" among these communities."
+      },
+      {
+        "claim": "Gandhi said Adivasis' lands are being snatched, forests handed over to corporates, and laws like FRA and PESA weakened",
+        "quote": "Adivasis are angry, since their rights over their Jal, Jungle and Zameen are being weakened. Mines are being opened without Gram Sabha consent, and forests are being handed over to corporates. Laws such as the FRA and PESA are increasingly weakened."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Rahul Gandhi's adjournment motion seeks urgent parliamentary discussion on alleged erosion of Adivasi rights, citing recent protests in Chhattisgarh and ongoing agitations in other states.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

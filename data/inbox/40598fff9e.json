@@ -1,0 +1,66 @@
+{
+  "id": "40598fff9e",
+  "url": "https://www.thehindu.com/news/national/kerala/sfi-cueu-oppose-designated-location-for-protests-on-calicut-varsity-campus/article71841659.ece",
+  "title": "SFI, CUEU oppose designated protest venue on Calicut varsity campus",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1841,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Calicut University Employees' Union and Students' Federation of India campus unit oppose the university's designation of a specific protest venue on campus, claiming it restricts democratic rights and protest spaces.",
+    "facts": [
+      {
+        "claim": "The Calicut University Employees’ Union (CUEU) and the campus unit of the Students’ Federation of India (SFI) have condemned the decision of the Calicut University authorities to designate a specific location for protests and demonstrations on the main campus at Tenhipalam in Malappuram district.",
+        "quote": "The Calicut University Employees’ Union (CUEU) and the campus unit of the Students’ Federation of India (SFI) have condemned the decision of the Calicut University authorities to designate a specific location for protests and demonstrations on the main campus at Tenhipalam in Malappuram district."
+      },
+      {
+        "claim": "SFI functionaries said on Monday that Vice-Chancellor (V-C) P. Raveendran’s directive designating ‘students’ trap’, a hangout space on the campus, as the sole site for conducting protests and placing posters and banners was an attempt to restrict the democratic and organisational rights of students.",
+        "quote": "SFI functionaries said on Monday that Vice-Chancellor (V-C) P. Raveendran’s directive designating ‘students’ trap’, a hangout space on the campus, as the sole site for conducting protests and placing posters and banners was an attempt to restrict the democratic and organisational rights of students."
+      },
+      {
+        "claim": "By disallowing protests on the premises of important places such as the Administrative Block, the authorities were trying to silence the voice of the students, they said.",
+        "quote": "By disallowing protests on the premises of important places such as the Administrative Block, the authorities were trying to silence the voice of the students, they said."
+      },
+      {
+        "claim": "A university is not merely a place for administrative procedures. It is also a space where diverse opinions and political views are discussed. It is the democratic responsibility of student organisations to highlight the issues faced by students and to demand solutions for them.",
+        "quote": "A university is not merely a place for administrative procedures. It is also a space where diverse opinions and political views are discussed. It is the democratic responsibility of student organisations to highlight the issues faced by students and to demand solutions for them,"
+      },
+      {
+        "claim": "Leaders of the CUEU demanded that the order be revoked. They alleged that the V-C’s attempt was to impose restrictions on the rights of labour organisations, specifically their ability to conduct campaigns and organise protests to highlight the issues faced by employees at their workplace.",
+        "quote": "Leaders of the CUEU demanded that the order be revoked. They alleged that the V-C’s attempt was to impose restrictions on the rights of labour organisations, specifically their ability to conduct campaigns and organise protests to highlight the issues faced by employees at their workplace."
+      },
+      {
+        "claim": "Organisations determine the platforms through which those who disagree with the university’s administrative decisions and policies can register their protest... Significant opposition is certain in the coming days against the private universities’ Bill introduced by the government. In this context, the society needs to understand the intention behind the restrictions on protests.",
+        "quote": "Organisations determine the platforms through which those who disagree with the university’s administrative decisions and policies can register their protest... Significant opposition is certain in the coming days against the private universities’ Bill introduced by the government. In this context, the society needs to understand the intention behind the restrictions on protests,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Calicut University Employees' Union and Students' Federation of India campus unit oppose the university's designation of a specific protest venue on campus, claiming it restricts democratic rights and protest spaces.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

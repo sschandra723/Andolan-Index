@@ -1,0 +1,58 @@
+{
+  "id": "25ad94052a",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/amara-raja-group-honours-190-employees-on-41st-foundation-day/article71841163.ece",
+  "title": "Amara Raja Group honours 190 employees on 41st foundation day",
+  "outlet": "The Hindu",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1484,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Amara Raja Group honoured 190 employees for 25-35 years of service on its 41st foundation day.",
+    "facts": [
+      {
+        "claim": "Amara Raja Group celebrated its 41st foundation day",
+        "quote": "The Amara Raja Group celebrated its 41st foundation day at its auditorium in Karakambadi, near Tirupati on Monday."
+      },
+      {
+        "claim": "The company has grown into a diversified business conglomerate comprising four companies and 17 businesses",
+        "quote": "Established in 1985 as Amara Raja Power Systems, the company has grown into a diversified business conglomerate comprising four companies and 17 businesses."
+      },
+      {
+        "claim": "Nearly 190 employees were honoured for completing 25-35 years of service",
+        "quote": "Nearly 190 employees were honoured for completing 25-35 years of service with the organisation."
+      },
+      {
+        "claim": "Each award recipient was given a cash prize of ₹3 lakh",
+        "quote": "Each award recipient was given a cash prize of ₹3 lakh."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

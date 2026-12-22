@@ -1,0 +1,76 @@
+{
+  "id": "9e574991fb",
+  "url": "https://www.sentinelassam.com/cities/guwahati-city/teachers-observe-half-day-protest-over-pending-da-across-assam",
+  "title": "Teachers observe half-day protest over pending DA across Assam",
+  "outlet": "The Sentinel",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1288,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Teachers in Assam observed a half-day protest demanding release of pending Dearness Allowance (DA) after the government failed to act within the deadline set by the SASSM.",
+    "facts": [
+      {
+        "claim": "2.5 lakh teachers across Assam observed a half-day cease-work programme",
+        "quote": "Around 2.5 lakh teachers across Assam observed a half-day cease-work programme on Monday"
+      },
+      {
+        "claim": "demanding the release of pending Dearness Allowance (DA)",
+        "quote": "demanding the release of pending Dearness Allowance (DA)"
+      },
+      {
+        "claim": "the protest followed a call by the Sadou Asom Sanmilita Shikshak Mancha (SASSM) and college teachers' organisations",
+        "quote": "The protest followed a call by the Sadou Asom Sanmilita Shikshak Mancha (SASSM) and college teachers' organisations"
+      },
+      {
+        "claim": "SASSM leaders Ratul Chandra Goswami and Utpal Chakraborty said the programme marked the first phase of a series of democratic protests after the government failed to act within the deadline set by the organisation",
+        "quote": "SASSM leaders Ratul Chandra Goswami and Utpal Chakraborty said the programme marked the first phase of a series of democratic protests after the government failed to act within the deadline set by the organisation"
+      },
+      {
+        "claim": "The Mancha said its executive committee had urged the State government on December 13 to release the pending DA within three days",
+        "quote": "The Mancha said its executive committee had urged the State government on December 13 to release the pending DA within three days"
+      },
+      {
+        "claim": "It also expressed disappointment over the Finance Minister's response to the issue in the Assembly",
+        "quote": "It also expressed disappointment over the Finance Minister's response to the issue in the Assembly"
+      },
+      {
+        "claim": "The organisation warned that it would launch sustained protests from the beginning of the New Year if the government failed to release the dues by December 31",
+        "quote": "It warned that it would launch sustained protests from the beginning of the New Year if the government failed to release the dues by December 31"
+      },
+      {
+        "claim": "Citing rising prices and inflation, SASSM appealed to the government to take an early decision and release the pending DA",
+        "quote": "Citing rising prices and inflation, SASSM appealed to the government to take an early decision and release the pending DA"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Teachers in Assam are demanding release of pending Dearness Allowance (DA) after the government failed to act within the deadline set by the SASSM, which urged the State government to release the dues by December 31.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “It warned that it would launch sustained protests from the beginning of the New ”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

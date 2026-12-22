@@ -1,0 +1,49 @@
+{
+  "id": "4745751c2e",
+  "url": "https://www.deccanchronicle.com/nation/lok-sabha-witnesses-protests-over-tribal-rights-for-second-day-2016360",
+  "title": "Lok Sabha Witnesses Protests Over Tribal Rights for Second Day",
+  "outlet": "Deccan Chronicle",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Lok Sabha witnessed protests over tribal rights for the second day, indicating ongoing concerns about tribal rights in India.",
+    "facts": [
+      {
+        "claim": "Lok Sabha witnessed protests over tribal rights for the second day",
+        "quote": "Lok Sabha Witnesses Protests Over Tribal Rights for Second Day"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protests are related to tribal rights in India, with the Lok Sabha being the venue for the second day of demonstrations.",
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

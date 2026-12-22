@@ -1,0 +1,50 @@
+{
+  "id": "476b5ec733",
+  "url": "https://nenow.in/north-east-news/assam/indibar-deuris-collected-works-revisit-assams-ethnic-politics-social-contradictions-and-rationalist-thought.html",
+  "title": "Indibar Deuri’s collected works revisit Assam’s ethnic politics, social contradictions and rationalist thought",
+  "outlet": "Northeast Now",
+  "published": "2026-12-21",
+  "collected": "2026-12-21",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-21",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "A posthumous compilation of Indibar Deuri's writings critiques Assam's ethnic politics and social contradictions, emphasizing indigenous communities' rights and rationalist approaches to societal issues.",
+    "facts": [
+      {
+        "claim": "A posthumous compilation of Indibar Deuri's writings critiques Assam's ethnic politics and social contradictions",
+        "quote": "Guwahati: A fearless critique of ethnic politics, an uncompromising defence of rationalism and a sustained examination of Assam’s social and political contradictions form the intellectual core of Indibar Deuri Rachanawali (The Collected Works of Indibar Deuri), a posthumous compilation that brings together the writings of one of the state’s most independent-minded thinkers."
+      },
+      {
+        "claim": "emphasizing indigenous communities' rights and rationalist approaches to societal issues",
+        "quote": "In his preface to the second edition, Deuri makes an important distinction between the terms janagoshthiya (ethnic community) and janjati (tribal community). He argues that Assam’s crisis is fundamentally an ethnic question involving the state’s diverse indigenous communities, including the Bodos, Misings, Rabhas, Mataks, Morans, Tai-Ahoms, Koch-Rajbongshis and Kalitas, rather than an issue confined to constitutionally recognised tribal groups."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Indibar Deuri's work highlights the need for inclusive political frameworks that address the rights of Assam's indigenous communities, challenging historical settlements like the Assam Accord.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

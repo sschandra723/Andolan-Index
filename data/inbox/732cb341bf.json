@@ -1,0 +1,80 @@
+{
+  "id": "732cb341bf",
+  "url": "https://www.tribuneindia.com/news/india/centre-amends-rules-bars-foreigners-from-anti-india-protests",
+  "title": "Centre amends rules, bars foreigners from anti-India protests",
+  "outlet": "The Tribune",
+  "published": "2026-12-21",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1592,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government amended immigration rules to bar foreigners from participating in anti-India protests, effective Monday, following the arrest of actor Imran Khan for alleged vote theft protests.",
+    "facts": [
+      {
+        "claim": "The Indian government amended immigration rules to bar foreigners from participating in anti-India protests",
+        "quote": "Centre amends rules, bars foreigners from anti-India protests"
+      },
+      {
+        "claim": "The amendment came into effect on Monday",
+        "quote": "which came into effect on Monday"
+      },
+      {
+        "claim": "Foreign nationals found participating in protests or agitations against the country will not be allowed entry or permission to stay in India",
+        "quote": "Foreign nationals found participating in protests or agitations against the country will not be allowed entry or permission to stay in India under amendments to the Immigration and Foreigners Order, 2025, which came into effect on Monday."
+      },
+      {
+        "claim": "The move comes months after actor Imran Khan was arrested in Mumbai in October for participating in a protest against alleged vote theft and Chief Election Commissioner Gyanesh Kumar",
+        "quote": "The move comes months after actor Imran Khan was arrested in Mumbai in October for participating in a protest against alleged vote theft and Chief Election Commissioner Gyanesh Kumar"
+      },
+      {
+        "claim": "The authorities had cited violations of immigration rules as Imran Khan, an American citizen, holds an Overseas Citizen of India (OCI) card",
+        "quote": "The authorities had cited violations of immigration rules as Imran Khan, an American citizen, holds an Overseas Citizen of India (OCI) card"
+      },
+      {
+        "claim": "The amended order further provides that foreigners involved in any movement, delivering speeches or participating in activities prejudicial to the country's interests or promoting communal hatred will be refused entry or permission to stay in India",
+        "quote": "The amended order further provides that foreigners involved in any movement, delivering speeches or participating in activities prejudicial to the country's interests or promoting communal hatred will be refused entry or permission to stay in India."
+      },
+      {
+        "claim": "Regarding OCI cardholders, the order states that they must not engage in activities beyond those permitted under Section 7B of the Citizenship Act, 1955",
+        "quote": "Regarding OCI cardholders, the order states that they must not engage in activities beyond those permitted under Section 7B of the Citizenship Act, 1955"
+      },
+      {
+        "claim": "Any violation will be treated as a breach of visa conditions for the purposes of Section 7 and Clause (a) of Section 23 of the Act",
+        "quote": "Any violation will be treated as a breach of visa conditions for the purposes of Section 7 and Clause (a) of Section 23 of the Act"
+      },
+      {
+        "claim": "In the amended rules, a new chapter has been inserted, detailing dos and don'ts regarding illegal migrants",
+        "quote": "In fact, in the amended rules, a new chapter has been inserted, detailing dos and don'ts regarding illegal migrants."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government amended immigration rules to bar foreigners from anti-India protests, effective Monday, following the arrest of actor Imran Khan for alleged vote theft protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

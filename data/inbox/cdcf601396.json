@@ -1,0 +1,108 @@
+{
+  "id": "cdcf601396",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+  "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3313,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Karnataka legislature passed a resolution rejecting the Constitution (107th Amendment) Act, 2026, which links delimitation of constituencies to women's reservation, arguing it disproportionately affects states with population control measures.",
+    "facts": [
+      {
+        "claim": "Karnataka legislature passed a resolution rejecting the Constitution (107th Amendment) Act, 2026",
+        "quote": "Amid protests by the Bharatiya Janata Party and the Janata Dal (Secular), the Karnataka legislature passed a resolution on December 22 rejecting the Constitution (107th Amendment) Act, 2026, linked to the delimitation of Lok Sabha and Assembly constituencies."
+      },
+      {
+        "claim": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies",
+        "quote": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, terming it a ‘progressive step’."
+      },
+      {
+        "claim": "The resolution rejected the Constitution (107th Amendment) Act, 2026, stating it was not appropriate to link the implementation of women’s reservation with the delimitation process",
+        "quote": "it rejected the Constitution (107th Amendment) Act, 2026, stating that it was not appropriate to link the implementation of women’s reservation with the delimitation process, which disproportionately affects States that have effectively implemented population control measures."
+      },
+      {
+        "claim": "BJP members urged Speaker G.S. Patil not to permit Chief Minister D.K. Shivakumar to move the resolution",
+        "quote": "BJP members urged Speaker G.S. Patil not to permit Chief Minister D.K. Shivakumar to move the resolution, arguing that it was against the Constitution and that the House had no power to reject laws passed by Parliament."
+      },
+      {
+        "claim": "The Speaker allowed the Chief Minister to move the resolution",
+        "quote": "The Speaker, however, allowed the Chief Minister to move it."
+      },
+      {
+        "claim": "The government defended the resolution by stating delimitation should not lead to a reduction in Karnataka’s fair share of representation",
+        "quote": "Defending the resolution, the government asserted that delimitation should not lead to a reduction in Karnataka’s fair share of representation, a weakening of the federal balance, or the penalisation of States for their achievements in social progress and population control."
+      },
+      {
+        "claim": "The Chief Minister said the delimitation Bill had meted out ‘injustice’ to southern States",
+        "quote": "The Chief Minister said the delimitation Bill had meted out ‘injustice’ to southern States."
+      },
+      {
+        "claim": "On December 3, Parliament passed a delimitation-linked legislative package aimed at increasing the strength of the Lok Sabha and the State Assemblies, and reserving 33% of seats for women",
+        "quote": "On December 3, Parliament passed a delimitation-linked legislative package aimed at increasing the strength of the Lok Sabha and the State Assemblies, and reserving 33% of seats for women."
+      },
+      {
+        "claim": "President Droupadi Murmu gave her assent on December 12 to the three Bills",
+        "quote": "President Droupadi Murmu gave her assent on December 12 to the three Bills, which provide the framework for a fresh delimitation of constituencies to implement the reservation through an expansion of legislatures."
+      },
+      {
+        "claim": "BJP objects: Leader of Opposition R. Ashok and senior BJP member S. Suresh Kumar demanded removal of the words ‘Bill’ and ‘rejected’ from the resolution",
+        "quote": "Leader of Opposition R. Ashok and senior BJP member S. Suresh Kumar demanded removal of the words ‘Bill’ and ‘rejected’ from the resolution."
+      },
+      {
+        "claim": "BJP members argued that the Bill had already become an Act and that the House had no authority to pass a resolution rejecting a Central law already in force",
+        "quote": "They argued that the Bill had already become an Act and that the House had no authority to pass a resolution rejecting a Central law already in force."
+      },
+      {
+        "claim": "The BJP members said the government could not run the House on taxpayers’ money, paying allowances to members to attend and pass a resolution that would have no outcome",
+        "quote": "The BJP members said the government could not run the House on taxpayers’ money, paying allowances to members to attend and pass a resolution that would have no outcome."
+      },
+      {
+        "claim": "The government should have moved the resolution during the Belagavi session, before the President gave her assent to the Bills",
+        "quote": "The government should have moved the resolution during the Belagavi session, before the President gave her assent to the Bills, they said."
+      },
+      {
+        "claim": "The BJP alleged that the Chief Minister’s intention was to please party leaders Sonia Gandhi and Rahul Gandhi, and keep his chair safe",
+        "quote": "They alleged that the Chief Minister’s intention was to please party leaders Sonia Gandhi and Rahul Gandhi, and keep his chair safe."
+      },
+      {
+        "claim": "Mr. Shivakumar said the State government had received the communication from the Centre late, and he was, therefore, unable to move the resolution in Belagavi",
+        "quote": "Late communicaiton\nMr. Shivakumar said the State government had received the communication from the Centre late, and he was, therefore, unable to move the resolution in Belagavi."
+      },
+      {
+        "claim": "As the Chief Minister moved the resolution, the House plunged into chaos. BJP members rushed into the Well, raised slogans, tore up copies of the resolution and tossed them in the air. The Assembly passed the resolution amid the din.",
+        "quote": "As the Chief Minister moved the resolution, the House plunged into chaos. BJP members rushed into the Well, raised slogans, tore up copies of the resolution and tossed them in the air. The Assembly passed the resolution amid the din."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka legislature rejected the delimitation-linked Constitution amendment that would have linked women's reservation with delimitation, arguing it disproportionately affects states with population control measures.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "16/16",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "5 outlets in the last 48 hours."
+  }
+}

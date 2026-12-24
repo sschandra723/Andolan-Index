@@ -1,0 +1,50 @@
+{
+  "id": "802386f791",
+  "url": "https://www.hindustantimes.com/india-news/bombay-high-court-commutes-death-sentence-of-two-convicts-in-2016-kopardi-gang-rape-murder-case-101797925028888.html",
+  "title": "Bombay high court commutes death sentence of two convicts in 2016 Kopardi gang rape-murder case",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2585,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bombay High Court commuted death sentences of two convicts in 2016 Kopardi gang rape-murder case, which sparked Maratha protests in 2016.",
+    "facts": [
+      {
+        "claim": "Bombay High Court commuted death sentences of two convicts in 2016 Kopardi gang rape-murder case",
+        "quote": "The Bombay high court on Tuesday commuted the death sentence handed down to two men for raping and murdering a 15-year-old schoolgirl in Kopardi village in Maharashtra's Ahilyanagar district, and sentenced them to 30 years' rigorous imprisonment."
+      },
+      {
+        "claim": "The case sparked widespread outrage and became the catalyst for Maratha protests in 2016",
+        "quote": "The case had sparked widespread outrage and became the catalyst for the Maratha protests in 2016."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The 2016 Kopardi gang rape-murder case led to Maratha protests demanding reservation in government jobs and education, which continued for months across Maharashtra.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

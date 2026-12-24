@@ -1,0 +1,51 @@
+{
+  "id": "06997bd21b",
+  "url": "https://nagalandpost.com/centres-team-visits-arunachal-to-discuss-siang-project/",
+  "title": "Centre’s team visits Arunachal to discuss Siang project",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-23",
+  "collected": "2026-12-23",
+  "suggested_movement": "siang-dam-protests",
+  "score": 3.0,
+  "matched": [
+    "Siang",
+    "Siang Upper Multipurpose",
+    "=SUMP"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "siang-dam-protests",
+    "new_movement": null,
+    "summary": "The Centre's team visited Arunachal Pradesh to discuss the Siang dam project amid protests by the Siang Indigenous Farmers' Forum.",
+    "facts": [
+      {
+        "claim": "The Centre's team visited Arunachal Pradesh to discuss the Siang dam project",
+        "quote": "Centre’s team visits Arunachal to discuss Siang project"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

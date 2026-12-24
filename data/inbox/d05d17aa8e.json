@@ -1,0 +1,84 @@
+{
+  "id": "d05d17aa8e",
+  "url": "https://www.greaterkashmir.com/jammu/cs-yadav-visits-nta-nagrota-to-review-rtc-preparedness-12941541",
+  "title": "CS Yadav visits NTA Nagrota to review RTC preparedness",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-23",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Ladakh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1992,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chief Secretary Dr Sajjan Singh Yadav visited NTA Nagrota to review Republic Day Contingent training and preparedness for the 2027 camp.",
+    "facts": [
+      {
+        "claim": "Chief Secretary Dr Sajjan Singh Yadav visited the NCC Training Academy (NTA), Nagrota on Wednesday (December 23, 2026) to review the training and preparedness of the Republic Day Contingent (RDC)–2027.",
+        "quote": "Nagrota, Dec 23: Chief Secretary Dr Sajjan Singh Yadav visited the NCC Training Academy (NTA), Nagrota on Wednesday (December 23, 2026) to review the training and preparedness of the Republic Day Contingent (RDC)–2027."
+      },
+      {
+        "claim": "The contingent, comprising boy and girl cadets of UTs of Jammu, Kashmir and Ladakh, has been undergoing intensive training at NTA Nagrota for the past eight weeks and will represent the Jammu, Kashmir and Ladakh Directorate at the Republic Day Camp in New Delhi.",
+        "quote": "The contingent, comprising boy and girl cadets of UTs of Jammu, Kashmir and Ladakh, has been undergoing intensive training at NTA Nagrota for the past eight weeks and will represent the Jammu, Kashmir and Ladakh Directorate at the Republic Day Camp in New Delhi."
+      },
+      {
+        "claim": "The visit highlighted the rigorous training standards and cultural vibrancy demonstrated by the cadets with remarkable precision, discipline, and commitment.",
+        "quote": "The visit highlighted the rigorous training standards and cultural vibrancy demonstrated by the cadets with remarkable precision, discipline, and commitment."
+      },
+      {
+        "claim": "During the visit, CS Yadav interacted with the RDC cadets and reviewed the performances of cadets aspiring for Kartavya Path, Guard of Honour and Prime Minister’s Rally.",
+        "quote": "During the visit, CS Yadav interacted with the RDC cadets and reviewed the performances of cadets aspiring for Kartavya Path, Guard of Honour and Prime Minister’s Rally."
+      },
+      {
+        "claim": "The flag area projects displayed outstanding artistic and technical creativity through well-crafted models and thematic exhibits, earning high commendation from the dignitaries.",
+        "quote": "The flag area projects displayed outstanding artistic and technical creativity through well-crafted models and thematic exhibits, earning high commendation from the dignitaries."
+      },
+      {
+        "claim": "The event also featured impressive cultural performances including group song, group dance, and ballet portraying themes of patriotism, national unity, and social harmony.",
+        "quote": "The event also featured impressive cultural performances including group song, group dance, and ballet portraying themes of patriotism, national unity, and social harmony."
+      },
+      {
+        "claim": "Addressing the cadets, the Chief Secretary emphasised the pivotal role of NCC in fostering national integration, discipline, and leadership among youth.",
+        "quote": "Addressing the cadets, the Chief Secretary emphasised the pivotal role of NCC in fostering national integration, discipline, and leadership among youth."
+      },
+      {
+        "claim": "He appreciated the high standards of training maintained at the Nagrota Training Academy and urged cadets to uphold the rich legacy of NCC through personal and professional excellence.",
+        "quote": "He appreciated the high standards of training maintained at the Nagrota Training Academy and urged cadets to uphold the rich legacy of NCC through personal and professional excellence."
+      },
+      {
+        "claim": "CS Yadav further stressed the importance of integrity, commitment to national values and self-belief and lauded the dedicated efforts of the officers, Associate NCC Officers (ANOs), training staff, and ex-cadets involved in selection, training and kitting of the Directorate Contingent.",
+        "quote": "CS Yadav further stressed the importance of integrity, commitment to national values and self-belief and lauded the dedicated efforts of the officers, Associate NCC Officers (ANOs), training staff, and ex-cadets involved in selection, training and kitting of the Directorate Contingent."
+      },
+      {
+        "claim": "He encouraged the cadets to perform to their fullest potential at the Republic Day Camp, make lasting friendships, and bring laurels to themselves, their parents, and the Jammu, Kashmir & Ladakh Directorate.",
+        "quote": "He encouraged the cadets to perform to their fullest potential at the Republic Day Camp, make lasting friendships, and bring laurels to themselves, their parents, and the Jammu, Kashmir & Ladakh Directorate."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

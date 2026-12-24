@@ -1,0 +1,85 @@
+{
+  "id": "4808d804ae",
+  "url": "https://www.thehindu.com/news/cities/bangalore/karnataka-chief-minister-dk-shivakumar-to-meet-anganwadi-workers-as-protest-enters-day-9/article71849902.ece",
+  "title": "Karnataka Chief Minister D.K. Shivakumar to meet Anganwadi workers as protest enters Day 9",
+  "outlet": "The Hindu",
+  "published": "2026-12-23",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2220,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "karnataka-asha-workers-2026",
+    "new_movement": null,
+    "summary": "Karnataka Chief Minister D.K. Shivakumar will meet protesting Anganwadi workers on December 25, 2026, as their 9-day protest demands higher honorariums. The state government increased workers' monthly pay from ₹11,000 to ₹12,500 in 2023-24, but the Centre's share remains stagnant at ₹2,700 for workers.",
+    "facts": [
+      {
+        "claim": "Karnataka Chief Minister D.K. Shivakumar will hold a meeting on Friday (December 25, 2026) with protesting Anganwadi workers",
+        "quote": "Karnataka Chief Minister D.K. Shivakumar will hold a meeting on Friday (December 25, 2026) with protesting Anganwadi workers and representatives of other Anganwadi organisations that are not participating in the protest, demanding an increase in their honorarium."
+      },
+      {
+        "claim": "The protest enters Day 9",
+        "quote": "This protest comes in the wake of similar protests by ASHAs."
+      },
+      {
+        "claim": "Rizwan Arshad, Minister for Food, Civil Supplies and Consumer Affairs, met the protesters on Wednesday",
+        "quote": "Rizwan Arshad, Minister for Food, Civil Supplies and Consumer Affairs, met the protesters on Wednesday."
+      },
+      {
+        "claim": "Karnataka has 69,000 Anganwadi centres, with 66,992 workers and 61,000 cooking helpers",
+        "quote": "He said Karnataka has 69,000 Anganwadi centres, with 66,992 workers and 61,000 cooking helpers."
+      },
+      {
+        "claim": "In 2023–24, the State government increased the monthly honourarium for workers by ₹1,500, from ₹11,000 to ₹12,500",
+        "quote": "In 2023–24, the State government increased the monthly honourarium for workers by ₹1,500, from ₹11,000 to ₹12,500."
+      },
+      {
+        "claim": "The Centre’s share of the honorarium is only ₹2,700 for workers and ₹2,000 for helpers",
+        "quote": "The Centre’s share of the honorarium is only ₹2,700 for workers and ₹2,000 for helpers."
+      },
+      {
+        "claim": "While an estimated ₹1,400 crore is required annually, the Centre contributes only ₹310 crore",
+        "quote": "While an estimated ₹1,400 crore is required annually, the Centre contributes only ₹310 crore."
+      },
+      {
+        "claim": "The remaining ₹1,090 crore is borne by the State government",
+        "quote": "The remaining ₹1,090 crore is borne by the State government."
+      },
+      {
+        "claim": "Telangana pays ₹13,650, Kerala ₹13,500, and Maharashtra and Uttar Pradesh pay ₹12,000",
+        "quote": "Comparing the honorarium paid in other States, Mr. Shivakumar said, \"Telangana pays ₹13,650, Kerala ₹13,500, and Maharashtra and Uttar Pradesh pay ₹12,000.\""
+      },
+      {
+        "claim": "In Karnataka, workers are paid ₹12,500",
+        "quote": "In Karnataka, workers are paid ₹12,500."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka ASHA workers have been protesting for 9 days demanding higher honorariums, with the state government having increased their pay by ₹1,500 in 2023-24 but the Centre's share remaining stagnant.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/10",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Comparing the honorarium paid in other States, Mr. Shivakumar said, \"Telangana p”",
+        "number 9 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "89565293c3",
+  "url": "https://www.greaterkashmir.com/opinion/everyone-graduates-nobody-arrives-12941561",
+  "title": "Everyone Graduates. Nobody Arrives.",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses systemic issues in Kashmir's education system, including lack of skill development, high unemployment, and poor student welfare despite high enrollment rates. It highlights the impact of political unrest, pandemic disruptions, and inadequate support structures on students' readiness for work and life.",
+    "facts": [
+      {
+        "claim": "systemic ineptitude and structural decay in Kashmir's education system",
+        "quote": "Beneath comforting enrolment figures, synthetic merits and annual pass rates exists a systemic ineptitude and a profound structural decay characterized by lack of skill, unemployment, precarious student welfare, a pedantic and complacent management that jeopardizes an entire generation, rendering them certified yet ill-equipped."
+      },
+      {
+        "claim": "Graduates leave with a marks card but lack practical skills for work and life",
+        "quote": "Often a degree earned in Kashmir today shows that a student has lasted the course, not that he or she is ready for work and life. Graduates leave with a marks card, while the world outside asks for practical skill, emotional balance and strong acumen."
+      },
+      {
+        "claim": "Political unrest and repeated shutdowns have reduced instructional hours",
+        "quote": "Over the past decade, political unrest, repeated shutdowns and compressed calendars cost academic institutions significant instructional hours."
+      },
+      {
+        "claim": "Examinations were held on abridged syllabi and mass promotion became common",
+        "quote": "Examinations were often held on an abridged syllabus, and mass promotion became an administrative convenience."
+      },
+      {
+        "claim": "Pandemic exacerbated learning gaps, especially in rural areas",
+        "quote": "During the Covid-19 pandemic, connectivity was already limited, and it exacerbated every disadvantage in the Valley’s education system."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The article highlights systemic failures in Kashmir's education system that have led to a growing gap between academic qualifications and practical job readiness, with implications for youth unemployment and skill development.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

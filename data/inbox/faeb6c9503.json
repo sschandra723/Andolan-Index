@@ -10,5 +10,45 @@
   "matched": [
     "ASHA"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5935,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Medical experts at a CARE campaign launch in Srinagar emphasized early cancer screening to reduce deaths, noting that 40 new cases are diagnosed daily in Jammu and Kashmir with four out of ten cancers preventable through early detection and lifestyle changes.",
+    "facts": [
+      {
+        "claim": "40 new cancer cases diagnosed daily in Jammu and Kashmir",
+        "quote": "He said around 40 new cancer cases were being diagnosed every day in Jammu and Kashmir."
+      },
+      {
+        "claim": "Four out of every 10 cancer cases are preventable",
+        "quote": "He said four out of every 10 cancer cases were preventable"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "1/2",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He said four out of every 10 cancer cases were preventable”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

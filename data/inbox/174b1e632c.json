@@ -1,0 +1,75 @@
+{
+  "id": "174b1e632c",
+  "url": "https://www.indiatoday.in/india/video/dushyanth-sridhar-on-thirukkurals-roots-in-sanatana-dharma-and-recent-protests-ytvd-3067062-2026-12-22",
+  "title": "Dushyanth Sridhar explains Thirukkural's connection to Sanatana Dharma amid protests",
+  "outlet": "India Today",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1297,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Vedic scholar Dushyanth Sridhar defended his interpretation of Thirukkural's connection to Sanatana Dharma amid protests, urging scholarly debate over protests and condemning disruptive behavior during a classical dance recital in Bengaluru.",
+    "facts": [
+      {
+        "claim": "Vedic scholar Dushyanth Sridhar responded to protests over his Harikatha discourse",
+        "quote": "Vedic scholar Dushyanth Sridhar responded to protests over his Harikatha discourse"
+      },
+      {
+        "claim": "Sridhar emphasized that the Thirukkural is deeply connected to Sanatana Dharma",
+        "quote": "Sridhar emphasized that the Thirukkural is deeply connected to Sanatana Dharma"
+      },
+      {
+        "claim": "He highlighted references to Hindu deities made by composer Thiruvalluvar",
+        "quote": "He highlighted references to Hindu deities made by composer Thiruvalluvar"
+      },
+      {
+        "claim": "Sridhar cited ancient commentators like Parimelazhagar",
+        "quote": "Sridhar cited ancient commentators like Parimelazhagar"
+      },
+      {
+        "claim": "Sridhar urged critics to prefer scholarly debate over protests",
+        "quote": "Sridhar urged critics to prefer scholarly debate over protests"
+      },
+      {
+        "claim": "He condemned disruptive behaviour during a classical dance recital in Bengaluru",
+        "quote": "He condemned disruptive behaviour during a classical dance recital in Bengaluru"
+      },
+      {
+        "claim": "Sridhar stressed the importance of composure by artists despite delays",
+        "quote": "Sridhar stressed the importance of composure by artists despite delays"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Vedic scholar Dushyanth Sridhar defended his interpretation of Thirukkural's connection to Sanatana Dharma amid protests, urging scholarly debate over protests and condemning disruptive behavior during a classical dance recital in Bengaluru.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Sridhar emphasized that the Thirukkural is deeply connected to Sanatana Dharma”",
+        "quote not in article: “Sridhar cited ancient commentators like Parimelazhagar”",
+        "quote not in article: “He condemned disruptive behaviour during a classical dance recital in Bengaluru”",
+        "quote not in article: “Sridhar stressed the importance of composure by artists despite delays”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

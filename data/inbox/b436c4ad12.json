@@ -1,0 +1,74 @@
+{
+  "id": "b436c4ad12",
+  "url": "https://scroll.in/latest/1097852/chhattisgarh-21-adivasi-protesters-arrested-for-storming-assembly",
+  "title": "Chhattisgarh: 21 Adivasi protesters arrested for storming Assembly",
+  "outlet": "Scroll.in",
+  "published": "2026-12-19",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3782,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chhattisgarh police arrested 21 Adivasi protesters for storming the state assembly during a demonstration demanding 32% ST reservations and protection of tribal land rights.",
+    "facts": [
+      {
+        "claim": "21 persons arrested",
+        "quote": "The Chhattisgarh Police have arrested 21 persons from eight districts after thousands of Adivasi protesters stormed the Assembly on Tuesday"
+      },
+      {
+        "claim": "21 persons aged 18-71",
+        "quote": "The persons between the age of 18 and 71 were sent to judicial custody."
+      },
+      {
+        "claim": "4 cases registered",
+        "quote": "The police have registered four cases that include charges such as endangering India’s sovereignty, attempt to murder and dacoity against the protesters."
+      },
+      {
+        "claim": "Maximum punishment of life imprisonment",
+        "quote": "They carry a maximum punishment of life imprisonment."
+      },
+      {
+        "claim": "Protesters stormed assembly",
+        "quote": "On Tuesday, thousands of Adivasi protesters under the banner of Sarva Adivasi Samaj stormed the Assembly premises in Raipur, breaking security barricades and vandalising parts of the building during the Winter Session."
+      },
+      {
+        "claim": "Demands included 32% ST reservations",
+        "quote": "The protesters sought the restoration of 32% reservations for Scheduled Tribes in government recruitment and promotions."
+      },
+      {
+        "claim": "Demands included separate recruitment policy for Fifth Schedule areas",
+        "quote": "They also said that a separate recruitment policy should be formed for residents living in areas under the Fifth Schedule of the Constitution."
+      },
+      {
+        "claim": "Demands included protection of tribal land",
+        "quote": "The protesters also demanded effective implementation of the Panchayats Extension to Scheduled Areas Act and the Forest Rights Act to protect Adivasi land from encroachment"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Adivasi protesters stormed Chhattisgarh's state assembly demanding 32% reservations for Scheduled Tribes in government recruitment and protection of tribal land rights under the Fifth Schedule of the Constitution.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

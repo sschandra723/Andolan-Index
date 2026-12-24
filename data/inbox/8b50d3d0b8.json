@@ -1,0 +1,66 @@
+{
+  "id": "8b50d3d0b8",
+  "url": "https://www.thehindu.com/news/national/kerala/lakshadweep-island-residents-should-not-be-left-to-starve/article71849456.ece",
+  "title": "‘Lakshadweep island residents should not be left to starve’",
+  "outlet": "The Hindu",
+  "published": "2026-12-23",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1659,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "CPI state secretary Binoy Viswam accused Lakshadweep administrator Praful Khoda Patel of strangling island residents' lives through development projects, claiming they risk starvation due to cargo restrictions. The protest march at Beypore office highlighted alleged threats to ship owners by the administration.",
+    "facts": [
+      {
+        "claim": "CPI state secretary Binoy Viswam accused Lakshadweep administrator Praful Khoda Patel of strangling island residents' lives through development projects",
+        "quote": "Communist Party of India (CPI) State secretary Binoy Viswam has alleged that Praful Khoda Patel, the Central government appointed-administrator of the Lakshadweep Islands, is strangling the lives of the island residents in the name of implementing development projects."
+      },
+      {
+        "claim": "CPI state secretary Binoy Viswam claimed island residents risk starvation due to cargo restrictions",
+        "quote": "Mr. Viswam said that the island residents should not be left to starve because of the restrictions."
+      },
+      {
+        "claim": "CPI state secretary Binoy Viswam stated that Mr. Patel had been acting like a dictator since his appointment",
+        "quote": "Ever since Mr. Patel was appointed as administrator, he had been acting like a dictator."
+      },
+      {
+        "claim": "CPI state secretary Binoy Viswam attributed the survival risk to Mr. Patel's actions to help corporates",
+        "quote": "The survival of the island residents was in peril because of Mr. Patel’s misdeeds “to help corporates”, Mr. Viswam added."
+      },
+      {
+        "claim": "Sailing Vessels and Shipping Contractors Association functionaries alleged ship owners were threatened by Lakshadweep administration",
+        "quote": "functionaries of the Sailing Vessels and Shipping Contractors Association has alleged that the owners of ‘urus’, the traditional sea-going wooden vessels or cargo ships, and contractors were being threatened by the Lakshadweep administration because they were protesting against the alleged restrictions on cargo movement."
+      },
+      {
+        "claim": "S.V. Sayyid Mohammed Shameel Thangal stated ship owners would be threatened if they wanted to continue business",
+        "quote": "S.V. Sayyid Mohammed Shameel Thangal, advisory board chairperson of the association, and leader of the Opposition group in Kozhikode Corporation council, said in a release that the ship owners were being directly threatened by the officials saying if they wanted to continue in their business, they should cooperate with the administration."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI state secretary Binoy Viswam accused Lakshadweep administrator Praful Khoda Patel of strangling island residents' lives through development projects, claiming they risk starvation due to cargo restrictions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

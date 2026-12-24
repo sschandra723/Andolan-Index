@@ -1,0 +1,84 @@
+{
+  "id": "c71de4b071",
+  "url": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
+  "title": "Investment in sports is an effort towards nation-building: President Murmu",
+  "outlet": "The Hindu",
+  "published": "2026-12-23",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2090,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "President Murmu highlighted the importance of sports investment for nation-building during the closing ceremony of the eighth Khelo India Youth Games, emphasizing talent identification, training, and infrastructure as key to making India a leading sporting nation.",
+    "facts": [
+      {
+        "claim": "President Droupadi Murmu said early identification of sporting talent, quality training and modern sports infrastructure were essential to realising the vision of making India a leading sporting nation",
+        "quote": "President Droupadi Murmu said early identification of sporting talent, quality training and modern sports infrastructure were essential to realising the vision of making India a leading sporting nation."
+      },
+      {
+        "claim": "She also described investment in sports as a collective effort towards nation-building and called upon all stakeholders to work together to foster a sporting culture in the country",
+        "quote": "She also described investment in sports as a collective effort towards nation-building and called upon all stakeholders to work together to foster a sporting culture in the country."
+      },
+      {
+        "claim": "Addressing the closing ceremony of the eighth Khelo India Youth Games in Hyderabad on Tuesday, the President said the government was promoting a sporting culture across the country through initiatives such as the Khelo India Scheme, the Target Olympic Podium Scheme (TOPS) and the Khelo India Rising Talent Identification (KIRTI) programme",
+        "quote": "Addressing the closing ceremony of the eighth Khelo India Youth Games in Hyderabad on Tuesday, the President said the government was promoting a sporting culture across the country through initiatives such as the Khelo India Scheme, the Target Olympic Podium Scheme (TOPS) and the Khelo India Rising Talent Identification (KIRTI) programme."
+      },
+      {
+        "claim": "Ms. Murmu congratulated the Union Ministry of Youth Affairs and Sports, the Sports Authority of India and the Telangana government on organising the Games",
+        "quote": "Ms. Murmu congratulated the Union Ministry of Youth Affairs and Sports, the Sports Authority of India and the Telangana government on organising the Games."
+      },
+      {
+        "claim": "The President congratulated Maharashtra on winning the overall trophy for the fourth consecutive time and Haryana and Rajasthan on securing the second and third positions, respectively",
+        "quote": "The President congratulated Maharashtra on winning the overall trophy for the fourth consecutive time and Haryana and Rajasthan on securing the second and third positions, respectively."
+      },
+      {
+        "claim": "She expressed satisfaction that several States had strengthened their sporting culture",
+        "quote": "She expressed satisfaction that several States had strengthened their sporting culture."
+      },
+      {
+        "claim": "Expressing happiness that girls accounted for nearly half of the participants, she lauded the achievements of Aditi Hegde and Saanvi Deshwal",
+        "quote": "Expressing happiness that girls accounted for nearly half of the participants, she lauded the achievements of Aditi Hegde and Saanvi Deshwal."
+      },
+      {
+        "claim": "The remarkable performance of sportspersons in international competitions helps build and enhance the country’s image. Success in international sports is also regarded as one of the parameters of a nation’s development",
+        "quote": "The remarkable performance of sportspersons in international competitions helps build and enhance the country’s image. Success in international sports is also regarded as one of the parameters of a nation’s development."
+      },
+      {
+        "claim": "Emphasising that participation, continuous improvement and upholding the spirit of sportsmanship were as important as winning medals, Ms. Murmu said the hard work, discipline and determination demonstrated by sportspersons on the field would help them succeed in every sphere of life",
+        "quote": "Emphasising that participation, continuous improvement and upholding the spirit of sportsmanship were as important as winning medals, Ms. Murmu said the hard work, discipline and determination demonstrated by sportspersons on the field would help them succeed in every sphere of life."
+      },
+      {
+        "claim": "She said sportspersons were defined not merely by their medals and achievements but also by their conduct, character and values. She urged young athletes to stay away from drugs and other unhealthy habits and serve as role models for the youth",
+        "quote": "She said sportspersons were defined not merely by their medals and achievements but also by their conduct, character and values. She urged young athletes to stay away from drugs and other unhealthy habits and serve as role models for the youth."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": [
+        "name “President Murmu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

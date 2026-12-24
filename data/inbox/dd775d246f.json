@@ -1,0 +1,74 @@
+{
+  "id": "dd775d246f",
+  "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?amp%3Bat_campaign=rss",
+  "title": "India bans foreigners from joining anti-government protests",
+  "outlet": "BBC",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3141,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India banned foreigners and OCI cardholders from participating in strikes and protests against the government or its projects, following a protest by Bollywood actor Imran Khan.",
+    "facts": [
+      {
+        "claim": "India has barred foreigners and overseas citizens from participating in strikes and protests against the government or its development projects",
+        "quote": "India has barred foreigners and overseas citizens from participating in strikes and protests against the government or its development projects."
+      },
+      {
+        "claim": "People violating the rule may be refused entry into India or denied permission to stay in the country",
+        "quote": "People violating the rule may be refused entry into India or denied permission to stay in the country."
+      },
+      {
+        "claim": "The new rule was issued by the Home Ministry on Monday under the Immigration and Foreigners (Second Amendment) Order, 2026, taking immediate effect",
+        "quote": "The new rule was issued by the Home Ministry on Monday under the Immigration and Foreigners (Second Amendment) Order, 2026, taking immediate effect."
+      },
+      {
+        "claim": "India has now eliminated this grey area by amending the rules to explicitly ban foreigners and OCI cardholders from participating in any \"movement, speech or activity which is prejudicial to the interests of the State or promotes class or communal hatred or disturbs public tranquillity\"",
+        "quote": "India has now eliminated this grey area by amending the rules to explicitly ban foreigners and OCI cardholders from participating in any \"movement, speech or activity which is prejudicial to the interests of the State or promotes class or communal hatred or disturbs public tranquillity\"."
+      },
+      {
+        "claim": "The rules further state that no foreigner, while in India, shall participate in \"protest, marches, picketing, strikes etc or agitation against the State or development works of the State\"",
+        "quote": "The rules further state that no foreigner, while in India, shall participate in \"protest, marches, picketing, strikes etc or agitation against the State or development works of the State\"."
+      },
+      {
+        "claim": "The ban comes against the backdrop of a high-profile case involving actor Imran Khan, who is the nephew of Bollywood icon Aamir Khan",
+        "quote": "The ban comes against the backdrop of a high-profile case involving actor Imran Khan, who is the nephew of Bollywood icon Aamir Khan."
+      },
+      {
+        "claim": "Imran Khan had participated in a protest in Mumbai on 10 October. The Gen Z-led Cockroach Janta Party had called the protest against alleged irregularities in India's voter roll revision exercise and to demand the resignation of the Chief Election Commission (CEC) Gyanesh Kumar",
+        "quote": "Imran Khan had participated in a protest in Mumbai on 10 October. The Gen Z-led Cockroach Janta Party had called the protest against alleged irregularities in India's voter roll revision exercise and to demand the resignation of the Chief Election Commission (CEC) Gyanesh Kumar"
+      },
+      {
+        "claim": "The Election Commission and Kumar have denied any wrongdoing",
+        "quote": "The Election Commission and Kumar have denied any wrongdoing."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "India banned foreigners and OCI cardholders from participating in strikes and protests against the government or its development projects, following a protest by Bollywood actor Imran Khan.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

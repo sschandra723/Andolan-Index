@@ -1,0 +1,64 @@
+{
+  "id": "01069f18ba",
+  "url": "https://scroll.in/latest/1097901/india-bars-foreigners-oci-cardholders-from-protesting-against-government",
+  "title": "India bars foreigners, OCI cardholders from protesting against government",
+  "outlet": "Scroll.in",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2910,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government banned foreigners and OCI cardholders from participating in protests against the government, adding restrictions on their activities under amended immigration rules.",
+    "facts": [
+      {
+        "claim": "The Centre barred foreigners and those who hold Overseas Citizen of India cards from participating in any protests or marches against the government or its development works.",
+        "quote": "The Centre on Monday barred foreigners and those who hold Overseas Citizen of India cards from participating in any protests or marches against the government or its development works."
+      },
+      {
+        "claim": "Amending the 2025 Immigration and Foreigners Order, the Union Ministry of Home Affairs also barred persons from employing or providing accommodation to undocumented migrants.",
+        "quote": "Amending the 2025 Immigration and Foreigners Order, the Union Ministry of Home Affairs also barred persons from employing or providing accommodation to undocumented migrants."
+      },
+      {
+        "claim": "Violation of the order will attract a penalty of Rs 50,000.",
+        "quote": "Violation of the order will attract a penalty of Rs 50,000, said the ministry."
+      },
+      {
+        "claim": "The order notified on Monday added further restrictions, saying that no foreigner shall participate in any “movement, speech or activity which is prejudicial to the interests of the state or promotes class or communal hatred or disturbs public tranquillity”.",
+        "quote": "The order notified on Monday added further restrictions, saying that no foreigner shall participate in any “movement, speech or activity which is prejudicial to the interests of the state or promotes class or communal hatred or disturbs public tranquillity”."
+      },
+      {
+        "claim": "In addition, the revised rules restrict Overseas Citizen of India cardholders from “any activity other than those permissible in terms of the rights specified under section 7B of the Citizenship Act, 1955.”",
+        "quote": "In addition, the revised rules restrict Overseas Citizen of India cardholders from “any activity other than those permissible in terms of the rights specified under section 7B of the Citizenship Act, 1955.”"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government amended immigration rules to restrict foreign participation in protests and undocumented migrant activities, following a case involving actor Imran Khan who was detained for protesting against election officials.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

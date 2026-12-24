@@ -1,0 +1,86 @@
+{
+  "id": "7128840427",
+  "url": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
+  "title": "Government agrees to debate on tribal protests in Parliament",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=SIR"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2489,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government agreed to a day-long parliamentary debate on tribal protests in Chhattisgarh and other regions after the Opposition demanded it, following a meeting to resolve a deadlock in Parliament's Winter Session.",
+    "facts": [
+      {
+        "claim": "government agreed to debate on tribal protests",
+        "quote": "Heeding the Opposition’s demand, the government has agreed to a day-long discussion on the recent tribal protests in Chhattisgarh and other parts of the country."
+      },
+      {
+        "claim": "debate scheduled for Monday (December 28) in Lok Sabha",
+        "quote": "The Lok Sabha will debate the subject on Monday (December 28), followed by a discussion in the Rajya Sabha on Tuesday (December 29)."
+      },
+      {
+        "claim": "meeting chaired by Lok Sabha Speaker Om Birla",
+        "quote": "The move came after a meeting chaired by Lok Sabha Speaker Om Birla at 10:30 a.m., which brought the Opposition and the government to the table to break the deadlock that had led to multiple adjournments on the first day of the Winter Session of Parliament."
+      },
+      {
+        "claim": "Opposition demanded debate on SIR and coal mine tragedy",
+        "quote": "The Opposition’s other demands, including a debate on the special intensive revision (SIR) of electoral rolls and another on the recent coal mine tragedy in Asansol, were not accepted by the government."
+      },
+      {
+        "claim": "Union Mines Minister delivered suo motu statement",
+        "quote": "Instead of a debate, Union Mines Minister G. Kishan Reddy delivered a suo motu statement in the Rajya Sabha on the issue."
+      },
+      {
+        "claim": "Trinamool Congress objected to statement",
+        "quote": "The Trinamool Congress strongly objected to the statement and staged a walkout, arguing that this denied it and other Opposition parties an opportunity to ask questions and seek accountability for the accident."
+      },
+      {
+        "claim": "Union Parliamentary Affairs Minister said SIR would be debated in Budget Session",
+        "quote": "On SIR, Union Parliamentary Affairs Minister Kiren Rijiju, according to sources, told the Opposition that the subject had already been debated and, if necessary, could be taken up during the Budget Session of Parliament."
+      },
+      {
+        "claim": "Congress decided not to press SIR issue",
+        "quote": "The Congress has, for now, decided not to press the issue."
+      },
+      {
+        "claim": "Parliamentary Affairs Minister proposed SIR discussion in Budget Session",
+        "quote": "The Parliamentary Affairs Minister proposed that the SIR of electoral rolls and electoral reforms, which also figure on the Opposition’s agenda, be discussed in detail during the Budget Session."
+      },
+      {
+        "claim": "Congress protested in Lok Sabha",
+        "quote": "Earlier in the day, the Congress protested in the Lok Sabha for the second day, with its members entering the Well of the House, displaying a black banner and raising slogans."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government agreed to a day-long parliamentary debate on tribal protests in Chhattisgarh and other regions after the Opposition demanded it, following a meeting to resolve a deadlock in Parliament's Winter Session.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

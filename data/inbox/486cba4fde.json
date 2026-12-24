@@ -1,0 +1,64 @@
+{
+  "id": "486cba4fde",
+  "url": "https://www.hindustantimes.com/india-news/mumbai-fish-market-row-mayor-orders-bmc-seals-broken-traders-continue-protest-101797941614975.html",
+  "title": "Mumbai fish market row: Mayor orders BMC seals to be broken, traders continue protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5221,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Mumbai fish traders protest against BMC's eviction from Chhatrapati Shivaji Maharaj Fish Market, demanding alternative premises be feasible for their trade and suspending officials accused of misconduct.",
+    "facts": [
+      {
+        "claim": "Mumbai fish traders protest against BMC's eviction from Chhatrapati Shivaji Maharaj Fish Market",
+        "quote": "The BMC had sealed four of the market’s five entry gates on Monday evening as part of its eviction drive, triggering a confrontation between the police and the vendors."
+      },
+      {
+        "claim": "Mumbai fish traders protest against BMC's eviction from Chhatrapati Shivaji Maharaj Fish Market",
+        "quote": "The traders have maintained that the alternative premises, particularly the basement at the alternative market, cannot accommodate the unloading, storage and sale of fish, and that shifting would disrupt their established trading network and livelihoods."
+      },
+      {
+        "claim": "Mumbai fish traders protest against BMC's eviction from Chhatrapati Shivaji Maharaj Fish Market",
+        "quote": "After breaking one of the seals, Tawde said the sellers would not be displaced until an alternative arrangement, feasible for the traders, was found."
+      },
+      {
+        "claim": "Mumbai fish traders protest against BMC's eviction from Chhatrapati Shivaji Maharaj Fish Market",
+        "quote": "The fish sellers said their demands had changed following the police action on Monday and the alleged lathi charge and manhandling of women vendors on Tuesday. \"Earlier, our demand was that we would not shift until the alternative premises were made feasible. Now, we are demanding the suspension of assistant commissioner (Markets) Nitin Shukla and the police personnel who brutally manhandled women and fish sellers.\""
+      },
+      {
+        "claim": "Mumbai fish traders protest against BMC's eviction from Chhatrapati Shivaji Maharaj Fish Market",
+        "quote": "Mayor Tawde assured the Koli community that the relocation would not take place until all 157 Koli women vendors, 87 wholesale traders and 30 ice business operators were satisfied with the facilities and improvements proposed at the new Mahatma Jyotiba Phule Market and gave their consent to shift."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Mumbai fish traders have been protesting against BMC's eviction from Chhatrapati Shivaji Maharaj Fish Market since the BMC sealed four of the market’s five entry gates on Monday evening, leading to a confrontation with police. The traders demand that the alternative premises at Mahatma Jyotiba Phule Municipal Market be feasible for their trade and the suspension of officials accused of misconduct.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The fish sellers said their demands had changed following the police action on M”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

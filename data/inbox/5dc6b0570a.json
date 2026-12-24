@@ -1,0 +1,54 @@
+{
+  "id": "5dc6b0570a",
+  "url": "https://nagalandpost.com/govt-oppn-standoff-ends-in-lok-sabha/",
+  "title": "Govt-Oppn standoff ends in Lok Sabha",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-23",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3019,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "nagaland-sungro-school-2026",
+    "new_movement": null,
+    "summary": "The government agreed to hold a full-day debate in the Lok Sabha on tribal rights after a two-day standoff with the opposition, which had staged protests in the Lower House over tribal welfare concerns.",
+    "facts": [
+      {
+        "claim": "The government agreed to hold a full-day discussion in the Lok Sabha next week on issues concerning tribal rights",
+        "quote": "The government on Tuesday agreed to hold a full-day discussion in the Lok Sabha next week on issues concerning tribal rights"
+      },
+      {
+        "claim": "The opposition had staged protests in the Lower House over tribal rights",
+        "quote": "For the second consecutive day after the opening of winter session of Parliament on Monday, the Congress staged the protest in the Lower House over tribal rights during the first half"
+      },
+      {
+        "claim": "Parliamentary Affairs Minister Kiren Rijiju accused opposition MPs of trying to get themselves expelled from the House to become 'fake heroes'",
+        "quote": "He also accused opposition MPs of trying to get themselves expelled from the House to become \"fake heroes\"."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government agreed to a full-day debate on tribal rights in the Lok Sabha after a two-day standoff with the opposition, which had protested over tribal welfare concerns in Chhattisgarh.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

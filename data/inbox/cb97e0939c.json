@@ -1,0 +1,47 @@
+{
+  "id": "cb97e0939c",
+  "url": "https://www.business-standard.com/immigration/new-immigration-rules-oci-cardholders-cannot-join-protests-in-india-126122200252_1.html",
+  "title": "New immigration rules: OCI cardholders cannot join protests in India",
+  "outlet": "Business Standard",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The government has introduced new rules preventing OCI cardholders from participating in protests in India, sparking concerns about civil liberties.",
+    "facts": [
+      {
+        "claim": "New immigration rules",
+        "quote": "New immigration rules: OCI cardholders cannot join protests in India"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government has introduced new rules preventing OCI cardholders from participating in protests in India, sparking concerns about civil liberties.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

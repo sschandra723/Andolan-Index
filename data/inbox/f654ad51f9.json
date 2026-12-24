@@ -8,5 +8,73 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2206,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Union Home Ministry amended immigration rules to bar foreign nationals from participating in protests, strikes, or demonstrations in India, following an incident involving US citizen Imran Khan, an OCI cardholder, who was detained for protesting against the Chief Election Commissioner.",
+    "facts": [
+      {
+        "claim": "The Union Home Ministry has amended India’s immigration rules, prohibiting foreign nationals from participating in protests, strikes, demonstrations and agitations against the State or its development projects while in the country.",
+        "quote": "The Union Home Ministry has amended India’s immigration rules, prohibiting foreign nationals from participating in protests, strikes, demonstrations and agitations against the State or its development projects while in the country."
+      },
+      {
+        "claim": "The amended rules also bar foreigners from engaging in activities that fall outside the scope of their visa category or sub-category.",
+        "quote": "The amended rules also bar foreigners from engaging in activities that fall outside the scope of their visa category or sub-category."
+      },
+      {
+        "claim": "A foreigner may be refused entry into or stay in India if, while in India, the individual is involved in any movement, makes any speech or participates in any activity which is prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquillity or participates in any protest, marches, picketing, strikes, etc., or agitation against the State or development works of the State or is involved in an unlawful assembly within the meaning of Section 189 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023),",
+        "quote": "A foreigner may be refused entry into or stay in India if, while in India, the individual is involved in any movement, makes any speech or participates in any activity which is prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquillity or participates in any protest, marches, picketing, strikes, etc., or agitation against the State or development works of the State or is involved in an unlawful assembly within the meaning of Section 189 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023),"
+      },
+      {
+        "claim": "The new order further stipulates that foreign nationals holding a particular category or sub-category of visa cannot engage in activities beyond those permitted under their visa unless specifically authorised by the Central Government.",
+        "quote": "The new order further stipulates that foreign nationals holding a particular category or sub-category of visa cannot engage in activities beyond those permitted under their visa unless specifically authorised by the Central Government."
+      },
+      {
+        "claim": "The amendment comes in the wake of an incident involving actor Imran Khan, a US citizen and Overseas Citizen of India (OCI) cardholder, who participated in protests organised by the Cockroach Janta Party (CJP), demanding the resignation of Chief Election Commissioner Gyanesh Kumar.",
+        "quote": "The amendment comes in the wake of an incident involving actor Imran Khan, a US citizen and Overseas Citizen of India (OCI) cardholder, who participated in protests organised by the Cockroach Janta Party (CJP), demanding the resignation of Chief Election Commissioner Gyanesh Kumar."
+      },
+      {
+        "claim": "Khan was briefly detained on October 10 and subsequently directed to leave India by October 28.",
+        "quote": "Khan was briefly detained on October 10 and subsequently directed to leave India by October 28."
+      },
+      {
+        "claim": "However, the Bombay High Court granted him interim relief by extending the stay on the ‘Leave India’ notice until January 4.",
+        "quote": "However, the Bombay High Court granted him interim relief by extending the stay on the ‘Leave India’ notice until January 4."
+      },
+      {
+        "claim": "The new amendment also introduces penalties for Indians who knowingly employ or provide accommodation to illegal migrants, prescribing a fine of Rs 50,000 for each violation.",
+        "quote": "The new amendment also introduces penalties for Indians who knowingly employ or provide accommodation to illegal migrants, prescribing a fine of Rs 50,000 for each violation."
+      },
+      {
+        "claim": "Anyone employing a foreign national, including in the unorganised sector, must verify that the person possesses a valid passport or other travel document and an appropriate visa or OCI registration permitting employment in India.",
+        "quote": "Anyone employing a foreign national, including in the unorganised sector, must verify that the person possesses a valid passport or other travel document and an appropriate visa or OCI registration permitting employment in India."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Union Home Ministry amended immigration rules to bar foreign nationals from participating in protests, strikes, or demonstrations in India, following an incident involving US citizen Imran Khan, an OCI cardholder, who was detained for protesting against the Chief Election Commissioner.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "8/9",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Anyone employing a foreign national, including in the unorganised sector, must v”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

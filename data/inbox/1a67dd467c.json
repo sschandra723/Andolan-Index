@@ -1,0 +1,52 @@
+{
+  "id": "1a67dd467c",
+  "url": "https://www.greaterkashmir.com/sports/president-draupadi-murmu-graces-khelo-india-youth-games-2026-closing-12937964",
+  "title": "President Draupadi Murmu graces Khelo India Youth Games 2026 closing",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1954,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "President Draupadi Murmu attended the closing ceremony of the Khelo India Youth Games 2026 in Hyderabad, with Telangana finishing 10th in the medal count.",
+    "facts": [
+      {
+        "claim": "President Draupadi Murmu attended the closing ceremony of the Khelo India Youth Games 2026 in Hyderabad",
+        "quote": "Hyderabad, Dec 22: The President of India, Droupadi Murmu, the Telangana Chief Minister, Revanth Reddy and Union Minister of State for Sports, Raksha Khadse were among several dignitaries at the closing ceremony of the Khelo India Youth Games 2026 Telangana at the Gachibowli stadium here on Tuesday."
+      },
+      {
+        "claim": "Telangana finished 10th in the medal count",
+        "quote": "Hosts Telangana clinched 12 gold, 13 silver and 27 bronze to finish 10th on the medals table."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "name “President Draupadi Murmu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

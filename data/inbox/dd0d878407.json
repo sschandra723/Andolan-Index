@@ -1,0 +1,70 @@
+{
+  "id": "dd0d878407",
+  "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+  "title": "India bans foreigners from joining anti-government protests",
+  "outlet": "BBC",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3141,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India banned foreigners and OCI cardholders from joining anti-government protests, effective immediately under the Immigration and Foreigners (Second Amendment) Order, 2026, following a protest by Bollywood actor Imran Khan.",
+    "facts": [
+      {
+        "claim": "India banned foreigners and overseas citizens from participating in strikes and protests against the government or its development projects",
+        "quote": "India has barred foreigners and overseas citizens from participating in strikes and protests against the government or its development projects."
+      },
+      {
+        "claim": "People violating the rule may be refused entry into India or denied permission to stay in the country",
+        "quote": "People violating the rule may be refused entry into India or denied permission to stay in the country."
+      },
+      {
+        "claim": "The new rule was issued by the Home Ministry on Monday under the Immigration and Foreigners (Second Amendment) Order, 2026, taking immediate effect",
+        "quote": "The new rule was issued by the Home Ministry on Monday under the Immigration and Foreigners (Second Amendment) Order, 2026, taking immediate effect."
+      },
+      {
+        "claim": "India has now eliminated this grey area by amending the rules to explicitly ban foreigners and OCI cardholders from participating in any \"movement, speech or activity which is prejudicial to the interests of the State or promotes class or communal hatred or disturbs public tranquillity\"",
+        "quote": "India has now eliminated this grey area by amending the rules to explicitly ban foreigners and OCI cardholders from participating in any \"movement, speech or activity which is prejudicial to the interests of the State or promotes class or communal hatred or disturbs public tranquillity\"."
+      },
+      {
+        "claim": "The rules further state that no foreigner, while in India, shall participate in \"protest, marches, picketing, strikes etc or agitation against the State or development works of the State\"",
+        "quote": "The rules further state that no foreigner, while in India, shall participate in \"protest, marches, picketing, strikes etc or agitation against the State or development works of the State\"."
+      },
+      {
+        "claim": "Bharatiya Janata Party's (BJP) federal minister Giriraj Singh defended the ban, saying \"no foreigner has the right to interfere in India's internal affairs\"",
+        "quote": "The Bharatiya Janata Party's (BJP) federal minister Giriraj Singh defended the ban, saying \"no foreigner has the right to interfere in India's internal affairs\"."
+      },
+      {
+        "claim": "Manish Tewari, an MP from India's opposition Congress party, said the ban was the \"surest indicator\" of the government's insecurity",
+        "quote": "Manish Tewari, an MP from India's opposition Congress party, said the ban was the \"surest indicator\" of the government's insecurity."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "India amended immigration rules to explicitly ban foreign nationals and OCI cardholders from participating in anti-government protests, following a protest by Bollywood actor Imran Khan.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

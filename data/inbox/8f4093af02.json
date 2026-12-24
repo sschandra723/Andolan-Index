@@ -1,0 +1,65 @@
+{
+  "id": "8f4093af02",
+  "url": "https://www.thehindu.com/news/national/farmers-outfits-to-consult-opposition-parties-on-joint-protests-against-ftas/article71846238.ece",
+  "title": "Farmers’ outfits to consult Opposition parties on joint protests against FTAs",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": "farmers-india-us-trade-2026",
+  "score": 2.0,
+  "matched": [
+    "=SKM",
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2391,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "farmers-india-us-trade-2026",
+    "new_movement": null,
+    "summary": "The Samyukt Kisan Morcha (SKM) plans joint protests with opposition parties and trade unions against US trade agreements, demanding the government reverse FTAs after claiming they are anti-national and harm small businesses.",
+    "facts": [
+      {
+        "claim": "The Samyukt Kisan Morcha (SKM) has decided to consult platforms of trade unions, agricultural workers, small and medium manufacturers and traders, and political parties opposed to the Free Trade Agreements (FTAs)",
+        "quote": "The Samyukt Kisan Morcha (SKM), the umbrella organisation of various farmers’ outfits, has decided to consult platforms of trade unions, agricultural workers, small and medium manufacturers and traders, and political parties opposed to the Free Trade Agreements (FTAs)."
+      },
+      {
+        "claim": "SKM leaders said the Union government must not sign FTAs without discussions in Parliament and State Assemblies",
+        "quote": "Terming the FTAs and the India-United States Interim Bilateral Trade Agreement (BTA) anti-national, the SKM leaders said the Union government must not sign them without discussions in Parliament and State Assemblies."
+      },
+      {
+        "claim": "SKM demanded all FTA drafts be made public and threatened to reverse all FTAs",
+        "quote": "They demanded that all drafts must be made public and threatened to unleash struggles for complete reversal of all the FTAS."
+      },
+      {
+        "claim": "SKM cited a 36% to 0% tariff reduction on US goods and a 2.5%-3% to 17% tariff increase on Indian exports as evidence of anti-national agreements",
+        "quote": "Till 2025, the average tariff on U.S. goods imported into India was 36%; now this has been reduced to 0%, meaning no tariff. The U.S. tariff on Indian goods for export averaged 2.5% to 3%; however, the tariff accepted by the Interim BTA is 17%."
+      },
+      {
+        "claim": "The All India Kisan Sabha (AIKS) called the India-EU FTA a 'classic case of surrender' to imperialist pressure",
+        "quote": "In a separate release, the All India Kisan Sabha (AIKS) said the much-hyped India–European Union (EU) FTA was a classic case of surrender, lock, stock and barrel, to an asymmetric trade relationship designed by decaying imperialism."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The SKM and AIKS are demanding the reversal of US and EU trade agreements, claiming they harm small businesses and undermine national sovereignty.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

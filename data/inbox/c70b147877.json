@@ -1,0 +1,50 @@
+{
+  "id": "c70b147877",
+  "url": "https://www.hindustantimes.com/india-news/cong-mps-protest-on-lakshadweep-cargo-restrictions-issue-priyanka-says-mp-not-being-allowed-to-raise-issues-101797949457497.html",
+  "title": "Congress MPs protest on Lakshadweep cargo restrictions issue, Priyanka says MP not being allowed to raise issues",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2015,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress MPs staged a protest in Parliament demanding removal of cargo restrictions in Lakshadweep, citing food shortages and livelihood impacts.",
+    "facts": [
+      {
+        "claim": "Congress MPs staged a protest in Parliament demanding removal of cargo restrictions in Lakshadweep",
+        "quote": "Congress MPs from Kerala, including Priyanka Gandhi Vadra, staged a protest in the Parliament House complex on Tuesday demanding the removal of cargo restrictions in Lakshadweep."
+      },
+      {
+        "claim": "Citing food shortages and livelihood impacts",
+        "quote": "Today in Lakshadweep, the 'thali' is empty, shops are locked, and livelihoods have come to a standstill."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Congress MPs protest cargo restrictions in Lakshadweep affecting food and livelihoods, with claims of government imposition without local consultation.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "4f1b333aa5",
+  "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+  "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+  "outlet": "BBC News",
+  "published": "2026-12-23",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5903,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bangladesh's former prime minister Sheikh Hasina, who fled to India in 2024 after being ousted, plans to return between 25-27 December 2026, sparking fears of instability in Bangladesh and diplomatic tensions with India as Dhaka demands extradition while India examines legal processes.",
+    "facts": [
+      {
+        "claim": "Sheikh Hasina fled to India in 2024 after her government was toppled",
+        "quote": "Hasina fled to India in 2024 after her government was toppled following a massive uprising that brought an end to her rule of more than 15 years."
+      },
+      {
+        "claim": "1,400 people died during student-led protests",
+        "quote": "when 1,400 people died."
+      },
+      {
+        "claim": "Sheikh Hasina was sentenced to death in absentia for crimes against humanity",
+        "quote": "She was sentenced to death in absentia for crimes against humanity for authorising the use of lethal force over the student-led protests"
+      },
+      {
+        "claim": "At least nine people were killed in clashes between supporters and security forces",
+        "quote": "In one of the worst incidents, at least nine people were killed in clashes between supporters of Hasina and security forces last week in the Awami League strongholds of Gopalganj and Madharipur districts."
+      },
+      {
+        "claim": "Bangladesh has expanded policing powers to border forces",
+        "quote": "Following the recent violence, the Bangladeshi government expanded policing powers to its border force to not only stop an authorised crossing but also to allow officers to disperse unlawful gatherings and use force if protesters refused to comply."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Bangladesh's former prime minister Sheikh Hasina, who fled to India in 2024 after being ousted, plans to return between 25-27 December 2026, sparking fears of instability in Bangladesh and diplomatic tensions with India as Dhaka demands extradition while India examines legal processes.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

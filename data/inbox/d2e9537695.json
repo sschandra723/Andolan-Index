@@ -1,0 +1,62 @@
+{
+  "id": "d2e9537695",
+  "url": "https://scroll.in/article/1097810/a-new-book-recounts-how-elderly-muslim-women-shaped-the-language-of-the-shaheen-bagh-protests",
+  "title": "A new book recounts how elderly Muslim women shaped the language of the Shaheen Bagh protests",
+  "outlet": "Scroll.in",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A book highlights elderly Muslim women's role in shaping Shaheen Bagh protests, where they led sit-ins after police attacked Jamia students, challenging stereotypes of Muslim women's passivity and becoming symbols of courage despite facing misinformation and smear campaigns.",
+    "facts": [
+      {
+        "claim": "elderly Muslim women led Shaheen Bagh sit-ins after police attacked Jamia students",
+        "quote": "As hours passed and more women joined in, one ordinary road metamorphosed into a bagh – a garden, blossoming with hope in a bleak winter, where people from all backgrounds were welcome and encouraged to plant seeds of hope and work together for a better future."
+      },
+      {
+        "claim": "women aged 60-90 were called 'dadi' (grandmothers) and were among first to initiate sit-in",
+        "quote": "Nicknamed \"the dadis of Shaheen Bagh\" (the grandmothers of Shaheen Bagh) by fellow protestors and the media, they were among the first to initiate the sit-in and among the last to leave."
+      },
+      {
+        "claim": "Bilkis dadi, 82, became national icon of protest",
+        "quote": "Even if other memories of the protest fade, it would be impossible for me to forget Bilkis dadi, the 82-year-old woman who showed up every day and later became the face of the Shaheen Bagh protests in national and international media."
+      },
+      {
+        "claim": "Bilkis dadi vowed to sit until death for justice",
+        "quote": "I will sit here till the blood stops flowing in my veins so the children of this country and the world breathe the air of justice and equality."
+      },
+      {
+        "claim": "Right-wing groups spread rumors about women being paid Rs 500 per day",
+        "quote": "The IT cell of the ruling BJP was quick to spread misinformation and doctored video clips online, and the rumour that the women were being paid Rs 500 per day to sit at the protest site spread like wildfire."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Shaheen Bagh protests began as a response to police violence against Jamia students and evolved into a significant movement where elderly Muslim women played a pivotal role, challenging stereotypes and becoming symbols of resistance despite facing smear campaigns.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

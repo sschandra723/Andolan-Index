@@ -1,0 +1,104 @@
+{
+  "id": "b1e65e01af",
+  "url": "https://www.thehindu.com/news/cities/Mangalore/malpe-fishing-port-bandh-protest-call-by-fishermen-against-island-tourism-proposal-receives-support-from-several-quarters/article71851893.ece",
+  "title": "Malpe fishing port bandh, protest call by fishermen against island tourism proposal receives support from several quarters",
+  "outlet": "The Hindu",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=CITU"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3025,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Malpe fishermen's association called a bandh to protest Karnataka's tender for developing three islands near Malpe port for tourism, receiving support from religious leaders and BJP.",
+    "facts": [
+      {
+        "claim": "Malpe fisheries harbour bandh and protest called by Malpe Fishermen’s Association on December 26",
+        "quote": "The Malpe fisheries harbour bandh and protest called by Malpe Fishermen’s Association on December 26 has received support from several quarters."
+      },
+      {
+        "claim": "Fishermen have threatened to halt fishing activities and stage a protest to urge the State Government to cancel the tender called by Karnataka Maritime Board (KMB) for the development of three islands near Malpe fisheries port for tourism purposes",
+        "quote": "Fishermen have threatened to halt fishing activities and stage a protest to urge the State Government to cancel the tender called by Karnataka Maritime Board (KMB) for the development of three islands near Malpe fisheries port for tourism purposes."
+      },
+      {
+        "claim": "The KMB has issued a tender for the development of Ayaba (also called Maltidevi), Dariya Bhadurgad and Malpe islands to promote eco-tourism on a public-private partnership (PPP) basis under the Design, Build, Finance, Operate and Transfer (DBFOT) model",
+        "quote": "The KMB has issued a tender for the development of Ayaba (also called Maltidevi), Dariya Bhadurgad and Malpe islands to promote eco-tourism on a public-private partnership (PPP) basis under the Design, Build, Finance, Operate and Transfer (DBFOT) model."
+      },
+      {
+        "claim": "The fishermen have demanded that the three islands be developed as an ‘outer port’ as an extension of Malpe port for fishing activities",
+        "quote": "The fishermen have demanded that the three islands be developed as an ‘outer port’ as an extension of Malpe port for fishing activities."
+      },
+      {
+        "claim": "The islands are vital for the livelihood of fisherfolk, traditional fishing practices and the safety of fishing boats, they said",
+        "quote": "The islands are vital for the livelihood of fisherfolk, traditional fishing practices and the safety of fishing boats, they said."
+      },
+      {
+        "claim": "Vedavardhana Tirtha, seer of Udupi Shiroor Mutt who is also ‘paryaya’ pontiff of Udupi Sri Krishna Mutt, said that both he and the mutt extend their full support to the legitimate struggle being waged by the fishing community",
+        "quote": "Vedavardhana Tirtha, seer of Udupi Shiroor Mutt who is also ‘paryaya’ pontiff of Udupi Sri Krishna Mutt, said that both he and the mutt extend their full support to the legitimate struggle being waged by the fishing community."
+      },
+      {
+        "claim": "The fishing community, which serves as the backbone of the coastal economy, has built its livelihood while contending with the forces of nature. In reality, the three islands act as a natural protective shield for thousands of boats at Malpe harbor during natural disasters",
+        "quote": "The fishing community, which serves as the backbone of the coastal economy, has built its livelihood while contending with the forces of nature. In reality, the three islands act as a natural protective shield for thousands of boats at Malpe harbor during natural disasters, he said."
+      },
+      {
+        "claim": "It is imperative to safeguard the sanctity of Maltidevi island, a site of religious significance for the fishing community, while also protecting the livelihoods of countless families and preserving traditional fishing practices",
+        "quote": "It is imperative to safeguard the sanctity of Maltidevi island, a site of religious significance for the fishing community, while also protecting the livelihoods of countless families and preserving traditional fishing practices."
+      },
+      {
+        "claim": "Any project proposed in the name of ‘development’ that threatens the lives of local fishermen or compromises the safety of the harbour is unjustifiable",
+        "quote": "Any project proposed in the name of ‘development’ that threatens the lives of local fishermen or compromises the safety of the harbour is unjustifiable."
+      },
+      {
+        "claim": "We urge the government to immediately abandon this tender process, which runs counter to the interests of the fishing community, and instead reserve these islands for fishing-related activities and the expansion of the harbour",
+        "quote": "We urge the government to immediately abandon this tender process, which runs counter to the interests of the fishing community, and instead reserve these islands for fishing-related activities and the expansion of the harbour,"
+      },
+      {
+        "claim": "BJP Udupi district unit President Kuthyar Naveen Shetty said that the government of Karnataka should intervene immediately and cancel the tender",
+        "quote": "BJP Udupi district unit President Kuthyar Naveen Shetty said that the government of Karnataka should intervene immediately and cancel the tender."
+      },
+      {
+        "claim": "The State Government should send a proposal to the Union Government for the fourth phase of expansion of Malpe port and seek funds. The three islands should be developed as an outer harbour in the expansion. The State Government should also contribute its share for the development",
+        "quote": "The State Government should send a proposal to the Union Government for the fourth phase of expansion of Malpe port and seek funds. The three islands should be developed as an outer harbour in the expansion. The State Government should also contribute its share for the development, Mr. Shetty said."
+      },
+      {
+        "claim": "Kaviraj S. Kanchan, General Secretary of Udupi District Fishermen and Fish Workers’ Union (CITU), stated that the State Government’s move is effectively an attempt to destroy the families whose livelihood depends on fishing",
+        "quote": "Kaviraj S. Kanchan, General Secretary of Udupi District Fishermen and Fish Workers’ Union (CITU), stated that the State Government’s move is effectively an attempt to destroy the families whose livelihood depends on fishing."
+      },
+      {
+        "claim": "If the government did not cancel the tender, the protest will be intensified",
+        "quote": "If the government did not cancel the tender, the protest will be intensified,"
+      },
+      {
+        "claim": "Former Udupi MLA K. Raghupathi Bhat also urged the government to cancel the tender",
+        "quote": "Former Udupi MLA K. Raghupathi Bhat also urged the government to cancel the tender."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka fishermen's union and religious leaders oppose tourism development on three islands near Malpe port, demanding they be used for fishing activities instead.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "15/15",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

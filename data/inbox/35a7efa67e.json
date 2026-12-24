@@ -1,0 +1,54 @@
+{
+  "id": "35a7efa67e",
+  "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+  "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills",
+  "outlet": "The Hindu",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "Lok Sabha passed three GST Amendment Bills on December 24, 2026, amid debates on tax reforms and trade impacts.",
+    "facts": [
+      {
+        "claim": "Lok Sabha passed three GST (Amendment) Bills",
+        "quote": "Through voice voting, the Lok Sabha passed the Central Goods and Services Tax (Amendment) Bill, 2026, the Integrated Goods and Services Tax (Amendment) Bill, 2026, and the Union Territory Goods and Services Tax (Amendment) Bill, 2026."
+      },
+      {
+        "claim": "GST has made Indian economy more open",
+        "quote": "the Goods and Service Tax, implemented in 2017, has since made the Indian economy a lot more open."
+      },
+      {
+        "claim": "Opposition protests over Rahul Gandhi being stopped from visiting coal mine",
+        "quote": "Opposition members on Thursday (December 24, 2026) protested in the Lok Sabha over Leader of Opposition Rahul Gandhi being stopped from visiting the blast-hit Chinakuri coal mine in West Bengal and BJP workers sprinkling Ganga jal on a road for its 'purification' after his convoy passed through the area."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Lok Sabha passed three GST Amendment Bills on December 24, 2026, amid debates on tax reforms and trade impacts.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

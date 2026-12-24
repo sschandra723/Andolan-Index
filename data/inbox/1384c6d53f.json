@@ -1,0 +1,62 @@
+{
+  "id": "1384c6d53f",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/fish-sellers-resume-business-at-csmt-market-but-protest-continues-over-relocation-101798052271340.html",
+  "title": "Mumbai’s CSMT fish market resumes business after two-day shutdown, but vendors continue sit-in against relocation",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4081,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Mumbai fish market vendors resumed business after two-day shutdown but continued sit-in protest against relocation to alternative premises, demanding to stay at existing market due to inadequate facilities.",
+    "facts": [
+      {
+        "claim": "Mumbai’s CSMT fish market resumes business after two-day shutdown",
+        "quote": "Mumbai’s CSMT fish market resumes business after two-day shutdown, but vendors continue sit-in against relocation"
+      },
+      {
+        "claim": "Around 1,000 fish sellers at the Chhatrapati Shivaji Maharaj Fish Market near CSMT resumed business at 3 am on Wednesday after a two-day shutdown",
+        "quote": "Around 1,000 fish sellers at the Chhatrapati Shivaji Maharaj Fish Market near CSMT resumed business at 3 am on Wednesday after a two-day shutdown"
+      },
+      {
+        "claim": "The mayor directed the civic body to maintain status quo on relocation until the proposed premises are modified to accommodate the needs",
+        "quote": "The mayor ordered status quo on the relocation until the proposed alternative premises were suitably modified to meet the requirements of all 157 Koli women vendors, 87 wholesale traders and 30 ice business operators"
+      },
+      {
+        "claim": "Around 150 vendors gathering at the market to continue their indefinite sit-in protest",
+        "quote": "around 150 vendors gathering at the market to continue their indefinite sit-in protest"
+      },
+      {
+        "claim": "The vendors have maintained that they want to continue their business from their existing premises and have opposed relocation to the alternative market, particularly its basement, citing inadequate ventilation, drainage, loading and unloading facilities and the movement of large fish consignments",
+        "quote": "The vendors said they would continue protesting after business hours until their demand to remain at the existing market was addressed and the cops who had allegedly manhandled them on Monday and assistant commissioner (Markets) Nitin Shukla were suspended"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Mumbai fish market vendors oppose relocation to alternative premises due to inadequate facilities, with court order requiring BMC to address concerns before relocation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

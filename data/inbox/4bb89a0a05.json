@@ -1,0 +1,52 @@
+{
+  "id": "4bb89a0a05",
+  "url": "https://www.greaterkashmir.com/education/dedicated-teachers-effective-school-heads-key-to-improving-academic-standards-ceo-srinagar-12942451",
+  "title": "Dedicated teachers, effective school heads key to improving academic standards: CEO Srinagar",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3609,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chief Education Officer of Srinagar stated that dedicated teachers and effective school leadership significantly improve academic performance in government schools, with Srinagar achieving a 93.55% pass rate in Class 10th exams.",
+    "facts": [
+      {
+        "claim": "Chief Education Officer of Srinagar stated that dedicated teachers and effective school leadership significantly improve academic performance in government schools",
+        "quote": "Chief Education Officer (CEO) Srinagar, Ghulam Mohi-ud-Din Bhat said that dedicated teachers and effective school leadership can significantly improve the academic performance of students in government schools."
+      },
+      {
+        "claim": "Srinagar achieved a 93.55% pass rate in Class 10th exams",
+        "quote": "Srinagar recorded a pass percentage of 93.55 per cent in the class 10th examination, the result of which was declared by JK Board of School Education (JKBOSE) on December 15 of 2026."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": [
+        "name “Chief Education Officer of Srinagar” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

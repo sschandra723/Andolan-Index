@@ -1,0 +1,50 @@
+{
+  "id": "467f8e9f01",
+  "url": "https://theshillongtimes.com/2026/12/24/oppn-protests-in-ls-over-rahul-gandhi-being-stopped-from-visiting-asansol-mine-spot/",
+  "title": "Oppn protests in LS over Rahul Gandhi being stopped from visiting Asansol mine spot",
+  "outlet": "The Shillong Times",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2901,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Opposition members disrupted Lok Sabha's Question Hour on Thursday, December 24, after Rahul Gandhi was reportedly stopped from visiting a blast-hit coal mine in West Bengal.",
+    "facts": [
+      {
+        "claim": "Opposition members disrupted Lok Sabha's Question Hour on Thursday, December 24",
+        "quote": "The Lok Sabha’s Question Hour on the fourth day of the Winter Session was disrupted by Opposition members over Leader of Opposition Rahul Gandhi being stopped from visiting a blast-hit coal mine in West Bengal on December 23, forcing the House to be adjourned till noon shortly after it convened."
+      },
+      {
+        "claim": "Rahul Gandhi was reportedly stopped from visiting a blast-hit coal mine in West Bengal",
+        "quote": "over Leader of Opposition Rahul Gandhi being stopped from visiting a blast-hit coal mine in West Bengal on December 23"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

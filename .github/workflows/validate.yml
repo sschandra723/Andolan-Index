@@ -1,9 +1,15 @@
 name: Validate
 
 on:
+  # Pull requests are checked here only when they change code. The collector's review pull requests change only
+  # data/, which the collector validates before it opens them; and GitHub holds checks on pull requests its own bot
+  # opens until someone approves them, then marks them failed when the pull request is merged without approval.
+  # Every branch pushed to this repository is still checked on each push.
   pull_request:
+    paths: ["andolan/**", "site_src/**", "schema/**", "tests/**", "config/**", ".github/**", "requirements.txt"]
   push:
-    branches-ignore: [main]
+    branches-ignore: [main, bot/inbox]
+  workflow_dispatch:
 
 jobs:
   check:

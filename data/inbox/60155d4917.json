@@ -1,0 +1,64 @@
+{
+  "id": "60155d4917",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/noida-workers-protest-cases-allahabad-high-court-grants-bail-to-satyam-verma-akriti-choudhary-five-others-101798054131970.html",
+  "title": "Noida workers’ protest cases: Allahabad High Court grants bail to Satyam Verma, Akriti Choudhary, five others",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4087,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "Allahabad High Court granted bail to Satyam Verma, Akriti Choudhary, and five others in Noida workers' protest cases after Supreme Court requested review of their bail applications.",
+    "facts": [
+      {
+        "claim": "Allahabad High Court granted bail to Satyam Verma, Akriti Choudhary, and five others in Noida workers' protest cases",
+        "quote": "The Allahabad high court has granted bail to journalist Satyam Verma, student activist Akriti Choudhary and five other accused in multiple FIRs registered in connection with the April 2026 Noida workers’ protest."
+      },
+      {
+        "claim": "The Supreme Court requested the high court to consider bail applications for the petitioners",
+        "quote": "The development came after the Supreme Court on December 4 requested the high court to consider the pending bail applications of the petitioners before it, along with those of other similarly placed applicants"
+      },
+      {
+        "claim": "The bail applications were filed by accused in FIRs related to the April incident",
+        "quote": "The court, after hearing the parties concerned, allowed the 24 bail applications filed by accused in FIRs related to the April incident"
+      },
+      {
+        "claim": "The FIRs pertain to an agitation over an industrial dispute",
+        "quote": "These FIRs pertain to an agitation over an industrial dispute, including workers’ demands for revision of minimum wages, payment of overtime wages, and implementation of an eight-hour workday."
+      },
+      {
+        "claim": "The agitation allegedly began on April 9, 2026",
+        "quote": "The agitation allegedly began on April 9, 2026 and subsequently spread to several industrial establishments in Phase-II, Gautam Buddha Nagar."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Allahabad High Court quashed preventive detention of journalist under NSA, directing ₹10 lakh compensation and withdrawal of NSA powers from district magistrate.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

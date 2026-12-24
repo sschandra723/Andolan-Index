@@ -1,0 +1,70 @@
+{
+  "id": "f264534aea",
+  "url": "https://www.greaterkashmir.com/srinagar/bis-traffic-police-hold-helmet-awareness-drive-in-srinagar-12942452",
+  "title": "BIS, Traffic Police hold helmet awareness drive in Srinagar",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1220,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BIS and Srinagar Traffic Police held a helmet awareness drive at MA Road, Lal Chowk to promote road safety and certified helmet use in Srinagar.",
+    "facts": [
+      {
+        "claim": "BIS and Srinagar Traffic Police held a helmet awareness drive at MA Road, Lal Chowk",
+        "quote": "Srinagar Dec 23: The Bureau of Indian Standards (BIS), Jammu and Kashmir Branch Office, in collaboration with Srinagar Traffic Police, organised a helmet awareness drive at MA Road, Lal Chowk, on Wednesday to promote road safety and encourage the use of ISI-marked helmets."
+      },
+      {
+        "claim": "SSP Traffic Srinagar BismaQazi distributed ISI-marked helmets among two-wheeler riders",
+        "quote": "SSP Traffic Srinagar BismaQazi, who was the chief guest, distributed ISI-marked helmets among two-wheeler riders."
+      },
+      {
+        "claim": "Qazi stressed the importance of wearing certified helmets and following traffic rules to prevent road accidents and reduce casualties",
+        "quote": "Speaking on the occasion, Qazi stressed the importance of wearing certified helmets and following traffic rules to prevent road accidents and reduce casualties."
+      },
+      {
+        "claim": "Deputy Director, BIS J&K Branch Office, SaaqibRaahi highlighted the objective of the drive and stressed compliance with Indian Standards",
+        "quote": "Deputy Director, BIS J&K Branch Office, SaaqibRaahi, highlighted the objective of the drive and stressed compliance with Indian Standards."
+      },
+      {
+        "claim": "BIS Standard Promotion Officer Ashish Dwivedi urged two-wheeler riders to wear ISI-marked helmets even while travelling short distances",
+        "quote": "BIS Standard Promotion Officer Ashish Dwivedi urged two-wheeler riders to wear ISI-marked helmets even while travelling short distances, saying certified helmets provide essential protection in the event of an accident."
+      },
+      {
+        "claim": "The programme featured an interactive Kashmiri NukkadNatak (street play) demonstrating proper helmet usage",
+        "quote": "The programme featured an interactive Kashmiri NukkadNatak (street play) demonstrating proper helmet usage."
+      },
+      {
+        "claim": "Student volunteers from the BIS Standard Clubs of S.P. College and Government Polytechnic College, Ganderbal, also engaged with the public and distributed educational information on road safety standards",
+        "quote": "Student volunteers from the BIS Standard Clubs of S.P. College and Government Polytechnic College, Ganderbal, also engaged with the public and distributed educational information on road safety standards."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

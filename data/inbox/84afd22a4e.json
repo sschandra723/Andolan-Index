@@ -1,0 +1,64 @@
+{
+  "id": "84afd22a4e",
+  "url": "https://www.greaterkashmir.com/sports/2nd-round-of-asmita-womens-kayaking-canoeing-league-held-in-srinagar-12942411",
+  "title": "2nd round of ASMITA women’s kayaking, canoeing league held in Srinagar",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-24",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2204,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The second round of the ASMITA Women's Kayaking and Canoeing League was held in Srinagar, with athletes from Jammu and Kashmir competing in various events. The event was organized by the J&K Water Sports Kayaking & Canoeing Association under the Ministry of Youth Affairs and Sports.",
+    "facts": [
+      {
+        "claim": "The second round of the ASMITA League – Women’s kayaking and canoeing was successfully conducted on Wednesday at Pokhribal Lake, Srinagar",
+        "quote": "The second round of the ASMITA League – Women’s kayaking and canoeing was successfully conducted on Wednesday at Pokhribal Lake, Srinagar, with tremendous enthusiasm, sporting spirit, and active participation from young female athletes across Jammu and Kashmir."
+      },
+      {
+        "claim": "The event was organised by the J&K Water Sports Kayaking & Canoeing Association under the initiative of the Ministry of Youth Affairs and Sports, Government of India, and the Sports Authority of India (SAI)",
+        "quote": "The event, as per a statement issued was organised by the J&K Water Sports Kayaking & Canoeing Association under the initiative of the Ministry of Youth Affairs and Sports, Government of India, and the Sports Authority of India (SAI)."
+      },
+      {
+        "claim": "The league was allotted to the association by its parent body, the Indian Kayaking and Canoeing Association (IKCA)",
+        "quote": "The league was allotted to the association by its parent body, the Indian Kayaking and Canoeing Association (IKCA)."
+      },
+      {
+        "claim": "Among the Medal Winners in K1 – 500m Event were, Gold Medal, Nabila Khan, Silver Medal, Rukshana and Bronze Medal, Rutba",
+        "quote": "Among the Medal Winners in K1 – 500m Event were, Gold Medal, Nabila Khan, Silver Medal, Rukshana and Bronze Medal, Rutba."
+      },
+      {
+        "claim": "In C1 Event Gold Medal, Iram Gulzar, Silver Medal: Hadia and Bronze Medal, Saika",
+        "quote": "In C1 Event Gold Medal, Iram Gulzar, Silver Medal: Hadia and Bronze Medal, Saika."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “Canoeing League” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

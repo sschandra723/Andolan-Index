@@ -1,0 +1,50 @@
+{
+  "id": "257c05a4ed",
+  "url": "https://www.indiatoday.in/india/story/chhattisgarh-tribal-protest-sas-offers-assembly-repair-costs-warns-blockade-ptag-3066918-2026-12-22",
+  "title": "Tribal body offers to repair Chhattisgarh Assembly, threatens 'jail bharo' agitation",
+  "outlet": "India Today",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3761,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tribal organisations in Chhattisgarh offered to repair the state Assembly after protesters vandalised it but threatened an economic blockade and 'jail bharo' agitation if arrested leaders are released and tribal rights demands are met.",
+    "facts": [
+      {
+        "claim": "Tribal organisations in Chhattisgarh offered to repair the state Assembly after protesters vandalised it",
+        "quote": "The Sarva Adivasi Samaj (SAS), however, warned that it could launch an “economic blockade” or a ‘jail bharo’, or courting arrest, agitation if its arrested leaders were not released and its demands were not met."
+      },
+      {
+        "claim": "Tribal organisations threatened an economic blockade and 'jail bharo' agitation if arrested leaders are released and tribal rights demands are met",
+        "quote": "Thousands of tribal people protesting under the SAS banner stormed and vandalised the Assembly complex on December 15 while the winter session was underway. At least 21 people were arrested after the security breach."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tribal organisations in Chhattisgarh have threatened an economic blockade and 'jail bharo' agitation if arrested leaders are released and tribal rights demands are met.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

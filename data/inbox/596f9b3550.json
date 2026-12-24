@@ -1,0 +1,66 @@
+{
+  "id": "596f9b3550",
+  "url": "https://www.indiatoday.in/india/story/punjab-aap-protests-gujarat-gurdwara-demolition-bjp-denies-ahmedabad-notice-ptag-3067006-2026-12-22",
+  "title": "AAP takes on BJP over Gujarat gurdwara demolition, holds protests across Punjab",
+  "outlet": "India Today",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2597,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "AAP held protests across Punjab against BJP's alleged demolition notice for a gurdwara in Ahmedabad and the Visnagar gurdwara demolition in Gujarat, with BJP denying the Ahmedabad claim.",
+    "facts": [
+      {
+        "claim": "AAP held protests across Punjab over the demolition of a gurdwara in Gujarat's Visnagar and its allegation that another gurdwara in Ahmedabad had received a demolition notice",
+        "quote": "AAP held protests across Punjab over the demolition of a gurdwara in Gujarat's Visnagar and its allegation that another gurdwara in Ahmedabad had received a demolition notice."
+      },
+      {
+        "claim": "The BJP denied the Ahmedabad claim, saying no notice had been issued to the gurdwara's management committee",
+        "quote": "The BJP denied the Ahmedabad claim, saying no notice had been issued to the gurdwara's management committee."
+      },
+      {
+        "claim": "AAP ministers, MLAs, leaders and volunteers held demonstrations, burnt effigies of Prime Minister Narendra Modi and raised slogans against the BJP-Akali alliance",
+        "quote": "AAP ministers, MLAs, leaders and volunteers held demonstrations, burnt effigies of Prime Minister Narendra Modi and raised slogans against the BJP-Akali alliance."
+      },
+      {
+        "claim": "Punjab minister and AAP leader Harjot Singh Bains had claimed on Monday that the Gujarat authorities had issued a notice to demolish a gurdwara in Ahmedabad",
+        "quote": "Punjab minister and AAP leader Harjot Singh Bains had claimed on Monday that the Gujarat authorities had issued a notice to demolish a gurdwara in Ahmedabad."
+      },
+      {
+        "claim": "Cabinet minister Lal Chand Kataruchak led the protest in Pathankot. Addressing a gathering, he said, \"The BJP is destroying the brotherhood among people in the name of religion. The incident of sacrilege in Gujarat has deeply hurt the religious sentiments of the Sikh community.\"",
+        "quote": "Cabinet minister Lal Chand Kataruchak led the protest in Pathankot. Addressing a gathering, he said, \"The BJP is destroying the brotherhood among people in the name of religion. The incident of sacrilege in Gujarat has deeply hurt the religious sentiments of the Sikh community.\""
+      },
+      {
+        "claim": "The demolition of the Visnagar gurdwara triggered widespread protests, administrative action and a political controversy in Punjab, where elections are due early next year",
+        "quote": "The demolition of the Visnagar gurdwara triggered widespread protests, administrative action and a political controversy in Punjab, where elections are due early next year."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AAP's protests in Punjab over alleged gurdwara demolitions in Gujarat, with BJP denying the Ahmedabad claim.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

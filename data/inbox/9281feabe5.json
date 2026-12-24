@@ -1,0 +1,62 @@
+{
+  "id": "9281feabe5",
+  "url": "https://www.tribuneindia.com/news/haryana/anganwadi-workers-protest-over-dues-in-sirsa-warn-of-block-level-agitation/",
+  "title": "Anganwadi workers protest over dues in Sirsa, warn of block-level agitation",
+  "outlet": "The Tribune",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1808,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "anti-sir-2026",
+    "new_movement": null,
+    "summary": "Anganwadi workers in Sirsa staged a protest demanding pending payments and other long-standing issues, warning of block-level agitation if demands remain unresolved.",
+    "facts": [
+      {
+        "claim": "Anganwadi workers staged a protest in Sirsa over pending payments and other long-standing demands",
+        "quote": "Anganwadi workers and helpers staged a protest in Sirsa over pending payments and other long-standing demands."
+      },
+      {
+        "claim": "The protest was held under the leadership of district president Viro Rani and secretary Promila",
+        "quote": "The protest was held under the leadership of district president Viro Rani and secretary Promila."
+      },
+      {
+        "claim": "The union demanded the release of pending payments, including CBE dues from June 2025 to March 2026 and July to December 2026",
+        "quote": "The workers demanded the release of pending payments, including CBE dues from June 2025 to March 2026 and July to December 2026."
+      },
+      {
+        "claim": "Nutrition incentives from July 2025 to March 2026 and June to December 2026 are also pending",
+        "quote": "Nutrition incentives from July 2025 to March 2026 and June to December 2026 are also pending."
+      },
+      {
+        "claim": "The union further demanded complete registers for surveys, attendance and SNP records",
+        "quote": "The union further demanded complete registers for surveys, attendance and SNP records."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Anganwadi workers in Sirsa are part of the broader Anti-SIR (Special Intensive Revision) protests that have been ongoing in multiple cities across India, demanding resolution of pending payments and other issues related to the voter list recheck process.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

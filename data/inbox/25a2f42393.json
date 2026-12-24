@@ -1,0 +1,60 @@
+{
+  "id": "25a2f42393",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/leaders-call-for-united-agitation-against-amaravati-orr-land-acquisition/article71849401.ece",
+  "title": "Leaders call for united agitation against Amaravati ORR land acquisition",
+  "outlet": "The Hindu",
+  "published": "2026-12-23",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2835,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Political leaders, farmers' groups and civil society called for united protests against Andhra Pradesh's proposed Amaravati Outer Ring Road land acquisition, demanding fair compensation and consultations under the 2013 land acquisition law.",
+    "facts": [
+      {
+        "claim": "Leaders of various political parties, farmers’ organisations and civil society groups have called for a united agitation against the proposed land acquisition for the Amaravati Outer Ring Road (ORR)",
+        "quote": "Leaders of various political parties, farmers’ organisations and civil society groups have called for a united agitation against the proposed land acquisition for the Amaravati Outer Ring Road (ORR)"
+      },
+      {
+        "claim": "CPI State secretary G. Eswaraiah said the proposed 195.11-km road would affect nearly 8,200 acres in 97 villages across 23 mandals in five districts",
+        "quote": "CPI State secretary G. Eswaraiah, who chaired the meeting, said the proposed 195.11-km road would affect nearly 8,200 acres in 97 villages across 23 mandals in five districts."
+      },
+      {
+        "claim": "The meeting unanimously adopted a six-point resolution demanding disclosure of detailed project report, gram sabhas, consultations with farmers, consent under law, fair compensation based on market values, and infrastructure improvements",
+        "quote": "The meeting unanimously adopted a six-point resolution moved by Rythu Sangham State general secretary K.V.V. Prasad. It demanded the disclosure of the detailed project report, the conduct of gram sabhas in all affected villages, consultations with farmers and tenant farmers, consent as prescribed under the law, and fair compensation based on actual market values."
+      },
+      {
+        "claim": "Former Minister Vadde Sobhanadreeswara Rao alleged that the project would benefit contractors and corporate organisations at the expense of small farmers",
+        "quote": "Former Minister Vadde Sobhanadreeswara Rao alleged that the project would benefit contractors and corporate organisations at the expense of small farmers."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Political leaders from multiple parties, farmers' groups and civil society have united to protest Andhra Pradesh's proposed land acquisition for the Amaravati Outer Ring Road, demanding adherence to the 2013 land acquisition law and fair compensation for affected farmers.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

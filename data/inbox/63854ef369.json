@@ -1,0 +1,62 @@
+{
+  "id": "63854ef369",
+  "url": "https://www.thehindu.com/news/national/foreigners-oci-cardholders-may-be-denied-entry-or-stay-in-india-for-violating-protest-restrictions-bureau-of-immigration/article71849601.ece",
+  "title": "Foreigners, OCI cardholders may be denied entry or stay in India for violating protest restrictions: Bureau of Immigration",
+  "outlet": "The Hindu",
+  "published": "2026-12-23",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2534,
+    "fetch_note": null,
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Bureau of Immigration warned that foreign nationals and OCI cardholders could be denied entry or stay in India if they engage in non-permitted activities, including protests, after the Ministry of Home Affairs prohibited them from participating in such activities.",
+    "facts": [
+      {
+        "claim": "The Bureau of Immigration warned that foreign nationals engaging in non-permitted activities could constitute grounds for refusing their entry into India or permission to continue staying in the country",
+        "quote": "The Bureau of Immigration (BOI) on Wednesday (December 23, 2026) warned that foreign nationals engaging in non-permitted activities could constitute grounds for refusing their entry into India or permission to continue staying in the country."
+      },
+      {
+        "claim": "The Ministry of Home Affairs prohibited foreign nationals, including OCI, from participating in protests, demonstrations, strikes or agitations against the government or its development projects",
+        "quote": "The Ministry of Home Affairs (MHA), in a notification, prohibited foreign nationals, including Overseas Citizens of India (OCI), from participating in protests, demonstrations, strikes or agitations against the government or its development projects."
+      },
+      {
+        "claim": "The restrictions on foreigners always existed but the fresh notification brought everything under the same umbrella",
+        "quote": "A senior government official said that the restrictions on foreigners always existed but the fresh notification had brought everything under the same umbrella."
+      },
+      {
+        "claim": "Foreign nationals should refrain from participating in or encouraging unlawful assemblies as defined under Section 189 of the Bharatiya Nyaya Sanhita, 2023",
+        "quote": "The advisory said foreign nationals, including OCI cardholders, should refrain from participating in or encouraging unlawful assemblies as defined under Section 189 of the Bharatiya Nyaya Sanhita, 2023."
+      },
+      {
+        "claim": "OCI cardholders are permitted to undertake only those activities that fall within the rights specified under Section 7B of the Citizenship Act, 1955",
+        "quote": "OCI cardholders are permitted to undertake only those activities that fall within the rights specified under Section 7B of the Citizenship Act, 1955."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Bureau of Immigration and Ministry of Home Affairs introduced new restrictions on foreign nationals and OCI cardholders participating in protests and demonstrations, effective December 21, 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

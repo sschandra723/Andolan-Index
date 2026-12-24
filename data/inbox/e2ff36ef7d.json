@@ -1,0 +1,47 @@
+{
+  "id": "e2ff36ef7d",
+  "url": "https://www.firstpost.com/explainers/india-bars-foreigners-oci-cardholders-from-protests-what-the-new-immigration-rules-say-14068267.html",
+  "title": "India bars foreigners, OCI cardholders from protests: What the new immigration rules say",
+  "outlet": "Firstpost",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India has banned foreigners and OCI cardholders from participating in protests under new immigration rules.",
+    "facts": [
+      {
+        "claim": "India has banned foreigners and OCI cardholders from participating in protests",
+        "quote": "India bars foreigners, OCI cardholders from protests: What the new immigration rules say"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

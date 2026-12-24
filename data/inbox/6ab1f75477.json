@@ -1,0 +1,62 @@
+{
+  "id": "6ab1f75477",
+  "url": "https://www.thehindu.com/news/national/west-bengal/singur-back-on-west-bengal-industrial-map-jsw-to-invest-25000-crore-in-ev-plant/article71844705.ece",
+  "title": "Singur back on West Bengal industrial map, JSW to invest ₹25,000 crore in EV plant",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3383,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "West Bengal Chief Minister Suvendu Adhikari announced JSW Group's ₹45,000-crore investment plan for an EV plant in Singur after Supreme Court reversed 2006 land acquisition for Tata Motors' Nano factory.",
+    "facts": [
+      {
+        "claim": "JSW Group proposed ₹45,000-crore investment for an integrated EV plant in Singur",
+        "quote": "West Bengal Chief Minister Suvendu Adhikari on Tuesday (December 22, 2026) announced that JSW Group has written to him, proposing a ₹45,000-crore investment plan for an integrated EV plant, industrial park, sports centre, healthcare hub and township in Hooghly district’s Singur."
+      },
+      {
+        "claim": "JSW Group chairman Sajjan Jindal communicated the proposal to Chief Minister",
+        "quote": "Mr. Adhikari said JSW Group chairman Sajjan Jindal had communicated the proposal to him, with projects worth ₹25,000 crore scheduled to be taken up in the first phase."
+      },
+      {
+        "claim": "The investment comes two decades after Tata Motors abandoned Singur due to land acquisition protests",
+        "quote": "The announcement assumes huge political significance as it comes almost two decades after Tata Motors decided to shift its proposed Nano small car factory away from Singur over protests against forcible land acquisition in 2008."
+      },
+      {
+        "claim": "Supreme Court reversed West Bengal government's 2006 land acquisition for Tata Motors' Nano plant",
+        "quote": "In 2016, the Supreme Court had set aside West Bengal government’s 2006 acquisition of 997 acres of land in Singur for Tata Motors’ Nano plant and ordered it returned to the original landowners within 12 weeks."
+      },
+      {
+        "claim": "State government will purchase 997.11 acres of land at market rates",
+        "quote": "The Chief Minister said that the District Magistrate has said there is a total of 997.11 acres of land available at Singur. Out of this, 954.77 acres is privately owned land and 42.34 acres is State-owned."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "West Bengal government reversed its 2006 land acquisition in Singur after Supreme Court order, now pursuing industrial development there after Tata Motors abandoned plans in 2008.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

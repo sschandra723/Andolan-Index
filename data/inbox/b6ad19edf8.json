@@ -1,0 +1,54 @@
+{
+  "id": "b6ad19edf8",
+  "url": "https://www.hindustantimes.com/india-news/traffic-delhi-ghaziabad-ghazipur-border-lawyers-protest-parliament-march-delhi-meerut-expressway-nh9-dme-police-advisory-101797927966181.html",
+  "title": "Major traffic chaos at Delhi-Ghaziabad border as protesting lawyers' march to Parliament blocked by police",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2722,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Police blocked Delhi-Meerut Expressway and NH-9 as lawyers from 22 UP districts attempted to march to Parliament, causing major traffic chaos at Delhi-Ghaziabad border.",
+    "facts": [
+      {
+        "claim": "Police blocked Delhi-Meerut Expressway and NH-9",
+        "quote": "Police personnel were reportedly deployed in large numbers at the Ghazipur border ahead of a lawyers' march to Parliament."
+      },
+      {
+        "claim": "Lawyers from 22 UP districts attempted to march to Parliament",
+        "quote": "The protests is said to be linked to the long-standing demand by lawyers from western Uttar Pradesh for a separate high court bench. Lawyers from 22 districts were scheduled to assemble near Patiala House Court and march towards Parliament, police said."
+      },
+      {
+        "claim": "Caused major traffic chaos at Delhi-Ghaziabad border",
+        "quote": "Traffic movement was severely affected at the Delhi-Ghaziabad border on Tuesday as lawyers' protests near UP Gate led to heavy congestion on the Delhi-Meerut Expressway (DME) and National Highway 9 (NH-9), prompting advisory from police."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Lawyers from western Uttar Pradesh have long demanded a separate high court bench, which has led to repeated protests and clashes with police.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "28332edc89",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-bjp-s-chargesheet-panel-protests-against-aap-govt-s-failures-101797970116958.html",
+  "title": "Punjab: BJP’s chargesheet panel protests against AAP govt’s ‘failures’",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-23",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2278,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "pu-bachao-morcha-2025",
+    "new_movement": null,
+    "summary": "Punjab BJP leaders protested outside AAP chief minister Bhagwant Mann's residence, accusing the government of failures including rising crime and drug-related deaths, and demanding accountability ahead of elections.",
+    "facts": [
+      {
+        "claim": "Punjab BJP leaders staged a protest outside AAP chief minister Bhagwant Mann's residence",
+        "quote": "The chargesheet committee of the Punjab Bharatiya Janata Party staged a protest outside chief minister Bhagwant Mann’s house on Tuesday, directly confronting the Aam Aadmi Party (AAP) government over its “failures”."
+      },
+      {
+        "claim": "BJP leaders accused AAP government of rising crime and drug-related deaths",
+        "quote": "Not a single day passes without a young boy dying of a drug overdose, and power cuts and broken promises have crippled industry."
+      },
+      {
+        "claim": "BJP leaders cited murders of Sidhu Moose Wala, Sandeep Nangal Ambian and Kamal Kishore Sharma to target AAP",
+        "quote": "He also cited the murders of singer Sidhu Moose Wala, kabaddi player Sandeep Nangal Ambian and Mohali Congress president Kamal Kishore Sharma to target the AAP."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab BJP has been protesting against AAP government's rule since November 2025, focusing on law and order issues and alleged failures in governance ahead of upcoming elections.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

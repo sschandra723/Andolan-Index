@@ -8,5 +8,118 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3842,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government has banned foreigners and OCI cardholders from joining anti-government protests, strikes, and marches, effective December 21, 2026, following a controversy involving Bollywood actor Imran Khan.",
+    "facts": [
+      {
+        "claim": "Centre bars foreigners and OCI cardholders from anti-government protests",
+        "quote": "- Centre bars foreigners and OCI cardholders from anti-government protests."
+      },
+      {
+        "claim": "New rules also cover strikes, marches and unlawful gatherings",
+        "quote": "- New rules also cover strikes, marches and unlawful gatherings."
+      },
+      {
+        "claim": "Changes come weeks after actor Imran Khan's protest controversy",
+        "quote": "Changes come weeks after actor Imran Khan's protest controversy."
+      },
+      {
+        "claim": "The Government of India has introduced new immigration rules that prohibit foreign nationals and Overseas Citizens of India (OCI) cardholders from participating in protests, marches, strikes, and other activities directed against the government in India",
+        "quote": "The Government of India has introduced new immigration rules that prohibit foreign nationals and Overseas Citizens of India (OCI) cardholders from participating in protests, marches, strikes, and other activities directed against the government in India."
+      },
+      {
+        "claim": "The changes have been introduced through the Immigration and Foreigners (Second Amendment) Order, 2026, which amends the Immigration and Foreigners Order, 2025",
+        "quote": "The changes have been introduced through the Immigration and Foreigners (Second Amendment) Order, 2026, which amends the Immigration and Foreigners Order, 2025."
+      },
+      {
+        "claim": "The new rules came into effect immediately after the Ministry of Home Affairs (MHA) issued a gazette notification on Monday, December 21, 2026",
+        "quote": "The new rules came into effect immediately after the Ministry of Home Affairs (MHA) issued a gazette notification on Monday, December 21, 2026."
+      },
+      {
+        "claim": "The amended rules bar foreign nationals residing in India from participating in or promoting activities that the government considers against the interests of the State",
+        "quote": "The amended rules bar foreign nationals residing in India from participating in or promoting activities that the government considers against the interests of the State."
+      },
+      {
+        "claim": "These include protests, marches, strikes, picketing and unlawful assemblies",
+        "quote": "These include protests, marches, strikes, picketing and unlawful assemblies."
+      },
+      {
+        "claim": "The restrictions also prohibit speeches or activities that encourage hatred between communities or threaten public peace",
+        "quote": "The restrictions also prohibit speeches or activities that encourage hatred between communities or threaten public peace."
+      },
+      {
+        "claim": "Under the new rules, the government can deny entry to or refuse permission to stay in India to foreign nationals found engaging in such activities",
+        "quote": "Under the new rules, the government can deny entry to or refuse permission to stay in India to foreign nationals found engaging in such activities."
+      },
+      {
+        "claim": "Foreigners are also barred from taking part in activities not covered by their visa conditions unless they have prior approval from the Central Government",
+        "quote": "Foreigners are also barred from taking part in activities not covered by their visa conditions unless they have prior approval from the Central Government."
+      },
+      {
+        "claim": "Union Home Minister Amit Shah recently called for the identification and deportation of illegal foreign nationals, saying they should not be allowed to decide who governs India",
+        "quote": "Union Home Minister Amit Shah recently called for the identification and deportation of illegal foreign nationals, saying they should not be allowed to decide who governs India."
+      },
+      {
+        "claim": "Addressing the World Hindu Congress 2026 in Mumbai, he said the government would 'detect, delete and deport every infiltrator'",
+        "quote": "Addressing the World Hindu Congress 2026 in Mumbai, he said the government would 'detect, delete and deport every infiltrator'."
+      },
+      {
+        "claim": "Imran Khan was among those present at an October 10 demonstration against Chief Election Commissioner Gyanesh Kumar over the Special Intensive Revision (SIR) of electoral rolls",
+        "quote": "Khan was among those present at an October 10 demonstration against Chief Election Commissioner Gyanesh Kumar over the Special Intensive Revision (SIR) of electoral rolls."
+      },
+      {
+        "claim": "The protest had called for the CEC's resignation",
+        "quote": "The protest had called for the CEC's resignation."
+      },
+      {
+        "claim": "Following the incident, an FIR was registered against the actor and the Foreigners Regional Registration Office (FRRO) issued him a 'Leave India' notice, asking him to leave by October 28",
+        "quote": "Following the incident, an FIR was registered against the actor and the Foreigners Regional Registration Office (FRRO) issued him a 'Leave India' notice, asking him to leave by October 28."
+      },
+      {
+        "claim": "Khan challenged the notice in the Bombay High Court, calling it arbitrary",
+        "quote": "Khan challenged the notice in the Bombay High Court, calling it arbitrary."
+      },
+      {
+        "claim": "He later submitted an unconditional apology and an undertaking not to participate in similar protests",
+        "quote": "He later submitted an unconditional apology and an undertaking not to participate in similar protests."
+      },
+      {
+        "claim": "The court put the notice on hold and extended his interim protection until January 4, 2027",
+        "quote": "The court put the notice on hold and extended his interim protection until January 4, 2027."
+      },
+      {
+        "claim": "The Centre has defended the notice, while the court has sought an update on the police investigation",
+        "quote": "The Centre has defended the notice, while the court has sought an update on the police investigation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The government introduced new immigration rules to bar foreigners and OCI cardholders from anti-government protests, strikes, and marches, following a controversy involving Bollywood actor Imran Khan who was asked to leave India after participating in a protest against the Chief Election Commissioner over the Special Intensive Revision (SIR) of electoral rolls.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "19/20",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Addressing the World Hindu Congress 2026 in Mumbai, he said the government would”",
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

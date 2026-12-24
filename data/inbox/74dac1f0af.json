@@ -1,0 +1,69 @@
+{
+  "id": "74dac1f0af",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-heavy-police-deployment-stops-aap-workers-from-reaching-bjp-office-101797965030317.html",
+  "title": "Ludhiana: Heavy police deployment stops AAP workers from reaching BJP office",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-23",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2761,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Police blocked AAP workers from reaching BJP office in Ludhiana over alleged Guru Granth Sahib sacrilege in Visnagar and a proposed gurdwara demolition notice in Ahmedabad.",
+    "facts": [
+      {
+        "claim": "police deployment",
+        "quote": "The police prevented Aam Aadmi Party (AAP) leaders and workers from marching toward the Bharatiya Janata Party (BJP) district office in Model Town Extension on Tuesday."
+      },
+      {
+        "claim": "protest issues",
+        "quote": "The protest in Ludhiana was staged by the Aam Aadmi Party (AAP), Punjab, on Wednesday over two issues: the alleged sacrilege of the Guru Granth Sahib in Visnagar, Gujarat, and an Ahmedabad notice reportedly proposing the demolition of a gurdwara."
+      },
+      {
+        "claim": "protest leaders",
+        "quote": "The protest was held under the leadership of AAP Ludhiana district president Jatinder Singh Khanguura."
+      },
+      {
+        "claim": "demands",
+        "quote": "AAP leaders said incidents involving the alleged sacrilege of Guru Granth Sahib and 'actions concerning gurdwaras' hurt the religious sentiments of Sikhs, stressing that every government must safeguard sacred texts and places of worship."
+      },
+      {
+        "claim": "BJP response",
+        "quote": "BJP Punjab general secretary Anil Sareen alleged that the AAP government, rattled by an impending electoral defeat in Punjab following the Akali-BJP alliance, is 'playing with fire' by attempting to create communal divisions in the state."
+      },
+      {
+        "claim": "BJP clarification",
+        "quote": "Sareen clarified that no notice for the demolition of the gurdwara had been issued to its management committee."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “AAP leaders said incidents involving the alleged sacrilege of Guru Granth Sahib ”",
+        "quote not in article: “BJP Punjab general secretary Anil Sareen alleged that the AAP government, rattle”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ccb9f1443a",
+  "url": "https://www.ndtv.com/india-news/cops-remove-body-of-alleged-drug-victim-from-protest-by-family-in-punjab-mansa-12503187",
+  "title": "Cops Remove Body Of Alleged Drug Victim From Protest By Family In Punjab",
+  "outlet": "NDTV",
+  "published": "2026-12-23",
+  "collected": "2026-12-24",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-24",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Police removed the body of an alleged drug victim from a protest by the family in Punjab on December 23, 2026.",
+    "facts": [
+      {
+        "claim": "Police removed the body of an alleged drug victim from a protest by the family in Punjab on December 23, 2026.",
+        "quote": "Cops Remove Body Of Alleged Drug Victim From Protest By Family In Punjab"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

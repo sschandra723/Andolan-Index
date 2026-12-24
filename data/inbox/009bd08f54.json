@@ -1,0 +1,47 @@
+{
+  "id": "009bd08f54",
+  "url": "https://www.business-standard.com/india-news/can-foreigners-and-oci-cardholders-protest-in-india-what-the-law-says-126122200900_1.html",
+  "title": "Can foreigners and OCI cardholders protest in India? What the law says",
+  "outlet": "Business Standard",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses legal provisions regarding foreign nationals and OCI cardholders' right to protest in India, but specific protest details are not provided in the text.",
+    "facts": [
+      {
+        "claim": "The article discusses legal provisions regarding foreign nationals and OCI cardholders' right to protest in India",
+        "quote": "Can foreigners and OCI cardholders protest in India? What the law says"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

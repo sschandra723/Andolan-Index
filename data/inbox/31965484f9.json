@@ -1,0 +1,58 @@
+{
+  "id": "31965484f9",
+  "url": "https://scroll.in/latest/1097829/chhattisgarh-adivasi-protesters-booked-for-vandalising-assembly-endangering-indias-sovereignty",
+  "title": "Chhattisgarh: Adivasi protesters booked for vandalising Assembly, ‘endangering India’s sovereignty’",
+  "outlet": "Scroll.in",
+  "published": "2026-12-18",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3564,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Thousands of Adivasi protesters stormed Chhattisgarh's Assembly building, vandalizing parts of it and demanding 32% reservations for Scheduled Tribes in government recruitment and other rights. Police registered cases including endangering India's sovereignty.",
+    "facts": [
+      {
+        "claim": "Thousands of Adivasi protesters stormed Chhattisgarh's Assembly building",
+        "quote": "On Tuesday, thousands of Adivasi protesters under the banner of Sarva Adivasi Samaj stormed the Assembly premises in Raipur, breaking security barricades and vandalising parts of the building during the Winter Session."
+      },
+      {
+        "claim": "Vandalizing parts of the building",
+        "quote": "The demonstrators climbed over boundary walls and broke windows and doors to enter the complex."
+      },
+      {
+        "claim": "Demands include 32% reservations for Scheduled Tribes in government recruitment",
+        "quote": "The protesters sought the restoration of 32% reservations for Scheduled Tribes in government recruitment and promotions."
+      },
+      {
+        "claim": "Police registered cases including endangering India's sovereignty",
+        "quote": "The Chhattisgarh Police on Wednesday registered four cases including charges such as endangering the sovereignty of India, attempt to murder and dacoity against thousands of Adivasi protesters"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Adivasi protesters in Chhattisgarh demanded 32% reservations for Scheduled Tribes in government recruitment and other rights, leading to a storming of the state Assembly building.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

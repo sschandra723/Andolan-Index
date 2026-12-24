@@ -1,0 +1,70 @@
+{
+  "id": "2f4aee3648",
+  "url": "https://www.thehindu.com/news/national/karnataka/kannada-activists-stage-protest-against-singing-dancing-to-non-kannada-songs-inside-metro-coaches/article71845597.ece",
+  "title": "Kannada activists stage protest against singing, dancing to non-Kannada songs inside metro coaches",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-22",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1052,
+    "fetch_note": null,
+    "drafted": "2026-12-22",
+    "is_protest_in_india": true,
+    "movement": "karnataka-school-mergers-2026",
+    "new_movement": null,
+    "summary": "Kannada activists protested outside Bangalore Metro Rail Corporation office, demanding strict action against passengers singing and dancing to non-Kannada songs in metro coaches.",
+    "facts": [
+      {
+        "claim": "Kannada activists staged a protest outside the Bangalore Metro Rail Corporation Limited (BMRCL) office in Shanthinagar",
+        "quote": "Members of pro-Kannada organisations staged a protest outside the Bangalore Metro Rail Corporation Limited (BMRCL) office in Shanthinagar on Tuesday"
+      },
+      {
+        "claim": "accusing metro authorities of failing to take immediate action against incidents of indiscipline inside Namma Metro trains",
+        "quote": "accusing metro authorities of failing to take immediate action against incidents of indiscipline inside Namma Metro trains"
+      },
+      {
+        "claim": "The protest was organised by the Yuva Karnataka Vedike",
+        "quote": "The protest was organised by the Yuva Karnataka Vedike"
+      },
+      {
+        "claim": "activists expressed displeasure over reports of passengers playing music at high volume, shouting, singing and dancing inside metro coaches",
+        "quote": "whose activists expressed displeasure over reports of passengers playing music at high volume, shouting, singing and dancing inside metro coaches"
+      },
+      {
+        "claim": "protesters demanded that the BMRCL take strict action against those involved in such incidents and ensure that complaints are registered against passengers violating rules",
+        "quote": "According to a release, the protesters demanded that the BMRCL take strict action against those involved in such incidents and ensure that complaints are registered against passengers violating rules and causing inconvenience to fellow commuters"
+      },
+      {
+        "claim": "Objecting particularly to a recent incident in which a group of people reportedly danced to non-Kannada songs inside a metro train",
+        "quote": "Objecting particularly to a recent incident in which a group of people reportedly danced to non-Kannada songs inside a metro train"
+      },
+      {
+        "claim": "activists staged a symbolic protest within the BMRCL premises. Carrying plates and spoons, they danced to Kannada songs to register their opposition",
+        "quote": "activists staged a symbolic protest within the BMRCL premises. Carrying plates and spoons, they danced to Kannada songs to register their opposition"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

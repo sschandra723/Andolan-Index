@@ -1,0 +1,64 @@
+{
+  "id": "f2b5969ef3",
+  "url": "https://ommcomnews.com/odisha-news/non-aided-college-staff-suspend-95-day-dharna-temporarily/",
+  "title": "Non-Aided College Staff Suspend 95-Day Dharna Temporarily",
+  "outlet": "Ommcom News",
+  "published": "2026-12-22",
+  "collected": "2026-12-23",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1363,
+    "fetch_note": null,
+    "drafted": "2026-12-23",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Teachers and staff from non-aided colleges in Odisha temporarily suspended their 95-day sit-in protest on December 23, reiterating demands for government grant-in-aid while warning against further delays.",
+    "facts": [
+      {
+        "claim": "Teachers, lecturers and non-teaching staff of various non-aided +2 and +3 colleges and Sanskrit institutions in Odisha have decided to temporarily suspend their 95-day-long agitation from December 23",
+        "quote": "Teachers, lecturers and non-teaching staff of various non-aided +2 and +3 colleges and Sanskrit institutions in Odisha have decided to temporarily suspend their 95-day-long agitation from December 23"
+      },
+      {
+        "claim": "The protesters, comprising teachers, lecturers, Data Entry Operators (DEOs) and other employees appointed by the respective Managing Committees before November 30, 2013",
+        "quote": "The protesters, comprising teachers, lecturers, Data Entry Operators (DEOs) and other employees appointed by the respective Managing Committees before November 30, 2013"
+      },
+      {
+        "claim": "had been staging a continuous sit-in at Gandhi Marg here since September 21",
+        "quote": "had been staging a continuous sit-in at Gandhi Marg here since September 21"
+      },
+      {
+        "claim": "the government has not yet taken any concrete decision on their demand",
+        "quote": "the government has not yet taken any concrete decision on their demand"
+      },
+      {
+        "claim": "the protesters have cautioned the government against further delaying the announcement of grant-in-aid",
+        "quote": "the protesters have cautioned the government against further delaying the announcement of grant-in-aid"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Teachers and staff from non-aided colleges in Odisha have been protesting for grant-in-aid since September 2023, with the current 95-day sit-in at Gandhi Marg in Bhubaneswar.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “the protesters have cautioned the government against further delaying the announ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

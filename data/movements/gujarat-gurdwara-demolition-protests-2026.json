@@ -1,0 +1,76 @@
+{
+  "id": "gujarat-gurdwara-demolition-protests-2026",
+  "name": "Protests over the demolition of a gurdwara in Gujarat's Visnagar",
+  "short_name": "Gujarat gurdwara demolition protests",
+  "keywords": [
+    "gurdwara demolition",
+    "gurudwara demolition",
+    "Visnagar",
+    "Visanagar",
+    "Mehsana gurdwara"
+  ],
+  "cause": "Other",
+  "states": [
+    "Punjab",
+    "Chandigarh",
+    "Haryana",
+    "Gujarat"
+  ],
+  "places": "Ludhiana and across Punjab; Chandigarh; Karnal",
+  "locations": [
+    {
+      "name": "Ludhiana",
+      "lat": 30.901,
+      "lon": 75.8573
+    },
+    {
+      "name": "Chandigarh",
+      "lat": 30.7333,
+      "lon": 76.7794
+    },
+    {
+      "name": "Karnal",
+      "lat": 29.6857,
+      "lon": 76.9905
+    },
+    {
+      "name": "Visnagar",
+      "lat": 23.698,
+      "lon": 72.547
+    }
+  ],
+  "started": "2026-12",
+  "about": "On 8 December 2026 the Visnagar municipality in Gujarat's Mehsana district demolished a nearly 50-year-old gurdwara, along with a temple and a house, in an anti-encroachment drive, leading to allegations of sacrilege of the Guru Granth Sahib and protests by Sikh groups. The Gujarat government apologised to the Akal Takht on 14 December, but protests continued in Punjab, Chandigarh and Haryana: the Congress demanded an inquiry, AAP and BJP workers faced off in Ludhiana, and on 22 December AAP protested outside BJP offices across Punjab.",
+  "demands": "An independent inquiry and action against those responsible for the demolition; an apology from the BJP leadership.",
+  "context": {
+    "question": "Why are there protests in Punjab over a gurdwara in Gujarat?",
+    "short": "The demolition of a gurdwara in Visnagar, Gujarat, on 8 December led to protests by Sikh groups and political parties in Punjab, Chandigarh and Haryana, even after Gujarat apologised to the Akal Takht.",
+    "explainer": [
+      "Authorities in Visnagar, in Mehsana district, demolished a nearly 50-year-old gurdwara along with a temple and a house during an anti-encroachment drive on 8 December. After days of protest by Sikh groups over the demolition and the alleged sacrilege of the Guru Granth Sahib, the Gujarat government apologised to the Akal Takht on 14 December (Scroll.in).",
+      "In Chandigarh, MP Manish Tewari and city Congress president HS Lucky led a protest on 12 December demanding an independent inquiry, and on 14 December AAP and BJP workers came face to face during a protest in Ludhiana (Hindustan Times, ThePrint).",
+      "AAP held protests across Punjab on 22 December, with ministers, MLAs and workers demonstrating outside BJP offices, burning effigies of Prime Minister Narendra Modi and demanding an apology. It also alleged that a gurdwara in Ahmedabad had received a demolition notice, which the BJP denied. The same day Haryana Sikh Gurdwara Management Committee president Jagdish Singh Jhinda led a protest march in Karnal (India Today, Hindustan Times)."
+    ],
+    "impact": [
+      "The Gujarat government apologised to the Akal Takht for the demolition (Scroll.in)."
+    ],
+    "sources": [
+      {
+        "title": "Gujarat apologises to Akal Takht for Mehsana gurdwara demolition amid protests (Scroll.in, 15 December 2026)",
+        "url": "https://scroll.in/latest/1097754/gujarat-apologises-to-akal-takht-for-mehsana-gurdwara-demolition-amid-protests"
+      },
+      {
+        "title": "Congress protests gurdwara demolition in Gujarat, says BJP-SAD must answer (Hindustan Times, 13 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/congress-protests-gurdwara-demolition-in-gujarat-says-bjp-sad-must-answer-101797106241108.html"
+      },
+      {
+        "title": "AAP takes on BJP over Gujarat gurdwara demolition, holds protests across Punjab (India Today, 22 December 2026)",
+        "url": "https://www.indiatoday.in/india/story/punjab-aap-protests-gujarat-gurdwara-demolition-bjp-denies-ahmedabad-notice-ptag-3067006-2026-12-22"
+      },
+      {
+        "title": "AAP stages statewide protests in Punjab over Gujarat gurudwara row (Hindustan Times, 23 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-aap-stages-statewide-protests-over-gujarat-gurdwara-row-101797969996220.html"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "maharashtra-drought-relief-protests-2026",
+  "name": "Protests for drought relief for Maharashtra's farmers",
+  "short_name": "Maharashtra drought relief protests",
+  "keywords": [
+    "Rohit Pawar",
+    "Nyay Hakk",
+    "tractor morcha",
+    "drought-hit farmers"
+  ],
+  "cause": "Agriculture",
+  "states": [
+    "Maharashtra"
+  ],
+  "places": "Shegaon to Nagpur; Vidhan Bhavan, Nagpur",
+  "locations": [
+    {
+      "name": "Vidhan Bhavan, Nagpur",
+      "lat": 21.153,
+      "lon": 79.076
+    },
+    {
+      "name": "Shegaon",
+      "lat": 20.793,
+      "lon": 76.699
+    }
+  ],
+  "started": "2026-12-07",
+  "about": "Opposition leaders and farmers protested during the Maharashtra legislature's winter session in Nagpur, which began on 7 December 2026, for relief for drought-hit farmers. NCP (SP) MLA Rohit Pawar led a tractor march from Shegaon in Buldhana district towards Nagpur on 7–9 December with 14 demands, including ₹1 lakh a hectare for farmers, and later staged an overnight sit-in on the steps of the Vidhan Bhavan. Congress and Shiv Sena (UBT) legislators protested on the legislature's steps, and three farmers climbed a BSNL tower in Nagpur.",
+  "demands": "Drought relief, including ₹1 lakh a hectare for farmers and ₹25,000 for agricultural labourers; loan waivers; higher compensation for drought-hit farmers.",
+  "context": {
+    "question": "Why did Rohit Pawar lead a tractor march and sit-in in Nagpur?",
+    "short": "During the winter session in Nagpur, NCP (SP) MLA Rohit Pawar led a tractor march and an overnight sit-in for drought relief for farmers, and opposition legislators and farmers also protested.",
+    "explainer": [
+      "Rohit Pawar's 'Nyay Hakk Tractor Morcha' set out from Shegaon in Buldhana district on 7 December, the day the legislature's winter session began in Nagpur, with 14 demands for farmers, farm labourers and women, backed by the Congress, the Shiv Sena (UBT) and farmer leader Raju Shetti. He sought immediate drought relief, loan waivers and ₹1 lakh a hectare for farmers. The march was called off on 9 December after the government assured him it would look into his demands (Hindustan Times, ThePrint, Deccan Chronicle).",
+      "Congress and Shiv Sena (UBT) legislators protested on the steps of the legislature on 8 December with banners such as 'Dams are dry, promises are empty', and three farmers climbed a BSNL tower in Nagpur to draw attention to farmers' problems, coming down after a 13-hour standoff (ThePrint).",
+      "Saying 11 of his 14 demands were still unmet, Pawar staged an overnight sit-in on the steps of the Vidhan Bhavan from 16 December, calling the drought worse than the one in 1972. He was admitted to hospital in Pune with fever and weakness on 19 December (Hindustan Times, Deccan Chronicle, The Hindu)."
+    ],
+    "impact": [
+      "The tractor march was called off after the government assured Pawar it would look into his demands (Deccan Chronicle)."
+    ],
+    "sources": [
+      {
+        "title": "Rohit Pawar’s tractor march gets Congress, Sena (UBT) backing (Hindustan Times, 5 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/mumbai-news/rohit-pawar-s-tractor-march-gets-congress-sena-ubt-backing-101796494822990.html"
+      },
+      {
+        "title": "Maharashtra legislature winter session: Opposition stages protest over drought relief (ThePrint, 8 December 2026)",
+        "url": "https://theprint.in/india/maharashtra-legislature-winter-session-opposition-stages-protest-over-drought-relief/3120571/"
+      },
+      {
+        "title": "Rohit Pawar stages overnight dharna outside Assembly, seeks higher compensation for drought-hit farmers (Hindustan Times, 17 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/rohit-pawar-ncp-sp-stages-overnight-dharna-outside-assembly-seeks-higher-compensation-for-drought-hit-farmers-maharashtra-101797473877595.html"
+      },
+      {
+        "title": "Rohit Pawar hospitalised in Pune with fever after tractor rally, overnight protest in Nagpur (Hindustan Times, 19 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/rohit-pawar-hospitalised-in-pune-with-fever-after-tractor-rally-overnight-protest-in-nagpur-101797658651471.html"
+      },
+      {
+        "title": "Accept all 14 farmer demands and I will quit as MLA: Rohit Pawar rolls out tractor rally to Nagpur (ThePrint)",
+        "url": "https://theprint.in/india/accept-all-14-farmer-demands-and-i-will-quit-as-mla-rohit-pawar-rolls-out-tractor-rally-to-nagpur/3120318/"
+      },
+      {
+        "title": "Rohit Pawar Threatens Punjab-Style Farmers' Agitation (Deccan Chronicle)",
+        "url": "https://www.deccanchronicle.com/nation/rohit-pawar-threatens-punjab-style-farmers-agitation-2011830"
+      },
+      {
+        "title": "Rohit Pawar's Sit-in Protest for Drought Relief Enters Second Day in Nagpur (Deccan Chronicle)",
+        "url": "https://www.deccanchronicle.com/amp/nation/rohit-pawars-sit-in-protest-for-drought-relief-enters-second-day-in-nagpur-2014777"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

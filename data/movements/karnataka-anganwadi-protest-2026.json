@@ -1,0 +1,60 @@
+{
+  "id": "karnataka-anganwadi-protest-2026",
+  "name": "Anganwadi workers' protest for higher pay in Karnataka",
+  "short_name": "Karnataka anganwadi workers' protest",
+  "keywords": [
+    "anganwadi"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Freedom Park, Bengaluru; Belagavi; Kalaburagi",
+  "locations": [
+    {
+      "name": "Freedom Park, Bengaluru",
+      "lat": 12.9766,
+      "lon": 77.5806
+    },
+    {
+      "name": "Belagavi",
+      "lat": 15.8497,
+      "lon": 74.4977
+    },
+    {
+      "name": "Kalaburagi",
+      "lat": 17.3297,
+      "lon": 76.8343
+    }
+  ],
+  "started": "2026-12-16",
+  "about": "Anganwadi workers and helpers from across Karnataka began an indefinite day-and-night protest at Freedom Park in Bengaluru on 16 December 2026, demanding a minimum monthly wage of ₹23,000 for workers and ₹12,000 for helpers, up from about ₹12,000 and ₹7,000. Several women fell ill in the cold, and workers also rallied in Belagavi and Kalaburagi. Chief Minister D.K. Shivakumar urged them to call off the protest and is to meet them on 25 December.",
+  "demands": "A minimum monthly wage of ₹23,000 for anganwadi workers and ₹12,000 for helpers; social security and better service conditions.",
+  "context": {
+    "question": "Why are anganwadi workers protesting at Freedom Park?",
+    "short": "Anganwadi workers and helpers have held a day-and-night protest at Bengaluru's Freedom Park since 16 December for higher pay; the Chief Minister is to meet them on 25 December.",
+    "explainer": [
+      "The indefinite protest began at Freedom Park on 16 December, with workers from across Karnataka staying day and night despite the cold. They want a minimum monthly wage of ₹23,000 for anganwadi workers and ₹12,000 for helpers, who now receive about ₹12,000 and ₹7,000 (The Hindu, Deccan Herald).",
+      "Chief Minister D.K. Shivakumar urged them on 20 December to end the protest, pointing to the government's willingness to consider their demands, but the workers said they would continue. Several women fell ill as the protest entered its second week, and Minister Rizwan Arshad met the protesters on 23 December (The Hindu, ETV Bharat).",
+      "On 23 December CITU-affiliated workers rallied in Belagavi, and workers in Kalaburagi submitted a memorandum to the Prime Minister and the Chief Minister, saying their honorarium has not been revised since 2018. The Chief Minister is to meet the protesters and other anganwadi organisations on 25 December (The Hindu)."
+    ],
+    "impact": [
+      "Several protesting women fell ill amid the cold and poor facilities at the protest site (ETV Bharat)."
+    ],
+    "sources": [
+      {
+        "title": "Bengaluru: Anganwadi workers begin overnight protest for better pay (Deccan Herald, 16 December 2026)",
+        "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-anganwadi-workers-begin-overnight-protest-for-better-pay-4257109"
+      },
+      {
+        "title": "Karnataka Chief Minister D.K. Shivakumar urges anganwadi workers to call off protest; workers say agitation will continue (The Hindu, 20 December 2026)",
+        "url": "https://www.thehindu.com/news/cities/bangalore/karnataka-chief-minister-dk-shivakumar-urges-anganwadi-workers-to-call-off-protest-workers-say-agitation-will-continue/article71838065.ece"
+      },
+      {
+        "title": "Karnataka Chief Minister D.K. Shivakumar to meet Anganwadi workers as protest enters Day 9 (The Hindu, 23 December 2026)",
+        "url": "https://www.thehindu.com/news/cities/bangalore/karnataka-chief-minister-dk-shivakumar-to-meet-anganwadi-workers-as-protest-enters-day-9/article71849902.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

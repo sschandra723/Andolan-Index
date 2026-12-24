@@ -1,0 +1,56 @@
+{
+  "id": "assam-land-revenue-protests-2026",
+  "name": "Protests against Assam's land revenue hike and rising prices",
+  "short_name": "Assam land revenue protests",
+  "keywords": [
+    "land revenue",
+    "Akhil Gogoi",
+    "Raijor Dal"
+  ],
+  "cause": "Land",
+  "states": [
+    "Assam"
+  ],
+  "places": "Guwahati, Nazira and across Assam",
+  "locations": [
+    {
+      "name": "Guwahati",
+      "lat": 26.1445,
+      "lon": 91.7362
+    },
+    {
+      "name": "Nazira",
+      "lat": 26.9166,
+      "lon": 94.7333
+    }
+  ],
+  "started": "2026-12-08",
+  "about": "Opposition parties and groups in Assam protested in December 2026 against the state government's decision to sharply increase land revenue, and against rising prices. Raijor Dal president Akhil Gogoi announced a statewide protest, the Congress launched a statewide campaign on 8 December demanding that the revised rates be withdrawn and held protest marches in Guwahati, and the CPI(M) and the Asomiya Yuva Mancha also protested.",
+  "demands": "Withdrawal of the revised land revenue rates; action on rising prices of essential goods.",
+  "context": {
+    "question": "Why are Assam's opposition parties protesting the land revenue hike?",
+    "short": "The Congress, the Raijor Dal, the CPI(M) and other groups protested across Assam in December against a steep rise in land revenue rates and rising prices, demanding that the revised rates be withdrawn.",
+    "explainer": [
+      "Raijor Dal president and Sivasagar MLA Akhil Gogoi said on 4 December that a steep increase in Assam's land revenue rates would hurt ordinary citizens, indigenous communities and small businesses, and announced a statewide protest. The Assam Pradesh Congress Committee launched a statewide campaign on 8 December, demanding that the revised rates be withdrawn and warning of a mass agitation (EastMojo, The Sentinel, Northeast Now).",
+      "The Asomiya Yuva Mancha protested against rising prices in Nazira on 9 December, and the CPI(M) protested at Narengi Tiniali in Guwahati against the land revenue hike and rising prices. On 20 December the Congress held another protest march in Guwahati, where its women's wing president Mira Borthakur Goswami accused Chief Minister Himanta Biswa Sarma of handing land to industrialists (The Sentinel, Northeast Now, Nagaland Post)."
+    ],
+    "impact": [
+      "The Congress has warned of a mass agitation if the revised land revenue rates are not rolled back (The Sentinel)."
+    ],
+    "sources": [
+      {
+        "title": "Akhil Gogoi slams Assam land revenue hike, vows statewide stir (EastMojo, 4 December 2026)",
+        "url": "https://eastmojo.com/assam/2026/12/04/akhil-gogoi-assam-land-revenue-hike/"
+      },
+      {
+        "title": "Assam Pradesh Congress Committee Protests against Land Revenue Hike (The Sentinel, 9 December 2026)",
+        "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-pradesh-congress-committee-protests-against-land-revenue-hike"
+      },
+      {
+        "title": "Congress targets Assam CM over land grants to big industrialists, revenue hike burden on common people (Northeast Now, 20 December 2026)",
+        "url": "https://nenow.in/north-east-news/assam/congress-targets-assam-cm-over-land-grants-to-big-industrialists-revenue-hike-burden-on-common-people.html"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

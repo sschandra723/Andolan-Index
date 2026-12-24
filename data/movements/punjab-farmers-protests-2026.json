@@ -1,0 +1,67 @@
+{
+  "id": "punjab-farmers-protests-2026",
+  "name": "Punjab farmers' protests against the AAP government",
+  "short_name": "Punjab farmers' protests",
+  "keywords": [
+    "Kisan Mazdoor Morcha",
+    "=KMM",
+    "Sarwan Singh Pandher",
+    "Punjab farmers"
+  ],
+  "cause": "Agriculture",
+  "states": [
+    "Punjab",
+    "Chandigarh"
+  ],
+  "places": "Sangrur, Chandigarh and Amritsar",
+  "locations": [
+    {
+      "name": "Sangrur",
+      "lat": 30.2458,
+      "lon": 75.8421
+    },
+    {
+      "name": "Chandigarh",
+      "lat": 30.7333,
+      "lon": 76.7794
+    },
+    {
+      "name": "Amritsar",
+      "lat": 31.634,
+      "lon": 74.8723
+    }
+  ],
+  "started": "2026-12-07",
+  "about": "Farm unions in Punjab protested against the AAP government through December 2026 over pending demands, including sugarcane prices, loan waivers, a legal guarantee of MSP and debt relief. The Samyukt Kisan Morcha's Punjab unit protested outside Chief Minister Bhagwant Mann's residence in Sangrur on 11 December, and on 20 December police detained 652 farmers, including Kisan Mazdoor Morcha leader Sarwan Singh Pandher, to stop a march to Chandigarh; several were injured in a lathicharge at Sathiala in Amritsar district.",
+  "demands": "A legal guarantee of MSP, debt relief and loan waivers, and better sugarcane prices.",
+  "context": {
+    "question": "Why are Punjab's farmers protesting against the state government?",
+    "short": "Punjab's farm unions protested through December over MSP, debt relief and cane prices; on 20 December police detained 652 farmers, including KMM leader Sarwan Singh Pandher, to stop a march to Chandigarh.",
+    "explainer": [
+      "The Samyukt Kisan Morcha's Punjab unit announced a march to Chief Minister Bhagwant Mann's Chandigarh residence on 7 December over pending demands, and protested outside his Sangrur residence on 11 December over sugarcane rates and loan waivers (Hindustan Times).",
+      "The Kisan Mazdoor Morcha called a march to Chandigarh on 20 December, warning of an indefinite agitation, for a legal MSP guarantee on five crops and full debt relief. Police detained 652 farmers, including KMM leader Sarwan Singh Pandher, and several were injured in a lathicharge at the Sathiala grain market in Amritsar district (Hindustan Times, The New Indian Express, Oneindia, Outlook India)."
+    ],
+    "impact": [
+      "Police detained 652 farmers on 20 December, and several were injured in a lathicharge (The New Indian Express, Oneindia)."
+    ],
+    "sources": [
+      {
+        "title": "Punjab: SKM protests outside CM’s Sangrur house over sugarcane rates, loan waivers (Hindustan Times, 12 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-skm-protests-outside-cm-s-sangrur-house-over-sugarcane-rates-loan-waivers-101797017779666.html"
+      },
+      {
+        "title": "Punjab farmers protest over AAP not fulfilling demands; 652 detained by police (The New Indian Express, 20 December 2026)",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/20/punjab-farmers-protest-over-aap-not-fulfilling-demands-652-detained-by-police"
+      },
+      {
+        "title": "Amritsar Farmers' Protest: Several Injured As Police Use Lathicharge, Sarwan Singh Pandher Detained (Oneindia, 20 December 2026)",
+        "url": "https://www.oneindia.com/india/amritsar-farmers-protest-several-injured-as-police-use-lathicharge-sarwan-singh-pandher-detained-8294749.html"
+      },
+      {
+        "title": "Amritsar Protest Escalates After Deadlocked MSP Talks, Police Detain Kisan Morcha Leaders (Outlook India, 20 December 2026)",
+        "url": "https://www.outlookindia.com/national/amritsar-farmers-protest-kisan-morcha-leaders-detained-after-failed-msp-talks"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

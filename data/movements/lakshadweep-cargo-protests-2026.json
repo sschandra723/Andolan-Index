@@ -1,0 +1,59 @@
+{
+  "id": "lakshadweep-cargo-protests-2026",
+  "name": "Protests against cargo restrictions in Lakshadweep",
+  "short_name": "Lakshadweep cargo protests",
+  "keywords": [
+    "Lakshadweep",
+    "cargo restrictions",
+    "Praful Khoda Patel",
+    "Androth",
+    "Andrott"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Lakshadweep",
+    "Delhi"
+  ],
+  "places": "Andrott island, Lakshadweep; Parliament House, New Delhi",
+  "locations": [
+    {
+      "name": "Andrott, Lakshadweep",
+      "lat": 10.8167,
+      "lon": 73.6833
+    },
+    {
+      "name": "Parliament House, New Delhi",
+      "lat": 28.6172,
+      "lon": 77.2082
+    }
+  ],
+  "started": "2026-12",
+  "about": "Restrictions on construction cargo to the Lakshadweep islands disrupted supplies in December 2026, and residents and opposition parties say families face food shortages; the administration denies any shortage of essential goods. Police arrested 22 Congress workers after a protest march to the deputy collector's office on Andrott island, and on 22 December Congress MPs from Kerala, including Priyanka Gandhi Vadra, protested in the Parliament House complex demanding that the restrictions be lifted.",
+  "demands": "Removal of the cargo restrictions; action over the alleged police beating of protesters.",
+  "context": {
+    "question": "Why are people protesting over cargo restrictions in Lakshadweep?",
+    "short": "Curbs on construction cargo to Lakshadweep have disrupted supplies. Residents and the Congress protested on Andrott island and in Parliament, while the administration denies shortages.",
+    "explainer": [
+      "Curbs on construction cargo to the islands have disrupted supplies, and families face food shortages and have put off weddings, Scroll.in reported; the administration says the regulations have not disrupted the supply of essential goods. Police arrested 22 Congress workers who held a protest march to the deputy collector's office on Andrott island (Scroll.in).",
+      "Congress MPs from Kerala, including Priyanka Gandhi Vadra, protested in the Parliament House complex on 22 December, demanding that the restrictions be removed. Lakshadweep's MP alleged that residents arrested after a peaceful protest at the deputy collector's office in Andrott were beaten at the police station, and urged the Home Ministry to intervene. The CPI's Kerala secretary, Binoy Viswam, accused the islands' administrator, Praful Khoda Patel, of strangling islanders' lives, and the CPI(M)'s Kerala secretary, M.V. Govindan, said the protests were spreading to all the islands (Hindustan Times, The Hindu)."
+    ],
+    "impact": [
+      "Families on the islands face food shortages and have postponed weddings, Scroll.in reported; the administration denies any shortage of essential goods."
+    ],
+    "sources": [
+      {
+        "title": "Lakshadweep: Curbs on construction cargo disrupt food supplies, administration denies shortages (Scroll.in, 21 December 2026)",
+        "url": "https://scroll.in/latest/1097886/lakshadweep-curbs-on-construction-cargo-disrupt-food-supply-administration-denies-shortages"
+      },
+      {
+        "title": "Congress MPs protest on Lakshadweep cargo restrictions issue, Priyanka says MP not being allowed to raise issues (Hindustan Times, 22 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/cong-mps-protest-on-lakshadweep-cargo-restrictions-issue-priyanka-says-mp-not-being-allowed-to-raise-issues-101797949457497.html"
+      },
+      {
+        "title": "Lakshadweep MP targets government over police brutality (Hindustan Times, 23 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/lakshadweep-mp-targets-government-over-police-brutality-101797967179063.html"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

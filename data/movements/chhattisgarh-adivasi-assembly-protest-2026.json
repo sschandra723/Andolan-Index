@@ -1,0 +1,73 @@
+{
+  "id": "chhattisgarh-adivasi-assembly-protest-2026",
+  "name": "Sarva Adivasi Samaj's protest at the Chhattisgarh Assembly",
+  "short_name": "Chhattisgarh Adivasi Assembly protest",
+  "aliases": [
+    "Chhattisgarh Assembly storming",
+    "Sarva Adivasi Samaj protest"
+  ],
+  "keywords": [
+    "Sarva Adivasi Samaj",
+    "Chhattisgarh Assembly",
+    "dimagi naxal",
+    "tribal rights"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Chhattisgarh",
+    "Delhi"
+  ],
+  "places": "Chhattisgarh Assembly, Nava Raipur; Parliament, New Delhi",
+  "locations": [
+    {
+      "name": "Chhattisgarh Assembly, Nava Raipur",
+      "lat": 21.161,
+      "lon": 81.787
+    },
+    {
+      "name": "Parliament House, New Delhi",
+      "lat": 28.6172,
+      "lon": 77.2082
+    }
+  ],
+  "started": "2026-12-15",
+  "about": "On 15 December 2026 thousands of Adivasi protesters under the Sarva Adivasi Samaj, an umbrella body of Chhattisgarh's tribal communities, broke through barricades and stormed the state Assembly in Nava Raipur during its winter session, vandalising parts of it, including Chief Minister Vishnu Deo Sai's chamber. Their 15-point charter seeks the restoration of 32% reservation for Scheduled Tribes, the protection of Gram Sabha powers under PESA, and forest and land rights. Police filed four FIRs and arrested 21 people, and the state banned protests in Raipur for two months. The Samaj offered to pay for the damage and warned of a 'jail bharo' if its leaders were not released, and the opposition pressed Parliament into scheduling a debate on tribal rights.",
+  "demands": "Restoration of 32% reservation for Scheduled Tribes; protection of Gram Sabha powers under PESA; forest and land rights; release of the arrested leaders.",
+  "context": {
+    "question": "Why did Adivasi protesters storm the Chhattisgarh Assembly?",
+    "short": "Thousands of Sarva Adivasi Samaj protesters stormed Chhattisgarh's Assembly on 15 December, pressing for 32% tribal reservation, Gram Sabha powers and land rights. Police arrested 21 people, and Parliament will debate tribal rights.",
+    "explainer": [
+      "On 15 December thousands of protesters under the Sarva Adivasi Samaj marched on the Chhattisgarh Assembly in Nava Raipur during its winter session, broke through police barricades and climbed the boundary walls. Stones were thrown, police and protesters were injured, and parts of the building, including the Chief Minister's chamber, were vandalised (WION, Hindustan Times, CNBCTV18, Scroll.in).",
+      "The Samaj's 15-point charter seeks the restoration of 32% reservation for Scheduled Tribes, the protection of Gram Sabha powers under PESA, and forest and land rights. Its president, Prakash Thakur, blamed the government's 'dilly-dallying' over their demands (Times of India, Factly, Hindustan Times).",
+      "Police registered four FIRs, with charges including rioting and attempt to murder, and arrested 21 people. The government removed the intelligence chief, the Raipur collector and the rural SP, and banned protests and rallies in Raipur for two months. Chief Minister Vishnu Deo Sai said protest was a democratic right but vandalism was not (Hindustan Times, News18, Nagaland Post).",
+      "The Samaj offered to pay for the damage and warned of a 'jail bharo' or an economic blockade if its leaders were not released. In Parliament the opposition disrupted the first days of the winter session over tribal rights, and the government agreed to a debate in the Lok Sabha on 28 December and in the Rajya Sabha on 29 December (The Hindu, India Today)."
+    ],
+    "impact": [
+      "The Samaj wants 32% reservation for Scheduled Tribes restored (Factly, CNBCTV18).",
+      "Protests and rallies are banned in Raipur for two months (News18)."
+    ],
+    "sources": [
+      {
+        "title": "Tear gas, lathi-charge in Raipur as Adivasi protesters breach Assembly, vandalise complex during tribal reservation demonstration | WATCH (WION, 14 December 2026)",
+        "url": "https://www.wionews.com/india-news/tear-gas-lathi-charge-in-raipur-as-adivasi-protesters-breach-assembly-vandalise-complex-during-tribal-reservation-demonstration-watch-1797333700409"
+      },
+      {
+        "title": "Chhattisgarh Assembly premises vandalised amid massive protests by tribal groups in Raipur (Hindustan Times, 15 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/chhattisgarh-assembly-premises-vandalised-amid-massive-protests-by-tribal-groups-in-raipur-101797333585333.html"
+      },
+      {
+        "title": "Raipur protest violence: Cops invoke attempt to murder, Arms Act charges against tribal protesters (Hindustan Times, 18 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/raipur-protest-violence-cops-invoke-attempt-to-murder-arms-act-charges-against-tribal-protesters-101797571787571.html"
+      },
+      {
+        "title": "Ready to pay for damages caused during Chhattisgarh Assembly protest: tribal body (The Hindu, 23 December 2026)",
+        "url": "https://www.thehindu.com/news/national/chhattisgarh/ready-to-pay-for-damages-caused-during-chhattisgarh-assembly-protest-tribal-body/article71845931.ece"
+      },
+      {
+        "title": "Government agrees to debate on tribal protests in Parliament (The Hindu, 22 December 2026)",
+        "url": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

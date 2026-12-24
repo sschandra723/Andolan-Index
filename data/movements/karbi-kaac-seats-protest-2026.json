@@ -1,0 +1,48 @@
+{
+  "id": "karbi-kaac-seats-protest-2026",
+  "name": "Karbi groups' protest against Kuki seats in the Karbi Anglong council",
+  "short_name": "Karbi protest over Kuki council seats",
+  "keywords": [
+    "Karbi",
+    "=KAAC",
+    "Karbi Anglong Autonomous Council",
+    "=KIHPA"
+  ],
+  "cause": "Autonomy",
+  "states": [
+    "Assam"
+  ],
+  "places": "Diphu, Karbi Anglong",
+  "locations": [
+    {
+      "name": "Diphu",
+      "lat": 25.843,
+      "lon": 93.431
+    }
+  ],
+  "started": "2026-12-03",
+  "about": "Karbi organisations under the Karbi Indigenous Homeland Protection Alliance (KIHPA) held a mass rally in Diphu on 3 December 2026 against Clause 5.1(a) of the peace agreement the Assam government signed with Kuki armed groups on 15 March 2026, which proposes two seats in the Karbi Anglong Autonomous Council reserved for the Kuki community. They demanded that the clause be withdrawn, saying the agreement was finalised without adequate consultation with the council and could undermine Sixth Schedule safeguards for indigenous communities.",
+  "demands": "Withdrawal of Clause 5.1(a) of the memorandum of settlement with Kuki groups, which would reserve two council seats for the Kuki community.",
+  "context": {
+    "question": "Why did Karbi groups rally in Diphu?",
+    "short": "Karbi organisations rallied in Diphu on 3 December against a clause in Assam's peace agreement with Kuki groups that would reserve two Karbi Anglong council seats for the Kuki community.",
+    "explainer": [
+      "The memorandum of settlement signed on 15 March 2026 between the Assam government and Kuki armed groups proposes, in its Clause 5.1(a), two seats in the Karbi Anglong Autonomous Council reserved for the Kuki community (The Sentinel, Northeast Now).",
+      "On 3 December the Karbi Indigenous Homeland Protection Alliance held a mass rally and submitted a memorandum in Diphu, demanding the clause's withdrawal. It said the agreement was finalised without adequate consultation with the council and could undermine the constitutional safeguards for indigenous communities under the Sixth Schedule (Northeast Now, The Sentinel)."
+    ],
+    "impact": [
+      "The Karbi groups say reserved Kuki seats would weaken indigenous political representation and land rights in the council (Northeast Now)."
+    ],
+    "sources": [
+      {
+        "title": "Assam: Karbi organisations hold mass protest in Diphu against Kuki seat reservation in KAAC (Northeast Now, 3 December 2026)",
+        "url": "https://nenow.in/north-east-news/assam/assam-karbi-organisations-hold-mass-protest-in-diphu-against-kuki-seat-reservation-in-kaac.html"
+      },
+      {
+        "title": "Karbi Alliance Protests Clause in MoS Reserving MAC Seats for Kukis (The Sentinel, 4 December 2026)",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/karbi-alliance-protests-clause-in-mos-reserving-mac-seats-for-kukis"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

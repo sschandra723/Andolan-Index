@@ -1,0 +1,62 @@
+{
+  "id": "karnataka-conversion-cattle-laws-2026",
+  "name": "Protests against repealing Karnataka's anti-conversion and cattle slaughter laws",
+  "short_name": "Conversion and cattle law protests",
+  "keywords": [
+    "anti-conversion",
+    "Freedom of Religion Act",
+    "cow slaughter",
+    "cattle slaughter",
+    "cattle protection"
+  ],
+  "cause": "Other",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Freedom Park, Bengaluru; Belagavi; Kalaburagi; Mysuru; Shivamogga",
+  "locations": [
+    {
+      "name": "Freedom Park, Bengaluru",
+      "lat": 12.9766,
+      "lon": 77.5806
+    },
+    {
+      "name": "Belagavi",
+      "lat": 15.8497,
+      "lon": 74.4977
+    }
+  ],
+  "started": "2026-11-30",
+  "about": "Karnataka's Congress government moved in December 2026 to repeal the BJP-era Karnataka Protection of Right to Freedom of Religion Act, 2022, and to replace the 2020 cattle slaughter law with a new cattle protection law that keeps the ban on slaughter but makes vigilantism punishable. From late November the VHP, other Hindu organisations and the BJP protested at Freedom Park in Bengaluru and in Belagavi, Kalaburagi, Mysuru and Shivamogga, and BJP and JD(S) legislators held a night-long dharna in the Assembly as the bills passed during the winter session in Belagavi.",
+  "demands": "Keep the 2022 anti-conversion law and the 2020 cattle slaughter law.",
+  "context": {
+    "question": "Why are Hindu groups and the BJP protesting in Karnataka?",
+    "short": "The VHP, Hindu groups and the BJP protested across Karnataka from late November as the Congress government repealed the BJP-era anti-conversion law and replaced the 2020 cattle slaughter law.",
+    "explainer": [
+      "A rally organised by the Nagarik Hitarakshan Samiti in Belagavi on 30 November opposed the move to lift the ban on cow slaughter and demanded that the anti-conversion law be retained, and the VHP warned of a statewide agitation if the government withdrew or weakened either law. Hindu organisations protested at Freedom Park in Bengaluru on 9 December, formed a human chain at Rani Channamma Circle in Belagavi and protested in Kalaburagi (Deccan Herald, The Hindu, CNBCTV18).",
+      "The Assembly passed the bill repealing the anti-conversion law on 10 December, as BJP and JD(S) members began a night-long dharna in the House, and passed the new cattle protection bill the next day. The BJP and the VHP protested in Mysuru, Belagavi and Shivamogga, where BJP workers brought cattle to the protest (The Hindu, ThePrint, Hindustan Times)."
+    ],
+    "impact": [
+      "The new cattle protection law keeps the ban on slaughter, raises fines and makes vigilantism punishable (Hindustan Times). The government says the changes keep pre-poll promises to minority communities (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Hindu outfits protest move to repeal anti-conversion, cattle slaughter laws in K'taka (CNBCTV18, 9 December 2026)",
+        "url": "https://www.cnbctv18.com/india/hindu-outfits-protest-move-to-repeal-anti-conversion-cattle-slaughter-laws-in-ktaka-20051490.htm"
+      },
+      {
+        "title": "After passage of Bills in Karnataka Assembly, BJP and JD(S) begin night-long dharna in protest (The Hindu, 11 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/after-passage-of-bills-in-karnataka-assembly-bjp-and-jds-begin-night-long-dharna-in-protest/article71800908.ece"
+      },
+      {
+        "title": "Karnataka passes new cattle protection Bill, retains slaughter ban, makes vigilantism punishable (Hindustan Times, 11 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/bengaluru-news/karnataka-passes-new-cattle-protection-bill-retains-slaughter-ban-makes-vigilantism-punishable-101796976718607.html"
+      },
+      {
+        "title": "Karnataka Legislature passes Cow Protection Bill to replace the BJP govt’s Anti-Cow Slaughter law amid protests by BJP (The Hindu, 12 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/assembly-passes-karnataka-protection-of-cow-and-preservation-of-cattle-bill-2026-replaces-law-that-had-draconian-provision/article71803232.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

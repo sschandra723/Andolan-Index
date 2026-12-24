@@ -1,0 +1,53 @@
+{
+  "id": "nishad-sc-status-protest-2026",
+  "name": "Nishad Party's protest for Scheduled Caste status",
+  "short_name": "Nishad Party SC status protest",
+  "keywords": [
+    "Nishad Party",
+    "Sanjay Nishad",
+    "Kewat",
+    "Mallah"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "places": "Lucknow",
+  "locations": [
+    {
+      "name": "Vidhan Sabha, Lucknow",
+      "lat": 26.8433,
+      "lon": 80.9461
+    }
+  ],
+  "started": "2026-12-17",
+  "ended": "2026-12-17",
+  "about": "On 17 December 2026 Uttar Pradesh fisheries minister and Nishad Party chief Sanjay Nishad, a BJP ally, led a protest in Lucknow demanding Scheduled Caste status for the Nishad, Kewat, Mallah and other traditional fishing communities. Party workers trying to march to the Assembly were stopped by police and clashed with them, and his sons were detained. Nishad called off the day-long protest after an assurance from the state government, while the Samajwadi Party and the Congress invited him to join the opposition.",
+  "demands": "Scheduled Caste status for the Nishad, Kewat, Mallah and other traditional fishing communities.",
+  "context": {
+    "question": "Why did a UP minister protest against his own government?",
+    "short": "Nishad Party chief and UP minister Sanjay Nishad led a protest in Lucknow on 17 December demanding Scheduled Caste status for fishing communities, and called it off the same day on the government's assurance.",
+    "explainer": [
+      "Sanjay Nishad, Uttar Pradesh's fisheries minister and chief of the Nishad Party, an ally of the BJP, led party workers in a protest in Lucknow on 17 December for Scheduled Caste status for the Nishad, Kewat and Mallah communities. Police stopped hundreds of workers marching towards the Assembly, there were clashes, and his sons were detained (India Today, Hindustan Times, Deccan Herald).",
+      "Nishad called off the day-long protest after an assurance from the state government and planned to meet Chief Minister Yogi Adityanath. Akhilesh Yadav said his doors were open, and the Congress's Salman Khurshid invited the party to the opposition bloc (The Hindu, India Today, Hindustan Times)."
+    ],
+    "impact": [
+      "The protest put the BJP, the Nishad Party's ally, in a difficult position (ThePrint)."
+    ],
+    "sources": [
+      {
+        "title": "Nishad party protests in Lucknow seeking Scheduled Caste status for communities (India Today, 17 December 2026)",
+        "url": "https://www.indiatoday.in/india/video/nishad-party-protests-in-lucknow-demand-scheduled-caste-status-for-communities-ytvd-3063416-2026-12-17"
+      },
+      {
+        "title": "Sanjay Nishad’s party workers clash with UP police amid protest over SC status demand for fishermen (Hindustan Times, 17 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/sanjay-nishad-party-workers-clash-police-protest-sc-status-for-fishermen-bjp-ally-up-elections-2027-101797484080480.html"
+      },
+      {
+        "title": "NISHAD party ends protest after assurance from U.P. government (The Hindu, 18 December 2026)",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-ends-protest-after-assurance-from-up-government/article71828107.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

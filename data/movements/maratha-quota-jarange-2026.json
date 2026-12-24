@@ -1,0 +1,50 @@
+{
+  "id": "maratha-quota-jarange-2026",
+  "name": "Manoj Jarange's hunger strike for Maratha reservation",
+  "short_name": "Maratha quota hunger strike",
+  "keywords": [
+    "Jarange",
+    "Maratha quota",
+    "Kunbi certificates"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Maharashtra"
+  ],
+  "places": "Patoda, Beed district",
+  "locations": [
+    {
+      "name": "Beed",
+      "lat": 18.9894,
+      "lon": 75.7601
+    }
+  ],
+  "started": "2026-12-19",
+  "about": "Maratha quota activist Manoj Jarange-Patil began an indefinite hunger strike in Patoda in Beed district on 19 December 2026, saying the Maharashtra government had failed to keep its promises, and demanding Kunbi certificates so that Marathas can claim OBC reservation benefits. Minister Radhakrishna Vikhe-Patil urged him to call it off, saying the government was acting on its assurances; Jarange rejected the claim.",
+  "demands": "Kunbi caste certificates for Marathas, so that they can claim OBC reservation; action on the government's earlier promises.",
+  "context": {
+    "question": "Why is Manoj Jarange on hunger strike again?",
+    "short": "Maratha quota activist Manoj Jarange-Patil began an indefinite hunger strike in Beed district on 19 December, saying the government broke its promises on Kunbi certificates for Marathas.",
+    "explainer": [
+      "Manoj Jarange-Patil resumed his hunger strike in Patoda, Beed, on 19 December, demanding Kunbi certificates for Marathas to claim OBC reservation benefits and accusing the government of failing to keep its promises. Minister Radhakrishna Vikhe-Patil appealed to him to stop, and Jarange rejected his claim that the assurances were being acted on (The Hindu, Hindustan Times)."
+    ],
+    "impact": [
+      "Kunbi certificates would let Marathas claim reservation in the OBC category (Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Jarange launches indefinite hunger strike in Beed over Maratha quota demands (The Hindu, 19 December 2026)",
+        "url": "https://www.thehindu.com/news/national/maharashtra/jarange-launches-indefinite-hunger-strike-in-beed-over-maratha-quota-demands/article71834294.ece"
+      },
+      {
+        "title": "Maratha quota activist Jarange-Patil resumes hunger strike, says Maharashtra govt failed to keep promises (Hindustan Times, 19 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/maratha-quota-activist-jarange-patil-resumes-hunger-strike-says-maharashtra-govt-failed-to-keep-promises-101797654339872.html"
+      },
+      {
+        "title": "Jarange rejects Maharashtra Minister's claims, says Maratha quota demands remain unfulfilled (The Hindu, 20 December 2026)",
+        "url": "https://www.thehindu.com/news/national/maharashtra/jarange-rejects-maharashtra-ministers-claims-says-maratha-quota-demands-remain-unfulfilled/article71837898.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

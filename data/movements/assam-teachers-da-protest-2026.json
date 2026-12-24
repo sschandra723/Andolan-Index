@@ -1,0 +1,52 @@
+{
+  "id": "assam-teachers-da-protest-2026",
+  "name": "Assam teachers' and employees' protests over DA and pensions",
+  "short_name": "Assam teachers' DA protest",
+  "keywords": [
+    "Sadou Asom Sanmilita Shikshak Mancha",
+    "=SASSM",
+    "NPS Employees' Association",
+    "Assam teachers"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Assam"
+  ],
+  "places": "Schools and government offices across Assam",
+  "locations": [
+    {
+      "name": "Dispur, Guwahati",
+      "lat": 26.1433,
+      "lon": 91.7898
+    }
+  ],
+  "started": "2026-12-21",
+  "about": "About 2.5 lakh teachers across Assam held a half-day cease-work on 21 December 2026, called by the Sadou Asom Sanmilita Shikshak Mancha (SASSM), demanding the release of pending dearness allowance in line with the Seventh Pay Commission. The next day more than four lakh teachers and employees joined a one-day pen-down called by the All Assam Govt. NPS Employees' Association, seeking the restoration of the Old Pension Scheme, a pending 3% DA hike and payment of outstanding dues.",
+  "demands": "Release of pending dearness allowance under the Seventh Pay Commission; restoration of the Old Pension Scheme; payment of outstanding dues.",
+  "context": {
+    "question": "Why did Assam's teachers stop work in December?",
+    "short": "About 2.5 lakh teachers in Assam held a half-day cease-work on 21 December over pending DA, and more than four lakh teachers and employees held a pen-down the next day over pensions and DA.",
+    "explainer": [
+      "The Sadou Asom Sanmilita Shikshak Mancha called the half-day cease-work on 21 December after the state government did not respond to its ultimatum. About 2.5 lakh teachers, joined by college teachers' organisations, demanded the release of pending dearness allowance in line with the Seventh Pay Commission (The Sentinel).",
+      "On 22 December a one-day pen-down protest called by the All Assam Govt. NPS Employees' Association, joined by more than four lakh teachers and employees, hit government offices across the state. It sought the restoration of the Old Pension Scheme, the announcement of a pending 3% DA hike and payment of outstanding dues (The Sentinel)."
+    ],
+    "impact": [
+      "Government offices across Assam were hit by the one-day pen-down on 22 December (The Sentinel)."
+    ],
+    "sources": [
+      {
+        "title": "Assam Teachers to Stage Half-Day Protest Over Pending DA on Monday (The Sentinel, 20 December 2026)",
+        "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-teachers-to-stage-half-day-protest-over-pending-da-on-monday"
+      },
+      {
+        "title": "2.5 Lakh Assam Teachers Stage Statewide Half-Day Protest Over Pending DA (The Sentinel, 21 December 2026)",
+        "url": "https://www.sentinelassam.com/breakingnews/25-lakh-assam-teachers-stage-statewide-half-day-protest-over-pending-da"
+      },
+      {
+        "title": "Assam Government Employees Stage Pen-Down Protest Over Pension and DA Demands (The Sentinel, 23 December 2026)",
+        "url": "https://www.sentinelassam.com/cities/guwahati-city/assam-government-employees-stage-pen-down-protest-over-pension-and-da-demands"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

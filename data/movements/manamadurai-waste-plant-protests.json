@@ -1,0 +1,52 @@
+{
+  "id": "manamadurai-waste-plant-protests",
+  "name": "Protests against the medical waste plant at Manamadurai",
+  "short_name": "Manamadurai medical waste plant protests",
+  "keywords": [
+    "Manamadurai",
+    "medical waste plant",
+    "medical waste treatment plant"
+  ],
+  "cause": "Environment",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "places": "Manamadurai SIPCOT estate; Sivaganga Collectorate",
+  "locations": [
+    {
+      "name": "Manamadurai",
+      "lat": 9.6833,
+      "lon": 78.45
+    },
+    {
+      "name": "Sivaganga",
+      "lat": 9.847,
+      "lon": 78.48
+    }
+  ],
+  "started": "2026-12",
+  "about": "Residents of Manamadurai in Tamil Nadu's Sivaganga district have opposed a proposed medical waste treatment plant at the SIPCOT industrial estate since 2024, through shop closures, sieges and sit-ins organised by a coordination committee. This round of protest began when work to supply power to the plant resumed under a court order on 7 December 2026: villagers protested and the work was halted, and on 21 December shops closed across Manamadurai, protesters laid siege to the Sivaganga Collectorate and blocked roads, and police filed cases against 1,006 people.",
+  "demands": "Permanent closure of the proposed medical waste treatment plant; withdrawal of the cases against protesters.",
+  "context": {
+    "question": "Why are Manamadurai's residents protesting against a medical waste plant?",
+    "short": "Manamadurai residents, who have opposed a medical waste plant since 2024, closed shops and besieged the Sivaganga Collectorate on 21 December after work on it resumed; police booked 1,006 people.",
+    "explainer": [
+      "Residents have opposed the plan to set up a medical waste treatment plant at the Manamadurai SIPCOT industrial estate since 2024, and an anti-plant coordination committee has organised repeated shop closures, sieges and sit-ins as work progressed. A temporary ban was placed on the project, but work to supply power resumed on 7 December under a court order; villagers protested and the authorities halted the work (The Hindu).",
+      "On 21 December shops closed across Manamadurai, protesters laid siege to the Sivaganga Collectorate demanding the plant's permanent closure, there was a scuffle outside the Collector's office, and roads were blocked. Police registered cases against 1,006 people, and Manamadurai's TVK MLA, D. Elangovan, urged the district police chief to drop them (The Hindu)."
+    ],
+    "impact": [
+      "Police filed cases against 1,006 people over the protests (The Hindu)."
+    ],
+    "sources": [
+      {
+        "title": "Protest against Manamadurai medical waste plant spirals into clash at Collectorate, and road blockade (The Hindu, 21 December 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/protest-against-manamadurai-medical-waste-plant-spirals-into-clash-at-collectorate-and-road-blockade/article71841862.ece"
+      },
+      {
+        "title": "Manamadurai MLA urges police to drop cases against medical waste plant protesters (The Hindu, 23 December 2026)",
+        "url": "https://www.thehindu.com/news/cities/Madurai/manamadurai-mla-urges-police-to-drop-cases-against-medical-waste-plant-protesters/article71849301.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

@@ -89,13 +89,23 @@ jobs:
         run: python -m andolan archive --limit 15
         continue-on-error: true
       - run: python -m andolan validate
+      - name: Make sure the site still builds
+        run: python -m andolan build --out "$RUNNER_TEMP/site"
       - name: Make sure the review has a description
         run: test -s "$RUNNER_TEMP/summary.md" || python -c "from andolan.ai import pr_summary; print(pr_summary())" > "$RUNNER_TEMP/summary.md"
+      - name: Say what merging the review does
+        run: |
+          {
+            echo "> **Merging this adds these stories to the waiting list. It does not publish them.** They appear on the"
+            echo "> site, and move its \"Latest report\" date, only once they are approved (ask Claude to approve them)."
+            echo
+            cat "$RUNNER_TEMP/summary.md"
+          } > "$RUNNER_TEMP/body.md"
       - uses: peter-evans/create-pull-request@v7
         with:
           branch: bot/inbox
           add-paths: data/
           commit-message: "Add candidate stories with AI drafts"
-          title: "Review new stories"
-          body-path: ${{ runner.temp }}/summary.md
+          title: "Add new stories to the waiting list"
+          body-path: ${{ runner.temp }}/body.md
           delete-branch: true

@@ -424,6 +424,15 @@
     story = null;
   }
 
+  // Pins and cards are placed with the translate property where the browser has it, so their scale animations grow
+  // them in place. Scale on top of a transform scales the position too, which flew the pins in from the map's corner
+  // and past their places as they popped up.
+  var CAN_TRANSLATE = !!(window.CSS && CSS.supports && CSS.supports("translate", "1px 1px"));
+  function moveTo(el, x, y) {
+    if (CAN_TRANSLATE) el.style.translate = x + "px " + y + "px";
+    else el.style.transform = "translate(" + x + "px," + y + "px)";
+  }
+
   // Where a map point sits inside the overlay: the same sum the SVG does for viewBox + xMidYMid meet.
   function toScreen(x, y) {
     var W = story.overlay.offsetWidth, H = story.overlay.offsetHeight, vb = story.vb;
@@ -432,18 +441,19 @@
   }
 
   // Place pins, nudging apart any that would sit on top of each other (several movements share Delhi, Mumbai and Ranchi).
-  // Pin sizes suit the whole map drawn at about 0.7 screen pixels per map unit, as on a laptop. A smaller map shrinks
-  // them in step, down to half size on a phone, and a pin is only ever nudged a short way from its place: a crowd of
-  // pins may overlap a little rather than spread out past the coast, which is what happened on phones.
+  // A pin moves at most its own radius, so it always still covers its true spot: a crowd overlaps instead of spreading
+  // out. (Pushed further, the crowd at Delhi put the biggest pin in Haryana, and on phones whole crowds went past the
+  // coast.) Pin sizes suit the whole map drawn at about 0.7 screen pixels per map unit, as on a laptop; a smaller map
+  // shrinks them in step, down to half size on a phone.
   function layoutPins() {
     var s = story;
     if (!s) return;
     var W = s.overlay.offsetWidth, H = s.overlay.offsetHeight;
     var f = Math.max(0.5, Math.min(1, Math.min(W / MAP.width, H / MAP.height) / 0.7));
-    var reach = NARROW.matches ? 1 : 4; // the furthest a pin may move, in pin radii
-    var pts = PINS.map(function (p) {
+    var pts = PINS.map(function (p, i) {
       var q = toScreen(p.x, p.y), r = Math.max(3, Math.round(p.r * f * 2) / 2);
-      return { x: q[0], y: q[1], x0: q[0], y0: q[1], r: r, cap: r * reach };
+      // the lead story's pin stays exactly on its place and the others make room
+      return { x: q[0], y: q[1], x0: q[0], y0: q[1], r: r, cap: s.pins[i].classList.contains("is-lead") ? 0 : r };
     });
     for (var it = 0; it < 10; it++) {
       for (var i = 0; i < pts.length; i++) {
@@ -451,8 +461,9 @@
           var a = pts[i], b = pts[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy), need = a.r + b.r + 5 * f;
           if (d >= need) continue;
           if (d < 0.01) { dx = Math.cos(j * 2.4); dy = Math.sin(j * 2.4); d = 1; }
-          var push = (need - d) / 2;
-          a.x -= dx / d * push; a.y -= dy / d * push; b.x += dx / d * push; b.y += dy / d * push;
+          // a pin that cannot move (the lead) leaves the whole push to the other one
+          var wa = a.cap ? (b.cap ? 0.5 : 1) : 0, wb = b.cap ? (a.cap ? 0.5 : 1) : 0, push = need - d;
+          a.x -= dx / d * push * wa; a.y -= dy / d * push * wa; b.x += dx / d * push * wb; b.y += dy / d * push * wb;
         }
       }
       pts.forEach(function (q) {
@@ -461,9 +472,11 @@
       });
     }
     s.screen = pts;
+    // where pins overlap, smaller ones sit on top, so none is hidden under a bigger one
     s.pins.forEach(function (el, i) {
       el.style.setProperty("--r", pts[i].r + "px");
-      el.style.transform = "translate(" + pts[i].x + "px," + pts[i].y + "px)";
+      el.style.zIndex = Math.max(1, 30 - Math.round(pts[i].r));
+      moveTo(el, pts[i].x, pts[i].y);
     });
     s.cards.forEach(placeCard);
     placeTags();
@@ -707,7 +720,7 @@
     });
     var b = best.r;
     card.rect = b;
-    card.el.style.transform = "translate(" + b.x + "px," + b.y + "px)";
+    moveTo(card.el, b.x, b.y);
     card.el.style.setProperty("--ox", (p.x < b.x ? 0 : p.x > b.x + cw ? cw : p.x - b.x) + "px");
     var tx = Math.max(b.x, Math.min(b.x + cw, p.x)), ty = Math.max(b.y, Math.min(b.y + ch, p.y));
     var len = Math.hypot(tx - p.x, ty - p.y), ang = Math.atan2(ty - p.y, tx - p.x) * 180 / Math.PI;

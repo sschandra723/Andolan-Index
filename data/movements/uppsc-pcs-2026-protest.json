@@ -1,0 +1,53 @@
+{
+  "id": "uppsc-pcs-2026-protest",
+  "name": "UPPSC aspirants' protest over the PCS-2026 preliminary exam",
+  "short_name": "UPPSC PCS-2026 protest",
+  "keywords": [
+    "UPPSC",
+    "PCS-2026",
+    "PCS 2026",
+    "Provincial Civil Service"
+  ],
+  "cause": "Exams",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "places": "UPPSC headquarters, Prayagraj",
+  "locations": [
+    {
+      "name": "UPPSC, Prayagraj",
+      "lat": 25.449,
+      "lon": 81.846
+    }
+  ],
+  "started": "2026-12-01",
+  "ended": "2026-12-06",
+  "about": "Aspirants protested outside the Uttar Pradesh Public Service Commission's headquarters in Prayagraj from 1 December 2026, demanding that the 6 December PCS-2026 preliminary exam be postponed until the reservation rules were clarified; one went on hunger strike, and police imposed prohibitory orders. The Allahabad High Court refused to stay the exam, the aspirants paused their protest on 5 December, and the exam went ahead with a decade-low turnout of 37.33%.",
+  "demands": "Postpone the PCS-2026 preliminary exam until the reservation rules are clarified.",
+  "context": {
+    "question": "Why did UPPSC aspirants want the PCS-2026 exam postponed?",
+    "short": "Aspirants protested in Prayagraj from 1 December demanding that the PCS-2026 prelims be postponed until the reservation rules were clear. The High Court refused, and the 6 December exam saw a decade-low 37% turnout.",
+    "explainer": [
+      "Aspirants protested outside the UPPSC headquarters in Prayagraj from 1 December, demanding that the PCS-2026 preliminary exam on 6 December be put off until there was clarity on reservation rules. One aspirant went on hunger strike, and police imposed prohibitory orders (ThePrint, Hindustan Times, News9Live).",
+      "Former PCS officer Alankar Agnihotri and folk singer Neha Singh Rathore joined the protest, NSUI president Vinod Jakhar was detained at Prayagraj airport on his way to it, and Rahul Gandhi met aspirants. The Allahabad High Court refused to stay the exam on 4 December, and the aspirants paused their protest the next day (ThePrint, Hindustan Times, The Hindu, Greater Kashmir)."
+    ],
+    "impact": [
+      "Only 3.28 lakh of 8.79 lakh registered candidates sat the exam, a turnout of 37.33% (Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Ex-officer joins as PCS aspirants’ stir enters third day in Prayagraj; police clamp prohibitory orders (ThePrint, 3 December 2026)",
+        "url": "https://theprint.in/india/ex-officer-joins-as-pcs-aspirants-stir-enters-third-day-in-prayagraj-police-clamp-prohibitory-orders/3117174/"
+      },
+      {
+        "title": "Allahabad HC refuses to stay UPPSC's PCS-2026 preliminary exam (The Hindu, 4 December 2026)",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-hc-refuses-to-stay-uppscs-pcs-2026-preliminary-exam/article71776051.ece"
+      },
+      {
+        "title": "63% candidates skip UP PCS-2026 prelims; attendance lowest in a decade (Hindustan Times, 6 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/63-candidates-skip-up-pcs-2026-prelims-attendance-lowest-in-a-decade-101796570502356.html"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

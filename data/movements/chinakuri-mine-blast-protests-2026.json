@@ -1,0 +1,52 @@
+{
+  "id": "chinakuri-mine-blast-protests-2026",
+  "name": "Families' protests after the Chinakuri coal mine blast",
+  "short_name": "Chinakuri mine blast protests",
+  "keywords": [
+    "Chinakuri",
+    "mine blast",
+    "Asansol mine"
+  ],
+  "cause": "Labour",
+  "states": [
+    "West Bengal"
+  ],
+  "places": "Chinakuri No. 3 colliery, near Asansol",
+  "locations": [
+    {
+      "name": "Asansol",
+      "lat": 23.6739,
+      "lon": 86.9524
+    }
+  ],
+  "started": "2026-12-14",
+  "about": "An explosion on 13 December 2026 at the Chinakuri No. 3 coal mine near Asansol in West Bengal trapped more than 50 miners; by 21 December rescuers had located 42 bodies underground. Families of the trapped workers protested at the site over alleged safety lapses and the slow rescue, clashing with police and confronting senior officers, and Left trade unions marched in protest. Congress leader Adhir Ranjan Chowdhury staged a sit-in when police stopped him from visiting the mine.",
+  "demands": "Faster rescue and information about the trapped workers; accountability for safety lapses at the mine.",
+  "context": {
+    "question": "Why are miners' families protesting at Chinakuri?",
+    "short": "After an explosion trapped more than 50 miners at the Chinakuri No. 3 coal mine near Asansol on 13 December, families protested at the site over alleged safety lapses and the slow rescue, clashing with police.",
+    "explainer": [
+      "The explosion on 13 December left at least 51 miners trapped in the Chinakuri No. 3 coal mine. Their families protested over alleged safety lapses; bricks were thrown and police used lathis, and relatives of workers still missing confronted a senior officer (Hindustan Times, India Today).",
+      "Left trade unions including CITU and AITUC marched in protest, and Adhir Ranjan Chowdhury staged a sit-in after police stopped him from visiting the mine. Families clashed with police again on 21 December, demanding information and access to the rescue site; by then rescuers had recovered 36 of the 42 bodies located underground (The Hindu, Times of India, Hindustan Times, Nagaland Post).",
+      "Leader of Opposition Rahul Gandhi was stopped from visiting the mine on 23 December, and opposition MPs disrupted the Lok Sabha over it the next day (The Hindu, The Shillong Times)."
+    ],
+    "impact": [
+      "By 21 December rescuers had recovered 36 of the 42 bodies located underground, and 20 workers were still feared trapped (Nagaland Post, Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Bengal mine blast: Anguish turns to anger as families protest alleged safety lapses at colliery (Hindustan Times, 14 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/others/bengal-mine-blast-anguish-turns-to-anger-as-families-protest-alleged-safety-lapses-at-colliery-101797231136116.html"
+      },
+      {
+        "title": "Bricks hurled, cops resort to lathicharge as trapped Bengal miners’ families clash with personnel (Hindustan Times, 14 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/tension-outside-bengal-coal-mine-as-families-of-trapped-miners-and-police-clash-101797236260079.html"
+      },
+      {
+        "title": "Chinakuri mine protest: Families of missing workers clash with police, demand access to rescue site (Hindustan Times, 21 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/others/chinakuri-mine-protest-families-of-missing-workers-clash-with-police-demand-access-to-rescue-site-101797834366256.html"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

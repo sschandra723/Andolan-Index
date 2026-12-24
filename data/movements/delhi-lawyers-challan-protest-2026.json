@@ -1,0 +1,52 @@
+{
+  "id": "delhi-lawyers-challan-protest-2026",
+  "name": "Delhi lawyers' protest against the new traffic challan system",
+  "short_name": "Delhi lawyers' challan protest",
+  "keywords": [
+    "traffic challan",
+    "challan system",
+    "Karkardooma"
+  ],
+  "cause": "Rights",
+  "states": [
+    "Delhi"
+  ],
+  "places": "Karkardooma court complex, east Delhi",
+  "locations": [
+    {
+      "name": "Karkardooma Court, Delhi",
+      "lat": 28.6516,
+      "lon": 77.302
+    }
+  ],
+  "started": "2026-12-11",
+  "about": "Lawyers in Delhi protested in December 2026 against a new mechanism for traffic challans under the amended Central Motor Vehicles Rules, under which contested challans go through an online portal to an authority named by the state government, and half the challan must be deposited first. They demanded that contested challans be decided by regular courts again. After protests at the Karkardooma court complex, the Delhi government halted the new system.",
+  "demands": "Return the adjudication of contested traffic challans to regular courts; drop the requirement to deposit 50% of a challan before contesting it.",
+  "context": {
+    "question": "Why did Delhi's lawyers protest against the new challan system?",
+    "short": "Delhi's lawyers protested at the Karkardooma courts against a system that moves contested traffic challans from courts to authorities named by the government, and the Delhi government halted it.",
+    "explainer": [
+      "Under the amended Central Motor Vehicles Rules, a person issued a challan must either pay it or contest it through a portal before an authority specified by the state government. Lawyers protested at the Karkardooma court complex in east Delhi on 11 December, demanding that contested challans be decided by regular courts (Hindustan Times, The Hindu).",
+      "Lawyers from Delhi's district courts protested again near Karkardooma on 19 December against the delegation of judicial powers to administrative authorities and the requirement to deposit 50% of a challan before contesting it, which they said makes access to justice harder for poorer people. The Delhi government decided to halt the new system after meeting the advocates (Hindustan Times, The Hindu, India News Network).",
+      "In a confrontation between lawyers and police near a Delhi court over the new rules, an official was injured (NDTV)."
+    ],
+    "impact": [
+      "The Delhi government halted the new traffic challan system after the protests (The Hindu, India News Network)."
+    ],
+    "sources": [
+      {
+        "title": "Lawyers protest at Delhi's Karkardooma court against new traffic challan mechanism (Hindustan Times, 11 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/delhi-news/lawyers-protest-at-delhi-s-karkardooma-court-against-new-traffic-challan-mechanism-101796984994289.html"
+      },
+      {
+        "title": "Delhi lawyers protest new traffic challan mechanism near Karkardooma court (Hindustan Times, 19 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/delhi-lawyers-protest-new-traffic-challan-mechanism-near-karkardooma-court-101797671683636.html"
+      },
+      {
+        "title": "Delhi government halts new traffic challan system implementation after meeting advocates (The Hindu, 19 December 2026)",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhi-government-halts-new-traffic-challan-system-implementation-after-meeting-advocates/article71834191.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

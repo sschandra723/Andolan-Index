@@ -1,0 +1,56 @@
+{
+  "id": "nagaland-ctan-recruitment-protest-2026",
+  "name": "Combined Technical Association of Nagaland's protest over recruitment rules",
+  "short_name": "CTAN recruitment protest",
+  "keywords": [
+    "Combined Technical Association of Nagaland",
+    "=CTAN",
+    "Nagaland Staff Selection Board",
+    "=NSSB"
+  ],
+  "cause": "Exams",
+  "states": [
+    "Nagaland"
+  ],
+  "places": "Nagaland Civil Secretariat, Kohima",
+  "locations": [
+    {
+      "name": "Kohima",
+      "lat": 25.6751,
+      "lon": 94.1086
+    }
+  ],
+  "started": "2026-12-03",
+  "about": "The Combined Technical Association of Nagaland (CTAN) has pressed the state government on three demands about recruitment procedures and the functioning of the Nagaland Staff Selection Board. After its ultimatum expired on 26 November, it deferred a protest at the Civil Secretariat in Kohima because of the President's visit, then resumed it on 3 December despite prohibitory orders; after talks with the district administration, it suspended the protest until the orders lapsed on 10 December.",
+  "demands": "Three demands on recruitment procedures and the functioning of the Nagaland Staff Selection Board, including the deletion of several provisions of a 2026 office memorandum on recruitment.",
+  "context": {
+    "question": "What does Nagaland's technical association want?",
+    "short": "The Combined Technical Association of Nagaland protested at the Civil Secretariat in Kohima on 3 December over recruitment rules and the Staff Selection Board, defying prohibitory orders, then deferred its agitation.",
+    "explainer": [
+      "CTAN gave the state government a final ultimatum in mid-November on three demands concerning recruitment procedures and the Nagaland Staff Selection Board, one of them the deletion of several provisions of a 2026 office memorandum, with 26 November as the deadline (Nagaland Post, Morung Express).",
+      "Its protest at the Nagaland Civil Secretariat in Kohima, set for 30 November, was deferred because of President Droupadi Murmu's visit. When it resumed on 3 December, despite prohibitory orders under Section 163 of the BNSS in force in Kohima district until 10 December, the administration asked the protesters to disperse, and after talks CTAN deferred its agitation until the orders lapsed (Nagaland Post, The Sentinel)."
+    ],
+    "impact": [
+      "Prohibitory orders banned protests across Kohima district from 27 November to 10 December (Nagaland Post)."
+    ],
+    "sources": [
+      {
+        "title": "CTAN gives govt final ultimatum, sets November 26 deadline (Nagaland Post, 17 November 2026)",
+        "url": "https://nagalandpost.com/ctan-gives-govt-final-ultimatum-sets-november-26-deadline/"
+      },
+      {
+        "title": "Protest ban enforcedas CTAN resumes stir (Nagaland Post, 4 December 2026)",
+        "url": "https://nagalandpost.com/protest-ban-enforcedas-ctan-resumes-stir/"
+      },
+      {
+        "title": "CTAN Suspends Nagaland Protest, Defers Agitation Until December 10 (The Sentinel, 4 December 2026)",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/ctan-suspends-nagaland-protest-defers-agitation-until-december-10"
+      },
+      {
+        "title": "NSSB Issue: CTAN submits final ultimatum to government (Morung Express)",
+        "url": "https://www.morungexpress.com/nssb-issue-ctan-submits-final-ultimatum-to-government"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

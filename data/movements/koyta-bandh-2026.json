@@ -1,0 +1,62 @@
+{
+  "id": "koyta-bandh-2026",
+  "name": "Sugarcane cutters' 'Koyta Bandh' strike for higher wages",
+  "short_name": "Koyta Bandh",
+  "aliases": [
+    "Koyta Bandh"
+  ],
+  "keywords": [
+    "cane cutters",
+    "sugarcane cutters",
+    "sugarcane-cutting workers",
+    "harvester gangs"
+  ],
+  "cause": "Labour",
+  "states": [
+    "Maharashtra",
+    "Karnataka"
+  ],
+  "places": "Sugar mills in Maharashtra; Raibag, Belagavi district",
+  "locations": [
+    {
+      "name": "Baramati",
+      "lat": 18.1517,
+      "lon": 74.577
+    },
+    {
+      "name": "Raibag",
+      "lat": 16.4916,
+      "lon": 74.7797
+    }
+  ],
+  "started": "2026-12",
+  "about": "Sugarcane-cutting workers in Maharashtra stepped up a 'Koyta Bandh' (sickle strike) in December 2026, halting harvesting at 25 sugar mills, to demand a ₹100-a-tonne rise in cutting rates, higher commissions for labour contractors (mukadams) and basic facilities. The protest turned violent at the Malegaon cooperative sugar factory in Baramati taluka on 21 December, injuring two policemen, and harvester gangs, mostly from Beed, also struck work in Karnataka's Belagavi district.",
+  "demands": "A ₹100-a-tonne increase in sugarcane-cutting rates; higher commissions for mukadams; basic facilities for cane cutters; in Belagavi, higher wages and fodder and water for their cattle.",
+  "context": {
+    "question": "What is the Koyta Bandh?",
+    "short": "Sugarcane cutters halted harvesting at 25 Maharashtra mills in a 'Koyta Bandh' strike for a ₹100-a-tonne rise in cutting rates; a protest turned violent near Baramati, and harvester gangs struck in Belagavi too.",
+    "explainer": [
+      "Cane cutters intensified their 'Koyta Bandh' agitation in late December, bringing harvesting at 25 sugar mills across Maharashtra to a halt over two days. They want a ₹100-a-tonne increase in cutting rates, higher commissions for mukadams (labour contractors) and basic facilities (ChiniMandi, Hindustan Times).",
+      "Workers disrupted operations at several factories, including in Satara and Kolhapur, and alleged that mill staff and police assaulted them at the Dutta factory in Shirol. On 21 December the protest turned violent at the Malegaon cooperative sugar factory in Baramati taluka, where two policemen and several factory employees were injured (ChiniMandi, Hindustan Times).",
+      "In Karnataka, members of the Ustode Kamgar Sangha, an association of harvester workers mostly from Beed, went on strike in Raibag, Belagavi district, for higher wages and fodder and water for their cattle, with the support of the Karnataka Rajya Raitha Sangha and Hasiru Sene (The Hindu)."
+    ],
+    "impact": [
+      "Harvesting stopped at 25 sugar mills in Maharashtra (ChiniMandi)."
+    ],
+    "sources": [
+      {
+        "title": "Maharashtra cane harvesting halted at 25 mills amid ‘Koyta Bandh’ agitation (ChiniMandi, 22 December 2026)",
+        "url": "https://www.chinimandi.com/maharashtra-cane-harvesting-halted-at-25-mills-amid-koyta-bandh-agitation/"
+      },
+      {
+        "title": "Cane workers’ stir turns violent at Malegaon factory; two cops hurt (Hindustan Times, 22 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/pune-news/cane-workers-stir-turns-violent-at-malegaon-factory-two-cops-hurt-101797881479797.html"
+      },
+      {
+        "title": "Sugarcane harvester gangs go on strike demanding higher wages (The Hindu, 21 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/sugarcane-harvester-gangs-go-on-strike-demanding-higher-wages/article71841238.ece"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

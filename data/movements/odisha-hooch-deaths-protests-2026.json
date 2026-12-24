@@ -1,0 +1,59 @@
+{
+  "id": "odisha-hooch-deaths-protests-2026",
+  "name": "Protests over the Balasore hooch deaths in Odisha",
+  "short_name": "Odisha hooch deaths protests",
+  "keywords": [
+    "hooch",
+    "spurious liquor",
+    "Simulia",
+    "Prithviraj Harichandan",
+    "Prithiviraj Harichandan"
+  ],
+  "cause": "Other",
+  "states": [
+    "Odisha"
+  ],
+  "places": "Balasore district and across Odisha",
+  "locations": [
+    {
+      "name": "Balasore",
+      "lat": 21.4942,
+      "lon": 86.9317
+    },
+    {
+      "name": "Bhubaneswar",
+      "lat": 20.2961,
+      "lon": 85.8245
+    }
+  ],
+  "started": "2026-12-07",
+  "about": "Forty-two people died in December 2026 after drinking poisonous liquor in the Simulia area of Odisha's Balasore district. The opposition Biju Janata Dal called a 12-hour bandh in Balasore on 7 December, the Congress-led INDIA bloc protested across the state on 8 December, and roads were blocked and tyres burnt during the BJD's eight-hour statewide bandh on 9 December. The opposition demanded the resignation of Excise Minister Prithviraj Harichandan, and the Congress sought ₹50 lakh compensation for the families of the dead.",
+  "demands": "Resignation of Excise Minister Prithviraj Harichandan; ₹50 lakh compensation for the families of the dead.",
+  "context": {
+    "question": "Why did Odisha's opposition call bandhs over the hooch deaths?",
+    "short": "After 42 people died from poisonous liquor in Balasore district, the BJD and the Congress-led INDIA bloc held bandhs and protests on 7–9 December, demanding the excise minister's resignation.",
+    "explainer": [
+      "The toll from poisonous liquor in the Simulia area of Balasore district rose to 42 on 7 December, when a 12-hour bandh called by the opposition Biju Janata Dal disrupted normal life in Balasore (Hindustan Times).",
+      "The Congress-led INDIA bloc protested across the state on 8 December, demanding ₹50 lakh compensation for the families of the dead and the resignation of Excise Minister Prithviraj Harichandan, and Rahul Gandhi questioned the government's accountability (Odisha TV, The Hindu).",
+      "The BJD, led by former chief minister Naveen Patnaik, called an eight-hour statewide bandh on 9 December, during which roads were blocked and tyres burnt, and demanded the excise minister's resignation (Hindustan Times)."
+    ],
+    "impact": [
+      "Forty-two people died after drinking the poisonous liquor (Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "Odisha hooch tragedy: Toll mounts to 42, bandh underway in Balasore (Hindustan Times, 7 December 2026)",
+        "url": "https://www.hindustantimes.com/cities/others/odisha-hooch-tragedy-toll-mounts-to-42-bandh-underway-in-balasore-101796622527959.html"
+      },
+      {
+        "title": "Odisha hooch tragedy: INDIA bloc stages statewide protests, Rahul Gandhi questions govt accountability (Odisha TV, 8 December 2026)",
+        "url": "https://odishatv.in/odisha/odisha-hooch-tragedy-india-bloc-stages-statewide-protests-rahul-gandhi-questions-govt-accountability-12877218"
+      },
+      {
+        "title": "Roads blocked, tyres burnt: Odisha observes bandh called by BJD over 42 hooch deaths; party makes ‘non-negotiable’ demands (Hindustan Times, 9 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/trains-roads-blocked-tyres-burnt-odisha-observes-bandh-over-42-hooch-deaths-bjd-makes-non-negotiable-demands-101796785306853.html"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

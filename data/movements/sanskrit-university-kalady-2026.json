@@ -22,15 +22,16 @@
     }
   ],
   "started": "2026-11",
-  "about": "Students at the Sree Sankaracharya University of Sanskrit in Kalady, led by suspended SFI activists, protested against the suspension of 16 students in a row over a complaint that SFI activists had staged a 'mock funeral' of Vice-Chancellor Ciza Thomas, and against the university's demand for an apology. The CPI(M) and Opposition Leader Pinarayi Vijayan backed them, alleging a conspiracy by former Governor Rajendra Arlekar and the Vice-Chancellor. The Kerala High Court quashed the suspensions in November.",
+  "about": "Students at the Sree Sankaracharya University of Sanskrit in Kalady, led by suspended SFI activists, protested against the suspension of 16 students in a row over a complaint that SFI activists had staged a 'mock funeral' of Vice-Chancellor Ciza Thomas, and against the university's demand for an apology. The CPI(M) and Opposition Leader Pinarayi Vijayan backed them, alleging a conspiracy by former Governor Rajendra Arlekar and the Vice-Chancellor. A single judge of the Kerala High Court quashed the suspensions in November, but a Division Bench upheld them in early December, and the students said they would go to the Supreme Court.",
   "demands": "Revoke the suspension of the 16 students and let them write their exams; drop the demand for an apology.",
   "context": {
     "question": "Why are students protesting at the Sanskrit university in Kalady?",
-    "short": "Students at the Sree Sankaracharya University of Sanskrit protested the suspension of 16 SFI activists in a row over an alleged 'mock funeral' of the Vice-Chancellor. The Kerala High Court quashed the suspensions in November.",
+    "short": "Students at the Sree Sankaracharya University of Sanskrit protested the suspension of 16 SFI activists in a row over an alleged 'mock funeral' of the Vice-Chancellor. The High Court quashed the suspensions in November, but a Division Bench upheld them in December.",
     "explainer": [
       "Sixteen students of the Sree Sankaracharya University of Sanskrit at Kalady were suspended in a row over a complaint that SFI activists had staged a 'mock funeral' of Vice-Chancellor Ciza Thomas. The suspended students held a relay fast on the main campus, and the university demanded an apology from them (The Hindu).",
       "CPI(M) state secretary M.V. Govindan backed the agitation, and Opposition Leader Pinarayi Vijayan visited the students, alleging that former Governor Rajendra Arlekar and the Vice-Chancellor had conspired over a false complaint. The Kerala High Court asked the university why it persisted with the apology demand, and later quashed the suspensions (The Hindu, ThePrint).",
-      "In late November a roadside shop owned by the father of a student active in the protest was allegedly set on fire by unidentified people (The Hindu)."
+      "In late November a roadside shop owned by the father of a student active in the protest was allegedly set on fire by unidentified people (The Hindu).",
+      "In early December a Division Bench of the High Court backed the suspensions, and the suspended SFI activists said they would approach the Supreme Court. Higher Education Minister Roji M. John said the government was ready to step in to resolve the protest (NDTV, The Hindu)."
     ],
     "impact": [
       "The High Court's order quashed the suspension of 16 students (The Hindu)."
@@ -51,8 +52,12 @@
       {
         "title": "Shop owned by father of student protester at Keralam’s Sanskrit university gutted (The Hindu, 29 November 2026)",
         "url": "https://www.thehindu.com/news/national/kerala/shop-owned-by-father-of-student-protester-at-keralams-kalady-university-gutted/article71757298.ece"
+      },
+      {
+        "title": "Suspended SFI activists at Sanskrit varsity to approach Supreme Court against Division Bench ruling (The Hindu, 3 December 2026)",
+        "url": "https://www.thehindu.com/news/national/kerala/suspended-sfi-activists-at-sanskrit-varsity-to-approach-supreme-court-against-division-bench-ruling/article71772908.ece"
       }
     ],
-    "updated": "2026-12-03"
+    "updated": "2026-12-24"
   }
 }

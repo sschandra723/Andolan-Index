@@ -1,0 +1,51 @@
+{
+  "id": "jammu-nlu-protest-2026",
+  "name": "BJP's protest over the National Law University campus in Jammu",
+  "short_name": "Jammu NLU protest",
+  "keywords": [
+    "National Law University",
+    "=NLU",
+    "Budgam"
+  ],
+  "cause": "Other",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "places": "Civil Secretariat, Jammu",
+  "locations": [
+    {
+      "name": "Civil Secretariat, Jammu",
+      "lat": 32.7266,
+      "lon": 74.857
+    }
+  ],
+  "started": "2026-12-07",
+  "about": "The Jammu and Kashmir government notified a National Law University on 28 November 2026, with its headquarters and main campus in Budgam in Kashmir and a satellite campus in Jammu. BJP legislators staged a dharna outside the Civil Secretariat in Jammu on 7 December, demanding a separate NLU for Jammu, and Leader of Opposition Sunil Sharma said the party would keep fighting until Jammu got its own. Chief Minister Omar Abdullah questioned the protests and promised parity for the Jammu campus.",
+  "demands": "A separate, full-fledged National Law University for Jammu.",
+  "context": {
+    "question": "Why did the BJP protest over the National Law University in Jammu?",
+    "short": "BJP legislators staged a dharna in Jammu on 7 December against the decision to put the National Law University's main campus in Budgam, demanding a separate NLU for Jammu.",
+    "explainer": [
+      "The Jammu and Kashmir government notified the establishment of a National Law University on 28 November, with its headquarters and main campus in Budgam district and a satellite campus in Jammu. J&K BJP president Sat Sharma called it a grave injustice to the students and people of Jammu (Kashmir Vision, Greater Kashmir).",
+      "BJP legislators staged a dharna outside the Civil Secretariat in Jammu on 7 December, demanding a separate NLU for the region, and Leader of Opposition Sunil Sharma said the party would keep up the fight until Jammu got its own. Chief Minister Omar Abdullah questioned the protests and said the Jammu campus would have parity (Greater Kashmir, Hindustan Times)."
+    ],
+    "impact": [
+      "The Chief Minister has promised parity for the Jammu campus (Hindustan Times)."
+    ],
+    "sources": [
+      {
+        "title": "BJP stages peaceful protest outside Civil Secretariat in Jammu over NLU issue (Greater Kashmir, 7 December 2026)",
+        "url": "https://www.greaterkashmir.com/jammu/bjp-stages-peaceful-protest-outside-civil-secretariat-in-jammu-over-nlu-issue-12872827"
+      },
+      {
+        "title": "BJP holds dharna outside secretariat in Jammu demanding separate NLU (Kashmir Vision, 6 December 2026)",
+        "url": "https://kashmirvision.in/2026/12/07/bjp-holds-dharna-outside-secretariat-in-jammu-demanding-separate-nlu/"
+      },
+      {
+        "title": "Omar Abdullah questions protests over NLU, assures parity at Jammu campus (Hindustan Times, 9 December 2026)",
+        "url": "https://www.hindustantimes.com/india-news/omar-abdullah-questions-protests-over-nlu-assures-parity-at-jammu-campus-101796827565269.html"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

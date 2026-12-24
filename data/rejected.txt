@@ -276,3 +276,313 @@ https://www.thehindu.com/news/national/kerala/political-activities-restricted-in
 https://nenow.in/north-east-news/nagaland/nagaland-protests-rallies-banned-in-kohima-until-december-10.html   # About a ban on protests, not a protest
 https://nagalandpost.com/cp-dimapur-bans-protests-rallies-till-dec-11/   # About a ban on protests, not a protest
 https://nagalandpost.com/security-curbs-imposed-ahead-of-presidents-visit/   # About a ban on protests, not a protest
+https://timesofindia.indiatimes.com/india/he-is-dividing-muslims-farooq-abdullah-targets-owaisi-over-delimitation-vote/articleshow/136412973.cms   # Not a protest story
+https://www.greaterkashmir.com/politics/er-rashids-vote-ruhullahs-resignation-cm-omar-goes-on-the-offensive-12869981   # Not a protest story
+https://www.hindustantimes.com/india-news/dmk-must-explain-its-u-turn-congress-mp-karti-chidambaram-questions-former-allys-shift-on-delimitation-stance-101796284072948.html   # Not a protest story
+https://www.indianewsnetwork.com/en/india-gazette-report-political-reactions-delimitation-bill-protests-20261205   # An aggregator's roundup of political reactions
+https://nagalandpost.com/fir-against-neha-bora-over-anti-sir-protest-at-delhis-mandi-house/   # Same PTI report as 1c97b5a3bd
+https://www.indiatvnews.com/entertainment/news/imran-khan-leave-india-case-bombay-hc-seeks-maharashtra-government-s-report-on-protest-fir-2026-12-07-1061304   # Same news as 2962946b87
+https://news.abplive.com/entertainment/celebrities/imran-khan-gets-interim-relief-from-leave-india-notice-bombay-hc-to-hear-case-on-jan-4-1879226   # Same news as 2962946b87
+https://www.freepressjournal.in/entertainment/imran-khan-submits-apology-to-bombay-high-court-over-leave-india-notice   # Same news as 2962946b87
+https://www.hindustantimes.com/cities/mumbai-news/hc-extends-protection-to-imran-khan-against-leave-india-notice-next-hearing-on-january-4-101796671023787.html   # Same Hindustan Times coverage as 2962946b87
+https://indianexpress.com/article/entertainment/bollywood/imran-khans-cryptic-post-after-he-was-asked-to-leave-india-i-took-that-feeling-made-something-10991550/   # Not a protest story
+https://www.indiatvnews.com/uttar-pradesh/akhilesh-yadav-puts-forward-three-demands-over-up-voter-lists-warns-of-statewide-agitation-2026-12-10-1061495   # Same news as b1c20005f7
+https://www.hindustantimes.com/india-news/police-summon-cjp-s-abhijeet-dipke-for-questioning-tomorrow-over-shivaji-park-protest-101797328348115.html   # Same Hindustan Times coverage as 058224213b
+https://www.hindustantimes.com/india-news/cjp-founder-abhijeet-dipke-to-appear-before-mumbai-police-today-over-shivaji-park-protest-101797377248480.html   # Same Hindustan Times coverage as 058224213b
+https://www.hindustantimes.com/cities/delhi-news/dda-yet-to-demarcate-protest-site-at-delhis-cbd-ground-two-months-after-centres-approval-101796868693439.html   # Same Hindustan Times story as 2ec85197a7
+https://www.thedailyjagran.com/india/news/delhi-police-sop-for-ramlila-maidan-protests-10-day-notice-one-day-cap-10-am-5-pm-slot-10340529   # Same news as 7983791384
+https://www.outlookindia.com/national/delhi-protest-rules-ramlila-maidan-jantar-mantar-restrictions   # Same news as 7983791384
+https://scroll.in/article/1097623/uttar-pradesh-added-12-lakh-voters-in-six-weeks-most-were-gen-z-shows-ec-data   # Not a protest story
+https://www.thehindu.com/news/national/maharashtra/cjps-abhijeet-dipke-appears-before-mumbai-police-for-questioning-over-october-2-protest/article71821205.ece   # Not a protest story
+https://www.indiatoday.in/india/story/maharashtra-farmers-abhijeet-dipke-rs-50000-aid-crop-insurance-loan-waiver-cjp-hingoli-ptag-3049933-2026-11-30   # A warning of agitation, not a protest
+https://www.tribuneindia.com/news/india/centre-amends-rules-bars-foreigners-from-anti-india-protests   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.outlookindia.com/national/india-new-immigration-rules-foreigners-oci-protests   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://timesofindia.indiatimes.com/india/centre-bars-foreigners-oci-cardholders-from-protests-under-sweeping-new-immigration-rules/articleshow/136928137.cms   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.hindustantimes.com/india-news/foreigners-oci-cardholders-barred-from-participating-in-protests-as-centre-tweaks-immigration-rules-101797873706306.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.oneindia.com/india/foreigners-face-protest-ban-in-india-rs-50-000-fine-for-employing-or-housing-illegal-migrants-8296223.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.indiatvnews.com/news/india/foreigners-oci-cardholders-barred-from-participating-in-protests-as-govt-amends-immigration-rules-latest-updates-2026-12-21-1062495   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.indiatoday.in/india/story/foreigners-oci-cardholders-barred-from-protests-strikes-as-govt-amends-immigration-rules-3066251-2026-12-21   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.news18.com/india/foreigners-cant-join-protests-in-india-mha-issues-gazette-notification-after-imran-khan-row-ws-l-10477549.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.wionews.com/india-news/india-bars-foreigners-and-oci-holders-from-anti-government-protests-in-new-immigration-laws-1797875893422   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.tbsnews.net/world/south-asia/india-bars-hiring-housing-illegal-migrants-restricts-foreigners-participation   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://kashmirobserver.net/2026/12/21/protest-ban-tightened-foreigners-oci-holders-face-new-curbs/   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.business-standard.com/india-news/can-foreigners-and-oci-cardholders-protest-in-india-what-the-law-says-126122200900_1.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.business-standard.com/video-gallery/politics/can-joining-a-protest-get-you-asked-to-leave-india-new-rules-for-foreigners-oci-holders-explained-179616.htm   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.indiatoday.in/india/video/central-government-bars-oci-and-foreigners-from-protests-and-strikes-ytvd-3066948-2026-12-22   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.indiatoday.in/india/video/central-government-tightens-rules-on-foreign-nationals-and-oci-in-protests-ytvd-3066386-2026-12-22   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://indianexpress.com/article/india/centre-bars-foreigners-from-joining-protests-agitating-against-state-oci-card-holders-face-restrictions-too-11015721/   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.ndtv.com/india-news/immigration-rules-amended-foreigners-banned-from-protesting-against-government-its-projects-12495968   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?amp%3Bat_campaign=rss   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.hirunews.lk/goldfmnews/508894/india-bars-foreigners-and-oci-cardholders-from-joining-anti-government-protests   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.livemint.com/news/india/india-bars-foreigners-oci-cardholders-from-joining-protests-and-strikes-against-govt-what-new-immigration-rules-say-11797952322745.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://scroll.in/latest/1097901/india-bars-foreigners-oci-cardholders-from-protesting-against-government   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.firstpost.com/explainers/india-bars-foreigners-oci-cardholders-from-protests-what-the-new-immigration-rules-say-14068267.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.outlookindia.com/national/india-immigration-rules-2026-foreigners-protests-deportation-oci-cardholders-mha-imran-khan   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.business-standard.com/immigration/new-immigration-rules-oci-cardholders-cannot-join-protests-in-india-126122200252_1.html   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.thenewsminute.com/news/foreigners-oci-cardholders-face-entry-stay-restrictions-for-joining-protests-in-india   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://english.mathrubhumi.com/news/india/oci-cardholders-protest-india-new-immigration-rules-2026-e4ounktt   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://indianexpress.com/article/explained/mha-new-immigration-rules-foreigners-protests-india-11016288/   # Another report of the rule barring foreigners from protests; a few reports of it are kept
+https://www.greaterkashmir.com/kashmir/ladakh-poll-verdict-reflects-rejection-of-bjp-policies-nc-12875476   # Not a protest story
+https://www.greaterkashmir.com/kashmir/cpim-hails-ladakh-verdict-urges-centre-to-resume-dialogue-12875479   # Not a protest story
+https://www.hindustantimes.com/india-news/cong-was-part-of-every-local-agitation-in-ladakh-syed-naseer-hussain-101796930634472.html   # Not a protest story
+https://theshillongtimes.com/2026/12/12/manipur-women-have-always-been-at-forefront-during-challenging-times-cm-singh/   # Not a protest story
+https://timesofindia.indiatimes.com/india/supreme-court-declines-to-take-up-plea-for-st-status-to-meiteis/articleshow/136467537.cms   # Not a protest story
+https://www.hindustantimes.com/india-news/pm-modi-s-tirupparankundram-visit-on-babri-masjid-demolition-anniversary-draws-criticism-101796550461991.html   # Not a protest story
+https://organiser.org/2026/12/13/432267/bharat/thiruparankundram-tvk-govt-curbs-hindu-protests-but-allows-muslim-demonstrations-without-restrictions/   # A partisan opinion piece, not a report
+https://timesofindia.indiatimes.com/india/watch-tribal-protesters-storm-chhattisgarh-assembly-vandalise-premises-police-use-tear-gas-water-cannons/articleshow/136756189.cms   # Another report of the same event, already covered
+https://timesofindia.indiatimes.com/india/attempt-to-finish-adivasis-by-erasing-their-history-rahul-gandhi-hits-out-at-centre-over-chhattisgarh-tribal-protest/articleshow/136789200.cms   # Another report of the same event, already covered
+https://timesofindia.indiatimes.com/india/proud-to-be-dimagi-naxal-rahul-slams-chhattisgarh-cm-over-remark-on-tribal-protesters/articleshow/136794862.cms   # Another report of the same event, already covered
+https://kashmirobserver.net/2026/12/16/i-am-proud-to-be-dimagi-naxal-rahul/   # Another report of the same event, already covered
+https://www.hindustantimes.com/india-news/chhattisgarh-govt-orders-major-police-administrative-rejig-after-assembly-siege-by-tribal-protesters-101797382090623.html   # Another report of the same event, already covered
+https://www.outlookindia.com/national/chhattisgarh-assembly-vandalism-unfortunate-bjp-govt-failed-to-address-protesters-demands-gehlot   # Another report of the same event, already covered
+https://theprint.in/india/deeply-concerning-stark-warning-to-bjp-kharge-on-tribal-protesters-storming-chhattisgarh-assembly/3129224/   # Another report of the same event, already covered
+https://www.indiatvnews.com/chhattisgarh/4-firs-filed-after-tribal-group-s-protest-vandalism-at-chhattisgarh-assembly-2026-12-17-1062089   # Another report of the same event, already covered
+https://www.newindianexpress.com/india/2026/Dec/17/four-firs-registered-over-chhattisgarh-assembly-breach-vandalism-during-tribal-protest   # Another report of the same event, already covered
+https://www.thehindu.com/news/national/chhattisgarh/four-firs-registered-over-violence-during-tribal-protest-vandalism-at-chhattisgarh-assembly/article71825466.ece   # Another report of the same event, already covered
+https://www.deccanherald.com/india/chhattisgarh/four-firs-registered-over-violence-during-tribal-protest-vandalism-at-chhattisgarh-assembly-4257459   # Another report of the same event, already covered
+https://www.tribuneindia.com/news/india/chhattisgarh-assembly-violence-21-arrested-sent-to-judicial-custody-after-tribal-protest/   # Another report of the same event, already covered
+https://scroll.in/latest/1097852/chhattisgarh-21-adivasi-protesters-arrested-for-storming-assembly   # Another report of the same event, already covered
+https://www.indiatoday.in/india/video/tribal-protest-in-chhattisgarh-escalates-into-chaos-over-reservation-and-land-rights-ytvd-3062736-2026-12-16   # Another report of the same event, already covered
+https://www.indiatoday.in/india/video/debate-on-tribal-protests-and-assembly-storming-in-chhattisgarh-ytvd-3062815-2026-12-16   # Another report of the same event, already covered
+https://www.outlookindia.com/national/chhattisgarh-assembly-protest-tribal-rights-32-percent-st-quota-pesa-forest-rights   # Another report of the same event, already covered
+https://www.aol.co.uk/articles/indigenous-protesters-break-barricades-storm-110457000.html   # Another report of the same event, already covered
+https://nagalandpost.com/tribal-body-ready-to-compensate-for-damage-to-chhattisgarh-assembly-seeks-release-of-leaders/   # Another report of the same event, already covered
+https://www.indiatoday.in/programme/india-first/video/parliament-winter-session-pm-modi-congress-india-bloc-unity-gurugram-high-rise-fire-india-women-u19-asia-cup-win-3066283-2026-12-21   # Another report of the same event, already covered
+https://timesofindia.indiatimes.com/india/parliament-winter-session-day-1-government-touts-hat-trick-of-ftas-opposition-presses-for-debate-on-tribal-rights/articleshow/136922175.cms   # Another report of the same event, already covered
+https://timesofindia.indiatimes.com/india/parliament-winter-session-government-mulls-all-party-meeting-to-break-deadlock-as-opposition-seeks-discussions-on-multiple-issues/articleshow/136924720.cms   # Another report of the same event, already covered
+https://www.hindustantimes.com/india-news/winter-session-begins-on-stormy-note-amid-opposition-sloganeering-101797839415261.html   # Another report of the same event, already covered
+https://www.deccanchronicle.com/nation/lok-sabha-witnesses-protests-over-tribal-rights-for-second-day-2016360   # Another report of the same event, already covered
+https://timesofindia.indiatimes.com/india/opposition-protests-over-tribal-rights-on-1st-day-of-winter-session-3-bills-tabled-amid-din/articleshow/136933055.cms   # Another report of the same event, already covered
+https://nagalandpost.com/dmk-ncpsp-chart-own-course-as-opposition-protests-over-tribal-rights-in-lok-sabha/   # Another report of the same event, already covered
+https://www.hindustantimes.com/india-news/takeaways-from-all-party-meeting-ahead-of-parliament-winter-session-chhattisgarh-protests-sir-debate-inflation-bjp-opposition-congress-101797750652720.html   # Another report of the same event, already covered
+https://www.hindustantimes.com/india-news/rahul-slams-bjp-govt-over-tribal-row-101797967118673.html   # Another report of the same event, already covered
+https://timesofindia.indiatimes.com/india/this-is-not-modis-country-rahul-gandhi-says-no-dalit-adivasi-farmer-or-minority-will-remain-silent/articleshow/136951073.cms   # Not a protest story
+https://www.indianewsnetwork.com/en/rahul-gandhi-labels-chhattisgarh-cm-coward-over-adivasi-protest-response-20261217   # An aggregator's report of a remark
+https://theprint.in/india/couldve-been-bigger-agitation-in-odisha-than-in-cgarh-but-cong-kept-protest-peaceful-bhakta-das/3131490/   # Commentary, not a report
+https://www.hindustantimes.com/india-news/sanjay-nishad-reiterates-support-to-nda-amid-sc-quota-protest-akhilesh-alleges-crocodile-tears-101797511992087.html   # Another report of the same event, already covered
+https://www.hindustantimes.com/cities/lucknow-news/sanjay-nishad-leads-quota-stir-for-sc-status-but-reaffirms-nda-allegiance-101797520802052.html   # Another report of the same event, already covered
+https://www.hindustantimes.com/india-news/sanjay-nishad-party-protest-live-updates-lucknow-news-nishad-quota-sc-obc-reservation-up-assembly-sp-bjp-nda-cm-yogi-101797486047817.html   # Another report of the same event, already covered
+https://theprint.in/india/hindu-outfits-protest-move-to-repeal-anti-conversion-cattle-slaughter-laws-in-ktaka/3121936/   # Another report of the same event, already covered
+https://nagalandpost.com/ktaka-assembly-repeals-anti-conversion-law-passes-govt-premises-bill-amid-uproar/   # Another report of the same event, already covered
+https://www.hindustantimes.com/cities/chandigarh-news/skm-to-protest-outside-punjab-residence-in-sangrur-today-101796931770053.html   # Another report of the same event, already covered
+https://www.hindustantimes.com/cities/others/maratha-quota-jarange-launches-fresh-hunger-strike-vows-to-continue-till-demands-are-met-101797668091550.html   # Another report of the same event, already covered
+https://www.hindustantimes.com/cities/mumbai-news/maratha-quota-activist-jarange-patil-resumes-hunger-strike-says-maha-govt-failed-to-keep-promises-101797708411287.html   # Another report of the same event, already covered
+https://scroll.in/latest/1097823/rush-hour-bjp-ally-protests-in-uttar-pradesh-ahead-of-polls-bengal-mine-toll-climbs-to-33-and-more   # A news roundup
+https://www.thehindu.com/news/national/karnataka/with-passage-of-two-bills-karnataka-congress-govt-keeps-key-pre-poll-promises-to-minority-communities/article71804581.ece   # Not a protest story
+https://inshorts.com/en/news/chandigarh-traffic-police-issues-advisory-for-kmm-dharna-1797315852943   # A traffic advisory
+https://newsable.asianetnews.com/india/chandigarh-traffic-police-issues-advisory-ahead-of-kmm-dharna-protest-articleshow-496h0li   # A traffic advisory
+https://www.greaterkashmir.com/national/bengal-mine-blast-2-officials-of-private-firm-arrested-for-negligence-51-feared-trapped-12909867   # About the mine blast, not the protests
+https://www.greaterkashmir.com/national/bengal-mine-blast-toll-mounts-to-18-nearly-40-workers-still-trapped-multi-agency-rescue-ops-on-12913686   # About the mine blast, not the protests
+https://www.greaterkashmir.com/national/bengal-coal-mine-blast-toll-rises-to-18-nearly-40-workers-still-trapped-12916767   # About the mine blast, not the protests
+https://www.greaterkashmir.com/national/mine-blast-rescue-teams-reach-areas-where-20-workers-feared-trapped-34-of-42-bodies-recovered-12929444   # About the mine blast, not the protests
+https://theshillongtimes.com/2026/12/16/indefinite-strike-revives-gorkhaland-statehood-demand-in-darjeeling-hills/   # Another report of the same event, already covered
+https://www.sentinelassam.com/cities/guwahati-city/teachers-observe-half-day-protest-over-pending-da-across-assam   # Another report of the same event, already covered
+https://www.thehindu.com/news/national/maharashtra/rohit-pawar-hospitalisation-in-pune-fever-weakness/article71834285.ece   # Another report of the same event, already covered
+https://www.outlookindia.com/national/rohit-pawar-hospitalised-in-pune-with-fever-weakness-after-nagpur-protests   # Another report of the same event, already covered
+https://timesofindia.indiatimes.com/india/ncpsps-rohit-pawar-hospitalised-after-farmers-rally-overnight-vidhan-bhavan-protest-in-nagpur/articleshow/136871398.cms   # Another report of the same event, already covered
+https://www.greaterkashmir.com/politics/bjp-mlas-to-protest-outside-jammu-secretariat-today-against-nc-govts-decision-on-nlu-12872053   # Another report of the same event, already covered
+https://www.socialnews.xyz/2026/12/21/bengaluru-anganwadi-workers-and-assistants-stage-dharna-for-minimum-wages-gallery/   # A photo gallery
+https://timesofindia.indiatimes.com/world/rest-of-world/memes-that-went-viral-protests-that-brought-change-the-year-gen-z-took-centre-stage/articleshow/136498742.cms   # Roundup of the year's protests, not one movement
+https://www.cnbctv18.com/india/india-tops-global-protest-chart-in-2026-with-nearly-24000-demonstrations-report-20056392.htm   # Roundup of the year's protests, not one movement
+https://www.newsbytesapp.com/news/india/india-recorded-nearly-24000-protests-in-2026-acled-says/tldr   # Roundup of the year's protests, not one movement
+https://www.nationalheraldindia.com/national/india-highest-protests-2026-acled-civil-unrest-index-jantar-mantar   # Roundup of the year's protests, not one movement
+https://tribune.com.pk/story/2646242/india-us-france-lead-world-in-protest-activity-in-2026-report   # Roundup of the year's protests, not one movement
+https://www.business-standard.com/india-news/from-neet-protests-to-bjp-s-bengal-victory-eight-political-shifts-of-2026-126121800546_1.html   # Roundup of the year's protests, not one movement
+https://www.freepressjournal.in/analysis/year-end-assessment-2026-will-be-remembered-as-the-year-of-protests-in-india   # Roundup of the year's protests, not one movement
+https://www.oneindia.com/india/2026-year-ender-how-elections-gen-z-protests-and-delimitation-reshaped-indian-politics-8282669.html   # Roundup of the year's protests, not one movement
+https://www.outlookindia.com/national/year-of-dissent-2026-india-protests-cjp-neet-paper-leak-sir-womens-safety-youth-movements   # Roundup of the year's protests, not one movement
+https://www.newslaundry.com/2026/12/17/wars-protests-and-ai-what-indian-media-misreported-in-2026   # Roundup of the year's protests, not one movement
+https://www.khaleejtimes.com/world/asia/from-street-protests-to-ballots-how-indias-gen-z-is-challenging-modi-and-bjp   # About protest in general, not one movement
+https://www.dw.com/en/indias-gen-z-can-protests-bring-real-change/video-80228633   # About protest in general, not one movement
+https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss   # About protest in general, not one movement
+https://www.ibtimes.co.in/fortified-republic-why-indias-leaders-keep-winning-elections-losing-streets-909228   # About protest in general, not one movement
+https://theprint.in/campus-voice/india-democratic-protests-resistance-revolution-accountability/3127052/   # About protest in general, not one movement
+https://frontline.thehindu.com/news/india-civic-freedoms-civicus-human-rights-report/article71786924.ece   # About protest in general, not one movement
+https://timesofindia.indiatimes.com/india/evening-news-wrap-stones-protests-and-scuffles-spanish-commentators-spark-gukesh-row-and-more/articleshow/136561571.cms   # A news roundup
+https://www.hindustantimes.com/india-news/ht-evening-news-brief-december-8-akhilesh-yadav-targets-bjp-modi-promises-drug-free-punjab-gukesh-wins-and-more-101796731453329.html   # A news roundup
+https://www.ndtv.com/education/school-assembly-news-headlines-december-21-top-national-international-news-12490953   # A news roundup
+https://indianexpress.com/article/india/india-breaking-news-live-updates-december-12-2026-punjab-up-election-weather-today-pm-modi-canada-visit-11002320/   # A news roundup
+https://timesofindia.indiatimes.com/india/evening-news-wrap-3-kuki-festival-shoppers-shot-at-in-manipur-8-killed-in-bangladesh-protest-and-more/articleshow/136895067.cms   # A news roundup
+https://www.news18.com/topics/student-protest-india/   # A topic page, not a news report
+https://telanganatoday.com/tag/maha-dharna   # A topic page, not a news report
+https://timesofindia.indiatimes.com/india/india-summons-pakistan-diplomat-after-intruder-attacks-bsf-patrol-in-punjab-conveys-strong-demarche/articleshow/136892552.cms   # A diplomatic protest between governments, not a public protest
+https://www.opindia.com/news-updates/mea-summons-pakistani-diplomat-punjab-border-infiltration/   # A diplomatic protest between governments, not a public protest
+https://www.ndtv.com/india-news/india-summons-pak-diplomat-after-islamabad-denies-body-of-armed-intruder-12490147   # A diplomatic protest between governments, not a public protest
+https://www.nation.com.pk/20-Dec-2026/pakistan-india-exchange-diplomatic-protests-kasur-border-killing   # A diplomatic protest between governments, not a public protest
+https://swarajyamag.com/security/india-summons-pakistani-diplomat-after-armed-intruder-opens-fire-on-bsf-patrol-along-punjab-border   # A diplomatic protest between governments, not a public protest
+https://kashmirobserver.net/2026/12/20/india-summons-pakistani-dipplomat-over-infiltration-incident/   # A diplomatic protest between governments, not a public protest
+https://www.deccanherald.com/india/india-summons-pakistani-envoy-over-punjab-infiltration-bid-4261327   # A diplomatic protest between governments, not a public protest
+https://www.tribuneindia.com/news/india/pakistan-summons-indian-envoy-lodges-strong-protest-over-killing-of-civilian-by-bsf/   # A diplomatic protest between governments, not a public protest
+https://www.greaterkashmir.com/national/india-summons-pakistani-diplomat-over-infiltration-incident-in-punjab-sector-12930459   # A diplomatic protest between governments, not a public protest
+https://www.tribuneindia.com/news/india/india-summons-pakistan-diplomat-lodges-strong-protest-over-dec-17-infiltration-bid/   # A diplomatic protest between governments, not a public protest
+https://timesofindia.indiatimes.com/india/probe-possible-role-of-your-border-forces-in-intrusions-india-tells-pakistan/articleshow/136904504.cms   # A diplomatic protest between governments, not a public protest
+https://www.dawn.com/news/2050372   # About protests in Pakistan-administered Kashmir
+https://www.thehindu.com/news/national/jammu-and-kashmir/adopt-path-of-dialogue-address-legitimate-demands-mirwaiz-on-pok-protests/article71788418.ece   # About protests in Pakistan-administered Kashmir
+https://factly.in/video-showing-murder-accused-in-kota-falsely-linked-to-udaipurs-rahul-gayari-murder-case/   # A fact-check of an unrelated video
+https://factly.in/this-video-shows-a-demolition-drive-against-drug-related-suspects-in-maharashtra-it-is-unrelated-to-the-rahul-gayari-murder-case-in-rajasthan/   # A fact-check of an unrelated video
+https://factly.in/an-unrelated-video-from-maharashtra-is-falsely-shared-as-hindu-activists-attempting-to-demolish-the-shahi-idgah-mosque-in-mathura-u-p/   # A fact-check of an unrelated video
+https://factly.in/unrelated-video-from-manchester-england-shared-as-canadian-police-arrest-man-who-waved-khalistani-flag-during-pm-modis-address-in-toronto/   # A fact-check of an unrelated video
+https://www.deccanherald.com/india/amid-sikh-outfits-protest-pm-to-address-toronto-rally-talk-trade-4245784   # Not about India
+https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms   # Not about India
+https://scroll.in/latest/1097659/canadian-pm-mark-carney-will-not-attend-modis-diaspora-event-amid-pushback   # Not about India
+https://www.deccanherald.com/india/mark-carney-to-skip-pm-modis-toronto-rally-amid-protests-leaders-to-meet-in-ottawa-4249067   # Not about India
+https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss   # Not about India
+https://www.outlookindia.com/international/in-photos-khalistani-protesters-raise-slogans-during-pm-modis-canada-visit   # Not about India
+https://www.thehindu.com/news/national/pm-modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests/article71803828.ece   # Not about India
+https://www.ctvnews.ca/video/2026/12/11/indian-pm-modi-set-to-meet-pm-carney-as-toronto-rally-attract-crowds-of-protesters/   # Not about India
+https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss   # Not about India
+https://www.theweek.in/news/world/2026/12/12/narendra-modi-toronto-rally-khalistan-protests.html   # Not about India
+https://www.greaterkashmir.com/national/pm-narendra-modi-addresses-over-30000-indians-in-toronto-says-india-canada-ties-enter-new-phase-12903522   # Not about India
+https://www.freepressjournal.in/world/too-many-indians-anti-immigration-group-holds-protest-in-toronto-demands-halt-to-indian-migration   # Not about India
+https://www.greaterkashmir.com/opinion/canada-india-reset-a-new-diplomatic-chapter-and-indias-global-trade-ambition-12904524   # Not about India
+https://scroll.in/article/1097670/we-are-jacky-fatal-attack-on-chinese-chef-in-new-york-sparks-protests-against-anti-asian-violence   # Not about India
+https://nagalandpost.com/thousands-protest-as-netanyahu-vows-fight/   # Not about India
+https://kashmirobserver.net/2026/12/16/morocco-names-first-ever-ambassador-to-israel/   # Not about India
+https://kashmirobserver.net/2026/12/20/hezbollah-supporters-stream-into-beirut-in-biggest-anti-govt-protest/   # Not about India
+https://theshillongtimes.com/2026/12/21/thousands-rally-in-beirut-as-hezbollah-demands-expulsion-of-us-envoy/   # Not about India
+https://kashmirlife.net/six-killed-over-50-injured-as-sheikh-hasinas-supporters-clash-with-security-forces-in-bangladesh-466110/   # Not about India
+https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms   # Not about India
+https://www.greaterkashmir.com/world/us-military-executes-fort-hood-shooter-after-17-year-legal-battle-12872042   # Not about India
+https://www.greaterkashmir.com/world/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers-12935259   # Not about India
+https://kashmirlife.net/has-netanyahu-lost-power-or-is-he-still-fighting-to-control-israel-466516/   # Not about India
+https://www.greaterkashmir.com/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran-12938464   # Not about India
+https://www.thehindu.com/news/national/india-pakistan-border-ferozepur-infiltration-bid-border-security-force/article71826394.ece   # Not a protest story
+https://www.hindustantimes.com/india-news/bsf-kills-pakistani-intruder-along-international-border-in-punjab-ferozepur-lodges-strong-protest-with-pak-rangers-101797497970743.html   # Not a protest story
+https://www.theweek.in/news/india/2026/12/08/no-uav-was-operated-by-iaf-or-army-along-india-bangladesh-border-india-denies-bangladeshs-drone-incursion-claims.html   # Not a protest story
+https://www.greaterkashmir.com/national/amit-shah-holds-security-review-meeting-12933464   # Not a protest story
+https://www.greaterkashmir.com/national/amit-shah-chairs-security-review-meeting-12934506   # Not a protest story
+https://www.hindustantimes.com/india-news/amit-shah-chairs-security-review-meeting-with-top-officials-amid-fresh-india-pak-border-tensions-101797858259456.html   # Not a protest story
+https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss   # Not a protest story
+https://timesofindia.indiatimes.com/india/vishwa-bandhu-rajnath-says-russia-ukraine-look-to-india-for-peace/articleshow/136481648.cms   # Not a protest story
+https://www.greaterkashmir.com/national/india-aims-to-become-global-defence-manufacturing-hub-rajnath-singh-12874366   # Not a protest story
+https://www.greaterkashmir.com/national/india-joins-group-of-friends-for-freedom-of-navigation-launched-at-un-12875593   # Not a protest story
+https://www.greaterkashmir.com/national/nation-pays-tribute-to-1971-war-heroes-on-vijay-diwas-12916764   # Not a protest story
+https://www.greaterkashmir.com/security/iaf-airlifts-indigenous-light-tank-zorawar-from-chandigarh-to-leh-12916849   # Not a protest story
+https://www.greaterkashmir.com/security/first-fully-indigenous-ak-203-assault-rifle-sher-handed-over-to-rajnath-singh-12903525   # Not a protest story
+https://www.greaterkashmir.com/national/iaf-to-induct-indigenous-htt-40-trainer-aircraft-ankur-on-december-22-12931495   # Not a protest story
+https://www.greaterkashmir.com/national/navy-showcases-combat-prowess-maritime-capabilities-at-kochi-12867768   # Not a protest story
+https://www.thehindu.com/news/national/telangana/helicopters-fighter-jets-and-military-displays-turn-bharat-future-city-into-an-arena-of-action/article71787046.ece   # Not a protest story
+https://www.thehindu.com/news/national/kerala/international-naval-sailing-championship-to-begin-at-ezhimala-in-kannur-on-december-7/article71776622.ece   # Not a protest story
+https://www.hindustantimes.com/india-news/rajnath-singh-calls-for-stronger-defence-ecosystem-at-telangana-summit-101796645101294.html   # Not a protest story
+https://www.greaterkashmir.com/business/bengaluru-based-ssgserv-to-expand-gcc-operations-to-srinagar-12864477   # Not a protest story
+https://www.greaterkashmir.com/sports/skuast-k-felicitates-sports-fest-winners-rugby-coaching-camp-participants-at-shuhama-12867461   # Not a protest story
+https://www.greaterkashmir.com/opinion/what-234-water-samples-reveal-about-groundwater-quality-in-kashmir-12864442   # Not a protest story
+https://www.greaterkashmir.com/education/institution-not-identified-by-its-infrastructure-achievements-but-ability-to-inspire-generations-comm-secy-hed-12864449   # Not a protest story
+https://www.greaterkashmir.com/business/jkrlms-2-day-umeed-ka-zaika-live-demonstration-food-court-concludes-12872034   # Not a protest story
+https://www.greaterkashmir.com/sports/khelo-india-national-conclave-on-dec-8-12872048   # Not a protest story
+https://www.greaterkashmir.com/srinagar/student-led-venture-from-dps-srinagar-wins-national-title-heads-to-international-competition-12874311   # Not a protest story
+https://www.greaterkashmir.com/jammu/2nd-phase-of-countrywide-ug-quantum-teaching-labs-launched-from-iit-jammu-12872360   # Not a protest story
+https://www.greaterkashmir.com/kashmir/pulwama-reclaims-garbage-dump-plans-green-public-space-12875449   # Not a protest story
+https://www.greaterkashmir.com/business/kashmirs-apple-industry-inspires-dps-students-national-award-winning-venture-12878562   # Not a protest story
+https://www.greaterkashmir.com/kashmir/srinagar-artisan-rafiq-ahmad-sofi-among-national-handicrafts-awardees-2025-12875417   # Not a protest story
+https://www.greaterkashmir.com/jammu-kashmir/srinagar-artisan-rafiq-ahmad-sofi-among-national-handicrafts-awardees-2025-12873756   # Not a protest story
+https://www.greaterkashmir.com/sports/winter-greens-cup-caddies-step-out-of-supporting-roles-to-showcase-talent-12878841   # Not a protest story
+https://www.greaterkashmir.com/jammu/csir-iiim-mentored-jammu-school-student-develops-robotic-solution-to-reduce-farmers-pesticide-exposure-12880930   # Not a protest story
+https://www.greaterkashmir.com/sports/khelo-india-youth-games-over-5000-athletes-set-to-vie-for-more-than-900-medals-12897066   # Not a protest story
+https://www.greaterkashmir.com/opinion/kashmirs-apple-opportunity-12897435   # Not a protest story
+https://www.greaterkashmir.com/opinion/the-voice-of-the-valley-12897446   # Not a protest story
+https://www.greaterkashmir.com/opinion/the-full-stop-at-ten-12900566   # Not a protest story
+https://www.greaterkashmir.com/opinion/thermal-trespass-12900559   # Not a protest story
+https://www.greaterkashmir.com/jammu/lg-attends-commemorative-event-to-mark-185th-martyrdom-anniversary-of-gen-zorawar-singh-12902319   # Not a protest story
+https://kashmirlife.net/what-if-mughal-master-builders-had-used-bim-465095/   # Not a protest story
+https://www.greaterkashmir.com/opinion/jhelum-the-lifeline-of-kashmir-12903288   # Not a protest story
+https://www.greaterkashmir.com/opinion/between-chaos-and-reason-12903291   # Not a protest story
+https://kashmirobserver.net/2026/12/13/paras-srinagar-performs-advanced-awake-brain-surgery-on-international-patient/   # Not a protest story
+https://www.greaterkashmir.com/national/negd-trains-85-newly-recruited-epfo-officers-in-emerging-digital-technologies-12903548   # Not a protest story
+https://www.greaterkashmir.com/national/nit-srinagar-shines-at-inter-nit-tournament-in-nagpur-clinches-five-medals-12905005   # Not a protest story
+https://www.greaterkashmir.com/opinion/beyond-diplomatic-negotiations-12905689   # Not a protest story
+https://www.greaterkashmir.com/opinion/high-density-apple-kashmirs-next-horticultural-revolution-12905684   # Not a protest story
+https://www.greaterkashmir.com/srinagar/kashmir-handicrafts-showcased-in-schools-itis-during-national-handicrafts-week-12909891   # Not a protest story
+https://www.greaterkashmir.com/business/chief-secy-calls-for-fostering-startup-culture-among-youth-12909873   # Not a protest story
+https://www.greaterkashmir.com/kashmir/shopian-police-assist-vehicles-stranded-amid-snowfall-on-mughal-road-12914634   # Not a protest story
+https://www.greaterkashmir.com/education/army-goodwill-schools-hajinar-dawar-record-100-pass-result-in-class-10-examinations-12916502   # Not a protest story
+https://www.greaterkashmir.com/sports/asmita-league-100-girls-take-part-in-kayaking-canoeing-competition-in-srinagar-12913180   # Not a protest story
+https://www.greaterkashmir.com/pir-panjal/bgsbu-concludes-three-day-youth-festival-takeover-2026-on-a-high-note-masoom-sharma-mesmerises-audience-12919414   # Not a protest story
+https://www.greaterkashmir.com/opinion/how-not-to-study-indian-philosophy-12919604   # Not a protest story
+https://www.greaterkashmir.com/business/enhanced-rail-connectivity-will-strengthen-kashmirs-tourism-economy-kcci-12920154   # Not a protest story
+https://www.greaterkashmir.com/education/silent-achievers-with-less-celebrations-government-school-students-shine-in-class-10-exams-12920110   # Not a protest story
+https://www.greaterkashmir.com/politics/bjp-mahila-morcha-felicitates-mp-khatana-12929097   # Not a protest story
+https://www.greaterkashmir.com/srinagar/srinagar-district-administration-felicitates-pwd-students-of-govt-abhinandan-school-for-outstanding-class-10-results-12926799   # Not a protest story
+https://www.greaterkashmir.com/business/govt-steps-up-gi-certification-drive-to-curb-counterfeit-handicrafts-12929392   # Not a protest story
+https://www.greaterkashmir.com/opinion/food-safety-is-public-safety-12935141   # Not a protest story
+https://www.greaterkashmir.com/opinion/awakening-mathematical-minds-12935143   # Not a protest story
+https://www.greaterkashmir.com/health/early-screening-key-to-reducing-cancer-deaths-experts-stress-at-care-campaign-launch-12935161   # Not a protest story
+https://www.greaterkashmir.com/jammu/cs-yadav-visits-nta-nagrota-to-review-rtc-preparedness-12941541   # Not a protest story
+https://www.greaterkashmir.com/governance/plugging-the-power-drain-centre-releases-rs-2221-cr-for-jks-loss-ridden-grid-12937985   # Not a protest story
+https://www.greaterkashmir.com/opinion/everyone-graduates-nobody-arrives-12941561   # Not a protest story
+https://www.greaterkashmir.com/opinion/srinagars-smart-city-not-an-elite-preserve-12941569   # Not a protest story
+https://kashmirlife.net/lg-sinha-felicitates-jammu-kashmir-youth-selected-for-viksit-bharat-young-leaders-dialogue-2027-464204/   # Not a protest story
+https://www.greaterkashmir.com/kashmir/even-months-delay-cant-be-condoned-without-a-satisfactory-reason-hc-12872014   # Not a protest story
+https://www.greaterkashmir.com/opinion/from-white-revolution-to-waste-crisis-12875086   # Not a protest story
+https://www.greaterkashmir.com/kashmir/collector-not-a-court-under-limitation-act-high-court-12897015   # Not a protest story
+https://www.greaterkashmir.com/opinion/the-1400-crore-leak-12897426   # Not a protest story
+https://www.greaterkashmir.com/kashmir/farooq-abdullah-omar-abdullah-pay-tributes-to-maulana-masoodi-sufi-mohammad-akbar-on-death-anniversaries-12903587   # Not a protest story
+https://www.greaterkashmir.com/jammu/3-women-terror-victims-among-5-nominated-by-lg-sinha-as-jk-mlas-12913048   # Not a protest story
+https://www.greaterkashmir.com/jammu/cm-omar-calls-for-making-agriculture-rewarding-for-youth-addressing-farmers-challenges-12915433   # Not a protest story
+https://www.greaterkashmir.com/jammu/make-agriculture-economically-viable-career-option-for-youth-cm-omar-12916841   # Not a protest story
+https://www.greaterkashmir.com/jammu/mutual-trust-among-citizens-nations-real-strength-lg-sinha-12926808   # Not a protest story
+https://www.greaterkashmir.com/governance/lg-sinha-approves-2027-holiday-calendar-for-jk-12934507   # Not a protest story
+https://www.greaterkashmir.com/education/remote-baramulla-school-records-9090-pass-rate-in-class-10th-examinations-12926943   # Not a protest story
+https://www.greaterkashmir.com/health/gmc-anantnag-gets-rs-16-crore-icmr-project-to-fight-4-cancers-12916500   # Not a protest story
+https://www.greaterkashmir.com/sports/president-draupadi-murmu-graces-khelo-india-youth-games-2026-closing-12937964   # Not a protest story
+https://www.greaterkashmir.com/business/non-functional-atms-leave-baramulla-residents-struggling-12872032   # Not a protest story
+https://www.greaterkashmir.com/opinion/through-a-foreign-lens-12867699   # Not a protest story
+https://www.greaterkashmir.com/sports/telangana-to-introduce-menstrual-hygiene-facilities-at-khelo-india-youth-games-12872050   # Not a protest story
+https://www.greaterkashmir.com/opinion/losing-weight-without-injections-sugar-meal-order-and-a-15-minute-walk-12875081   # Not a protest story
+https://www.greaterkashmir.com/world/pm-modi-calls-for-human-centric-growth-at-g20-proposes-three-initiatives-for-global-south-12912869   # Not a protest story
+https://www.greaterkashmir.com/opinion/prime-minister-at-ficci-annual-meeting-12925024   # Not a protest story
+https://www.ndtv.com/education/meet-khushi-meena-daughter-of-a-small-village-in-rajasthan-becomes-indian-army-lieutenant-12482257   # Not a protest story
+https://www.thehindu.com/news/national/andhra-pradesh/privately-developed-aerostat-to-be-launched-at-vignan-by-chief-minister/article71834569.ece   # Not a protest story
+https://www.ndtv.com/india-news/amravati-eyes-global-quantum-tech-map-chandrababu-naidu-to-flag-off-exports-to-us-europe-12491192   # Not a protest story
+https://www.thehindu.com/news/national/andhra-pradesh/amara-raja-group-honours-190-employees-on-41st-foundation-day/article71841163.ece   # Not a protest story
+https://theshillongtimes.com/2026/12/21/community-efforts-turn-umrangso-into-haven-for-amur-falcons-assam-forest-minister/   # Not a protest story
+https://www.greaterkashmir.com/opinion/the-art-of-judging-and-advocacy-12931196   # Not a protest story
+https://www.thehindu.com/news/national/andhra-pradesh/more-than-6000-students-take-part-in-amaravati-balotsavams/article71781436.ece   # Not a protest story
+https://theshillongtimes.com/2026/12/07/united-ease-pressure-with-coventry-win/   # Not a protest story
+https://www.ndtv.com/india-news/pm-modi-at-the-india-biennale-2026-india-always-views-knowledge-science-art-as-humanitys-shared-wealth-12431460   # Not a protest story
+https://www.thehindu.com/news/national/andhra-pradesh/sniffer-dog-ruby-retires-after-a-decade-of-service/article71791730.ece   # Not a protest story
+https://theshillongtimes.com/2026/12/09/nagaland-university-study-identifies-rice-varieties-resistant-to-sheath-rot-disease/   # Not a protest story
+https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece   # Not a protest story
+https://www.hindustantimes.com/india-news/starlink-pushes-back-on-india-myths-says-it-met-all-security-conditions-101796382658374.html   # Not a protest story
+https://www.ndtv.com/india-news/year-of-its-done-bro-salman-khans-twitter-post-spawns-multiverse-in-2026-dharmendra-pradhan-to-gyanesh-kumar-rahul-gandhi-and-bjp-delimitation-victory-12454955   # Not a protest story
+https://www.hindustantimes.com/india-news/ooty-to-host-national-tribal-food-festival-with-chefs-from-24-states-uts-101796999536873.html   # Not a protest story
+https://www.thehindu.com/news/national/andhra-pradesh/indian-culinary-institute-to-document-culinary-diversity-of-konaseema/article71811026.ece   # Not a protest story
+https://www.thehindu.com/news/national/telangana/child-led-christmas-marketplace-in-littlepreneurs-season-2-at-t-works/article71810197.ece   # Not a protest story
+https://www.thehindu.com/news/national/karnataka/karnataka-handicrafts-body-to-showcase-live-demonstrations-of-making-of-traditional-handicrafts-on-december-12-and-13/article71805150.ece   # Not a protest story
+https://scroll.in/article/1097657/a-new-book-examines-how-ancient-architecture-and-human-activity-have-shaped-bandhavgarhs-landscape   # Not a protest story
+https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece   # Not a protest story
+https://www.thehindu.com/news/cities/chennai/project-launched-to-protect-street-vendors-from-weather-risks-in-chennai/article71818260.ece   # Not a protest story
+https://www.hindustantimes.com/india-news/rewriting-the-script-101797581841486.html   # Not a protest story
+https://timesofindia.indiatimes.com/india/pm-talks-of-twin-miracles-takes-a-jibe-at-naraz-fufas/articleshow/136933244.cms   # Not a protest story
+https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece   # Not a protest story
+https://www.thehindu.com/news/national/west-bengal/singur-back-on-west-bengal-industrial-map-jsw-to-invest-25000-crore-in-ev-plant/article71844705.ece   # Not a protest story
+https://www.hindustantimes.com/india-news/bombay-high-court-commutes-death-sentence-of-two-convicts-in-2016-kopardi-gang-rape-murder-case-101797925028888.html   # Not a protest story
+https://theshillongtimes.com/2026/12/05/students-appear-for-the-english-paper-on-the-first-day-of-the-sslc-examination-at-an-exam-centre-in-the-city-while-deficit-schoolteachers-continue-their-sit-in-protest-at-barik-point-on-friday-st/   # Not a protest story
+https://nagalandpost.com/kisama-visitors-drawn-to-unique-big-bang-exhibit/   # Not a protest story
+https://theshillongtimes.com/2026/12/19/national-nuggets-1813/   # Not a protest story
+https://nenow.in/north-east-news/assam/indibar-deuris-collected-works-revisit-assams-ethnic-politics-social-contradictions-and-rationalist-thought.html   # Not a protest story
+https://www.greaterkashmir.com/national/bjp-revamps-key-national-panel-brings-in-nadda-raghav-chadha-pradhan-retained-12904718   # Not a protest story
+https://theprint.in/india/rajya-sabha-proceedings-briefly-adjourned-for-15-minutes/3132409/   # Not a protest story
+https://www.greaterkashmir.com/national/only-one-family-will-be-left-in-congress-everyone-else-will-leave-pm-modi-12863989   # Not a protest story
+https://nagalandpost.com/not-by-mightnor-by-power/   # Not a protest story
+https://nagalandpost.com/uproar-in-rajya-sabha-over-rijijus-remarks-against-kapil-sibal/   # Not a protest story
+https://www.ndtv.com/india-news/if-congress-doesnt-get-votes-what-can-we-do-ravi-shankar-prasad-to-ndtv-12453871   # Not a protest story
+https://theprint.in/india/sabarimala-dig-urges-devotees-to-cooperate-with-police-to-ensure-smooth-pilgrimage/3129993/   # Not a protest story
+https://www.thehindu.com/news/national/maharashtra/court-grants-bail-to-raj-thackeray-in-malegaon-case/article71778152.ece   # Not a protest story
+https://www.hindustantimes.com/india-news/pradeep-purnekar-murder-cops-arrest-former-thane-mayor-s-husband-rajendra-shinde-101796462213540.html   # Not a protest story
+https://www.hindustantimes.com/india-news/four-arrested-over-tribal-leader-mahipal-singh-maravis-murder-in-madhya-pradeshs-panna-101797576155423.html   # Not a protest story
+https://www.ndtv.com/india-news/tutor-dies-by-suicide-in-hyderabad-school-principal-administrator-arrested-12454407   # Not a protest story
+https://www.thehindu.com/news/national/karnataka/now-b-nagendra-accused-of-contract-violation/article71787218.ece   # Not a protest story
+https://www.thehindu.com/news/national/telangana/ktr-questions-congress-govts-water-management-in-telangana-expenditure-on-musi-project/article71794700.ece   # Not a protest story
+https://www.thehindu.com/news/national/telangana/tpcc-chief-alleges-ktrs-links-to-human-egg-trafficking-racket-seeks-action-against-accused/article71818807.ece   # Not a protest story
+https://www.thehindu.com/news/national/telangana/telangana-congress-president-reminds-brs-of-its-poster-protests-against-pm-modi-rahul-gandhi/article71776971.ece   # Not a protest story
+https://timesofindia.indiatimes.com/india/spicejet-skips-parliamentary-panel-meet-while-mps-grill-aviation-ministry-over-crisis-shutdown-rumours/articleshow/136952040.cms   # Not a protest story
+https://www.outlookindia.com/international/india-protests-2026-acled-dissent-democratic-rights   # Roundup of the year's protests, not one movement
+https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece   # A live blog of the day's news
+https://www.greaterkashmir.com/education/dedicated-teachers-effective-school-heads-key-to-improving-academic-standards-ceo-srinagar-12942451   # Not a protest story
+https://www.greaterkashmir.com/business/zero-miles-sopore-launches-2027-calendar-12942394   # Not a protest story
+https://www.greaterkashmir.com/sports/2nd-round-of-asmita-womens-kayaking-canoeing-league-held-in-srinagar-12942411   # Not a protest story
+https://www.greaterkashmir.com/srinagar/bis-traffic-police-hold-helmet-awareness-drive-in-srinagar-12942452   # Not a protest story

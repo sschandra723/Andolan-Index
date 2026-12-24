@@ -1,7 +1,7 @@
 {
   "id": "karnataka-elephant-protests-2026",
-  "name": "Protests over elephant attacks and Operation Gaja in Hassan and Chikkamagaluru",
-  "short_name": "Hassan–Chikkamagaluru elephant protests",
+  "name": "Protests over elephant attacks in Hassan, Chikkamagaluru and Kodagu",
+  "short_name": "Karnataka elephant protests",
   "keywords": [
     "elephant",
     "elephants",
@@ -13,7 +13,7 @@
   "states": [
     "Karnataka"
   ],
-  "places": "Belur (Hassan district); Mudigere and N.R. Pura (Chikkamagaluru district)",
+  "places": "Belur (Hassan district); Mudigere and N.R. Pura (Chikkamagaluru district); Kodagu district",
   "locations": [
     {
       "name": "Belur",
@@ -24,10 +24,15 @@
       "name": "Mudigere",
       "lat": 13.136,
       "lon": 75.64
+    },
+    {
+      "name": "Madikeri, Kodagu",
+      "lat": 12.4244,
+      "lon": 75.7382
     }
   ],
   "started": "2026-11-16",
-  "about": "People in Karnataka's Hassan and Chikkamagaluru districts have protested since mid-November over deaths and crop damage caused by wild elephants. Hundreds protested in Belur after two people were killed in three days, and farmers in N.R. Pura held a bandh after a farmer was killed. In Chikkamagaluru, residents, the BJP and the JD(S) opposed Operation Gaja, the Forest Department's plan to move 56 elephants from Hassan's coffee estates to Bhadra; Mudigere MLA Nayana Motamma submitted her resignation in protest, and the plan has stalled.",
+  "about": "People in Karnataka's Hassan and Chikkamagaluru districts have protested since mid-November over deaths and crop damage caused by wild elephants. Hundreds protested in Belur after two people were killed in three days, and farmers in N.R. Pura held a bandh after a farmer was killed. In Chikkamagaluru, residents, the BJP and the JD(S) opposed Operation Gaja, the Forest Department's plan to move 56 elephants from Hassan's coffee estates to Bhadra; Mudigere MLA Nayana Motamma submitted her resignation in protest, and the plan has stalled. In December an elephant killed four coffee plantation workers near Nagarahole in Kodagu district, and Kodagu observed a bandh on 21 December.",
   "demands": "Protection from elephant attacks in Hassan and Chikkamagaluru; no relocation of Hassan's elephants under Operation Gaja.",
   "context": {
     "question": "Why are people in Hassan and Chikkamagaluru protesting over elephants?",
@@ -35,7 +40,8 @@
     "explainer": [
       "Hundreds protested in Belur on 16 November after two people were killed by elephants within three days in Belur taluk, demanding that the Forest Minister visit, and farmers' organisations held a bandh in N.R. Pura after a farmer was killed (The Hindu).",
       "The Forest Department's Operation Gaja aims to move 56 elephants from Hassan's coffee estates to Bhadra. Residents of Mudigere taluk observed a bandh against it on 25 November, BJP and JD(S) workers protested at Kadabagere, and Congress MLA Nayana Motamma of Mudigere submitted her resignation; the plan has stalled (The Hindu, ThePrint, Hindustan Times).",
-      "Villagers in both districts say elephants still roam and damage crops, and were awaiting a meeting called by Forest Minister Ramalinga Reddy in Bengaluru (The Hindu)."
+      "Villagers in both districts say elephants still roam and damage crops, and were awaiting a meeting called by Forest Minister Ramalinga Reddy in Bengaluru (The Hindu).",
+      "On 18 December an elephant killed four coffee plantation workers in separate incidents near Nagarahole Wildlife Sanctuary in Kodagu, and farmers warned of protests; a peaceful bandh was observed across the district until noon on 21 December (Hindustan Times, India Today, The Hindu)."
     ],
     "impact": [
       "People in Hassan report deaths and crop losses from wild elephants, while residents of Chikkamagaluru oppose having Hassan's elephants moved to Bhadra (The Hindu, Hindustan Times)."
@@ -56,8 +62,12 @@
       {
         "title": "Driven out of forests, 56 displaced elephants run into politics in Karnataka (Hindustan Times, 26 November 2026)",
         "url": "https://www.hindustantimes.com/india-news/driven-out-of-forests-56-displaced-elephants-run-into-politics-in-karnataka-101795711595250.html"
+      },
+      {
+        "title": "Karnataka: Kodagu observes peaceful bandh over rising human-elephant conflict (The Hindu, 21 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-kodagu-observes-peaceful-bandh-over-rising-human-elephant-conflict/article71841196.ece"
       }
     ],
-    "updated": "2026-12-03"
+    "updated": "2026-12-24"
   }
 }

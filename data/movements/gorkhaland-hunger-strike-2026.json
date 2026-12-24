@@ -1,0 +1,54 @@
+{
+  "id": "gorkhaland-hunger-strike-2026",
+  "name": "Bikram Adi Rai's hunger strike and Darjeeling shutdown for Gorkhaland",
+  "short_name": "Gorkhaland hunger strike",
+  "keywords": [
+    "Gorkhaland",
+    "Bikram Adi Rai",
+    "Bikramadi Rai",
+    "Naulo Sangharsh"
+  ],
+  "cause": "Autonomy",
+  "states": [
+    "West Bengal"
+  ],
+  "places": "Darjeeling hills",
+  "locations": [
+    {
+      "name": "Darjeeling",
+      "lat": 27.041,
+      "lon": 88.2663
+    }
+  ],
+  "started": "2026-12-01",
+  "about": "Gorkhaland activist Bikram Adi Rai, convenor of the Gorkhaland Naulo Sangharsh Samiti, began an indefinite hunger strike on 1 December 2026 for a separate Gorkhaland state, after prohibitory orders stopped him from holding a demonstration near Mirik. On 16 December he called an indefinite shutdown of the Darjeeling hills when an ultimatum to the committee drafting a 'permanent political solution' for the region expired. The BJP opposed the shutdown, and Rai withdrew it the same day after the Calcutta High Court intervened, saying rallies and other forms of protest would continue.",
+  "demands": "A separate Gorkhaland state of the Darjeeling, Kurseong and Kalimpong hill subdivisions and the Terai and Dooars; a bill in Parliament to create it.",
+  "context": {
+    "question": "Why did Darjeeling shut down for Gorkhaland in December?",
+    "short": "Gorkhaland activist Bikram Adi Rai, on hunger strike since 1 December, called an indefinite Darjeeling shutdown on 16 December for a separate state, and withdrew it the same day after the Calcutta High Court intervened.",
+    "explainer": [
+      "Bikram Adi Rai, convenor of the Gorkhaland Naulo Sangharsh Samiti, began an indefinite hunger strike on 1 December after prohibitory orders stopped him from holding a demonstration near Mirik. He wants a separate Gorkhaland state made up of the Darjeeling, Kurseong and Kalimpong hill subdivisions and the Terai and Dooars in the plains (ThePrint, Free Press Journal).",
+      "He called an indefinite shutdown of the hills from 6 am on 16 December, after a 24-hour ultimatum to the committee drafting the proposed 'permanent political solution' expired without what he considered a satisfactory response. The BJP opposed the shutdown, and the main hill-based parties stayed silent (ThePrint, India Today, Free Press Journal).",
+      "Rai withdrew the shutdown the same day after the Calcutta High Court intervened, but said rallies, candlelight marches and other forms of protest would continue until a bill to create Gorkhaland is introduced in Parliament (ThePrint)."
+    ],
+    "impact": [
+      "The shutdown hit Darjeeling at the peak of the tourist season (India Today).",
+      "A panel headed by the Centre's interlocutor, Pankaj Kumar Singh, is consulting on a political settlement for Darjeeling, the Terai and the Dooars (ThePrint)."
+    ],
+    "sources": [
+      {
+        "title": "Gorkhaland activist withdraws Darjeeling shutdown, says agitation will continue in other forms (ThePrint, 16 December 2026)",
+        "url": "https://theprint.in/india/gorkhaland-activist-withdraws-darjeeling-shutdown-says-agitation-will-continue-in-other-forms/3128819/"
+      },
+      {
+        "title": "Gorkhaland Agitation Returns To Darjeeling Hills As BJP Opposes Indefinite Shutdown, Major Hill-Based Political Parties Remain Silent (Free Press Journal, 16 December 2026)",
+        "url": "https://www.freepressjournal.in/india/gorkhaland-agitation-returns-to-darjeeling-hills-as-bjp-opposes-indefinite-shutdown-major-hill-based-political-parties-remain-silent"
+      },
+      {
+        "title": "Gorkhaland demand hits Darjeeling at peak tourist season, BJP slams bandh call (India Today, 16 December 2026)",
+        "url": "https://www.indiatoday.in/india/story/gorkhaland-demand-hits-darjeeling-at-peak-tourist-season-bjp-slams-bandh-call-3062153-2026-12-16"
+      }
+    ],
+    "updated": "2026-12-24"
+  }
+}

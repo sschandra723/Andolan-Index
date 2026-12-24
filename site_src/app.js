@@ -432,23 +432,39 @@
   }
 
   // Place pins, nudging apart any that would sit on top of each other (several movements share Delhi, Mumbai and Ranchi).
+  // Pin sizes suit the whole map drawn at about 0.7 screen pixels per map unit, as on a laptop. A smaller map shrinks
+  // them in step, down to half size on a phone, and a pin is only ever nudged a short way from its place: a crowd of
+  // pins may overlap a little rather than spread out past the coast, which is what happened on phones.
   function layoutPins() {
     var s = story;
     if (!s) return;
-    var pts = PINS.map(function (p) { var q = toScreen(p.x, p.y); return { x: q[0], y: q[1], r: p.r }; });
+    var W = s.overlay.offsetWidth, H = s.overlay.offsetHeight;
+    var f = Math.max(0.5, Math.min(1, Math.min(W / MAP.width, H / MAP.height) / 0.7));
+    var reach = NARROW.matches ? 1 : 4; // the furthest a pin may move, in pin radii
+    var pts = PINS.map(function (p) {
+      var q = toScreen(p.x, p.y), r = Math.max(3, Math.round(p.r * f * 2) / 2);
+      return { x: q[0], y: q[1], x0: q[0], y0: q[1], r: r, cap: r * reach };
+    });
     for (var it = 0; it < 10; it++) {
       for (var i = 0; i < pts.length; i++) {
         for (var j = i + 1; j < pts.length; j++) {
-          var a = pts[i], b = pts[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy), need = a.r + b.r + 5;
+          var a = pts[i], b = pts[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy), need = a.r + b.r + 5 * f;
           if (d >= need) continue;
           if (d < 0.01) { dx = Math.cos(j * 2.4); dy = Math.sin(j * 2.4); d = 1; }
           var push = (need - d) / 2;
           a.x -= dx / d * push; a.y -= dy / d * push; b.x += dx / d * push; b.y += dy / d * push;
         }
       }
+      pts.forEach(function (q) {
+        var ex = q.x - q.x0, ey = q.y - q.y0, e = Math.hypot(ex, ey);
+        if (e > q.cap) { q.x = q.x0 + ex / e * q.cap; q.y = q.y0 + ey / e * q.cap; }
+      });
     }
     s.screen = pts;
-    s.pins.forEach(function (el, i) { el.style.transform = "translate(" + pts[i].x + "px," + pts[i].y + "px)"; });
+    s.pins.forEach(function (el, i) {
+      el.style.setProperty("--r", pts[i].r + "px");
+      el.style.transform = "translate(" + pts[i].x + "px," + pts[i].y + "px)";
+    });
     s.cards.forEach(placeCard);
     placeTags();
   }

@@ -84,23 +84,24 @@ class TestBriefsAndMovementFields(Data):
         return p
 
     def test_a_good_brief_passes(self):
+        before = len(load_briefs(self.data))
         self.write_brief(self.brief(location={"lat": 18.94, "lon": 72.835}))
         self.assertEqual(self.errors(), [])
-        self.assertEqual(len(load_briefs(self.data)), 1)
+        self.assertEqual(len(load_briefs(self.data)), before + 1)
 
     def test_brief_mistakes_are_caught(self):
         p = self.write_brief(self.brief(movement="no-such-movement"))
         self.assertTrue(any("no-such-movement" in e for e in self.errors()), self.errors())
         p.unlink()
         future = (DAY + timedelta(days=3)).isoformat()
-        self.write_brief(self.brief(date=future, sources=[{"outlet": "Example Times", "url": "https://example.test/f", "date": future}]))
+        p = self.write_brief(self.brief(date=future, sources=[{"outlet": "Example Times", "url": "https://example.test/f", "date": future}]))
         self.assertTrue(any("future" in e for e in self.errors()), self.errors())
-        shutil.rmtree(self.data / "briefs")
+        p.unlink()
         bad = self.brief()
         bad["id"] = bad["id"][:-4] + "zzzz"
-        self.write_brief(bad)
+        p = self.write_brief(bad)
         self.assertTrue(self.errors())                                  # an id that does not follow the formula
-        shutil.rmtree(self.data / "briefs")
+        p.unlink()
         self.write_brief(self.brief())
         self.write_brief(self.brief(place="Thane"))                    # same link in two briefs
         self.assertTrue(any("already a source of" in e for e in self.errors()), self.errors())
@@ -155,11 +156,12 @@ class TestApply(Data):
 
     def test_check_writes_nothing(self):
         before = sorted(p.name for p in (self.data / "inbox").glob("*.json"))
+        logs = sorted((self.data / "decisions").glob("*.json")) if (self.data / "decisions").exists() else []
         counts = curate.apply_decisions(self.decisions, data=self.data, today=DAY, check=True)
         self.assertEqual(counts["approved"], 1)
         self.assertEqual(counts["folded_copies"], 2)
         self.assertEqual(sorted(p.name for p in (self.data / "inbox").glob("*.json")), before)
-        self.assertFalse((self.data / "decisions").exists() and list((self.data / "decisions").glob(f"{D}*.json")))
+        self.assertEqual(sorted((self.data / "decisions").glob("*.json")) if (self.data / "decisions").exists() else [], logs)
 
     def test_a_whole_review(self):
         n_reports = len(load_reports(self.data))
@@ -176,8 +178,7 @@ class TestApply(Data):
         self.assertEqual(r["drafted_by"], "ai")
         self.assertEqual({a["url"] for a in r["also_in"]}, {"https://other.test/sir-march-copy", "https://third.test/sir"})
         # the other protest, with both outlets
-        (b,) = load_briefs(self.data)
-        self.assertEqual(b["id"], brief_id(D1, "Mumbai", "https://example.test/fish"))
+        b = next(b for b in load_briefs(self.data) if b["id"] == brief_id(D1, "Mumbai", "https://example.test/fish"))
         self.assertEqual([s["outlet"] for s in b["sources"]], ["Example Times", "Other Paper"])
         # the rejected story took its copy with it; the old story is on the expired list
         rejected = (self.data / "rejected.txt").read_text(encoding="utf-8")
@@ -199,6 +200,7 @@ class TestApply(Data):
 
     def test_mistakes_change_nothing(self):
         before = {p.name: p.read_bytes() for p in (self.data / "inbox").glob("*.json")}
+        briefs = load_briefs(self.data)
         for broken in (
             {**self.decisions, "reject": {**self.decisions["reject"], "a000000001": "decided twice"}},
             {**self.decisions, "approve": [{**self.decisions["approve"][0], "movement": "no-such-movement"}]},
@@ -210,7 +212,7 @@ class TestApply(Data):
             with self.assertRaises(curate.CurateError, msg=str(broken)[:120]):
                 curate.apply_decisions(broken, data=self.data, today=DAY)
         self.assertEqual({p.name: p.read_bytes() for p in (self.data / "inbox").glob("*.json")}, before)
-        self.assertEqual(load_briefs(self.data), [])
+        self.assertEqual(load_briefs(self.data), briefs)
 
     def test_pending_lists_newest_first_with_copies_marked(self):
         rows = curate.pending(data=self.data)
@@ -287,24 +289,28 @@ class TestBuildOutputs(Data):
         b["id"] = brief_id(D1, "Mumbai", "https://example.test/fish")
         write_json(self.data / "briefs" / D1[:4] / D1[5:7] / f"{b['id']}.json", b)
         self.brief = b
+        self.n_briefs = len(load_briefs(self.data))
         self.out = self.dir / "site"
         self.stats = build.build(out=self.out, today=DAY, data=self.data)
 
     def test_other_protests_search_feeds_and_weeks(self):
-        self.assertEqual(self.stats["briefs"], 1)
+        self.assertEqual(self.stats["briefs"], self.n_briefs)
         briefs = read_json(self.out / "data" / "briefs.json")
-        self.assertEqual(briefs[0]["id"], self.brief["id"])
+        self.assertIn(self.brief["id"], [b["id"] for b in briefs])
+        self.assertEqual([b["date"] for b in briefs], sorted((b["date"] for b in briefs), reverse=True))   # newest first
         self.assertIn("Fish vendors", (self.out / "data" / "briefs.csv").read_text(encoding="utf-8"))
         index = (self.out / "index.html").read_text(encoding="utf-8")
         page = json.loads(re.search(r'<script type="application/json" id="andolan-data">(.*?)</script>', index, re.S).group(1))
-        self.assertEqual([b["id"] for b in page["briefs"]], [self.brief["id"]])
-        self.assertEqual(page["briefs"][0]["n"], 2)                         # reported by two outlets
+        mine = next(b for b in page["briefs"] if b["id"] == self.brief["id"])
+        self.assertEqual(mine["n"], 2)                                     # reported by two outlets
+        self.assertTrue(all(b["date"] >= (DAY - timedelta(days=30)).isoformat() for b in page["briefs"]))
+        self.assertEqual(page["briefs_total"], self.n_briefs)
         self.assertEqual({r["id"] for r in page["regions"]}, {r["id"] for r in load_regions()})
         self.assertRegex(page["week"], r"^\d{4}-W\d{2}$")
         # search covers report summaries and other protests
         search = read_json(self.out / "data" / "search.json")
         self.assertEqual(len(search["r"]), len(load_reports(self.data)))
-        self.assertEqual(search["b"][0][0], self.brief["id"])
+        self.assertIn(self.brief["id"], [row[0] for row in search["b"]])
         # feeds: the main one carries other protests; each movement has its own
         self.assertIn("Fish vendors", (self.out / "feed.xml").read_text(encoding="utf-8"))
         sir_feed = (self.out / "m" / "anti-sir-2026.xml").read_text(encoding="utf-8")

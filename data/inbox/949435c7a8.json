@@ -1,0 +1,49 @@
+{
+  "id": "949435c7a8",
+  "url": "https://www.greaterkashmir.com/videos/stranded-drivers-stage-protest-at-drass-demand-evacuation-through-zojila-tunnel-12947855",
+  "title": "Stranded drivers stage protest at Drass ; demand evacuation through ZojiLa tunnel",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Stranded drivers protest at Drass demanding evacuation through ZojiLa tunnel",
+    "facts": [
+      {
+        "claim": "Stranded drivers protest at Drass",
+        "quote": "Stranded drivers stage protest at Drass ; demand evacuation through ZojiLa tunnel"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

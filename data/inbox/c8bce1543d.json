@@ -1,0 +1,74 @@
+{
+  "id": "c8bce1543d",
+  "url": "https://nenow.in/north-east-news/assam/assam-death-of-schoolgirl-raises-questions-over-emergency-healthcare-at-phillobari-hospital.html",
+  "title": "Assam: Death of schoolgirl raises questions over emergency healthcare at Phillobari hospital",
+  "outlet": "Northeast Now",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Northeast Now",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A 13-year-old schoolgirl, Dikshi Moran, died after being taken to Phillobari Model Hospital in Assam’s Tinsukia district. Her family alleged that no doctor was available at the hospital when they arrived, leading to protests demanding round-the-clock medical services. The incident has highlighted rural healthcare gaps in Assam, with the state having 1,281 doctors in rural Primary Health Centres against a requirement of 920, and 405 vacant posts. Rural Community Health Centres also face a shortage of 573 specialists.",
+    "facts": [
+      {
+        "claim": "Dikshi Moran, a Class VIII student, died after being taken to Tinsukia Medical College and Hospital following an illness at school.",
+        "quote": "Dikshi’s father, Debakan Moran, told Hub News on Thursday evening that his daughter had left home on her bicycle to attend school, located around two kilometres from their residence. Within about half an hour, the family received a call informing them that she had fallen ill."
+      },
+      {
+        "claim": "The family alleged that no doctor was available at Phillobari Model Hospital when they arrived.",
+        "quote": "Debakan alleged that they found no doctor on duty when they arrived."
+      },
+      {
+        "claim": "The incident has raised concerns about medical staffing and emergency response facilities at the government hospital.",
+        "quote": "The incident has raised serious concerns about medical staffing and emergency response facilities at the government hospital, which serves a large rural population in the area."
+      },
+      {
+        "claim": "Protests were held outside Phillobari Model Hospital demanding round-the-clock availability of doctors and uninterrupted emergency medical services.",
+        "quote": "The protesters demanded round-the-clock availability of doctors and uninterrupted emergency medical services at Phillobari Model Hospital."
+      },
+      {
+        "claim": "The Health Department issued an order seeking an explanation from hospital superintendent Dr Pranab Dutta and directing his immediate transfer.",
+        "quote": "Health Department reportedly issued an order seeking an explanation from hospital superintendent Dr Pranab Dutta and directing his immediate transfer as a punitive measure."
+      },
+      {
+        "claim": "Assam has 1,281 doctors working in rural Primary Health Centres against a requirement of 920, with 405 vacant posts.",
+        "quote": "According to the Reserve Bank of India’s Handbook of Statistics on Indian States, based on 2023 health infrastructure data, Assam had 1,281 doctors working in rural Primary Health Centres against a requirement of 920, while 405 sanctioned posts remained vacant."
+      },
+      {
+        "claim": "Rural Community Health Centres in Assam face a shortage of 573 specialists, including surgeons, physicians, paediatricians and obstetricians and gynaecologists.",
+        "quote": "Rural Community Health Centres in the state also faced a shortage of 573 specialists, including surgeons, physicians, paediatricians and obstetricians and gynaecologists."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": [
+        "summary is 521 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

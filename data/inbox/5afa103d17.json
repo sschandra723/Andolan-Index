@@ -1,0 +1,90 @@
+{
+  "id": "5afa103d17",
+  "url": "https://www.thehindu.com/news/national/karnataka/farmers-protest-against-private-lenders-over-evictions-amid-debt-crisis/article71855849.ece",
+  "title": "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
+  "outlet": "The Hindu",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1700,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "karnataka-sugarcane-2025",
+    "new_movement": null,
+    "summary": "Farmers in Karnataka protested private lenders evicting debt-strapped farmers during drought, citing a case where a family was forced to live on the street after being evicted by loan recovery staff.",
+    "facts": [
+      {
+        "claim": "Farmers’ leaders staged a protest against private financial companies evicting farmers who fail to repay loans",
+        "quote": "Farmers’ leaders staged a protest against the practice of private financial companies evicting farmers who fail to repay loans. They submitted a memorandum to the deputy commissioner to protect loanee farmers."
+      },
+      {
+        "claim": "Gangappa Thippannavar was evicted by private financial company officials",
+        "quote": "They gave the example of Gangappa Thippannavar — a farmer from Dematti village in Kittur taluk who was evicted by private financial company officials."
+      },
+      {
+        "claim": "Mr. Thippannavar borrowed approximately 4.5 lakh rupees for agricultural activities",
+        "quote": "Mr. Thippannavar borrowed approximately 4.5 lakh rupees for agricultural activities."
+      },
+      {
+        "claim": "Due to failed rains, his sugarcane and soybean crops did not yield expected harvest",
+        "quote": "However, due to the failure of the rains, his sugarcane and soybean crops did not yield the expected harvest."
+      },
+      {
+        "claim": "The farmer suffered severe financial losses and was unable to repay the loan",
+        "quote": "Consequently, the farmer suffered severe financial losses and was unable to repay the loan."
+      },
+      {
+        "claim": "Finance company staff evicted six family members, including an infant, from the house",
+        "quote": "They alleged that finance company staff — who had been exerting constant pressure for repayment — evicted six family members, including an infant, from the house"
+      },
+      {
+        "claim": "The family was left with no choice but to live on the street in the biting cold",
+        "quote": "and locked the premises. As a result, the family was left with no choice but to live on the street in the biting cold."
+      },
+      {
+        "claim": "Farmers’ leaders broke the lock on the seized house and helped the family move back inside",
+        "quote": "Upon learning of the incident, leaders of farmers’ organisations rushed to the scene. They broke the lock on the door of the seized house and helped the family — who had been left out on the street — move back inside."
+      },
+      {
+        "claim": "The Thippannavar family expressed gratitude to farmer leaders for intervention",
+        "quote": "The Thippannavar family expressed its gratitude to the farmer leaders for this intervention."
+      },
+      {
+        "claim": "Farmers face drought and loan recovery distress despite CM D.K. Shivakumar's instructions to avoid harassment",
+        "quote": "The farming community, already reeling under severe drought, is now facing the heat of loan recovery efforts by private finance companies. Despite instructions from Chief Minister D.K. Shivakumar to avoid harassment regarding loan repayments, some private financial companies are causing distress to farmers in the name of loan recovery"
+      },
+      {
+        "claim": "Farmers demanded government protection for distressed farmers",
+        "quote": "They demanded that the government protect the farmers in distress."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "11/11",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

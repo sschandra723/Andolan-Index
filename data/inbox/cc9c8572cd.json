@@ -1,0 +1,66 @@
+{
+  "id": "cc9c8572cd",
+  "url": "https://www.thehindu.com/news/national/why-are-foreigners-now-under-tighter-protest-restrictions-in-india-explained/article71856069.ece",
+  "title": "Why are foreigners now under tighter protest restrictions in India? | Explained",
+  "outlet": "The Hindu",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2149,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian government restricted foreign nationals from participating in protests or agitations against the state through a new MHA notification on December 21, 2026, which also imposes penalties for illegal migrants.",
+    "facts": [
+      {
+        "claim": "The Union Ministry of Home Affairs (MHA) on December 21 prohibited foreign nationals including Overseas Citizens of India (OCI), residing in India from participating in protests, demonstrations, strikes or agitations “against the State” or its development projects",
+        "quote": "The Union Ministry of Home Affairs (MHA) on December 21 prohibited foreign nationals including Overseas Citizens of India (OCI), residing in India from participating in protests, demonstrations, strikes or agitations “against the State” or its development projects, a MHA notification said."
+      },
+      {
+        "claim": "The Ministry introduced stringent provisions prohibiting individuals from knowingly employing or providing accommodation to illegal migrants and has set a penalty of ₹50,000 per illegal migrant",
+        "quote": "The Ministry as also introduced stringent provisions prohibiting individuals from knowingly employing or providing accommodation to illegal migrants and has set a penalty of ₹50,000 per illegal migrant."
+      },
+      {
+        "claim": "The notification inserted a new clause in the Immigration and Foreigners Order, 2025 that if a foreigner, while in India is involved in any movement, makes any speech or participates in any activity which is prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquillity; or participates in any protest, marches, picketing, strikes etc. or agitation against the State or development works of the State; or is involved in an unlawful assembly within the meaning of section 189 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023), it shall be construed as a violation of visa conditions under Section 7 and Section 23 (a) of the Immigration and Foreigners Act, 2025.",
+        "quote": "The notification inserted a new clause in the Immigration and Foreigners Order, 2025 that if a foreigner, while in India is involved in any movement, makes any speech or participates in any activity which is prejudicial to the interests of the State, promotes class or communal hatred or disturbs public tranquillity; or participates in any protest, marches, picketing, strikes etc. or agitation against the State or development works of the State; or is involved in an unlawful assembly within the meaning of section 189 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023), it shall be construed as a violation of visa conditions under Section 7 and Section 23 (a) of the Immigration and Foreigners Act, 2025."
+      },
+      {
+        "claim": "The amended Order also added, “No foreigner, who is in India on a particular category or sub-category of visa shall, while in India, engage in any activity other than those permissible on such particular category or sub-category of visa unless otherwise permitted by the Central Government; and a person registered as an Overseas Citizen of India Cardholder, shall, while in India, engage in any activity other than those permissible in terms of the rights specified under section 7B of the Citizenship Act, 1955.",
+        "quote": "The amended Order also added, “No foreigner, who is in India on a particular category or sub-category of visa shall, while in India, engage in any activity other than those permissible on such particular category or sub-category of visa unless otherwise permitted by the Central Government; and a person registered as an Overseas Citizen of India Cardholder, shall, while in India, engage in any activity other than those permissible in terms of the rights specified under section 7B of the Citizenship Act, 1955."
+      },
+      {
+        "claim": "After the notification was published, the Bureau of Immigration (BOI) warned that engaging in non-permitted activities could constitute grounds for refusing entry into India or permission to continue staying in the country.",
+        "quote": "After the notification was published, the Bureau of Immigration (BOI) warned that engaging in non-permitted activities could constitute grounds for refusing entry into India or permission to continue staying in the country."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “The Indian” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

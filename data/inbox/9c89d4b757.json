@@ -1,0 +1,54 @@
+{
+  "id": "9c89d4b757",
+  "url": "https://www.thehindu.com/videos/mekedatu-dam-row-cm-vijay-seeks-pm-modis-intervention-tamil-nadu-mps-protest-outside-parliament/article71846349.ece",
+  "title": "Mekedatu dam row: CM Vijay seeks PM Modi’s intervention, Tamil Nadu MPs protest outside Parliament",
+  "outlet": "The Hindu",
+  "published": "2026-12-22",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tamil Nadu"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 695,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "tn-hospital-workers-2026",
+    "new_movement": null,
+    "summary": "Tamil Nadu Chief Minister Vijay wrote to PM Modi requesting withdrawal of Wildlife Board's recommendation for Karnataka's Mekedatu dam project on Cauvery river, while Tamil Nadu MPs protested outside Parliament against the project.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu Chief Minister Vijay wrote to PM Modi seeking withdrawal of Wildlife Board's recommendation for the proposed Mekedatu dam project across the Cauvery river",
+        "quote": "Tamil Nadu Chief Minister Vijay has written to Prime Minister Narendra Modi seeking the withdrawal of the Wildlife Board’s recommendation for the proposed Mekedatu dam project across the Cauvery river."
+      },
+      {
+        "claim": "Tamil Nadu MPs staged a protest outside Parliament against the project",
+        "quote": "Tamil Nadu MPs staged a protest outside Parliament against the project"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tamil Nadu opposes Karnataka's Mekedatu dam project on Cauvery river, which has been a source of water dispute between the two states.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

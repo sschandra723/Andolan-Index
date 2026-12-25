@@ -1,0 +1,68 @@
+{
+  "id": "6fdf5bac9b",
+  "url": "https://www.dtnext.in/news/tamilnadu/eps-announces-black-flag-protest-during-karnataka-cm-dk-shivakumar-pongal-visit",
+  "title": "EPS announces black flag protest during Karnataka CM DK Shivakumar Pongal visit",
+  "outlet": "DT Next",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Chennai"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1863,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "karnataka-price-rise-2026",
+    "new_movement": null,
+    "summary": "AIADMK announced black flag protests against Karnataka CM during his Madurai visit to oppose Cauvery water sharing disputes and Mekedatu dam project.",
+    "facts": [
+      {
+        "claim": "AIADMK announced black flag demonstrations against Karnataka Chief Minister DK Shivakumar during his proposed visit to Madurai",
+        "quote": "AIADMK general secretary Edappadi K Palaniswami on Thursday announced that the party would stage black flag demonstrations against Karnataka Chief Minister DK Shivakumar during his proposed visit to Madurai to attend the 'Vetri Pongal' festival."
+      },
+      {
+        "claim": "AIADMK accused Karnataka CM of threatening to construct a dam across the Cauvery at Mekedatu despite Tamil Nadu's opposition",
+        "quote": "He accused Shivakumar of repeatedly threatening to construct a dam across the Cauvery at M and the interests of Delta farmers."
+      },
+      {
+        "claim": "Karnataka was required to release 177.25 TMC of water annually to Tamil Nadu under water-sharing arrangement",
+        "quote": "Under the water-sharing arrangement, Karnataka was required to release 177.25 TMC of water annually to Tamil Nadu."
+      },
+      {
+        "claim": "Karnataka had repeatedly failed to release stipulated water quantity, affecting Kuruvai and Samba cultivation",
+        "quote": "Karnataka had repeatedly failed to release the stipulated quantity of water, severely affecting Kuruvai and Samba cultivation in the Delta districts and the livelihoods of farmers, he alleged."
+      },
+      {
+        "claim": "AIADMK warned Mekedatu dam would threaten agricultural activities in Delta districts and affect drinking water supply to more than 20 districts",
+        "quote": "Palaniswami further warned that the proposed Mekedatu dam would threaten agricultural activities in the Delta districts and affect drinking water supply to more than 20 districts in Tamil Nadu."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "AIADMK has filed a case against the Centre in 2018 for delaying implementation of Supreme Court's Cauvery water sharing verdict.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “He accused Shivakumar of repeatedly threatening to construct a dam across the Ca”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

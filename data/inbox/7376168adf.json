@@ -1,0 +1,51 @@
+{
+  "id": "7376168adf",
+  "url": "https://timesofindia.indiatimes.com/india/days-after-assembly-protest-sanjay-nishad-launches-statewide-sc-quota-campaign/articleshow/137046131.cms",
+  "title": "Days after assembly protest, Sanjay Nishad launches statewide SC quota campaign",
+  "outlet": "Times of India",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Times of India",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Sanjay Nishad"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "nishad-sc-status-protest-2026",
+    "new_movement": null,
+    "summary": "Nishad Party chief Sanjay Nishad launched a statewide campaign demanding Scheduled Caste status for fishing communities after protests in Lucknow.",
+    "facts": [
+      {
+        "claim": "Nishad Party chief Sanjay Nishad launched a statewide campaign",
+        "quote": "Nishad Party chief and UP minister Sanjay Nishad led a protest in Lucknow on 17 December demanding Scheduled Caste status for fishing communities, and called it off the same day on the government's assurance."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Nishad Party chief Sanjay Nishad led a protest in Lucknow on 17 December demanding Scheduled Caste status for fishing communities, and called it off the same day on the government's assurance.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

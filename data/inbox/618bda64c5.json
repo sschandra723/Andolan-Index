@@ -1,0 +1,64 @@
+{
+  "id": "618bda64c5",
+  "url": "https://www.greaterkashmir.com/todays-paper/page-9/scert-kashmir-organises-conference-on-ai-powered-career-guidance-app-12946644",
+  "title": "SCERT Kashmir organises conference on AI-Powered Career Guidance App",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Budgam"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4582,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "SCERT Kashmir held a conference to promote AI-powered career guidance app 'My Career Advisor' and implement NEP 2020's '10 Bagless Days' for experiential learning in schools.",
+    "facts": [
+      {
+        "claim": "SCERT Kashmir organised a conference on AI-powered career guidance app",
+        "quote": "The State Council of Educational Research and Training (SCERT), Jammu and Kashmir, Divisional Office Kashmir, today organised a one-day conference at the SCERT Kashmir Auditorium to sensitise educational stakeholders about the AI-powered ‘My Career Advisor’ App and the implementation of the National Education Policy (NEP) 2: 2020 provision of ‘10 Bagless Days’ in schools."
+      },
+      {
+        "claim": "The conference involved around 500 nodal officers from Kashmir Valley",
+        "quote": "The conference, organised by the Art and Vocational Education Branch of SCERT Kashmir, witnessed the participation of around 500 nodal officers from across the Kashmir Valley, bringing together educational functionaries to deliberate on strengthening career guidance, vocational exposure and experiential learning among students."
+      },
+      {
+        "claim": "The app provides access to over 1,800 academic and vocational courses with 2,75,787 registrations",
+        "quote": "the AI-enabled application, developed jointly by the Union Ministry of Education, NCERT-PSSCIVE and the Wadhwani Foundation, provides access to more than 1,800 academic and vocational courses and has recorded 2,75,787 registrations."
+      },
+      {
+        "claim": "Schools in Jammu and Kashmir will observe one bagless day monthly for experiential learning",
+        "quote": "Under the framework presented during the conference, schools in Jammu and Kashmir will observe one bagless day every month, providing students opportunities to engage in practical and experiential learning beyond conventional classroom settings."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The State Council of Educational Research and Training (SCERT), Jammu and Kashmi”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

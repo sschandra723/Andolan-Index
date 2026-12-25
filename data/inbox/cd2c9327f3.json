@@ -1,0 +1,66 @@
+{
+  "id": "cd2c9327f3",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/onion-farmers-threaten-statewide-agitation-in-maharashtra-over-falling-prices-101798176388979.html",
+  "title": "Onion farmers threaten statewide agitation in Maharashtra over falling prices",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3062,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "maharashtra-drought-relief-protests-2026",
+    "new_movement": null,
+    "summary": "Onion farmers in Maharashtra threaten statewide agitation demanding minimum market price of ₹40 per kg and financial assistance for those selling at low rates, as prices fell from ₹40-45 to ₹12-14 per kg by end of December.",
+    "facts": [
+      {
+        "claim": "Onion farmers in Maharashtra threaten to launch a statewide agitation next week",
+        "quote": "Onion farmers in Maharashtra have threatened to launch a statewide agitation next week over their demands, including a minimum market price of ₹40 per kg and financial assistance to farmers who sold their produce at low rates over the past month."
+      },
+      {
+        "claim": "Onion prices declined from ₹40-45 per kg at end of November to ₹12-14 per kg by end of December",
+        "quote": "Onion prices declined sharply from ₹40-45 per kg at the end of November to ₹12-14 per kg by the end of December, pushing farmers into financial distress"
+      },
+      {
+        "claim": "Maharashtra accounts for 41-45 per cent of India's onion production",
+        "quote": "According to Dighole, India's onion production stood at around 307 lakh tonnes last year, with Maharashtra accounting for  41-45 per cent of the total output."
+      },
+      {
+        "claim": "Farmers demand reopening of export markets including Bangladesh",
+        "quote": "The farmers have also demanded the reopening of export markets, including Bangladesh."
+      },
+      {
+        "claim": "Onion exports declined from 25 lakh metric tonnes in 2022-23 to 15 lakh metric tonnes in 2024-25",
+        "quote": "Onion exports, which stood at around 25 lakh metric tonnes in 2022-23, declined to 15 lakh metric tonnes in 2024-25 and were estimated at around 7.5 lakh metric tonnes in the current year."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

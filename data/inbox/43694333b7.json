@@ -1,0 +1,71 @@
+{
+  "id": "43694333b7",
+  "url": "https://www.greaterkashmir.com/srinagar/dps-srinagars-class-iv-student-zargar-mehran-strikes-gold-at-national-wushu-championship-2026-12948385",
+  "title": "DPS Srinagar’s Class IV student Zargar Mehran strikes gold at National Wushu Championship 2026",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2046,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A Class IV student from Delhi Public School in Srinagar won a gold medal at the 26th Sub-Junior National Wushu Championship 2026, celebrated by school officials as a milestone for Jammu and Kashmir.",
+    "facts": [
+      {
+        "claim": "Zargar Mehran, a Class IV student from Delhi Public School, Srinagar, secured a gold medal at the 26th Sub-Junior National Wushu Championship 2026",
+        "quote": "Srinagar, Dec 25: Delhi Public School, Srinagar, has achieved a significant sporting milestone with Zargar Mehran, a Class IV student, securing a gold medal at the 26th Sub-Junior National Wushu Championship 2026."
+      },
+      {
+        "claim": "The championship was held from 18 to 24 December at KIIT University in Bhubaneswar, Odisha",
+        "quote": "Representing Jammu and Kashmir, Zargar competed in the prestigious championship held from 18 to 24 December at KIIT University in Bhubaneswar, Odisha."
+      },
+      {
+        "claim": "The championship was organised by the Wushu Association of Odisha under the aegis of the Wushu Association of India",
+        "quote": "Organised by the Wushu Association of Odisha under the aegis of the Wushu Association of India, the championship brought together some of the country’s most promising young martial artists."
+      },
+      {
+        "claim": "Zargar displayed remarkable composure, technical proficiency and competitive spirit",
+        "quote": "Displaying remarkable composure, technical proficiency and competitive spirit, Zargar distinguished himself among formidable contenders from across the country."
+      },
+      {
+        "claim": "Mr Vijay Dhar, Chairman, DPS Srinagar, praised Zargar's achievement as a testament to early talent recognition and nurturing",
+        "quote": "Congratulating Zargar on his outstanding achievement, Mr Vijay Dhar, Chairman, DPS Srinagar, remarked, \"It is a matter of immense pride to see our young students bring distinction to Jammu and Kashmir on the national stage. Zargar’s achievement is a wonderful reminder of what children can accomplish when their talents are recognised and nurtured from an early age.\""
+      },
+      {
+        "claim": "Ms Shafaq Afshan, Principal, DPS Srinagar, highlighted Zargar's discipline, courage and composure",
+        "quote": "Ms Shafa: \"What makes Zargar’s achievement particularly heartening is the discipline, courage and composure he has demonstrated at such a young age.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Congratulating Zargar on his outstanding achievement, Mr Vijay Dhar, Chairman, D”",
+        "quote not in article: “Ms Shafa: \"What makes Zargar’s achievement particularly heartening is the discip”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

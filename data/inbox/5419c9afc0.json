@@ -1,0 +1,51 @@
+{
+  "id": "5419c9afc0",
+  "url": "https://www.newsbytesapp.com/news/india/tamil-nadu-bus-operators-announce-protest-over-free-ride-scheme/tldr",
+  "title": "Tamil Nadu bus operators announce protest over free ride scheme",
+  "outlet": "NewsBytes",
+  "published": "2026-12-23",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tamil Nadu"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Tamil Nadu bus operators announced a protest over a free ride scheme.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu bus operators announced a protest",
+        "quote": "Tamil Nadu bus operators announce protest over free ride scheme"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

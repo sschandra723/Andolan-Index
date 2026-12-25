@@ -1,0 +1,77 @@
+{
+  "id": "94bcaa40a1",
+  "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/23/karnataka-mps-to-counter-tn-protest-against-mekedatu-project-in-parliament",
+  "title": "Karnataka MPs to counter TN protest against Mekedatu project in Parliament",
+  "outlet": "The New Indian Express",
+  "published": "2026-12-23",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tamil Nadu"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2270,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "karnataka-drought-relief-2026",
+    "new_movement": null,
+    "summary": "Karnataka MPs plan to protest outside Parliament to counter Tamil Nadu's opposition to their proposed Mekedatu project on the Cauvery river, which Tamil Nadu's CM claims could disrupt water releases.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu MPs staged protests in Parliament complex against Karnataka’s proposed Mekedatu project",
+        "quote": "Tamil Nadu MPs on Tuesday staged protests in the Parliament complex against Karnataka’s proposed Mekedatu project on the Cauvery river."
+      },
+      {
+        "claim": "Tamil Nadu CM C Joseph Vijay wrote to PM Narendra Modi seeking cancellation of the clearance",
+        "quote": "Tamil Nadu CM C Joseph Vijay wrote to PM Narendra Modi, seeking cancellation of the clearance, arguing that the move could disrupt scheduled Cauvery water release to Tamil Nadu and lacked the required concurrence of co-basin states."
+      },
+      {
+        "claim": "Karnataka MPs plan to stage protest outside Makar Dwar entrance to Parliament",
+        "quote": "Karnataka MPs plan to stage their own protest outside Makar Dwar entrance to Parliament around noon on Wednesday."
+      },
+      {
+        "claim": "Hassan MP Shreyas Patel said all Karnataka Congress MPs would join the demonstration",
+        "quote": "Hassan MP Shreyas Patel said all Karnataka Congress MPs would join the demonstration."
+      },
+      {
+        "claim": "Karnataka MP Kumar Naik described the project as a crucial investment in Karnataka’s water security",
+        "quote": "Raichur MP Kumar Naik described the project as a crucial investment in Karnataka’s water security."
+      },
+      {
+        "claim": "Karnataka’s allocation of 284.75tmcft and Tamil Nadu’s entitlement of 177.25tmcft in a normal year remain governed by the existing legal framework",
+        "quote": "Karnataka’s allocation of 284.75tmcft and Tamil: Tamil Nadu’s entitlement of 177.25tmcft in a normal year remain governed by the existing legal framework."
+      },
+      {
+        "claim": "Mekedatu will help secure drinking water for Greater Bengaluru, conserve surplus floodwater, regulate releases during lean periods and generate 400MW of hydroelectric power",
+        "quote": "Mekedatu will help secure drinking water for Greater Bengaluru, conserve surplus floodwater, regulate releases during lean periods and generate 400MW of hydroelectric power."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Karnataka’s allocation of 284.75tmcft and Tamil: Tamil Nadu’s entitlement of 177”",
+        "quote not in article: “Mekedatu will help secure drinking water for Greater Bengaluru, conserve surplus”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

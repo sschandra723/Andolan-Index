@@ -1,0 +1,71 @@
+{
+  "id": "d2650653a9",
+  "url": "https://www.thehindu.com/news/national/kerala/devaswom-minister-visits-sabarimala-amid-bjp-protests-pilgrim-woes-draws-flak/article71857401.ece",
+  "title": "Devaswom Minister visits Sabarimala amid BJP protests, pilgrim woes draws flak",
+  "outlet": "The Hindu",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4092,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kerala's Devaswom Minister visited Sabarimala amid BJP protests over crowd management and pilgrim facilities during the Mandala season, claiming normalcy had returned despite allegations of overcrowding and inadequate services.",
+    "facts": [
+      {
+        "claim": "Kerala's Devaswom Minister K. Muraleedharan reached Sabarimala on December 25, 2026, amid BJP protests",
+        "quote": "K. Muraleedharan reached Sabarimala on Friday (December 25, 2026) evening amid protests by BJP workers along his route"
+      },
+      {
+        "claim": "Minister stated pilgrimage was progressing smoothly with improved crowd management",
+        "quote": "Before leaving, Mr. Muraleedharan told reporters that the situation at Sabarimala returned to normal and the pilgrimage was progressing smoothly."
+      },
+      {
+        "claim": "BJP workers protested the Minister's timing and conditions at Sabarimala",
+        "quote": "BJP workers who assembled outside his official residence before his departure alleged that he was visiting the shrine too late despite pilgrims having faced severe overcrowding and inadequate basic facilities."
+      },
+      {
+        "claim": "Minister criticized BJP for questioning devotees' right to stay at pilgrimage site",
+        "quote": "What kind of culture is it to tell devotees who have observed the traditional austerities and are proceeding to the hill shrine to go back?"
+      },
+      {
+        "claim": "BJP State president disputed Minister's claim of normalcy",
+        "quote": "BJP State president Rajeev Chandrasekhar... said the Minister should make the statement to devotees still stranded for hours in traffic congestion"
+      },
+      {
+        "claim": "Opposition leader criticized Minister's decision to stay until Mandala Puja",
+        "quote": "Leader of Opposition Pinarayi Vijayan... termed the announcement strange and questioned the use of the minister staying at the shrine for the final two days."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “BJP State president Rajeev Chandrasekhar... said the Minister should make the st”",
+        "quote not in article: “Leader of Opposition Pinarayi Vijayan... termed the announcement strange and que”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

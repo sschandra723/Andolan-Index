@@ -1,0 +1,56 @@
+{
+  "id": "3027b66995",
+  "url": "https://www.hindustantimes.com/cities/patna-news/vaishali-triple-murder-case-mahapanchayat-gives-ultimatum-to-govt-to-arrest-accused-by-dec-30-101798175188040.html",
+  "title": "Vaishali triple murder case: Mahapanchayat gives ultimatum to govt to arrest accused by Dec 30",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2926,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bhumihar community leaders demanded Bihar government arrest suspects in Vaishali triple murder by Dec 30, warning of mass protests if not done. Police are searching for four suspects including Chhotu Rana and Subhash Jha.",
+    "facts": [
+      {
+        "claim": "Bhumihar leaders gave Bihar’s government until Dec. 30 to arrest suspects in a triple murder",
+        "quote": "Bhumihar leaders in Vaishali gave Bihar’s government until Dec. 30 to arrest suspects in a triple murder, warning of mass protests."
+      },
+      {
+        "claim": "The triple murder case has stirred a political storm in Bihar",
+        "quote": "The triple murder case has stirred a political storm in Bihar while protesters burnt effigies of the chief minister Samrat Choudhary and Union minister Chirag Paswan."
+      },
+      {
+        "claim": "Police said the search is on for the masterminds Chhotu Rana and Subhash Jha",
+        "quote": "Police said the search is on for the masterminds Chhotu Rana and Subhash Jha, as well as suspects Karan Singh and Gautam Singh, who made the video went viral."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

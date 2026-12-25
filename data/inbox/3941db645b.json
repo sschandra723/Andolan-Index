@@ -1,0 +1,56 @@
+{
+  "id": "3941db645b",
+  "url": "https://www.nationalheraldindia.com/international/canada-warns-citizens-oci-cardholders-against-anti-govt-protests-in-india",
+  "title": "Canada warns citizens, OCI cardholders against anti-govt protests in India",
+  "outlet": "National Herald",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protesters India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3423,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Canada warns its citizens and OCI cardholders against participating in anti-government protests in India, citing immigration risks and potential violence.",
+    "facts": [
+      {
+        "claim": "Canada warns its citizens and OCI cardholders that participating in anti-government protests in India could lead to visa violations and deportation",
+        "quote": "Canada has updated its travel advisory for India, cautioning its citizens and Overseas Citizen of India (OCI) cardholders against participating in demonstrations targeting the Indian government or its projects, warning that violations could invite immigration action, including deportation."
+      },
+      {
+        "claim": "India's amended immigration rules prohibit foreigners and OCI cardholders from joining protests, strikes, unlawful assemblies and activities deemed prejudicial to state interests",
+        "quote": "The Ministry of Home Affairs (MHA) notified the Immigration and Foreigners (Second Amendment) Order, 2026, explicitly prohibiting foreign nationals, including OCI cardholders, from participating in protests, marches, picketing, strikes and agitations against the State or its development projects."
+      },
+      {
+        "claim": "The advisory also flags risks of violence, stampedes, curfews and internet shutdowns",
+        "quote": "The advisory also drew attention to the risk of stampedes at religious and political gatherings, cautioning that overcrowding could pose serious safety risks and result in loss of life."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

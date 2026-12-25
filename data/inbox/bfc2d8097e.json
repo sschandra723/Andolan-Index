@@ -1,0 +1,71 @@
+{
+  "id": "bfc2d8097e",
+  "url": "https://nenow.in/north-east-news/assam/assam-dibrugarh-farmer-turns-to-commercial-potato-cultivation-targets-250-tonnes-this-season.html",
+  "title": "Assam: Dibrugarh farmer turns to commercial potato cultivation, targets 250 tonnes this season",
+  "outlet": "Northeast Now",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Northeast Now",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Durlabh Gogoi, a farmer from Nakhata in Assam’s Dibrugarh district, is cultivating a specialised potato variety developed for the food-processing industry, particularly for manufacturing potato chips. The variety, supplied by PepsiCo and used in products such as Lay’s and Uncle Chipps, is currently being grown across nearly 100 bighas of his farmland. Last year, he harvested more than 100 tonnes of potatoes from around 40 bighas. This season, he has increased the cultivation area to nearly 100 bighas and is targeting a harvest of 200–250 tonnes. He believes the soil and climatic conditions of Upper Assam are suitable for commercial cultivation of the variety, provided farmers receive technical guidance and have access to dependable procurement arrangements. An established procurement arrangement at Banekuchi in Nalbari district has given him the confidence to expand production. He also credits government assistance through the Irrigation Department’s solar-powered tube well scheme and subsidised tractors for improving his farming operations. Despite holding academic qualifications including BA, B.Ed and D.Litt degrees, Gogoi chose not to pursue a government job and instead made agriculture his profession, earning between Rs 20 lakh and Rs 25 lakh annually. He encourages young people to consider agriculture as a career and business opportunity, emphasizing the potential of market-driven cultivation to generate rural employment and financial stability.",
+    "facts": [
+      {
+        "claim": "Durlabh Gogoi is cultivating a specialised potato variety developed for the food-processing industry, particularly for manufacturing potato chips.",
+        "quote": "The variety, supplied by PepsiCo and used in products such as Lay’s and Uncle Chipps, is currently being grown across nearly 100 bighas of his farmland."
+      },
+      {
+        "claim": "Last year, he harvested more than 100 tonnes of potatoes from around 40 bighas.",
+        "quote": "Last year, he harvested more than 100 tonnes of potatoes from around 40 bighas."
+      },
+      {
+        "claim": "This season, he has increased the cultivation area to nearly 100 bighas and is targeting a harvest of 200–250 tonnes.",
+        "quote": "This season, he has increased the cultivation area to nearly 100 bighas and is targeting a harvest of 200–250 tonnes."
+      },
+      {
+        "claim": "An established procurement arrangement at Banekuchi in Nalbari district has given him the confidence to expand production.",
+        "quote": "According to him, the specialised potato has an identified market there, with predetermined pricing arrangements that allow farmers to plan cultivation and sales more effectively."
+      },
+      {
+        "claim": "He credits government assistance through the Irrigation Department’s solar-powered tube well scheme and subsidised tractors for improving his farming operations.",
+        "quote": "He also credited government assistance with helping him strengthen his farming operations. He specifically mentioned support through the Irrigation Department’s solar-powered tube well scheme and subsidised tractors provided under Agriculture Department initiatives."
+      },
+      {
+        "claim": "Despite holding academic qualifications including BA, B.Ed and D.Litt degrees, Gogoi chose not to pursue a government job and instead made agriculture his profession, earning between Rs 20 lakh and Rs 25 lakh annually.",
+        "quote": "Despite holding academic qualifications including BA, B.Ed and D.Litt degrees, Gogoi chose not to pursue a government job. Instead, he opted for self-employment and made agriculture his profession. He claims to earn between Rs 20 lakh and Rs 25 lakh annually from his farming activities."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 1474 characters; it should be 20 to 400",
+        "quote not in article: “He also credited government assistance with helping him strengthen his farming o”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

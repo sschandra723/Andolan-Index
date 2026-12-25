@@ -44,6 +44,21 @@
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
     },
+    "expires": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "If nobody has reviewed the story by this date, it leaves the waiting list: its link goes on data/expired.txt and is never collected again. Not a rejection."
+    },
+    "feed": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Name of the feed that brought the story in."
+    },
+    "duplicate_of": {
+      "type": "string",
+      "pattern": "^([a-f0-9]{10}|\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+)$",
+      "description": "Another waiting story (its id) or a published report (its id) carrying the same story, usually the same wire copy."
+    },
     "suggested_movement": {
       "type": [
         "string",

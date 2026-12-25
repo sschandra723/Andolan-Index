@@ -66,6 +66,47 @@
       "maxLength": 400,
       "description": "One or two sentences in our own words. Attribute contested claims to whoever made them."
     },
+    "quote": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300,
+      "description": "One short line from the article, checked against its text, that backs the summary."
+    },
+    "place": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80,
+      "description": "Where the event in this report happened, when it is not one of the movement's main places."
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}$",
+      "description": "Language of the article (ISO 639-1 code). English when left out."
+    },
+    "also_in": {
+      "type": "array",
+      "maxItems": 20,
+      "description": "Other outlets that ran the same story, usually the same wire copy. The story counts once.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "outlet",
+          "url"
+        ],
+        "properties": {
+          "outlet": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 80
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$"
+          }
+        }
+      }
+    },
     "read": {
       "type": "boolean",
       "description": "true if the full article was opened and read when the summary was written; false if it rests on the headline or a snippet."

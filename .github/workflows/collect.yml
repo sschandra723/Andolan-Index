@@ -1,8 +1,10 @@
 name: Collect new stories
 
-# Every 3 hours: find new protest stories, let the AI assistant draft and check them, and open a pull request
-# for an editor. Nothing is published until that pull request is merged.
-# While one review pull request is open, later runs add to it instead of opening another.
+# Every 3 hours: find new protest stories, let the AI assistant draft and check them, and add them to the waiting
+# list (data/inbox) through a pull request that merges itself once validate and a test build below have passed.
+# Nothing is approved by this: waiting headlines show only under "Waiting for review", and stories join a movement
+# only through an approval pull request (see docs/approval-run.md).
+# If GitHub does not let the run merge its pull request, it stays open, and later runs add to it.
 # GitHub starts scheduled runs late and sometimes skips them, so the schedule is more frequent than strictly needed.
 on:
   schedule:
@@ -96,12 +98,15 @@ jobs:
       - name: Say what merging the review does
         run: |
           {
-            echo "> **Merging this adds these stories to the waiting list. It does not publish them.** They appear on the"
-            echo "> site, and move its \"Latest report\" date, only once they are approved (ask Claude to approve them)."
+            echo "> **This adds these stories to the waiting list. It does not approve them.** It merges itself, since"
+            echo "> validate and a test build have passed. Their headlines can then show under \"Waiting for review\" on the"
+            echo "> site. They join a movement, and move the site's \"Latest report\" date, only once an approval pull"
+            echo "> request approves them (the twice-weekly approval run, or ask Claude)."
             echo
             cat "$RUNNER_TEMP/summary.md"
           } > "$RUNNER_TEMP/body.md"
       - uses: peter-evans/create-pull-request@v7
+        id: review
         with:
           branch: bot/inbox
           add-paths: data/
@@ -109,3 +114,20 @@ jobs:
           title: "Add new stories to the waiting list"
           body-path: ${{ runner.temp }}/body.md
           delete-branch: true
+      - name: Merge the stories into the waiting list
+        # Merging only adds stories to the waiting list, and validate and the test build above have passed, so the run
+        # merges its own pull request. If GitHub refuses (a rule on main that wants a person, say), the pull request
+        # stays open for a person to merge, as before.
+        if: steps.review.outputs.pull-request-operation == 'created' || steps.review.outputs.pull-request-operation == 'updated'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.review.outputs.pull-request-number }}
+        run: |
+          # GitHub can take a few seconds to decide whether a new pull request can be merged, so try a few times.
+          for i in 1 2 3 4 5; do
+            gh pr merge "$PR" --merge --repo "$GITHUB_REPOSITORY" && exit 0
+            sleep 15
+          done
+          echo "::warning::Could not merge pull request #$PR; it stays open for a person to merge."
+          exit 1

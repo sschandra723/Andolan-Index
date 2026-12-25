@@ -1,4 +1,5 @@
-/* Andolan Index: renders every view from the dataset embedded in the page. No framework, no build step. */
+/* Andolan Index: renders every view from the dataset embedded in the page. No framework, no build step.
+   The page carries each movement's newest reports; its full file (data/m/<id>.json) loads when it is opened. */
 (function () {
   "use strict";
   var dataEl = document.getElementById("andolan-data");
@@ -126,10 +127,11 @@
     m._last = m.latest_report ? ms(m.latest_report) : m._start;
     m._end = m.ended ? ms(m.ended) : m._last;
     m._short = m.short_name || m.name;
-    var o = {};
-    m.reports.forEach(function (r) { o[r.outlet] = 1; outlets[r.outlet] = 1; });
-    m._outlets = Object.keys(o).length;
-    m._hay = [m.name, m._short, m.about, m.demands, m.places, m.cause].concat(m.states, m.aliases || [], m.reports.map(function (r) { return r.outlet + " " + r.summary; })).join(" ").toLowerCase();
+    var names = m.outlets || m.reports.map(function (r) { return r.outlet; });
+    names.forEach(function (o) { outlets[o] = 1; });
+    m._outlets = m.outlet_count != null ? m.outlet_count : Array.from(new Set(names)).length;
+    m._hay = [m.name, m._short, m.about, m.demands, m.places, m.cause].concat(m.states, m.aliases || [], m.organisers || [], names,
+      m.reports.map(function (r) { return r.summary; })).join(" ").toLowerCase();
     m._locs = (m.locations && m.locations.length ? m.locations : m.states.map(function (s) {
       var st = MAP.states.filter(function (x) { return x.name === s; })[0];
       return st ? { name: s, xy: [st.cx, st.cy] } : null;
@@ -222,7 +224,7 @@
     return { start: start, end: end, ticks: ticks(start, end) };
   }
   function domainFor(m) {
-    var a = Math.min.apply(null, [m._start].concat(m.reports.map(function (r) { return ms(r.date); })));
+    var a = Math.min.apply(null, [m._start].concat(m.first_report ? [ms(m.first_report)] : [], m.reports.map(function (r) { return ms(r.date); })));
     var b = Math.max(TODAY, m._end), pad = (b - a) * 0.03 + 2 * DAY;
     return { start: a - pad, end: b + pad, ticks: ticks(a - pad, b + pad) };
   }
@@ -231,12 +233,13 @@
   /* ---------- ui state ---------- */
   var savedRange = null;
   try { savedRange = localStorage.getItem("andolan-range"); } catch (e) { /* storage may be blocked */ }
-  var ui = { view: "home", id: null, status: "", cause: "", state: "", q: "", homeScroll: 0, first: true,
+  var ui = { view: "home", id: null, status: "", cause: "", state: "", region: "", q: "", homeScroll: 0, first: true,
     range: RANGES.some(function (r) { return r[0] === savedRange; }) ? savedRange : "weeks" };
   function visible() {
     return M.filter(function (m) {
       return (!ui.status || m.status === ui.status) && (!ui.cause || m.cause === ui.cause) &&
-        (!ui.state || m.states.indexOf(ui.state) > -1) && (!ui.q || m._hay.indexOf(ui.q) > -1);
+        (!ui.state || m.states.indexOf(ui.state) > -1) && (!ui.region || inRegion(m.states, ui.region)) &&
+        (!ui.q || m._hay.indexOf(ui.q) > -1);
     });
   }
 
@@ -378,7 +381,11 @@
     steps.push('<section class="step" data-step="6"><div class="step-in"><h2>Every report stays on the record.</h2>' +
       '<p>Andolan Index files every news report on India’s protests under the movement it belongs to: ' + plural(TOTAL_REPORTS, "report") + ' from ' + plural(Object.keys(outlets).length, "outlet") + ' so far, each linked to its source' +
       (ended.length ? '. ' + count(ended.length, "movement has", "movements have") + ' ended and stay in the archive' : '') + '. The data is free to reuse.</p>' +
-      '<div class="cta"><a class="btn-primary" href="#ledger" data-go="ledger">See every movement on one timeline</a></div></div></section>');
+      ((D.regions || []).length ? '<div class="regions" role="group" aria-label="Look closer at a region"><p class="rg-l">Look closer at a region</p>' +
+        '<button type="button" class="rg" data-region="" aria-pressed="true">All India</button>' +
+        D.regions.map(function (r) { return '<button type="button" class="rg" data-region="' + esc(r.id) + '" aria-pressed="false">' + esc(r.name) + '</button>'; }).join("") + '</div>' : "") +
+      '<div class="cta"><a class="btn-primary" href="#ledger" data-go="ledger">See every movement on one timeline</a>' +
+      '<a class="btn-text" href="week/' + esc(D.week) + '.html">The week in protests</a></div></div></section>');
     return '<section class="story' + (ui.first ? " intro" : "") + '" id="story" data-step="0" aria-label="Protests across India">' +
       '<div class="steps">' + steps.join("") + '</div>' +
       '<div class="stage"><p class="stage-cap">' + mapCaption() + '</p><div class="mapwrap">' +
@@ -400,6 +407,21 @@
       return '<button type="button" class="pin p-' + p.m.status + (LEAD && p.m === LEAD.m ? " is-lead" : "") + (p.m.coverage.rank ? " in-news" : "") + '" style="--r:' + p.r + 'px;--i:' + i + '" data-pin="' + i + '" data-go="' + p.m.id + '" aria-label="' + esc(label + " Open its file.") + '"><i></i></button>';
     }).join("");
     s.pins = Array.prototype.slice.call(s.overlay.querySelectorAll(".pin"));
+    // Pins at one spot (several movements in Delhi, at Bengaluru's Freedom Park) form a group: it gets a count, and
+    // selecting any of its pins lists them all.
+    // (Pins of one movement close together, such as two sites in one city, do not count as a group.)
+    s.groups = pinGroups().filter(function (g) { return new Set(g.map(function (i) { return PINS[i].m.id; })).size > 1; });
+    s.groupOf = {};
+    s.groups.forEach(function (g, gi) {
+      g.forEach(function (i) { s.groupOf[i] = gi; });
+      var n = new Set(g.map(function (i) { return PINS[i].m.id; })).size;
+      var b = document.createElement("span");
+      b.className = "pin-n";
+      b.setAttribute("aria-hidden", "true");
+      b.textContent = n;
+      s.overlay.appendChild(b);
+      g.badge = b;
+    });
     try { s.len = Math.ceil(s.outline.getTotalLength()); s.outline.style.setProperty("--len", s.len); } catch (e) { /* not essential */ }
     s.svg.querySelectorAll(".st").forEach(function (p) {
       var st = STATS[p.dataset.state];
@@ -431,6 +453,71 @@
   function moveTo(el, x, y) {
     if (CAN_TRANSLATE) el.style.translate = x + "px " + y + "px";
     else el.style.transform = "translate(" + x + "px," + y + "px)";
+  }
+
+  // Pins within a few kilometres of each other on the map, in groups of two or more.
+  function pinGroups() {
+    var near = 10, seen = {}, out = [];   // map units: about a third of a degree
+    PINS.forEach(function (p, i) {
+      if (seen[i]) return;
+      var g = [i], k = 0;
+      seen[i] = true;
+      while (k < g.length) {
+        var a = PINS[g[k++]];
+        PINS.forEach(function (b, j) { if (!seen[j] && Math.hypot(a.x - b.x, a.y - b.y) <= near) { seen[j] = true; g.push(j); } });
+      }
+      if (g.length > 1) out.push(g);
+    });
+    return out;
+  }
+  function groupMovements(i) {
+    var s = story, gi = s && s.groupOf ? s.groupOf[i] : undefined;
+    if (gi === undefined) return null;
+    var ms_ = [], places = {};
+    s.groups[gi].forEach(function (j) { var m = PINS[j].m; if (!places[m.id]) { places[m.id] = PINS[j].name; ms_.push(m); } });
+    return ms_.length > 1 ? { ms: ms_, places: places, place: PINS[i].name } : null;
+  }
+
+  // Region buttons in the last stage of the story zoom the map to a part of India.
+  function pinState(i) {
+    var p = PINS[i];
+    if (p.state !== undefined) return p.state;
+    p.state = null;
+    if (p.m.states.length === 1) return (p.state = p.m.states[0]);
+    try {
+      var pt = story.svg.createSVGPoint ? story.svg.createSVGPoint() : new DOMPoint();
+      pt.x = p.x; pt.y = p.y;
+      story.svg.querySelectorAll(".st").forEach(function (path) { if (!p.state && path.isPointInFill(pt)) p.state = path.dataset.state; });
+    } catch (e) { /* older browsers: fall back to the movement's states */ }
+    return p.state;
+  }
+  function frameForStates(names) {
+    var s = story, b = null;
+    s.svg.querySelectorAll(".st").forEach(function (path) {
+      if (names.indexOf(path.dataset.state) < 0) return;
+      var r = path.getBBox();
+      b = b ? { x0: Math.min(b.x0, r.x), y0: Math.min(b.y0, r.y), x1: Math.max(b.x1, r.x + r.width), y1: Math.max(b.y1, r.y + r.height) }
+            : { x0: r.x, y0: r.y, x1: r.x + r.width, y1: r.y + r.height };
+    });
+    var W = s.overlay.offsetWidth, H = s.overlay.offsetHeight;
+    if (!b || W < 10 || H < 10) return { x: 0, y: 0, w: MAP.width, h: MAP.height };
+    var aspect = W / H, pad = 36, w = Math.max(b.x1 - b.x0 + 2 * pad, 200), h = Math.max(b.y1 - b.y0 + 2 * pad, 200);
+    if (w / h < aspect) w = h * aspect; else h = w / aspect;
+    return { x: (b.x0 + b.x1) / 2 - w / 2, y: (b.y0 + b.y1) / 2 - h / 2, w: w, h: h };
+  }
+  function applyRegion(id, noZoom) {
+    var s = story;
+    if (!s) return;
+    s.region = id && REGIONS[id] ? id : null;
+    var r = s.region && REGIONS[s.region];
+    s.el.classList.toggle("regioned", !!r);
+    s.svg.querySelectorAll(".st").forEach(function (path) { path.classList.toggle("rsel", !!r && r.states.indexOf(path.dataset.state) > -1); });
+    s.pins.forEach(function (el, i) {
+      var st = r ? pinState(i) : null;
+      el.classList.toggle("in-region", !!r && (st ? r.states.indexOf(st) > -1 : inRegion(PINS[i].m.states, s.region)));
+    });
+    app.querySelectorAll("[data-region]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.region === (s.region || ""))); });
+    if (!noZoom) zoomTo(r ? frameForStates(r.states) : { x: 0, y: 0, w: MAP.width, h: MAP.height });
   }
 
   // Where a map point sits inside the overlay: the same sum the SVG does for viewBox + xMidYMid meet.
@@ -478,6 +565,11 @@
       el.style.zIndex = Math.max(1, 30 - Math.round(pts[i].r));
       moveTo(el, pts[i].x, pts[i].y);
     });
+    (s.groups || []).forEach(function (g) {
+      var x = 0, y = 0, top = Infinity, right = -Infinity;
+      g.forEach(function (i) { x += pts[i].x; y += pts[i].y; top = Math.min(top, pts[i].y - pts[i].r); right = Math.max(right, pts[i].x + pts[i].r); });
+      moveTo(g.badge, right - 3, top - 3);
+    });
     s.cards.forEach(placeCard);
     placeTags();
   }
@@ -522,7 +614,8 @@
     if (n !== 2) clearCards();
     closeSheet();
     if (n === 5) makeTags(); else clearTags();
-    zoomTo(n === 3 && LEAD ? frameFor(LEAD.m) : { x: 0, y: 0, w: MAP.width, h: MAP.height });
+    if (s.region && n !== 6) applyRegion(null, true);
+    zoomTo(n === 3 && LEAD ? frameFor(LEAD.m) : n === 6 && s.region ? frameForStates(REGIONS[s.region].states) : { x: 0, y: 0, w: MAP.width, h: MAP.height });
   }
 
   /* ---------- the scroll drives the story ---------- */
@@ -848,7 +941,8 @@
     var h = '<span class="bar b-' + m.status + '" data-a="' + m._start + '" data-b="' + barEnd + '"></span>';
     if (m.status === "active" && TODAY > barEnd) h += '<span class="ongoing" data-a="' + barEnd + '" data-b="' + TODAY + '"></span>';
     var byDay = {};
-    m.reports.forEach(function (r) { (byDay[r.date] = byDay[r.date] || []).push(r.outlet); });
+    if (m.days && !m._full) m.days.forEach(function (d) { byDay[d[0]] = d[1]; });
+    else m.reports.forEach(function (r) { (byDay[r.date] = byDay[r.date] || []).push(r.outlet); });
     Object.keys(byDay).forEach(function (d) {
       var outs = byDay[d], sz = (big ? 13 : 9) + Math.min(outs.length - 1, 3) * 2;
       h += '<span class="dot" data-t="' + ms(d) + '" style="--sz:' + sz + 'px" data-tip="' + esc(fmt(d) + ": " + list(outs)) + '"></span>';
@@ -908,6 +1002,7 @@
   function noteHtml() {
     var v = visible().length, parts = [];
     if (ui.state) parts.push("in " + esc(ui.state));
+    else if (ui.region) parts.push("in " + esc(regionLabel(ui.region)));
     if (ui.cause) parts.push("about " + esc(ui.cause.toLowerCase()));
     if (ui.status) parts.push("that are " + ui.status);
     if (ui.q) parts.push("matching “" + esc(ui.q) + "”");
@@ -915,23 +1010,111 @@
     return 'Showing ' + plural(v, "movement") + ' ' + parts.join(", ") + '. <button type="button" class="linkbtn" data-clear>Show all movements</button>';
   }
 
+  /* ---------- regions ---------- */
+  var REGIONS = {};
+  (D.regions || []).forEach(function (r) { REGIONS[r.id] = r; });
+  function inRegion(states, id) { var r = REGIONS[id]; return !!r && states.some(function (s) { return r.states.indexOf(s) > -1; }); }
+  function regionLabel(id) { var r = REGIONS[id]; return r ? (r.id === "northeast" ? "the Northeast" : r.name) : ""; }
+
+  /* ---------- search across every report and one-off protest ---------- */
+  // Movements are searched in the page. Report summaries and one-off protests come from data/search.json, loaded the
+  // first time someone searches.
+  var SEARCH = null, searchLoading = false;
+  function loadSearch() {
+    if (SEARCH || searchLoading || !window.fetch) return;
+    searchLoading = true;
+    fetch("data/search.json").then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function (s) { SEARCH = s; searchLoading = false; var h = document.getElementById("hits"); if (h) h.innerHTML = hitsHtml(); },
+            function () { searchLoading = false; });
+  }
+  function hitsHtml() {
+    if (!ui.q || ui.q.length < 3) return "";
+    if (!SEARCH) { loadSearch(); return '<p class="hits-wait">Searching the reports…</p>'; }
+    var q = ui.q, reps = [], briefs = [];
+    SEARCH.r.forEach(function (x) {
+      var m = byId[x[0]];
+      if (!m || reps.length >= 12) return;
+      if (ui.region && !inRegion(m.states, ui.region)) return;
+      if (ui.state && m.states.indexOf(ui.state) < 0) return;
+      if ((x[3] + " " + x[2]).toLowerCase().indexOf(q) > -1) reps.push(x);
+    });
+    SEARCH.b.forEach(function (x) { if (briefs.length < 8 && (x[2] + " " + x[3] + " " + x[5]).toLowerCase().indexOf(q) > -1) briefs.push(x); });
+    if (!reps.length && !briefs.length) return '<p class="hits-none">No report or other protest mentions “' + esc(ui.q) + '”.</p>';
+    return (reps.length ? '<h3 class="hits-h">Reports that mention “' + esc(ui.q) + '”' + (reps.length >= 12 ? ", newest 12" : "") + '</h3><ul class="hits-list">' + reps.map(function (x) {
+      var m = byId[x[0]];
+      return '<li><a href="#' + m.id + '" data-go="' + m.id + '" data-anchor="r-' + esc(x[4]) + '"><span class="h-mv">' + glyph(m.status) + esc(m._short) + '</span>' +
+        '<span class="h-src">' + esc(x[2]) + ', ' + fmt(x[1], { short: true, noYear: sameYear(x[1]) }) + '</span><span class="h-sum">' + esc(x[3]) + '</span></a></li>';
+    }).join("") + '</ul>' : "") +
+      (briefs.length ? '<h3 class="hits-h">Other protests that mention “' + esc(ui.q) + '”</h3><ul class="hits-list">' + briefs.map(function (x) {
+        return '<li><a href="' + esc(x[4]) + '" target="_blank" rel="noopener"><span class="h-mv">' + esc(x[3]) + '</span><span class="h-src">' + esc(x[5]) + ', ' +
+          fmt(x[1], { short: true, noYear: sameYear(x[1]) }) + '</span><span class="h-sum">' + esc(x[2]) + '</span></a></li>';
+      }).join("") + '</ul>' : "");
+  }
+
+  /* ---------- one-off protests ---------- */
+  function briefRow(b) {
+    var m = b.movement && byId[b.movement];
+    return '<li class="ob"><time datetime="' + b.date + '">' + fmt(b.date, { short: true, noYear: sameYear(b.date) }) + '</time><div>' +
+      '<p class="ob-place"><b>' + esc(b.place) + '</b><span>' + esc(b.cause) + '</span></p><p class="ob-head">' + esc(b.headline) + '</p>' +
+      '<p class="ob-src"><a href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.outlet) + '</a>' + (b.n > 1 ? '<span>and ' + plural(b.n - 1, "other report") + '</span>' : "") +
+      (m ? '<a href="#' + m.id + '" data-go="' + m.id + '">Now part of ' + esc(m._short) + '</a>' : "") + '</p></div></li>';
+  }
+  function briefMonths(list) {
+    var out = "", cur = "";
+    list.forEach(function (b) {
+      var k = b.date.slice(0, 7);
+      if (k !== cur) { out += (cur ? "</ul>" : "") + '<h3 class="month">' + fmt(k) + '</h3><ul class="oblist">'; cur = k; }
+      out += briefRow(b);
+    });
+    return out + (cur ? "</ul>" : "");
+  }
+  function otherProtests() {
+    var bs = D.briefs || [], total = D.briefs_total || 0;
+    if (!total) return "";
+    var shown = bs.slice(0, 8);
+    return '<section class="others sec gut" id="others" aria-labelledby="others-h"><div class="wrap">' +
+      secHead("others-h", "Other protests", "One-off protests that are not part of a movement we track. If one keeps coming back, it gets a file of its own.",
+        '<p class="sec-links"><a href="week/' + esc(D.week) + '.html">The week in protests</a><a href="week/index.html">Every week</a></p>') +
+      '<div id="ob-all">' + (shown.length ? '<ul class="oblist">' + shown.map(briefRow).join("") + '</ul>' : '<p class="ob-none">None in the past 30 days.</p>') + '</div>' +
+      (total > shown.length ? '<p class="ob-more"><button type="button" class="btn" data-all-briefs>Show all ' + total + ', by month</button></p>' : "") +
+      '</div></section>';
+  }
+  function showAllBriefs(btn) {
+    btn.disabled = true;
+    btn.textContent = "Loading…";
+    var put = function (list) {
+      var box = document.getElementById("ob-all");
+      if (box) box.innerHTML = briefMonths(list);
+      if (btn.parentNode) btn.parentNode.remove();
+    };
+    fetch("data/briefs.json").then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (all) {
+      put(all.map(function (b) {
+        return { id: b.id, date: b.date, headline: b.headline, place: b.place, states: b.states, cause: b.cause, movement: b.movement,
+          outlet: b.sources[0].outlet, url: b.sources[0].url, n: b.sources.length };
+      }));
+    }, function () { btn.disabled = false; btn.textContent = "Could not load the list. Try again"; });
+  }
+
   function home() {
     var seg = ["", "active", "quiet", "ended"].map(function (s) {
       return '<button type="button" role="radio" data-status="' + s + '" aria-checked="' + (ui.status === s) + '">' + (s ? STATUS[s] : "All") + ' <b>' + COUNTS[s] + '</b></button>';
     }).join("");
     var causes = CAUSES.map(function (c) { return '<button type="button" class="cause" data-cause="' + esc(c) + '" aria-pressed="' + (ui.cause === c) + '">' + esc(c) + '</button>'; }).join("");
-    var states = '<label class="statesel"><span class="vh">State</span><select id="statesel"><option value="">All states</option>' +
-      STATE_NAMES.map(function (s) { return '<option' + (ui.state === s ? " selected" : "") + '>' + esc(s) + '</option>'; }).join("") + '</select></label>';
+    var regions = (D.regions || []).length ? '<label class="statesel"><span class="vh">Region</span><select id="regsel"><option value="">All regions</option>' +
+      D.regions.map(function (r) { return '<option value="' + esc(r.id) + '"' + (ui.region === r.id ? " selected" : "") + '>' + esc(r.name) + '</option>'; }).join("") + '</select></label>' : "";
+    var states = regions + '<label class="statesel"><span class="vh">State</span><select id="statesel"><option value="">All states</option>' +
+      STATE_NAMES.filter(function (s) { return !ui.region || inRegion([s], ui.region); })
+        .map(function (s) { return '<option' + (ui.state === s ? " selected" : "") + '>' + esc(s) + '</option>'; }).join("") + '</select></label>';
     var sites = (D.directory || []).map(function (s) {
       return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a><span class="kind">' + esc(s.kind) + '</span><p>' + esc(s.about) + '</p></li>';
     }).join("");
     // Verified first: the explainers and the timeline, then the stories still waiting for an editor, then other archives.
-    return storyHtml() + '<main>' + issues() +
+    return storyHtml() + '<main>' + issues() + otherProtests() +
       '<section class="ledger sec gut" id="ledger" aria-labelledby="ledger-h"><div class="wrap">' +
       secHead("ledger-h", "Every movement on one timeline", "Each line runs from the day a movement began to its latest report. Movements with recent reports come first. Select one to read its full file.") +
       '<div class="controls"><div class="seg" role="radiogroup" aria-label="Status">' + seg + '<span class="seg-ind" aria-hidden="true"></span></div>' +
       '<div class="causes" role="group" aria-label="Issue">' + causes + '</div>' + states +
-      '<label class="search"><span class="vh">Search movements</span><input id="q" type="search" autocomplete="off" placeholder="Search a place, group or outlet" value="' + esc(ui.q) + '"></label></div>' +
+      '<label class="search"><span class="vh">Search movements and reports</span><input id="q" type="search" autocomplete="off" placeholder="Search a place, group, outlet or report" value="' + esc(ui.q) + '"></label></div>' +
       '<div class="scalebar"><div class="seg range" role="radiogroup" aria-label="Time range">' + RANGES.map(function (r) {
         return '<button type="button" role="radio" data-range="' + r[0] + '" aria-checked="' + (ui.range === r[0]) + '">' + r[1] + '</button>';
       }).join("") + '<span class="seg-ind" aria-hidden="true"></span></div>' +
@@ -940,7 +1123,7 @@
       '<span><i class="lg-dash"></i>Still going</span></p></div>' +
       '<p class="fnote" id="fnote" aria-live="polite">' + noteHtml() + '</p>' +
       '<div class="axis cols"><span class="hd">Movement</span><div class="axis-track" id="axis" aria-hidden="true"></div><span class="hd n">Reports</span></div>' +
-      '<ol class="rows" id="rows">' + rowsHtml() + '</ol></div></section>' + waiting() +
+      '<ol class="rows" id="rows">' + rowsHtml() + '</ol><div class="hits" id="hits" aria-live="polite">' + hitsHtml() + '</div></div></section>' + waiting() +
       '<section class="dir sec gut" aria-labelledby="dir-h"><div class="wrap">' +
       secHead("dir-h", "Archives that go deeper", "Some movements have their own archive or running record. We link to them instead of copying them.", "", true) +
       '<ul class="sites">' + sites + '</ul></div></section></main>';
@@ -981,7 +1164,7 @@
   /* ---------- movement page ---------- */
   function background(m) {
     var c = m.context;
-    if (!c) return "";
+    if (!c || !c.explainer) return "";   // the full background comes with the movement's file
     return '<section class="bg gut" id="background" aria-labelledby="bg-h"><div class="wrap"><div class="bg-head"><p class="bg-label">Background</p>' +
       '<h2 id="bg-h">' + esc(c.question) + '</h2><p class="bg-short">' + esc(c.short) + '</p></div>' +
       '<div class="bg-grid"><div class="bg-text">' + c.explainer.map(function (x) { return '<p>' + esc(x) + '</p>'; }).join("") + '</div>' +
@@ -998,6 +1181,57 @@
     return '<figure class="mini"><svg viewBox="0 0 ' + MAP.width + ' ' + MAP.height + '" role="img" aria-label="Map of India marking ' + esc(list(m._locs.map(function (l) { return l.name; }))) + '">' +
       statesSvg(on) + dots + '</svg><figcaption>' + esc(list(m._locs.map(function (l) { return l.name; }))) + '</figcaption></figure>';
   }
+  // How it ended, or where it stands: set by hand in the movement's file (outcome).
+  var OUTCOME = { "demands met": "Demands met", "partly met": "Demands partly met", "not met": "Demands not met",
+    "called off": "Called off", "unresolved": "Unresolved" };
+  function outcomeHtml(m) {
+    var o = m.outcome;
+    if (!o) return "";
+    return '<section class="outcome o-' + o.status.replace(/\s+/g, "-") + '"><h2>Where it stands</h2><p><b>' + OUTCOME[o.status] + '</b>' +
+      (o.date ? '<time datetime="' + o.date + '">' + fmt(o.date) + '</time>' : "") + '</p><p>' + esc(o.text) + '</p></section>';
+  }
+  function timelineHtml(m) {
+    var tl = m.timeline || [];
+    if (!tl.length) return "";
+    return '<section><h2>Key moments</h2><ol class="tl">' + tl.map(function (x) {
+      return '<li><time datetime="' + x.date + '">' + fmt(x.date, { short: true, noYear: sameYear(x.date) }) + '</time><p>' + esc(x.text) +
+        (x.report ? ' <a href="#r-' + esc(x.report) + '" data-jump="r-' + esc(x.report) + '">The report</a>' : "") + '</p></li>';
+    }).join("") + '</ol></section>';
+  }
+  // Reports a day, a week or a month (by how long the movement has run), from its full file. One series in the
+  // movement's status colour; the numbers are in a table underneath for anyone who cannot see the bars.
+  function weeklyChart(m) {
+    if (!m._full || m.reports.length < 3) return "";
+    var first = ms(m.reports[m.reports.length - 1].date), span = (TODAY - first) / DAY;
+    var unit = span <= 42 ? "day" : span <= 26 * 7 ? "week" : "month";
+    var keyOf = unit === "day" ? function (t) { return t; }
+      : unit === "week" ? function (t) { var d = new Date(t); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.getTime(); }
+      : function (t) { var d = new Date(t); d.setUTCDate(1); return d.getTime(); };
+    var step = function (t) { var d = new Date(t); if (unit === "month") d.setUTCMonth(d.getUTCMonth() + 1); else d.setUTCDate(d.getUTCDate() + (unit === "week" ? 7 : 1)); return d.getTime(); };
+    var buckets = {};
+    m.reports.forEach(function (r) { var k = keyOf(ms(r.date)); buckets[k] = (buckets[k] || 0) + 1; });
+    var cols = [];
+    for (var k = keyOf(first), end = keyOf(TODAY); k <= end; k = step(k)) cols.push([k, buckets[k] || 0]);
+    if (unit === "month" && cols.length > 36) cols = cols.slice(-36);
+    var max = Math.max.apply(null, [1].concat(cols.map(function (c) { return c[1]; })));
+    var dm = function (t) { var d = new Date(t); return d.getUTCDate() + " " + MON[d.getUTCMonth()]; };
+    var label = function (t) { var d = new Date(t); return unit === "week" ? "Week of " + dm(t) : unit === "day" ? dm(t) : MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear(); };
+    var short = function (t) { var d = new Date(t); return unit === "month" ? MON[d.getUTCMonth()] + " " + String(d.getUTCFullYear()).slice(2) : dm(t); };
+    var mid = Math.floor((cols.length - 1) / 2), last = cols.length - 1;
+    var bars = cols.map(function (c) {
+      return '<span class="wc-c" data-tip="' + label(c[0]) + ': ' + plural(c[1], "report") + '"><i style="--h:' + (c[1] ? Math.max(4, c[1] / max * 100) : 0) + '%"></i></span>';
+    }).join("");
+    var axisCells = cols.map(function (c, i) {
+      return '<span' + (i === 0 ? ' class="a0"' : i === last ? ' class="a1"' : "") + '>' + (i === 0 || i === last || (i === mid && cols.length > 4) ? short(c[0]) : "") + '</span>';
+    }).join("");
+    return '<section class="wchart" style="--pc:var(--' + m.status + ')"><h2>Reports a ' + unit + '</h2>' +
+      '<figure><div class="wc-plot"><span class="wc-max">' + max + '</span><div class="wc-bars" style="--n:' + cols.length + '" role="img" aria-label="' +
+      esc("Reports a " + unit + ", " + label(cols[0][0]) + " to " + label(cols[last][0]) + ": " + cols.map(function (c) { return c[1]; }).join(", ")) + '">' + bars + '</div>' +
+      '<p class="wc-axis" style="--n:' + cols.length + '" aria-hidden="true">' + axisCells + '</p></div>' +
+      '<details class="wc-table"><summary>Show the numbers</summary><table><thead><tr><th scope="col">' + (unit === "week" ? "Week of" : unit === "day" ? "Day" : "Month") + '</th><th scope="col">Reports</th></tr></thead><tbody>' +
+      cols.slice().reverse().filter(function (c) { return c[1]; }).map(function (c) { return '<tr><td>' + label(c[0]).replace("Week of ", "") + '</td><td>' + c[1] + '</td></tr>'; }).join("") +
+      '</tbody></table></details></figure></section>';
+  }
   function movement(m) {
     var idx = M.indexOf(m), prev = M[idx - 1], next = M[idx + 1];
     var demands = m.demands.replace(/\.$/, "").split(/;\s*/).filter(Boolean).map(function (d) {
@@ -1009,6 +1243,9 @@
       if (!cur || cur.key !== key) { cur = { key: key, items: [] }; groups.push(cur); }
       cur.items.push(r);
     });
+    var more = m.report_count - m.reports.length;
+    var moreNote = more > 0 ? '<p class="more-note" aria-live="polite">' + (m._failed ? "The older " + plural(more, "report") + " could not be loaded. Reload the page to try again."
+      : "Loading the older " + plural(more, "report") + "…") + '</p>' : "";
     var reps = groups.map(function (g) {
       return '<h3 class="month">' + fmt(g.key) + '</h3><ul class="reps">' + g.items.map(function (r) {
         return '<li class="rep" id="r-' + esc(r.id) + '"><time datetime="' + r.date + '">' + fmt(r.date, { short: true, noYear: true }) + '</time><div>' +
@@ -1028,8 +1265,11 @@
       m.ended ? ["Ended", fmt(m.ended)] : null,
       ["Latest report", m.latest_report ? fmt(m.latest_report) : "None yet"],
       ["Reports", plural(m.report_count, "report") + " from " + plural(m._outlets, "outlet")],
+      m.organisers && m.organisers.length ? ["Led by", list(m.organisers)] : null,
       ["Issue", m.cause]
     ].filter(Boolean).map(function (f) { return "<dt>" + f[0] + "</dt><dd>" + esc(f[1]) + "</dd>"; }).join("");
+    var related = (m.related || []).map(function (id) { return byId[id]; }).filter(Boolean);
+    var fix = D.config.repo_url ? D.config.repo_url.replace(/\/$/, "") + "/issues/new?template=correction.yml&title=" + encodeURIComponent("Correction: " + m.name) : "";
     return '<main><article class="mview"><div class="gut"><div class="wrap">' +
       '<header class="mhead"><p class="mstatus">' + glyph(m.status) + '<b>' + STATUS[m.status] + '</b> ' + esc(m.places) + '</p>' +
       '<h1 style="view-transition-name:t-' + m.id + '">' + esc(m.name) + '</h1>' +
@@ -1037,10 +1277,17 @@
       (m.context ? '<a class="jump" href="#background" data-jump="background">' + esc(m.context.question) + '</a>' : "") + '</header>' +
       '<div class="mtrack"><div class="axis-track" aria-hidden="true"></div>' + track(m, true) + '</div>' +
       '<div class="mgrid"><div class="mmain">' +
+      outcomeHtml(m) +
       '<section><h2>What it is about</h2><p class="about-p">' + esc(m.about) + '</p></section>' +
       '<section><h2>Demands</h2><ul class="demands">' + demands + '</ul></section>' +
-      '<section><h2>' + plural(m.report_count, "report") + ', newest first</h2>' + reps + '</section></div>' +
+      timelineHtml(m) + weeklyChart(m) +
+      '<section><h2>' + plural(m.report_count, "report") + ', newest first</h2>' + reps + moreNote + '</section></div>' +
       '<aside class="mside"><dl class="facts">' + facts + '</dl>' + miniMap(m) +
+      (related.length ? '<div class="related"><h3>Related movements</h3><ul>' + related.map(function (r) {
+        return '<li><a href="#' + r.id + '" data-go="' + r.id + '">' + glyph(r.status) + esc(r._short) + '</a></li>';
+      }).join("") + '</ul></div>' : "") +
+      '<ul class="m-links"><li><a href="m/' + m.id + '.xml" target="_blank" rel="noopener">Follow new reports on this movement</a> (feed)</li>' +
+      (fix ? '<li><a href="' + esc(fix) + '" target="_blank" rel="noopener">Suggest a correction or a missing report</a></li>' : "") + '</ul>' +
       '<details class="cite"><summary>Cite this page</summary><div class="cite-body"><p class="ref" id="cite-ref">' + esc(cite) + '</p>' +
       '<p><button type="button" class="btn" data-copy="cite-ref">Copy citation</button></p>' +
       '<p>Free to reuse with credit (CC BY 4.0): <a href="data/m/' + m.id + '.json" target="_blank" rel="noopener">this movement as JSON</a> or <a href="data/reports.csv" target="_blank" rel="noopener">every report as CSV</a>.</p></div></details></aside></div>' +
@@ -1056,16 +1303,16 @@
     var aiName = D.ai && D.ai.model ? D.ai.model : "an AI model";
     // A reader's account of the process. File paths, commands and the stored format are in the README on GitHub.
     var STEPS = [
-      ["Find", "Every three hours, a program reads the latest stories from about 20 news outlets, from national papers to regional ones in the South, the Northeast and Kashmir, plus a news search that reaches many more. It keeps the ones that look like protest coverage."],
+      ["Find", "Every three hours, a program reads the latest stories from about 40 news feeds, from national papers to regional ones in the South, the Northeast and Kashmir, plus news searches that reach many more. It keeps the ones that look like protest coverage and sets aside copies of the same story."],
       ["Draft", "An AI assistant reads each story, works out which movement it belongs to and drafts a short summary, quoting the article for every fact. A second program checks those quotes against the article."],
-      ["Check", "An editor reads the story and the draft, then approves it, corrects it or turns it down. Nothing is published without this step."],
+      ["Check", "Twice a week every waiting story is reviewed: approved into the movement it belongs to, listed under other protests if it was a one-off, or turned down. A person approves each review before anything is published. Stories nobody reviews within 30 days leave the waiting list."],
       ["Record", "Each approved report is saved with its outlet, date and link. The record is public and keeps every change, so anyone can see what changed and when."],
       ["Publish", "Approved reports appear on the site as soon as they are saved. Each day the page works out which protests are active and which one leads the news."],
       ["Read", "You see the map, the news, the timeline and a page for every movement. Each report links to the outlet’s own article; we never copy article text."]
     ];
     var flow = '<figure class="flow" aria-labelledby="flow-cap"><ol>' + STEPS.map(function (st, i) {
       return '<li><span class="flow-n">' + (i + 1) + '</span><h3>' + st[0] + '</h3><p>' + esc(st[1]) + '</p></li>';
-    }).join("") + '</ol><figcaption id="flow-cap">Steps 1, 2 and 5 run on their own. An editor does step 3, and a person approves every change in step 4.</figcaption></figure>';
+    }).join("") + '</ol><figcaption id="flow-cap">Steps 1, 2 and 5 run on their own. Step 3 is done with the help of Claude, an AI assistant, and a person approves every change in step 4.</figcaption></figure>';
     var model = D.ai && D.ai.provider === "ollama" ? 'It is an open model, ' + esc(aiName) + ', that runs on the same machine as the schedule, without an outside AI service.'
       : D.ai && D.ai.provider === "anthropic" ? 'It is ' + esc(aiName) + ', used through the Anthropic API.' : 'It runs only when it is switched on in the settings.';
     return '<main class="gut"><article class="aboutpage wrap"><div class="prose">' +
@@ -1080,13 +1327,15 @@
       '<p>Nothing the assistant writes appears here until an editor approves it. ' + (D.ai && D.ai.autonomy === "links" ? 'Headlines of stories still waiting for review can appear on the front page, labelled as such and linking to the outlet. ' : '') + 'Reports it drafted are labelled “AI-drafted, editor-approved”.</p>' +
       '<h2 id="lead-rule">How the lead story is chosen</h2><p>The front page leads with the protest that the most different outlets reported on in the past ' + (LEAD ? LEAD.days : 7) + ' days. Ties go to the one with more reports, then to the one reported most recently. Copies of one agency story, such as a PTI or Bloomberg report carried by another paper, count once. Only journalism counts: news reports, opinion, explainers, fact-checks and roundups, not reference pages such as Wikipedia.</p>' +
       '<p>The article shown with it is that protest’s newest report. When several appeared the same day, one we have read in full comes before a headline-only summary, a news report before commentary, and a report of detentions, injuries, deaths, shutdowns or court orders before one without. The choice is worked out again every day, so the lead changes as the news does. It counts approved reports only, never stories still waiting for review.</p>' +
+      '<h2>Other protests</h2><p>Some protests are one-off events: a day’s strike, a march, a sit-in that ends with an assurance. They are listed under Other protests with a line on what happened and links to the reports, instead of a file of their own. If one keeps coming back, it becomes a movement.</p>' +
+      '<h2>The week in protests</h2><p>Every week has <a href="week/' + esc(D.week) + '.html">a page of its own</a> with everything approved for it, movement by movement, and the other protests. <a href="week/index.html">Every week on record</a> is listed too.</p>' +
       '<h2>Active, quiet and ended</h2><p>Active means at least one report from the last ' + d + ' days. Quiet means nothing newer has been found, which is not the same as over. Ended is set by hand when a protest is called off or resolved.</p>' +
       '<h2>Headline only</h2><p>Some summaries rest on a headline or a snippet because the full article could not be read. They carry a “Headline only” mark until someone reads the article.</p>' +
       '<h2>Disputed claims</h2><p>Casualty figures, crowd sizes and accounts of clashes often differ between protesters, police and outlets. Summaries say who made each claim. Fact-checks are filed under the movement they concern.</p>' +
       '<h2>People</h2><p>We name organisations, office-holders and public leaders. We do not name private individuals who were detained or injured unless they have spoken publicly.</p>' +
       '<h2>Keeping links alive</h2><p>After a report is saved, we ask the Internet Archive to keep a copy of the article, so the link still works if the outlet moves or deletes it.</p>' +
       '<h2>The map</h2><p>' + esc(MAP.source) + ' Pins mark the city or site where a movement is reported, not every place it reaches.</p>' +
-      '<h2>Use the data</h2><p>Everything here is free to reuse with credit, under the CC BY 4.0 licence. You can download <a href="data/movements.json" target="_blank" rel="noopener">every movement with its reports</a> (JSON), <a href="data/reports.csv" target="_blank" rel="noopener">every report as a spreadsheet</a> (CSV), or follow <a href="feed.xml" target="_blank" rel="noopener">a feed of new reports</a>.' +
+      '<h2>Use the data</h2><p>Everything here is free to reuse with credit, under the CC BY 4.0 licence. You can download <a href="data/movements.json" target="_blank" rel="noopener">every movement with its reports</a> (JSON), <a href="data/reports.csv" target="_blank" rel="noopener">every report as a spreadsheet</a> (CSV) and <a href="data/briefs.json" target="_blank" rel="noopener">every other protest</a> (JSON), or follow <a href="feed.xml" target="_blank" rel="noopener">a feed of new reports</a>. Each movement also has a feed of its own, linked from its page.' +
       (D.config.repo_url ? ' The code, and how to run your own copy, are <a href="' + esc(D.config.repo_url) + '" target="_blank" rel="noopener">on GitHub</a>.' : '') + '</p>' +
       '</div></article></main>';
   }
@@ -1097,21 +1346,56 @@
       '<div class="foot-col"><h2>The data</h2><ul>' +
       '<li><a href="data/movements.json" target="_blank" rel="noopener">Movements and reports (JSON)</a></li>' +
       '<li><a href="data/reports.csv" target="_blank" rel="noopener">Every report (CSV)</a></li>' +
+      '<li><a href="data/briefs.json" target="_blank" rel="noopener">Other protests (JSON)</a></li>' +
       '<li><a href="feed.xml" target="_blank" rel="noopener">Feed of new reports</a></li></ul></div>' +
       '<div class="foot-col"><h2>The project</h2><ul>' +
       '<li><a href="#about" data-go="about">How this works</a></li>' +
       '<li><a href="#ledger" data-go="ledger">Every movement</a></li>' +
+      '<li><a href="week/' + esc(D.week) + '.html">The week in protests</a></li>' +
+      (D.config.repo_url ? '<li><a href="' + esc(D.config.repo_url.replace(/\/$/, "")) + '/issues/new?template=suggest.yml" target="_blank" rel="noopener">Suggest a protest</a></li>' : "") +
       (D.config.repo_url ? '<li><a href="' + esc(D.config.repo_url) + '" target="_blank" rel="noopener">Source and corrections</a></li>' : "") + '</ul></div>' +
       '<p class="foot-note">The data is free to reuse under CC BY 4.0. Map: DataMeet India, CC BY 4.0, showing the official boundary of India.</p>' +
       '</div></footer>';
   }
 
   /* ---------- render ---------- */
+  /* ---------- a movement's full file ---------- */
+  // The page carries each movement's newest reports. Every report, the full background and the key moments load the
+  // first time the movement is opened; the page then redraws itself where the reader is.
+  var pendingAnchor = null;
+  function loadFull(m) {
+    if (m._full || m._loading) return;
+    m._loading = true;
+    var done = function () { m._loading = false; if (ui.view === "movement" && ui.id === m.id) refreshMovement(m); };
+    if (!window.fetch) { m._failed = true; done(); return; }
+    fetch("data/m/" + encodeURIComponent(m.id) + ".json").then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (full) {
+        if (full.reports) m.reports = full.reports;
+        if (full.context) m.context = full.context;
+        if (full.timeline) m.timeline = full.timeline;
+        m._full = true; m._failed = false;
+        done();
+      }, function () { m._failed = true; done(); });
+  }
+  function refreshMovement(m) {
+    var y = window.scrollY, want = pendingAnchor;
+    pendingAnchor = null;
+    app.innerHTML = nav() + movement(m) + footer();
+    layoutAll();
+    var el = want && document.getElementById(want);
+    if (el) scrollToAnchor(el); else window.scrollTo(0, y);
+  }
+  function scrollToAnchor(el) {
+    window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - (el.classList.contains("rep") ? 140 : 72));
+    if (el.classList.contains("rep")) { el.classList.add("flash"); setTimeout(function () { el.classList.remove("flash"); }, 2600); }
+  }
+
   function render() {
     storyDestroy();
     var m = ui.view === "movement" ? byId[ui.id] : null;
     if (ui.view === "movement" && !m) ui.view = "home";
     app.innerHTML = nav() + (ui.view === "home" ? home() : ui.view === "about" ? about() : movement(m)) + footer();
+    if (m && !m._full) loadFull(m);
     document.title = ui.view === "movement" ? m.name + " | Andolan Index" : ui.view === "about" ? "How this works | Andolan Index" : D.config.title;
     fitMast();
     layoutAll();
@@ -1138,7 +1422,15 @@
       app.querySelectorAll(".seg button[data-status]").forEach(function (b) { b.setAttribute("aria-checked", String(b.dataset.status === ui.status)); });
       app.querySelectorAll(".cause").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.cause === ui.cause)); });
       var sel = document.getElementById("statesel");
-      if (sel) sel.value = ui.state;
+      if (sel) {
+        sel.innerHTML = '<option value="">All states</option>' + STATE_NAMES.filter(function (s) { return !ui.region || inRegion([s], ui.region); })
+          .map(function (s) { return '<option>' + esc(s) + '</option>'; }).join("");
+        sel.value = ui.state;
+      }
+      var rsel = document.getElementById("regsel");
+      if (rsel) rsel.value = ui.region;
+      var hits = document.getElementById("hits");
+      if (hits) hits.innerHTML = hitsHtml();
       if (story) story.svg.querySelectorAll(".st").forEach(function (p) { p.classList.toggle("sel", !!ui.state && p.dataset.state === ui.state); });
       placeIndicator();
     };
@@ -1165,10 +1457,12 @@
     hideTip();
     transition(function () {
       ui.view = view; ui.id = id || null;
+      var mv = view === "movement" ? byId[id] : null;
+      pendingAnchor = anchor && mv && !mv._full ? anchor : null;   // an older report or the background: wait for the file
       render();
       var el = anchor && document.getElementById(anchor);
-      window.scrollTo(0, el ? el.getBoundingClientRect().top + window.scrollY - (el.classList.contains("rep") ? 140 : 72) : target);
-      if (el && el.classList.contains("rep")) { el.classList.add("flash"); setTimeout(function () { el.classList.remove("flash"); }, 2600); }
+      if (el) { pendingAnchor = null; scrollToAnchor(el); }
+      else window.scrollTo(0, pendingAnchor ? 0 : target);
     });
     if (push !== false) {
       var h = view === "movement" ? "#" + id : view === "about" ? "#about" : location.pathname + location.search;
@@ -1237,7 +1531,7 @@
       return true;
     }
     if (!stateName) return false;
-    var list = ((STATS[stateName] || {}).moves || []).filter(function (m) { return m.reports.length; });
+    var list = ((STATS[stateName] || {}).moves || []).filter(function (m) { return m.report_count; });
     var where = {};
     list.forEach(function (m) { where[m.id] = placesOf(m); });
     openSheet(stateName + (list.length ? ": " + plural(list.length, "movement") : ""), list, where);
@@ -1266,6 +1560,14 @@
       var stEl = t.closest(".st");
       if (!tapMap(x, y, stEl ? stEl.dataset.state : null)) closeSheet();
       return;
+    }
+    var rgb = t.closest("[data-region]");
+    if (rgb && story) { applyRegion(rgb.dataset.region || null); return; }
+    // Wide screens: a pin that shares its spot with others lists them all, like a tap on a phone.
+    var gpin = story && t.closest(".story .pin");
+    if (gpin && story.step !== 3 && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
+      var grp = groupMovements(+gpin.dataset.pin);
+      if (grp) { e.preventDefault(); openSheet(grp.ms.length + " protests near " + grp.place, grp.ms, grp.places); return; }
     }
     if (story && story.sheet && !t.closest(".sheet")) { closeSheet(); if (!t.closest("[data-go]")) return; }
     var nav_ = t.closest("[data-go]");
@@ -1315,8 +1617,10 @@
     if (st) { ui.status = st.dataset.status; updateList(true); return; }
     var c = t.closest("[data-cause]");
     if (c) { ui.cause = ui.cause === c.dataset.cause ? "" : c.dataset.cause; updateList(true); return; }
+    var allB = t.closest("[data-all-briefs]");
+    if (allB) { showAllBriefs(allB); return; }
     if (t.closest("[data-clear]")) {
-      ui.status = ui.cause = ui.state = ui.q = "";
+      ui.status = ui.cause = ui.state = ui.region = ui.q = "";
       var q = document.getElementById("q"); if (q) q.value = "";
       updateList(true);
       return;
@@ -1335,6 +1639,12 @@
     updateList(false);
   });
   app.addEventListener("change", function (e) {
+    if (e.target.id === "regsel") {
+      ui.region = e.target.value;
+      if (ui.state && ui.region && !inRegion([ui.state], ui.region)) ui.state = "";
+      updateList(true);
+      return;
+    }
     if (e.target.id !== "statesel") return;
     ui.state = e.target.value;
     updateList(true);

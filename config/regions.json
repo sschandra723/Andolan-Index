@@ -1,0 +1,12 @@
+{
+  "_note": "Groups of states for the region filters on the map and the Movements page. Every state and union territory in schema/movement.schema.json belongs to exactly one region; 'Nationwide' belongs to none.",
+  "regions": [
+    {"id": "northeast", "name": "Northeast", "states": ["Arunachal Pradesh", "Assam", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Sikkim", "Tripura"]},
+    {"id": "jk-ladakh", "name": "J&K and Ladakh", "states": ["Jammu and Kashmir", "Ladakh"]},
+    {"id": "north", "name": "North", "states": ["Chandigarh", "Delhi", "Haryana", "Himachal Pradesh", "Punjab", "Rajasthan", "Uttar Pradesh", "Uttarakhand"]},
+    {"id": "east", "name": "East", "states": ["Andaman and Nicobar Islands", "Bihar", "Jharkhand", "Odisha", "West Bengal"]},
+    {"id": "central", "name": "Central", "states": ["Chhattisgarh", "Madhya Pradesh"]},
+    {"id": "west", "name": "West", "states": ["Dadra and Nagar Haveli and Daman and Diu", "Goa", "Gujarat", "Maharashtra"]},
+    {"id": "south", "name": "South", "states": ["Andhra Pradesh", "Karnataka", "Keralam", "Lakshadweep", "Puducherry", "Tamil Nadu", "Telangana"]}
+  ]
+}

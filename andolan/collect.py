@@ -23,8 +23,8 @@ from pathlib import Path
 
 from defusedxml import ElementTree as ET
 
-from .common import (CONFIG, DATA, IST, load_inbox, load_movements, load_rejected, load_reports, normalize_url,
-                     read_json, short_hash, strip_tracking, tidy_inbox, today_ist, write_json)
+from .common import (CONFIG, DATA, IST, load_briefs, load_expired, load_inbox, load_movements, load_rejected,
+                     load_reports, normalize_url, read_json, short_hash, strip_tracking, tidy_inbox, today_ist, write_json)
 
 USER_AGENT = "AndolanIndexBot/0.1 (public protest archive; contact via the repository issue tracker)"
 MAX_BYTES = 5_000_000
@@ -171,6 +171,8 @@ def classify(item: dict, feed: dict, terms: dict, movements: dict[str, dict]) ->
     text = f"{item['title']} {item['snippet']}"
     if not find_terms(text, terms["protest_terms"]):
         return None
+    if skipped(item, feed, terms):
+        return None
     if feed.get("require_india") and not find_terms(text, terms["india_terms"]):
         return None
     if feed.get("require_terms") and not find_terms(text, feed["require_terms"]):
@@ -185,6 +187,84 @@ def classify(item: dict, feed: dict, terms: dict, movements: dict[str, dict]) ->
         "matched": matched if ranked else [],
         "alternatives": [mid for mid, _ in ranked if mid != best_id],
     }
+
+
+def skipped(item: dict, feed: dict, terms: dict) -> bool:
+    """Stories a feed sends that are plainly not protest news: sections of a site that never carry it (a feed's
+    skip_url_parts, such as /sports/), or headlines with words that never appear in protest coverage (skip_terms,
+    for the feed and for every feed). Only the headline is checked, so a protest story that mentions one of these words
+    further down is kept."""
+    path = urllib.parse.urlsplit(item["link"]).path.lower()
+    if any(part.lower() in path for part in feed.get("skip_url_parts", [])):
+        return True
+    return bool(find_terms(item["title"], list(terms.get("skip_terms", [])) + list(feed.get("skip_terms", []))))
+
+
+# ---------- the same story twice ----------
+
+_STOP = {"the", "and", "for", "with", "from", "over", "after", "into", "amid", "against", "their", "its", "has", "have",
+         "are", "was", "were", "this", "that", "his", "her", "who", "says", "said"}
+
+
+def title_key(title: str) -> str:
+    """A headline reduced for comparison: no outlet name after ' | ' or a short ' - ' tail, no punctuation, lower case."""
+    t = title.split(" | ")[0]
+    head, sep, tail = t.rpartition(" - ")
+    if sep and head and len(tail.split()) <= 4:
+        t = head
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", t.lower())).strip()
+
+
+def _tokens(key: str) -> set[str]:
+    return {w for w in key.split() if len(w) > 2 and w not in _STOP}
+
+
+def same_story(a: dict, b: dict, days: int = 3) -> bool:
+    """Two stories are the same when their headlines match (or nearly: nine words in ten shared, at least six words
+    each) and they were published within a few days of each other. That catches one agency report carried by several
+    papers."""
+    if a.get("published") and b.get("published"):
+        gap = abs((date.fromisoformat(a["published"]) - date.fromisoformat(b["published"])).days)
+        if gap > days:
+            return False
+    ka, kb = title_key(a["title"]), title_key(b["title"])
+    if ka == kb:
+        return True
+    ta, tb = _tokens(ka), _tokens(kb)
+    if min(len(ta), len(tb)) < 6:
+        return False
+    return len(ta & tb) / len(ta | tb) >= 0.9
+
+
+def mark_duplicate(cand: dict, others: list[dict]) -> None:
+    """Point a new story at the earliest waiting story it repeats, so a reviewer handles them together."""
+    for o in others:
+        if o["id"] != cand["id"] and same_story(cand, o):
+            cand["duplicate_of"] = o.get("duplicate_of") or o["id"]
+            return
+
+
+# ---------- leaving the waiting list ----------
+
+def expire_inbox(data: Path, today: date, days: int) -> list[dict]:
+    """Stories nobody reviewed within `days` days of being collected leave the waiting list. Their links go on
+    data/expired.txt, so they are never collected again; this is not a judgement on them. Stories collected before
+    this rule get their expiry date now."""
+    gone = []
+    lines = []
+    for c in load_inbox(data):
+        f = data / "inbox" / f"{c['id']}.json"
+        if not c.get("expires"):
+            c["expires"] = (date.fromisoformat(c["collected"]) + timedelta(days=days)).isoformat()
+            write_json(f, c)
+        if today.isoformat() > c["expires"]:
+            lines.append(f"{c['url']}   # expired unreviewed on {today.isoformat()} (collected {c['collected']})\n")
+            f.unlink()
+            gone.append(c)
+    if lines:
+        with (data / "expired.txt").open("a", encoding="utf-8") as fh:
+            fh.writelines(lines)
+    return gone
 
 
 # ---------- orchestration ----------
@@ -210,9 +290,15 @@ def collect(feed_docs: list[tuple[dict, bytes]], data: Path = DATA, today: date 
     terms = terms or read_json(CONFIG / "terms.json")
     movements = load_movements(data)
     tidy_inbox(data)
+    expiry_days = terms.get("inbox_expiry_days", 30)
+    expired = expire_inbox(data, today, expiry_days)
+    if expired:
+        print(f"{len(expired)} stor{'y' if len(expired) == 1 else 'ies'} left the waiting list unreviewed after {expiry_days} days")
+    waiting = load_inbox(data)
     known = {normalize_url(r["url"]) for r in load_reports(data)}
-    known |= {normalize_url(c["url"]) for c in load_inbox(data)}
-    known |= load_rejected(data)
+    known |= {normalize_url(c["url"]) for c in waiting}
+    known |= {normalize_url(s["url"]) for b in load_briefs(data) for s in b["sources"]}
+    known |= load_rejected(data) | load_expired(data)
     cutoff = today - timedelta(days=terms.get("max_age_days", 7))
     new: list[dict] = []
     for feed, xml in feed_docs:
@@ -233,9 +319,13 @@ def collect(feed_docs: list[tuple[dict, bytes]], data: Path = DATA, today: date 
                 "outlet": outlet_for(item, feed),
                 "published": item["published"].isoformat() if item["published"] else None,
                 "collected": today.isoformat(),
+                "expires": (today + timedelta(days=expiry_days)).isoformat(),
+                "feed": feed["name"],
                 **verdict,
             }
+            mark_duplicate(cand, waiting)
             write_json(data / "inbox" / f"{cand['id']}.json", cand)
+            waiting.append(cand)
             new.append(cand)
     return new
 
@@ -254,7 +344,8 @@ def summary_markdown(new: list[dict], movements: dict[str, dict]) -> str:
         lines += [f"### {title}", ""]
         for c in sorted(groups[mid], key=lambda c: c["published"] or "", reverse=True):
             alt = f" (also maybe: {', '.join(c['alternatives'])})" if c["alternatives"] else ""
-            lines.append(f"- `{c['id']}` [{c['title']}]({c['url']}): {c['outlet']}, {c['published'] or 'no date'}{alt}")
+            dup = f" (same story as `{c['duplicate_of']}`)" if c.get("duplicate_of") else ""
+            lines.append(f"- `{c['id']}` [{c['title']}]({c['url']}): {c['outlet']}, {c['published'] or 'no date'}{alt}{dup}")
         lines.append("")
     return "\n".join(lines)
 

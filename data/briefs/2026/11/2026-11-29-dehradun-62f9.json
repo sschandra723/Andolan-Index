@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-29-dehradun-62f9",
+  "date": "2026-11-29",
+  "headline": "Villagers near Dehradun protested late-night music and fireworks at a hotel, demanding enforcement of night-time noise limits",
+  "place": "Dehradun",
+  "states": [
+    "Uttarakhand"
+  ],
+  "location": {
+    "lat": 30.32,
+    "lon": 78.03
+  },
+  "cause": "Environment",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/dehradun-news/dehradun-village-residents-protest-over-noise-pollution-at-hotel-allege-official-inaction-101795964538232.html",
+      "date": "2026-11-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

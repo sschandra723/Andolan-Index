@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-06-hidkal-belagavi-ef25",
+  "date": "2026-12-06",
+  "headline": "Staff of a cooperative sugar factory at Hidkal went on a snap strike after a worker died at work, demanding ₹50 lakh compensation and safety measures",
+  "place": "Hidkal, Belagavi",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 16.13,
+    "lon": 74.63
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/sugar-factory-staff-go-on-snap-strike-in-hidkal-after-worker-dies/article71784178.ece",
+      "date": "2026-12-06"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

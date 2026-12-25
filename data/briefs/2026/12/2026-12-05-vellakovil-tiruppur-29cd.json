@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-05-vellakovil-tiruppur-29cd",
+  "date": "2026-12-05",
+  "headline": "Farmers at the tail end of the PAP main canal protested for a second day, saying officials broke a promise to raise water for the Vellakovil branch canal",
+  "place": "Vellakovil, Tiruppur",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 10.94,
+    "lon": 77.72
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/protest-by-farmers-hit-by-water-shortage-in-tail-end-of-pap-main-canal-enters-second-day/article71780916.ece",
+      "date": "2026-12-05"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

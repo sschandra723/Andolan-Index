@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-19-tiruvannamalai-49a4",
+  "date": "2026-12-19",
+  "headline": "Farmers blocked a road in Tiruvannamalai after the District Collector missed a second farmers' grievance meeting",
+  "place": "Tiruvannamalai",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 12.23,
+    "lon": 79.07
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/farmers-stage-road-blockade-against-tiruvannamalai-collector/article71831441.ece",
+      "date": "2026-12-19"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

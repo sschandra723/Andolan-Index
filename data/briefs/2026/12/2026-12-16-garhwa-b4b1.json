@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-garhwa-b4b1",
+  "date": "2026-12-16",
+  "headline": "Protests broke out in Garhwa after about 2,600 of 28,000 applications for 900 Home Guard posts were rejected",
+  "place": "Garhwa",
+  "states": [
+    "Jharkhand"
+  ],
+  "location": {
+    "lat": 24.16,
+    "lon": 83.81
+  },
+  "cause": "Exams",
+  "sources": [
+    {
+      "outlet": "India Today",
+      "url": "https://www.indiatoday.in/india/story/28000-apply-for-900-jharkhand-home-guard-posts-2600-forms-rejected-protests-erupt-3062149-2026-12-16",
+      "date": "2026-12-16"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

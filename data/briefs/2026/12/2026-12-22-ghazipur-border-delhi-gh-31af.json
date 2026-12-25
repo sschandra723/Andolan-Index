@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-22-ghazipur-border-delhi-gh-31af",
+  "date": "2026-12-22",
+  "headline": "Police stopped western Uttar Pradesh lawyers marching to Parliament for a high court bench at the Ghazipur border, causing traffic chaos",
+  "place": "Ghazipur border, Delhi–Ghaziabad",
+  "states": [
+    "Uttar Pradesh",
+    "Delhi"
+  ],
+  "location": {
+    "lat": 28.62,
+    "lon": 77.33
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/traffic-delhi-ghaziabad-ghazipur-border-lawyers-protest-parliament-march-delhi-meerut-expressway-nh9-dme-police-advisory-101797927966181.html",
+      "date": "2026-12-22"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

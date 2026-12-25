@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-25-ranchi-1107",
+  "date": "2026-11-25",
+  "headline": "Police detained more than a dozen people, including activists, at a protest in Ranchi against tree felling and the displacement of Adivasi residents",
+  "place": "Ranchi",
+  "states": [
+    "Jharkhand"
+  ],
+  "location": {
+    "lat": 23.34,
+    "lon": 85.31
+  },
+  "cause": "Environment",
+  "sources": [
+    {
+      "outlet": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/ranchi-protest-tree-felling-detentions-10977816/",
+      "date": "2026-11-25"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

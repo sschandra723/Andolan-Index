@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-28-faridabad-6d90",
+  "date": "2026-11-28",
+  "headline": "The beating of a woman by a mob for feeding stray dogs in Faridabad set off protests",
+  "place": "Faridabad",
+  "states": [
+    "Haryana"
+  ],
+  "location": {
+    "lat": 28.41,
+    "lon": 77.32
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/woman-beaten-by-mob-for-feeding-dogs-in-faridabad-triggers-protests-12389601",
+      "date": "2026-11-28"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-22-rohtak-and-sirsa-3dcd",
+  "date": "2026-12-22",
+  "headline": "Anganwadi workers and helpers in Haryana protested in Rohtak and Sirsa for a higher honorarium, government-employee status and pending dues",
+  "place": "Rohtak and Sirsa",
+  "states": [
+    "Haryana"
+  ],
+  "location": {
+    "lat": 28.895,
+    "lon": 76.607
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/haryana/anganwadi-workers-protest-over-dues-in-sirsa-warn-of-block-level-agitation/",
+      "date": "2026-12-22"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/anganwadi-workers-protest-in-rohtak-demand-honorarium-hike-101797882259687.html",
+      "date": "2026-12-22"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

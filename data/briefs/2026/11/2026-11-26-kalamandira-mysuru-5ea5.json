@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-26-kalamandira-mysuru-5ea5",
+  "date": "2026-11-26",
+  "headline": "Playwright Addanda Cariappa led a demonstration in Mysuru after the government refused permission to stage the play 'Gandhi Hatyeya Satya'",
+  "place": "Kalamandira, Mysuru",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 12.3,
+    "lon": 76.64
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/addanda-cariappa-protests-over-denial-of-permission-for-staging-play/article71745399.ece",
+      "date": "2026-11-26"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

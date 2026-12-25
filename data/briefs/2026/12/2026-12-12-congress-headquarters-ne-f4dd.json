@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-congress-headquarters-ne-f4dd",
+  "date": "2026-12-12",
+  "headline": "BJP Yuva Morcha workers broke through barricades outside the Congress headquarters in Delhi, protesting Rajendra Pal Gautam's 'Jinnah ji' remark",
+  "place": "Congress headquarters, New Delhi",
+  "states": [
+    "Delhi"
+  ],
+  "location": {
+    "lat": 28.613,
+    "lon": 77.218
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/bjp-youth-wing-stages-protest-outside-congress-headquarters-over-jinnah-remark/article71807444.ece",
+      "date": "2026-12-12"
+    },
+    {
+      "outlet": "India Today",
+      "url": "https://www.indiatoday.in/india/video/bjym-protests-over-rajendra-pal-gautam-jinnah-statement-ytvd-3059826-2026-12-12",
+      "date": "2026-12-12"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

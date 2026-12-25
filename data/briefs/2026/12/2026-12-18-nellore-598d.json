@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-nellore-598d",
+  "date": "2026-12-18",
+  "headline": "Farmers in Nellore protested for days for water from the Somasila reservoir, and YSRCP leader Kakani Govardhan Reddy announced a fast",
+  "place": "Nellore",
+  "states": [
+    "Andhra Pradesh"
+  ],
+  "location": {
+    "lat": 14.44,
+    "lon": 79.99
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kakani-to-go-on-fast-over-release-water-from-somasila-reservoir-for-farmers/article71827698.ece",
+      "date": "2026-12-18"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

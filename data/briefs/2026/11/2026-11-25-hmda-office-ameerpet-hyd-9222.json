@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-25-hmda-office-ameerpet-hyd-9222",
+  "date": "2026-11-25",
+  "headline": "BRS and Left leaders protested at the HMDA office in Hyderabad against the auction of government land, including a Kukatpally truck park; several were detained",
+  "place": "HMDA office, Ameerpet, Hyderabad",
+  "states": [
+    "Telangana"
+  ],
+  "location": {
+    "lat": 17.437,
+    "lon": 78.448
+  },
+  "cause": "Land",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/oppn-protest-against-auction-of-truck-park-in-kukatpally/article71743955.ece",
+      "date": "2026-11-25"
+    },
+    {
+      "outlet": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/brs-cpi-cpm-leaders-protest-over-land-auctions/articleshow/136167515.cms",
+      "date": "2026-11-25"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

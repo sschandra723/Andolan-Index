@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-08-mangaluru-international-29cc",
+  "date": "2026-12-08",
+  "headline": "A Mangaluru court barred taxi and maxicab associations from protesting near the airport's entrances, where they had opposed a fee on tourist vehicles",
+  "place": "Mangaluru International Airport",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 12.96,
+    "lon": 74.89
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/court-issues-injunction-against-protest-at-mia/article71792097.ece",
+      "date": "2026-12-08"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

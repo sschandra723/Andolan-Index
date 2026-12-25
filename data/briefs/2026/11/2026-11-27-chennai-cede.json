@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-chennai-cede",
+  "date": "2026-11-27",
+  "headline": "Contractors working for the Greater Chennai Corporation protested over ₹2,200 crore in pending bills",
+  "place": "Chennai",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 13.08,
+    "lon": 80.27
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-contractors-protest-over-2200-crore-pending-bills/article71746399.ece",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-10-cherlapalli-hyderabad-c362",
+  "date": "2026-12-10",
+  "headline": "The BJP protested in Hyderabad over delays in the approach road to the Cherlapalli railway terminal",
+  "place": "Cherlapalli, Hyderabad",
+  "states": [
+    "Telangana"
+  ],
+  "location": {
+    "lat": 17.46,
+    "lon": 78.6
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/bjp-protests-over-delay-in-cherlapalli-terminal-approach-road/article71799754.ece",
+      "date": "2026-12-10"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

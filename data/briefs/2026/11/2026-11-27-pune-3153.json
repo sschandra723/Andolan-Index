@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-pune-3153",
+  "date": "2026-11-27",
+  "headline": "A statewide strike by non-teaching staff of Maharashtra's universities halted work at Savitribai Phule Pune University before it was called off",
+  "place": "Pune",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 18.55,
+    "lon": 73.83
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/pune-news/varsity-non-teaching-staff-strike-called-off-after-bhuse-s-assurance-sppu-hit-by-protest-101795721319475.html",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

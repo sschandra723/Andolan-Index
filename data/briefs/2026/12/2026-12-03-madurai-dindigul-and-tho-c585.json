@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-03-madurai-dindigul-and-tho-c585",
+  "date": "2026-12-03",
+  "headline": "The AIADMK protested across Tamil Nadu, including in Madurai, Dindigul and Thoothukudi, against the TVK government over law and order and prices",
+  "place": "Madurai, Dindigul and Thoothukudi",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 9.93,
+    "lon": 78.12
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-announces-protests-across-tamil-nadu-against-tvk-government-on-december-2-2026/article71745989.ece",
+      "date": "2026-11-26"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/aiadmk-protests-against-deteriorating-law-and-order-price-rise/article71774369.ece",
+      "date": "2026-12-03"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/aiadmk-stages-protest-over-deteriorating-law-and-order-situation-price-rise/article71773777.ece",
+      "date": "2026-12-03"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/aiadmk-holds-protest-in-thoothukudi-row-over-denial-of-permission-to-kanniyakumari-east-unit/article71773929.ece",
+      "date": "2026-12-03"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

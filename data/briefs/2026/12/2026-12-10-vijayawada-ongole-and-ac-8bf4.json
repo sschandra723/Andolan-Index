@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-10-vijayawada-ongole-and-ac-8bf4",
+  "date": "2026-12-10",
+  "headline": "The CPI(M) protested across Andhra Pradesh against rising prices of rice and other essentials, demanding 14 items in ration shops",
+  "place": "Vijayawada, Ongole and across Andhra Pradesh",
+  "states": [
+    "Andhra Pradesh"
+  ],
+  "location": {
+    "lat": 16.51,
+    "lon": 80.65
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-leaders-to-stage-protest-against-rising-prices-in-ongole/article71787710.ece",
+      "date": "2026-12-07"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-protests-against-price-rise-across-andhra-pradesh-seeks-14-items-in-ration-shops/article71799193.ece",
+      "date": "2026-12-11"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

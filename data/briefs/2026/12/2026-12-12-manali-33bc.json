@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-12-manali-33bc",
+  "date": "2026-12-12",
+  "headline": "Protesters jumped the gate and threw eggs at actor and MP Kangana Ranaut's home in Manali, and police filed an FIR",
+  "place": "Manali",
+  "states": [
+    "Himachal Pradesh"
+  ],
+  "location": {
+    "lat": 32.24,
+    "lon": 77.19
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/chandigarh/kangana-ranaut-manali-home-fir-delimitation-protest-11002802/",
+      "date": "2026-12-12"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-fact-kochi-e3d7",
+  "date": "2026-11-27",
+  "headline": "Unions at the Fertilisers and Chemicals Travancore protested against the fertiliser import policy and demanded the revival of production units",
+  "place": "FACT, Kochi",
+  "states": [
+    "Keralam"
+  ],
+  "location": {
+    "lat": 10.06,
+    "lon": 76.31
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/fact-unions-protest-against-fertiliser-import-policy-demand-revival-of-production-units/article71747359.ece",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

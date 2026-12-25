@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-05-kothagudem-e015",
+  "date": "2026-12-05",
+  "headline": "Protesters accusing actor Prakash Raj of opposing Hindutva threw eggs at his car in Kothagudem; lawyers of the AILU marched the next day against the attack",
+  "place": "Kothagudem",
+  "states": [
+    "Telangana"
+  ],
+  "location": {
+    "lat": 17.55,
+    "lon": 80.62
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "India Today",
+      "url": "https://www.indiatoday.in/india/video/actor-prakash-rajs-vehicle-targeted-in-telangana-over-alleged-hindutva-opposition-ytvd-3054928-2026-12-05",
+      "date": "2026-12-05"
+    },
+    {
+      "outlet": "India Today",
+      "url": "https://www.indiatoday.in/india/telangana/story/prakash-raj-car-targeted-with-eggs-in-kothagudem-police-probe-3054944-2026-12-05",
+      "date": "2026-12-05"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/ailu-advocates-protest-alleged-egg-attack-on-prakash-rajs-car/article71783472.ece",
+      "date": "2026-12-06"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

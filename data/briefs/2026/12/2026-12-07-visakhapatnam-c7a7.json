@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-visakhapatnam-c7a7",
+  "date": "2026-12-07",
+  "headline": "Andhra Pradesh school workers protested in Visakhapatnam for higher wages for school ayahs and cooks, unpaid for months",
+  "place": "Visakhapatnam",
+  "states": [
+    "Andhra Pradesh"
+  ],
+  "location": {
+    "lat": 17.73,
+    "lon": 83.32
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/school-workers-body-protests-demanding-hike-in-monthly-wages-of-aayas-cooks/article71787943.ece",
+      "date": "2026-12-07"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

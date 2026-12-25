@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-29-kumta-bc35",
+  "date": "2026-11-29",
+  "headline": "The Akk Foundation Trust led a Hubballi-to-Kumta march against the Hubballi–Ankola railway project, citing its impact on the Western Ghats",
+  "place": "Kumta",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 14.43,
+    "lon": 74.42
+  },
+  "cause": "Environment",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/kumta-chalo-today-in-protest-against-hubballi-ankola-rail-project/article71757698.ece",
+      "date": "2026-11-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

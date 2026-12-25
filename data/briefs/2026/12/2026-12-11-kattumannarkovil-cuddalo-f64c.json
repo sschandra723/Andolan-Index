@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-11-kattumannarkovil-cuddalo-f64c",
+  "date": "2026-12-11",
+  "headline": "Cauvery delta farmers began a sit-in at the Veeranam tank in Kattumannarkovil, demanding water for cultivation",
+  "place": "Kattumannarkovil, Cuddalore",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 11.28,
+    "lon": 79.55
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-begin-sit-in-protest-demanding-veeranam-water-for-cultivation/article71803500.ece",
+      "date": "2026-12-11"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

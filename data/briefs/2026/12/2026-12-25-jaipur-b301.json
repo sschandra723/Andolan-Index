@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-25-jaipur-b301",
+  "date": "2026-12-25",
+  "headline": "Hindu organisations protested in Jaipur over the killings of youths, demanding encounters of the accused",
+  "place": "Jaipur",
+  "states": [
+    "Rajasthan"
+  ],
+  "location": {
+    "lat": 26.91,
+    "lon": 75.79
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/rajasthan/hindu-outfits-protest-killings-of-youths-in-jaipur-demand-encounters-of-accused-4267010",
+      "date": "2026-12-25"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

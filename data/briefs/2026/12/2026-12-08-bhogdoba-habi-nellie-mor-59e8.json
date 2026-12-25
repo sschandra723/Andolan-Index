@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-08-bhogdoba-habi-nellie-mor-59e8",
+  "date": "2026-12-08",
+  "headline": "Residents protesting land acquisition for a proposed Defence Park at Nellie clashed with police; several police personnel were injured and six people detained",
+  "place": "Bhogdoba Habi, Nellie (Morigaon)",
+  "states": [
+    "Assam"
+  ],
+  "location": {
+    "lat": 26.15,
+    "lon": 92.32
+  },
+  "cause": "Land",
+  "sources": [
+    {
+      "outlet": "Northeast Now",
+      "url": "https://nenow.in/north-east-news/assam/assam-land-dispute-over-proposed-defence-park-in-nellie-triggers-protest-police-personnel-injured.html",
+      "date": "2026-12-08"
+    },
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/cops-injured-as-protest-turns-violent-in-assams-morigaon-nellie-bhogdoba-habi-6-detained-12436630",
+      "date": "2026-12-08"
+    },
+    {
+      "outlet": "The Shillong Times",
+      "url": "https://theshillongtimes.com/2026/12/08/mob-allegedly-attacks-district-police-personnel-in-assam-village/",
+      "date": "2026-12-08"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

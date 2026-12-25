@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-visakhapatnam-5965",
+  "date": "2026-12-04",
+  "headline": "Students of the Andhra University engineering girls' hostel protested poor food, water supply and sanitation",
+  "place": "Visakhapatnam",
+  "states": [
+    "Andhra Pradesh"
+  ],
+  "location": {
+    "lat": 17.73,
+    "lon": 83.32
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/au-students-protest-poor-hostel-facilities/article71778388.ece",
+      "date": "2026-12-04"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

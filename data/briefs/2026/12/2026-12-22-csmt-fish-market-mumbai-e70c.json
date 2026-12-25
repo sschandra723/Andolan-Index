@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-22-csmt-fish-market-mumbai-e70c",
+  "date": "2026-12-22",
+  "headline": "Fish vendors and Koli fisherwomen at Mumbai's CSMT fish market held a sit-in against being moved to another market; the mayor put the move on hold",
+  "place": "CSMT fish market, Mumbai",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 18.94,
+    "lon": 72.835
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/mumbai-fish-market-row-mayor-orders-bmc-seals-broken-traders-continue-protest-101797941614975.html",
+      "date": "2026-12-22"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-fisherfolk-continue-protest-demanding-permanent-rights-at-csm-market-bmc-opens-sealed-gate/article71846224.ece",
+      "date": "2026-12-23"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/fish-sellers-resume-business-at-csmt-market-but-protest-continues-over-relocation-101798052271340.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

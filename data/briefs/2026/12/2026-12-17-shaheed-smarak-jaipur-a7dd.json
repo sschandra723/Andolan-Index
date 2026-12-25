@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-shaheed-smarak-jaipur-a7dd",
+  "date": "2026-12-17",
+  "headline": "The RLP held a dharna in Jaipur demanding justice for a retired tehsildar who allegedly died after harassment; its chief Hanuman Beniwal was booked for abusing a constable",
+  "place": "Shaheed Smarak, Jaipur",
+  "states": [
+    "Rajasthan"
+  ],
+  "location": {
+    "lat": 26.92,
+    "lon": 75.8
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rajasthan/nagaur-mp-hanuman-beniwal-booked-for-abusing-constable-during-protest/article71835673.ece",
+      "date": "2026-12-19"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/jaipur-news/rajasthan-mp-beniwal-booked-for-abusing-police-constable-others-at-protest-101797667544151.html",
+      "date": "2026-12-19"
+    },
+    {
+      "outlet": "ThePrint",
+      "url": "https://theprint.in/india/rajasthan-mp-beniwal-booked-for-abusing-police-constable-others-at-protest/3131125/",
+      "date": "2026-12-19"
+    },
+    {
+      "outlet": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/rajasthan/rajasthan-mp-beniwal-booked-for-abusing-police-constable-others-at-protest-4260408",
+      "date": "2026-12-19"
+    },
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/rajasthan-mp-hanuman-beniwal-faces-fir-as-he-abuses-his-security-officer-12488583",
+      "date": "2026-12-19"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

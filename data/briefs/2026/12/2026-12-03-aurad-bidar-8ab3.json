@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-03-aurad-bidar-8ab3",
+  "date": "2026-12-03",
+  "headline": "Protests over the murder of a former gram panchayat president turned tense in Aurad, and prohibitory orders were imposed",
+  "place": "Aurad, Bidar",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 18.25,
+    "lon": 77.42
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/ban-orders-in-aurad-after-protest-over-former-gp-chiefs-murder/article71773108.ece",
+      "date": "2026-12-03"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

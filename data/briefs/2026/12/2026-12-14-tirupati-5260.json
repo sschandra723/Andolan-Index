@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-14-tirupati-5260",
+  "date": "2026-12-14",
+  "headline": "Students of the National Sanskrit University in Tirupati protested a classmate's death from dengue; four were later suspended over an attack on the V-C's house",
+  "place": "Tirupati",
+  "states": [
+    "Andhra Pradesh"
+  ],
+  "location": {
+    "lat": 13.63,
+    "lon": 79.42
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/students-death-triggers-protest-at-national-sanskrit-university-in-tirupati/article71814881.ece",
+      "date": "2026-12-14"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nsu-management-suspends-four-students-for-attack-on-v-cs-residence/article71818754.ece",
+      "date": "2026-12-15"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

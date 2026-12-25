@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-mandya-bd35",
+  "date": "2026-12-16",
+  "headline": "Mandya district Congress workers protested against the alleged misuse of funds collected in the name of the Ram temple in Ayodhya",
+  "place": "Mandya",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 12.52,
+    "lon": 76.9
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/protest-in-mandya-against-alleged-misuse-of-ram-temple-donations/article71823657.ece",
+      "date": "2026-12-16"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

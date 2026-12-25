@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-29-amta-howrah-223a",
+  "date": "2026-11-29",
+  "headline": "The death of a young woman whose family alleged dowry harassment set off protests at Gazipur in Amta",
+  "place": "Amta, Howrah",
+  "states": [
+    "West Bengal"
+  ],
+  "location": {
+    "lat": 22.57,
+    "lon": 88.01
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/dowry-death-allegation-sparks-protest/articleshow/136272242.cms",
+      "date": "2026-11-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

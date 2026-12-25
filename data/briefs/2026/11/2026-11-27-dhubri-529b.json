@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-dhubri-529b",
+  "date": "2026-11-27",
+  "headline": "Thousands of AAMSU activists marched in Dhubri against eviction drives, demanding rehabilitation for displaced families",
+  "place": "Dhubri",
+  "states": [
+    "Assam"
+  ],
+  "location": {
+    "lat": 26.02,
+    "lon": 89.98
+  },
+  "cause": "Land",
+  "sources": [
+    {
+      "outlet": "Northeast Now",
+      "url": "https://nenow.in/north-east-news/assam/assam-aamsu-stages-protest-against-eviction-drives-seeks-rehabilitation-of-displaced-families-in-dhubri.html",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

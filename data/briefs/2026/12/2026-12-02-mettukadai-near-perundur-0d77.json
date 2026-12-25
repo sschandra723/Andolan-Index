@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-02-mettukadai-near-perundur-0d77",
+  "date": "2026-12-02",
+  "headline": "Farmers demanding Lower Bhavani Project canal water for its first zone held an indefinite protest near Perundurai; ten began a hunger strike",
+  "place": "Mettukadai, near Perundurai (Erode)",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 11.27,
+    "lon": 77.58
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/lbp-canal-ayacut-farmers-indefinite-protest-enters-second-day/article71768536.ece",
+      "date": "2026-12-02"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/10-farmers-begin-indefinite-hunger-strike-as-lbp-protest-enters-fifth-day/article71780347.ece",
+      "date": "2026-12-05"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

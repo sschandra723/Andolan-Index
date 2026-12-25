@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-11-delhi-university-45bf",
+  "date": "2026-12-11",
+  "headline": "NSUI members protested against Delhi University giving land for a police station, asking for hostels instead",
+  "place": "Delhi University",
+  "states": [
+    "Delhi"
+  ],
+  "location": {
+    "lat": 28.69,
+    "lon": 77.21
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/education/news/nsui-protests-against-delhi-university-land-allotment-for-maurice-nagar-police-station-demands-hostels-for-students/articleshow/136658685.cms",
+      "date": "2026-12-11"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

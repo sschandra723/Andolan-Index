@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-01-mysuru-0a9a",
+  "date": "2026-12-01",
+  "headline": "JD(S) workers led by S.R. Mahesh briefly blocked a road in Mysuru, protesting the alleged poor quality of white-topping work on city roads",
+  "place": "Mysuru",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 12.3,
+    "lon": 76.64
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/jds-stages-protest-against-unscientific-white-topping-of-roads-in-mysuru/article71765168.ece",
+      "date": "2026-12-01"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

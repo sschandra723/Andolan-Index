@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-13-sector-4-noida-a067",
+  "date": "2026-12-13",
+  "headline": "Homebuyers of 16 stalled Supertech projects protested outside the NBCC panel's office in Noida, alleging it spent ₹30 crore with no construction",
+  "place": "Sector 4, Noida",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "location": {
+    "lat": 28.58,
+    "lon": 77.32
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/noida-news/supertech-homebuyers-protest-in-noida-allege-30-crore-spent-but-no-construction-on-16-projects-101797158212459.html",
+      "date": "2026-12-13"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

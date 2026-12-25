@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-srinagar-4b2b",
+  "date": "2026-12-07",
+  "headline": "Police stopped J&K Pradesh Congress workers in Srinagar protesting Union Home Minister Amit Shah's remarks in the Rajya Sabha, which they called anti-minority",
+  "place": "Srinagar",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "location": {
+    "lat": 34.08,
+    "lon": 74.8
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "Kashmir Observer",
+      "url": "https://kashmirobserver.net/2026/12/07/jkpcc-workers-protest-against-amit-shahs-anti-minority-remarks-in-rs/",
+      "date": "2026-12-07"
+    },
+    {
+      "outlet": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/jammu-and-kashmir/jkpcc-workers-protest-against-amit-shahs-anti-minority-remarks-in-rajya-sabha-4244936",
+      "date": "2026-12-07"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

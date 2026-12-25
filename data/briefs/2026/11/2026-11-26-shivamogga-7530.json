@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-26-shivamogga-7530",
+  "date": "2026-11-26",
+  "headline": "Farmers in Shivamogga blocked roads for the release of Bhadra reservoir water to drought-hit crops, and called off the protest after officials agreed",
+  "place": "Shivamogga",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 13.93,
+    "lon": 75.57
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/farmers-protest-demanding-release-of-bhadra-water-in-shivamogga/article71746334.ece",
+      "date": "2026-11-26"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/shivamogga-farmers-call-off-protest-over-release-of-water-to-canals/article71763812.ece",
+      "date": "2026-12-01"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

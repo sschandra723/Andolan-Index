@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-08-ayodhya-5fa2",
+  "date": "2026-12-08",
+  "headline": "Seers in Ayodhya protested Akhilesh Yadav's visit to the Ram temple, demanding an apology for the 1990 firing on kar sevaks; vehicles in his convoy were damaged",
+  "place": "Ayodhya",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "location": {
+    "lat": 26.8,
+    "lon": 82.2
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/frustrated-by-defeat-akhilesh-targets-bjp-as-protests-vandalism-mar-his-ayodhya-visit-101796728704841.html",
+      "date": "2026-12-08"
+    },
+    {
+      "outlet": "Scroll.in",
+      "url": "https://scroll.in/latest/1097622/sp-chief-akhilesh-yadavs-convoy-vandalised-during-ayodhya-ram-temple-visit",
+      "date": "2026-12-08"
+    },
+    {
+      "outlet": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/india/akhilesh-yadav-visits-ayodhya-ram-temple-for-first-time-since-ram-lalla-consecration-ahead-of-2027-up-polls",
+      "date": "2026-12-08"
+    },
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/cars-vandalised-massive-protest-in-ayodhya-over-akhilesh-yadavs-visit-12434102",
+      "date": "2026-12-08"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/lucknow-news/protests-greet-akhilesh-temple-trust-backs-his-visit-101796759538468.html",
+      "date": "2026-12-09"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

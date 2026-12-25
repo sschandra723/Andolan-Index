@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-03-tlabung-19db",
+  "date": "2026-12-03",
+  "headline": "Organisations in Tlabung protested for the Border Roads Organisation to take over the 55-km road along the Bangladesh border, unrepaired since 2001",
+  "place": "Tlabung",
+  "states": [
+    "Mizoram"
+  ],
+  "location": {
+    "lat": 22.92,
+    "lon": 92.47
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Sentinel",
+      "url": "https://www.sentinelassam.com/north-east-india-news/mizoram-news/tlabung-protest-demands-bro-takeover-of-indo-bangladesh-border-road",
+      "date": "2026-12-03"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

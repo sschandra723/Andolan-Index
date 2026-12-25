@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-dindigul-e8f1",
+  "date": "2026-11-27",
+  "headline": "More than 100 CPI(M) members protested for the closure of a Tasmac liquor shop on the Dindigul–Palani road",
+  "place": "Dindigul",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 10.36,
+    "lon": 77.98
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/cpim-residents-protest-demanding-closure-of-tasmac-shop/article71752019.ece",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

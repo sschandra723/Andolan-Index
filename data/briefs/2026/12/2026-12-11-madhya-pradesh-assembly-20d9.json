@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-11-madhya-pradesh-assembly-20d9",
+  "date": "2026-12-11",
+  "headline": "Congress MLAs staged an overnight sit-in in the Madhya Pradesh Assembly after it adjourned without debating their no-confidence motion",
+  "place": "Madhya Pradesh Assembly, Bhopal",
+  "states": [
+    "Madhya Pradesh"
+  ],
+  "location": {
+    "lat": 23.24,
+    "lon": 77.4
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/india/bjp-mlas-ran-away-congress-holds-overnight-dharna-in-mp-assembly-after-defeat-of-no-confidence-motion/articleshow/136642767.cms",
+      "date": "2026-12-11"
+    },
+    {
+      "outlet": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/bhopal/mp-assembly-winter-session-2026-congress-mlas-stage-overnight-dharna-in-assembly-over-no-confidence-motion-lop-singhar-accuses-bjp-govt-of-corruption-video",
+      "date": "2026-12-11"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/mp-cm-completes-3-years-shares-states-plans-in-space-tech-ai-congress-mlas-detained-during-protest/article71807765.ece",
+      "date": "2026-12-12"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

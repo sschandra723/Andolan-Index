@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-09-thiruvananthapuram-87bc",
+  "date": "2026-12-09",
+  "headline": "Kerala State Housing Board employees and pensioners, on strike outside the board's office, marched to the Keralam Assembly",
+  "place": "Thiruvananthapuram",
+  "states": [
+    "Keralam"
+  ],
+  "location": {
+    "lat": 8.5,
+    "lon": 76.95
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/kshb-employees-and-pensioners-confederation-to-stage-protest-march-to-assembly-on-december-10/article71796465.ece",
+      "date": "2026-12-09"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

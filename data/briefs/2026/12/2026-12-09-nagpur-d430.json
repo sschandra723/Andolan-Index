@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-09-nagpur-d430",
+  "date": "2026-12-09",
+  "headline": "Former Navy Agniveers went on hunger strike in Nagpur for the police jobs Maharashtra had promised them",
+  "place": "Nagpur",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 21.15,
+    "lon": 79.09
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/exagniveers-protest-in-maharashtra-for-recruitment-in-state-police-force-101796757082082.html",
+      "date": "2026-12-09"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/will-decide-on-ex-navy-agniveers-police-job-grievance-during-maharashtra-winter-session-minister-nagpur-protest-101796795497285.html",
+      "date": "2026-12-09"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

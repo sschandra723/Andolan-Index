@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-manori-mumbai-59e1",
+  "date": "2026-12-18",
+  "headline": "Manori fishers took their protest against a desalination plant out to sea, citing its brine discharge",
+  "place": "Manori, Mumbai",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 19.21,
+    "lon": 72.79
+  },
+  "cause": "Environment",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/defiant-manori-fishermen-take-protest-against-desalination-plant-into-the-sea-101797534845889.html",
+      "date": "2026-12-18"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

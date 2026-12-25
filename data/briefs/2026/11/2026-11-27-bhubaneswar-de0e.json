@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-bhubaneswar-de0e",
+  "date": "2026-11-27",
+  "headline": "Anganwadi workers held a five-day sit-in in Bhubaneswar, after which Odisha raised their monthly pay by ₹2,000 and helpers' by ₹1,000",
+  "place": "Bhubaneswar",
+  "states": [
+    "Odisha"
+  ],
+  "location": {
+    "lat": 20.3,
+    "lon": 85.82
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Print",
+      "url": "https://theprint.in/india/amid-agitation-by-anganwadi-workers-odisha-govt-hikes-their-remuneration-by-rs-2000-a-month/3111435/",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-05-parewar-jaisalmer-7b45",
+  "date": "2026-12-05",
+  "headline": "Workers pelted stones and damaged vehicles at a cement plant near Jaisalmer after a 28-year-old colleague died in an accident",
+  "place": "Parewar, Jaisalmer",
+  "states": [
+    "Rajasthan"
+  ],
+  "location": {
+    "lat": 26.91,
+    "lon": 70.91
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/jaipur-news/28yrold-worker-s-death-sparks-protest-at-jaisalmer-cement-plant-vehicles-damaged-cop-101796481559028.html",
+      "date": "2026-12-05"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

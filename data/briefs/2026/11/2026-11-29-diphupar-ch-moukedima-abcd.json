@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-29-diphupar-ch-moukedima-abcd",
+  "date": "2026-11-29",
+  "headline": "Diphupar village called an indefinite bandh over delayed flood-control work on the Chathe river, and withdrew it after the government accepted its demands",
+  "place": "Diphupar, Chümoukedima",
+  "states": [
+    "Nagaland"
+  ],
+  "location": {
+    "lat": 25.78,
+    "lon": 93.78
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Nagaland Post",
+      "url": "https://nagalandpost.com/dvcc-announces-indefinite-bandh-from-dec-1/",
+      "date": "2026-11-29"
+    },
+    {
+      "outlet": "Nagaland Post",
+      "url": "https://nagalandpost.com/diphupar-bandh-withdrawn-after-govt-assurance/",
+      "date": "2026-12-01"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

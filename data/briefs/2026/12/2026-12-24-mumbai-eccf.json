@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-24-mumbai-eccf",
+  "date": "2026-12-24",
+  "headline": "Youth Congress workers defaced actor Anupam Kher's acting school in Mumbai after he dared Rahul Gandhi to sing the national anthem; four were arrested",
+  "place": "Mumbai",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 19.12,
+    "lon": 72.85
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/anupam-khers-mumbai-school-defaced-by-youth-congress-after-his-national-anthem-challenge-to-rahul-gandhi-101798105658458.html",
+      "date": "2026-12-24"
+    },
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/four-mumbai-youth-congress-workers-arrested-after-protest-at-anupam-khers-office-12510214",
+      "date": "2026-12-24"
+    },
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/anupam-kher-faces-gaddar-protest-over-rahul-gandhi-comment-12507066",
+      "date": "2026-12-24"
+    },
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/dont-try-to-intimidate-me-i-am-a-self-made-person-says-anupam-kher-after-congress-workers-allegedly-vandalised-his-mumbai-office-12510323",
+      "date": "2026-12-24"
+    },
+    {
+      "outlet": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/entertainment/anupam-kher-breaks-silence-after-protests-over-his-rahul-gandhi-remarks-says-aap-ek-self-made-insaan-ko-dara-nahi-sakte-mujhe-darane-ki-koshish-article-14111164.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

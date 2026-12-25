@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-05-dhanbad-529a",
+  "date": "2026-12-05",
+  "headline": "AISA students at Binod Bihari Mahto Koylanchal University in Dhanbad cleaned toilets themselves to protest poor sanitation on campus",
+  "place": "Dhanbad",
+  "states": [
+    "Jharkhand"
+  ],
+  "location": {
+    "lat": 23.8,
+    "lon": 86.43
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "India Today",
+      "url": "https://www.indiatoday.in/india/story/aisas-broom-protest-students-clean-filthy-toilets-at-jharkhand-university-to-flag-neglect-3054366-2026-12-05",
+      "date": "2026-12-05"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

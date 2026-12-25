@@ -1,0 +1,45 @@
+name: Suggest a correction
+description: Something on Andolan Index is wrong, out of date or missing a report.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Corrections are read during the next approval run, usually within a few days. When we change
+        something, the pull request that changes it links back to this issue. A source we can check makes a
+        correction much quicker.
+  - type: input
+    id: page
+    attributes:
+      label: Which page
+      description: A link to the movement or report, or its name.
+      placeholder: https://andolanindex.vercel.app/m/karnataka-anganwadi-protest-2026.html
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of correction
+      options:
+        - A fact is wrong
+        - A report is missing
+        - A report is filed under the wrong movement
+        - The status, dates or outcome are out of date
+        - A link is broken
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change
+      description: What the page says now, and what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link that shows the correct information, such as a news report or an official notice.
+    validations:
+      required: true

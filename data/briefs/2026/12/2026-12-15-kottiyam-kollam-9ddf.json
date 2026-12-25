@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-15-kottiyam-kollam-9ddf",
+  "date": "2026-12-15",
+  "headline": "Residents of Kottiyam stepped up protests against a tar-mixing plant near a school, alleging official corruption and negligence",
+  "place": "Kottiyam, Kollam",
+  "states": [
+    "Keralam"
+  ],
+  "location": {
+    "lat": 8.87,
+    "lon": 76.67
+  },
+  "cause": "Environment",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/protests-escalate-in-keralams-kottiyam-over-tar-mixing-plant-residents-allege-corruption-regulatory-negligence/article71817139.ece",
+      "date": "2026-12-15"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

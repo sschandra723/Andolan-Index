@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-09-lakhwar-dam-dehradun-dis-b501",
+  "date": "2026-12-09",
+  "headline": "Displaced villagers and workers held a sit-in at the Lakhwar dam site for weeks over rehabilitation and the reinstatement of dismissed workers",
+  "place": "Lakhwar dam, Dehradun district",
+  "states": [
+    "Uttarakhand"
+  ],
+  "location": {
+    "lat": 30.52,
+    "lon": 77.95
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "India Today",
+      "url": "https://www.indiatoday.in/india/uttarakhand/story/dehraduns-lakhwar-dam-protest-enters-day-25-as-villagers-demand-rehabilitation-compensation-and-jobs-ptag-3057273-2026-12-09",
+      "date": "2026-12-09"
+    },
+    {
+      "outlet": "Scroll.in",
+      "url": "https://scroll.in/article/1097787/a-protest-at-an-uttarakhand-dam-raises-deeper-questions-of-workers-right-to-unionise",
+      "date": "2026-12-17"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

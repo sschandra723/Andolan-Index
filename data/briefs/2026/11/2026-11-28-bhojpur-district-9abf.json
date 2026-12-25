@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-28-bhojpur-district-9abf",
+  "date": "2026-11-28",
+  "headline": "The mother of a youth killed in Bhojpur district began a fast unto death at her village, saying Bihar had not kept its promises of a job, aid and arrests",
+  "place": "Bhojpur district",
+  "states": [
+    "Bihar"
+  ],
+  "location": {
+    "lat": 25.55,
+    "lon": 84.66
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/killed-bihar-youths-mother-sits-on-fast-unto-death-protest-mp-pappu-yadav-meets-her-demands-cbi-probe/article71750774.ece",
+      "date": "2026-11-28"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

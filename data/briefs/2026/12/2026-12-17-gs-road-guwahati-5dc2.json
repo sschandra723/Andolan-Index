@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-17-gs-road-guwahati-5dc2",
+  "date": "2026-12-17",
+  "headline": "A youth from Morigaon climbed a mobile tower in Guwahati and announced a hunger strike over roads and other problems in his constituency",
+  "place": "GS Road, Guwahati",
+  "states": [
+    "Assam"
+  ],
+  "location": {
+    "lat": 26.15,
+    "lon": 91.77
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Sentinel",
+      "url": "https://www.sentinelassam.com/breakingnews/guwahati-youth-climbs-mobile-tower-on-gs-road-announces-hunger-strike-over-3-demands",
+      "date": "2026-12-17"
+    },
+    {
+      "outlet": "The Sentinel",
+      "url": "https://www.sentinelassam.com/cities/guwahati-city/youth-stages-tower-protest-in-guwahati-demands-action-on-morigaon-issues",
+      "date": "2026-12-18"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

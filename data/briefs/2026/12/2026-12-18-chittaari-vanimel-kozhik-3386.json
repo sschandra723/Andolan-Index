@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-chittaari-vanimel-kozhik-3386",
+  "date": "2026-12-18",
+  "headline": "Protests led the authorities to halt quarrying in the Chittaari hills in Kozhikode, citing landslide risks to nearby Adivasi families",
+  "place": "Chittaari, Vanimel (Kozhikode)",
+  "states": [
+    "Keralam"
+  ],
+  "location": {
+    "lat": 11.7,
+    "lon": 75.75
+  },
+  "cause": "Environment",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/quarrying-halted-at-chittaari-in-kozhikode-amid-protests/article71831478.ece",
+      "date": "2026-12-18"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

@@ -126,7 +126,8 @@ class TestPipeline(Tmp):
         dharna = by_title["Villagers stage dharna over water shortage in Bundelkhand"]
         self.assertIsNone(dharna["suggested_movement"])
         for c in new:  # nothing but metadata is stored
-            self.assertEqual(set(c), {"id", "url", "title", "outlet", "published", "collected", "suggested_movement", "score", "matched", "alternatives"})
+            self.assertEqual(set(c) - {"duplicate_of"}, {"id", "url", "title", "outlet", "published", "collected", "expires", "feed",
+                                                      "suggested_movement", "score", "matched", "alternatives"})
         self.assertEqual(validate.check_dataset(self.data, CHECK_DAY), [])
         self.assertEqual(collect.collect(FEEDS, data=self.data, today=TODAY), [])  # second run finds nothing new
 
@@ -275,13 +276,16 @@ class TestBuild(Tmp):
             return "active" if m["id"] in latest and (day - date.fromisoformat(latest[m["id"]])).days <= 21 else "quiet"
         want = {mid: expected(m) for mid, m in source.items()}
         n_sir = sum(r["movement"] == "anti-sir-2026" for r in reports)
-        self.assertEqual(stats, {"movements": len(source), "reports": len(reports), "active": list(want.values()).count("active")})
+        n_briefs = len(list((self.data / "briefs").rglob("*.json"))) if (self.data / "briefs").exists() else 0
+        self.assertEqual({k: v for k, v in stats.items() if k != "weeks"},
+                         {"movements": len(source), "reports": len(reports), "briefs": n_briefs, "active": list(want.values()).count("active")})
+        self.assertEqual(len(list((out / "week").glob("*-W*.html"))), stats["weeks"])
         movements = {m["id"]: m for m in read_json(out / "data" / "movements.json")}
         self.assertEqual({mid: m["status"] for mid, m in movements.items()}, want)
         self.assertEqual(movements["neet-jantar-mantar-2026"]["status"], "ended")
         self.assertIn("quiet", want.values())                                    # the data still exercises every status
         self.assertEqual(movements["anti-sir-2026"]["report_count"], n_sir)
-        # the app page carries the whole dataset, safely embedded
+        # the app page carries a trimmed copy of the dataset, safely embedded; each movement's full file loads on demand
         index = (out / "index.html").read_text(encoding="utf-8")
         blob = re.search(r'<script type="application/json" id="andolan-data">(.*?)</script>', index, re.S).group(1)
         embedded = json.loads(blob)
@@ -291,9 +295,15 @@ class TestBuild(Tmp):
         self.assertEqual(len(embedded["map"]["states"]), 36)               # every state and union territory
         self.assertIn("Survey of India", embedded["map"]["source"])
         self.assertTrue(all(m.get("locations") for m in embedded["movements"]))
-        self.assertTrue(all(m.get("context") for m in embedded["movements"]))  # every movement explains its issue
+        self.assertTrue(all(m.get("context", {}).get("question") for m in embedded["movements"]))  # every movement explains its issue
         sir = next(m for m in embedded["movements"] if m["id"] == "anti-sir-2026")
-        self.assertIn("Special Intensive Revision", sir["context"]["explainer"][0])
+        self.assertNotIn("explainer", sir["context"])                              # the long explainer is in the full file
+        full = read_json(out / "data" / "m" / "anti-sir-2026.json")
+        self.assertIn("Special Intensive Revision", full["context"]["explainer"][0])
+        self.assertEqual(len(full["reports"]), n_sir)
+        self.assertLess(len(sir["reports"]), n_sir)                                # only the newest few are embedded
+        self.assertEqual(sir["report_count"], n_sir)
+        self.assertTrue(sir["coverage"] and sir["days"])                          # enough for the landing's charts
         ranks = [build.STATUS_ORDER[m["status"]] for m in embedded["movements"]]
         self.assertEqual(ranks, sorted(ranks))                                   # active first, then quiet, then ended
         for name in ("assets/app.js", "assets/style.css", "feed.xml", "about.html"):

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-18-dharna-chowk-vijayawada-67bd",
+  "date": "2026-12-18",
+  "headline": "AISF students protested in Vijayawada over pending fee reimbursement dues and other problems in education",
+  "place": "Dharna Chowk, Vijayawada",
+  "states": [
+    "Andhra Pradesh"
+  ],
+  "location": {
+    "lat": 16.51,
+    "lon": 80.63
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/students-stage-protest-over-pending-fee-reimbursement-dues-in-andhra-pradesh/article71832196.ece",
+      "date": "2026-12-18"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/aisf-protests-ap-governments-inaction-against-issues-in-education-sector/article71835022.ece",
+      "date": "2026-12-19"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

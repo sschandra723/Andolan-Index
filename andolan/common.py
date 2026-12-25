@@ -28,7 +28,9 @@ def today_ist() -> date:
     return datetime.now(IST).date()
 
 
-REPORT_KEYS = ["id", "movement", "date", "outlet", "kind", "url", "archive_url", "summary", "read", "drafted_by", "added"]
+REPORT_KEYS = ["id", "movement", "date", "outlet", "kind", "url", "archive_url", "summary", "quote", "place", "lang", "also_in",
+               "read", "drafted_by", "added"]
+BRIEF_KEYS = ["id", "date", "headline", "place", "states", "location", "cause", "sources", "movement", "drafted_by", "added"]
 _TRACKING = re.compile(r"^(utm_|fbclid$|gclid$|ref$|ref_src$|igshid$|mc_|cmpid$|ocid$|taid$)", re.I)
 
 
@@ -85,6 +87,28 @@ def ordered_report(r: dict) -> dict:
     return {k: r[k] for k in REPORT_KEYS if k in r}
 
 
+def brief_id(brief_date: str, place: str, url: str) -> str:
+    return f"{brief_date}-{slugify(place, 24)}-{short_hash(url, 4)}"
+
+
+def brief_path(data: Path, bid: str) -> Path:
+    return data / "briefs" / bid[:4] / bid[5:7] / f"{bid}.json"
+
+
+def ordered_brief(b: dict) -> dict:
+    return {k: b[k] for k in BRIEF_KEYS if k in b}
+
+
+def load_briefs(data: Path = DATA) -> list[dict]:
+    return [read_json(p) for p in sorted((data / "briefs").glob("*/*/*.json"))]
+
+
+def load_regions() -> list[dict]:
+    """Groups of states for the region filters (config/regions.json)."""
+    f = CONFIG / "regions.json"
+    return read_json(f)["regions"] if f.exists() else []
+
+
 def load_movements(data: Path = DATA) -> dict[str, dict]:
     return {m["id"]: m for m in (read_json(p) for p in sorted((data / "movements").glob("*.json")))}
 
@@ -98,10 +122,11 @@ def load_inbox(data: Path = DATA) -> list[dict]:
 
 
 def tidy_inbox(data: Path = DATA) -> list[str]:
-    """Remove inbox stories that are already published as reports or whose link is on the rejected list. Both happen
-    when an editor's pull request approves or rejects stories while another copy of them is still waiting, for example
-    in the collector's review branch. Returns the ids removed."""
-    done = {normalize_url(r["url"]) for r in load_reports(data)} | load_rejected(data)
+    """Remove inbox stories that are already published (as reports or briefs) or whose link is on the rejected or
+    expired list. This happens when an approval pull request decides on stories while another copy of them is still
+    waiting, for example in the collector's review branch. Returns the ids removed."""
+    done = ({normalize_url(r["url"]) for r in load_reports(data)} | load_rejected(data) | load_expired(data)
+            | {normalize_url(s["url"]) for b in load_briefs(data) for s in b["sources"]})
     gone = []
     for c in load_inbox(data):
         if normalize_url(c["url"]) in done:
@@ -111,7 +136,15 @@ def tidy_inbox(data: Path = DATA) -> list[str]:
 
 
 def load_rejected(data: Path = DATA) -> set[str]:
-    f = data / "rejected.txt"
+    return _load_url_list(data / "rejected.txt")
+
+
+def load_expired(data: Path = DATA) -> set[str]:
+    """Links of stories that left the waiting list unreviewed (data/expired.txt). Never collected again."""
+    return _load_url_list(data / "expired.txt")
+
+
+def _load_url_list(f: Path) -> set[str]:
     if not f.exists():
         return set()
     out = set()

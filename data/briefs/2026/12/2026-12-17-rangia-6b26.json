@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-rangia-6b26",
+  "date": "2026-12-17",
+  "headline": "Students' and citizens' groups in Rangia protested the sudden relocation of the bus stand, demanding it be restored",
+  "place": "Rangia",
+  "states": [
+    "Assam"
+  ],
+  "location": {
+    "lat": 26.45,
+    "lon": 91.61
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Sentinel",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/protests-erupt-in-rangia-over-sudden-relocation-of-bus-stand-near-kakati-petrol-pump",
+      "date": "2026-12-17"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

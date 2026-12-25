@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-10-sirsa-9845",
+  "date": "2026-12-10",
+  "headline": "Farmers and labourers of the Bharatiya Kisan Ekta marched in Sirsa for a legal guarantee of MSP-based procurement of all crops",
+  "place": "Sirsa",
+  "states": [
+    "Haryana"
+  ],
+  "location": {
+    "lat": 29.53,
+    "lon": 75.03
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-farmers-labourers-protest-in-sirsa-seek-legal-msp-guarantee-101796842593338.html",
+      "date": "2026-12-10"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

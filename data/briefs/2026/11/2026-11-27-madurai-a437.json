@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-madurai-a437",
+  "date": "2026-11-27",
+  "headline": "Farmers from Melur surrounded the Madurai Collector at a grievance meeting, demanding their share of Periyar dam water",
+  "place": "Madurai",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 9.93,
+    "lon": 78.12
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/melur-farmers-protest-over-periyar-water-release/article71750927.ece",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

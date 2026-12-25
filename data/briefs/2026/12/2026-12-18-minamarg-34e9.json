@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-18-minamarg-34e9",
+  "date": "2026-12-18",
+  "headline": "Hundreds of drivers stranded for two weeks protested at Minamarg as the Srinagar–Leh highway stayed closed",
+  "place": "Minamarg",
+  "states": [
+    "Ladakh"
+  ],
+  "location": {
+    "lat": 34.3,
+    "lon": 75.5
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Greater Kashmir",
+      "url": "https://www.greaterkashmir.com/kashmir/stranded-drivers-protest-as-srinagar-leh-highway-remains-closed-12920995",
+      "date": "2026-12-18"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

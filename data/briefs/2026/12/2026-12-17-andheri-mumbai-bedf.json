@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-andheri-mumbai-bedf",
+  "date": "2026-12-17",
+  "headline": "About 100 residents of an Andheri housing complex protested at the ward office over a water shortage dating from 2023",
+  "place": "Andheri, Mumbai",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 19.12,
+    "lon": 72.85
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/100-residents-of-andheri-gated-complex-protest-water-shortage-101797447585507.html",
+      "date": "2026-12-17"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

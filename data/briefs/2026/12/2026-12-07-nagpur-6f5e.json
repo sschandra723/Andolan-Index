@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-nagpur-6f5e",
+  "date": "2026-12-07",
+  "headline": "Thousands marched in Nagpur for a separate Vidarbha state on the first day of the Maharashtra Assembly's winter session and clashed with police",
+  "place": "Nagpur",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 21.15,
+    "lon": 79.09
+  },
+  "cause": "Autonomy",
+  "sources": [
+    {
+      "outlet": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/india/watch-vidarbha-statehood-protesters-clash-with-police-on-first-day-of-maharashtra-assemblys-winter-session/articleshow/136532869.cms",
+      "date": "2026-12-07"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

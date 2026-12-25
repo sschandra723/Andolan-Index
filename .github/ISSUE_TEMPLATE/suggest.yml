@@ -1,0 +1,54 @@
+name: Suggest a protest
+description: Tell us about a protest in India that is missing from Andolan Index.
+title: "Suggest: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. We add protests that at least one news outlet has reported, so a link to a report is the most useful
+        thing you can give us. Each suggestion is read during the next approval run, usually within a few days.
+        Please do not include the names, phone numbers or addresses of private people.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Who protested, about what, and what they are asking for.
+      placeholder: Anganwadi workers held a sit-in outside the district office, asking for the pay rise promised in 2025.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Town or city, and state.
+      placeholder: Kalaburagi, Karnataka
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When
+      description: The date it happened or began. A month is fine if you are not sure of the day.
+      placeholder: 2026-12-18
+    validations:
+      required: true
+  - type: textarea
+    id: reports
+    attributes:
+      label: News reports
+      description: Links to news reports about it, one per line.
+      placeholder: https://www.thehindu.com/news/...
+    validations:
+      required: true
+  - type: input
+    id: movement
+    attributes:
+      label: Part of a movement already on the site?
+      description: If it belongs to a movement Andolan Index already tracks, which one. Leave empty if you are not sure.
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the site and could not find this protest.
+          required: false

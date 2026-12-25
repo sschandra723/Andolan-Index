@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-19-nagarahole-b206",
+  "date": "2026-12-19",
+  "headline": "Adivasis in Nagarahole went on an indefinite strike for the records of the national park's declaration; safaris were suspended",
+  "place": "Nagarahole",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 12.05,
+    "lon": 76.15
+  },
+  "cause": "Land",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/bangalore/tribal-communities-in-nagarahole-to-go-on-indefinite-strike-seeking-national-park-declaration-documents/article71826836.ece",
+      "date": "2026-12-17"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/nagarhole-safari-suspended-as-tribals-intensify-agitation/article71838732.ece",
+      "date": "2026-12-20"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

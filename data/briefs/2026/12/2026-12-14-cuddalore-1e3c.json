@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-14-cuddalore-1e3c",
+  "date": "2026-12-14",
+  "headline": "Farmers protested at the Cuddalore Collectorate against plans to acquire 1,283 acres of farmland",
+  "place": "Cuddalore",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 11.75,
+    "lon": 79.75
+  },
+  "cause": "Land",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-protest-against-land-acquisition-in-cuddalore/article71814018.ece",
+      "date": "2026-12-14"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

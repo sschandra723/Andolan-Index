@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-indore-6531",
+  "date": "2026-11-27",
+  "headline": "Police stopped a Congress march led by Jitu Patwari in Indore against the relocation of a vegetable market",
+  "place": "Indore",
+  "states": [
+    "Madhya Pradesh"
+  ],
+  "location": {
+    "lat": 22.72,
+    "lon": 75.86
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "ThePrint",
+      "url": "https://theprint.in/india/cong-protests-over-relocation-of-vegetable-market-in-indore-party-to-meet-civic-chief-on-sat/3111441/",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

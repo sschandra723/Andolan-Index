@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-04-punjab-ed10",
+  "date": "2026-12-04",
+  "headline": "Punjab power corporation employees went on two days of mass casual leave, disrupting PSPCL and PSTCL offices",
+  "place": "Punjab",
+  "states": [
+    "Punjab"
+  ],
+  "location": {
+    "lat": 30.34,
+    "lon": 76.39
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/work-hit-as-powercom-employees-go-on-two-day-mass-casual-leave-101796326969579.html",
+      "date": "2026-12-04"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

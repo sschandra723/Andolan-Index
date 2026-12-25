@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-14-belagavi-d6aa",
+  "date": "2026-12-14",
+  "headline": "Christians in Belagavi protested against an alleged attempt to sell property belonging to the Methodist church",
+  "place": "Belagavi",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 15.85,
+    "lon": 74.5
+  },
+  "cause": "Land",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/protest-staged-against-reported-attempt-to-encroach-church-property/article71814056.ece",
+      "date": "2026-12-14"
+    },
+    {
+      "outlet": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/karnataka/christians-protest-attempt-to-sell-church-property-in-belagavi-4254184",
+      "date": "2026-12-14"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

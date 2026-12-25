@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-10-longding-a673",
+  "date": "2026-12-10",
+  "headline": "A 12-hour bandh was held in Arunachal Pradesh's Longding district over a shortage of teachers",
+  "place": "Longding",
+  "states": [
+    "Arunachal Pradesh"
+  ],
+  "location": {
+    "lat": 26.86,
+    "lon": 95.33
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/12-hour-bandh-over-teacher-shortage-in-arunachals-longding-district-12443823",
+      "date": "2026-12-10"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

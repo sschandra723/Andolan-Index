@@ -1,0 +1,101 @@
+{
+  "id": "karnataka-drought-relief-2026",
+  "name": "Protests over drought relief in Karnataka",
+  "short_name": "Karnataka drought relief",
+  "aliases": [
+    "Delhi Chalo over drought relief"
+  ],
+  "keywords": [
+    "drought relief",
+    "Delhi Chalo",
+    "drought-hit taluks",
+    "step-motherly",
+    "stepmotherly"
+  ],
+  "cause": "Agriculture",
+  "states": [
+    "Karnataka"
+  ],
+  "places": "Freedom Park, Bengaluru; Suvarna Vidhana Soudha, Belagavi",
+  "locations": [
+    {
+      "name": "Freedom Park, Bengaluru",
+      "lat": 12.977,
+      "lon": 77.581
+    },
+    {
+      "name": "Suvarna Vidhana Soudha, Belagavi",
+      "lat": 15.8,
+      "lon": 74.58
+    }
+  ],
+  "started": "2026-11-28",
+  "about": "Karnataka, where 226 taluks were declared drought-hit, is pressing the Centre for drought relief. Chief Minister D.K. Shivakumar said on 28 November that the state had received no assistance and warned of a 'Delhi Chalo' protest after the legislature's December session if relief was not released. Farmers' groups protested near the Suvarna Vidhana Soudha in Belagavi during the session for relief, crop-loss compensation and loan waivers, and the ruling Congress protested at Freedom Park in Bengaluru on 18 December against what it called the Centre's step-motherly treatment of the state.",
+  "demands": "Release of drought relief and other pending funds by the Centre; for farmers' groups, immediate relief, crop-loss compensation for all farmers and a complete waiver of crop and education loans.",
+  "organisers": [
+    "Karnataka Pradesh Congress Committee",
+    "Farmers' groups in Karnataka"
+  ],
+  "related": [
+    "maharashtra-drought-relief-protests-2026",
+    "karnataka-sugarcane-2025"
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-28",
+      "text": "Chief Minister D.K. Shivakumar warns of a 'Delhi Chalo' protest if the Centre does not release drought relief.",
+      "report": "2026-11-28-the-hindu-e791"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Farmers' groups protest near the Suvarna Vidhana Soudha in Belagavi for relief and loan waivers.",
+      "report": "2026-12-04-the-hindu-5e2d"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "The Congress protests at Freedom Park in Bengaluru against the Centre's delay in releasing funds.",
+      "report": "2026-12-19-the-hindu-383f"
+    }
+  ],
+  "context": {
+    "question": "Why is Karnataka protesting over drought relief?",
+    "short": "With 226 taluks declared drought-hit, Karnataka's Congress government says the Centre has not released drought relief. Farmers want compensation and loan waivers, and the ruling party has protested against the Centre.",
+    "explainer": [
+      "Karnataka declared 226 taluks drought-hit in 2026, in what Deccan Herald called one of the worst droughts in the state's recent history. On 28 November Chief Minister D.K. Shivakumar said the state had not received any financial assistance from the Union government for drought relief and that no announcement had been made. He warned that Karnataka would organise a 'Delhi Chalo' protest after the legislature's December session if the relief was not released.",
+      "The state says it has paid relief of its own: Deputy Chief Minister G. Parameshwara said ₹2,131 crore had been credited directly to 42,51,916 eligible farmers, ₹5,000 each without conditions. During the Belagavi session, farmers' groups protested near the Suvarna Vidhana Soudha for immediate relief, crop-loss compensation for all farmers and a complete waiver of crop and education loans.",
+      "On 18 December the Karnataka Pradesh Congress Committee protested at Freedom Park in Bengaluru against what it called the Centre's step-motherly treatment of the state in releasing drought relief and other funds. Congress leader B.K. Hariprasad urged the Centre to release ₹22,400 crore in assistance and ₹25,000 crore for Bengaluru's infrastructure, among other sums. The Hindu reported that several senior leaders, including Parameshwara and former Chief Minister Siddaramaiah, did not attend."
+    ],
+    "impact": [
+      "Farmers in 226 drought-hit taluks are waiting for central relief; the state says it has paid ₹5,000 each to about 42.5 lakh farmers.",
+      "The Chief Minister has threatened a 'Delhi Chalo' protest if the Centre does not release drought relief.",
+      "Farmers' groups are also demanding crop-loss compensation and a waiver of farm and education loans."
+    ],
+    "sources": [
+      {
+        "title": "Karnataka to launch ‘Delhi Chalo’ protest if Centre fails to release drought relief: D.K. Shivakumar (The Hindu, 28 November 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-to-launch-delhi-chalo-protest-if-centre-fails-to-release-drought-relief-karnataka-cm-dk-shivakumar/article71753746.ece"
+      },
+      {
+        "title": "'If Centre refuses...': Karnataka CM warns 'Delhi Chalo' protest over drought relief funds (Deccan Herald, 29 November 2026)",
+        "url": "https://www.deccanherald.com/india/karnataka/if-centre-refuses-karnataka-cm-warns-delhi-chalo-protest-over-drought-relief-funds-4235058"
+      },
+      {
+        "title": "₹2,131 crore credited directly to bank accounts of 42,51,916 eligible farmers as drought relief: Karnataka Deputy Chief Minister Parameshwara (The Hindu, 10 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/2131-crore-credited-directly-to-bank-accounts-of-4251916-eligible-farmers-as-drought-relief-karnataka-deputy-chief-minister-parameshwara/article71800946.ece"
+      },
+      {
+        "title": "Farmers’ groups protest for swift drought relief near Suvarna Soudha in Belagavi (The Hindu, 4 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/farmers-groups-protest-for-swift-drought-relief/article71777519.ece"
+      },
+      {
+        "title": "Congress to protest today against Centre’s delay in providing drought relief (The Hindu, 17 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/congress-to-protest-today-against-centres-delay-in-providing-drought-relief/article71827845.ece"
+      },
+      {
+        "title": "Congress holds protest in Bengaluru against delay in drought relief, but many seniors fail to turn up (The Hindu, 19 December 2026)",
+        "url": "https://www.thehindu.com/news/national/karnataka/congress-holds-protest-in-bengaluru-against-delay-in-drought-relief-but-many-seniors-fail-to-turn-up/article71832256.ece"
+      }
+    ],
+    "updated": "2026-12-25"
+  }
+}

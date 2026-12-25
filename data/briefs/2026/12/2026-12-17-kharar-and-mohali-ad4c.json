@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-kharar-and-mohali-ad4c",
+  "date": "2026-12-17",
+  "headline": "Congress workers and the family of slain Mohali Congress chief Kamal Kishore Sharma held a dharna, a bandh and a road blockade in Kharar and Mohali, demanding justice",
+  "place": "Kharar and Mohali",
+  "states": [
+    "Punjab"
+  ],
+  "location": {
+    "lat": 30.746,
+    "lon": 76.645
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-kamal-kishore-sharma-murder-party-holds-dharna-alleges-jungle-raj/article71826586.ece",
+      "date": "2026-12-17"
+    },
+    {
+      "outlet": "The Print",
+      "url": "https://theprint.in/india/punjab-cong-leader-murder-cong-holds-%c2%80%c2%98dharna%c2%80%c2%99-alleges-jungle-raj/3129225/",
+      "date": "2026-12-17"
+    },
+    {
+      "outlet": "The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/17/punjab-cong-leader-murder-cong-holds-dharna-alleges-jungle-raj.html",
+      "date": "2026-12-17"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/kharar-observes-bandh-after-congress-leader-s-killing-101797537065843.html",
+      "date": "2026-12-18"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/congress-leader-s-killing-day-2-family-party-workers-block-verka-chowk-bring-traffic-to-standstill-101797623909622.html",
+      "date": "2026-12-19"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

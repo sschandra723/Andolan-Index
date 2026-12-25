@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-05-agartala-330a",
+  "date": "2026-12-05",
+  "headline": "Lawyers from the Gomati district court protested outside the Tripura High Court, demanding the district judge's removal",
+  "place": "Agartala",
+  "states": [
+    "Tripura"
+  ],
+  "location": {
+    "lat": 23.83,
+    "lon": 91.28
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Sentinel",
+      "url": "https://www.sentinelassam.com/north-east-india-news/tripura-news/tripura-lawyers-protest-outside-high-court-demand-removal-of-gomati-district-judge",
+      "date": "2026-12-05"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

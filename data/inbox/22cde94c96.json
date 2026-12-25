@@ -82,5 +82,6 @@
     },
     "importance": 20,
     "importance_reason": "2 outlets in the last 48 hours."
-  }
+  },
+  "expires": "2026-12-30"
 }

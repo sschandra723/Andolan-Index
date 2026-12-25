@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-04-somanur-coimbatore-b12b",
+  "date": "2026-12-04",
+  "headline": "Job-working powerloom weavers in Somanur protested for the higher wages agreed with master weavers, and planned a hunger strike",
+  "place": "Somanur, Coimbatore",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 11.08,
+    "lon": 77.18
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/powerloom-weavers-stage-protest-in-somanur-demanding-higher-wages/article71777064.ece",
+      "date": "2026-12-04"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/job-working-powerloom-weavers-plan-to-stage-hunger-protest/article71805096.ece",
+      "date": "2026-12-11"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

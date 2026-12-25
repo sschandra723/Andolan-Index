@@ -1,8 +1,8 @@
-"""python -m andolan <command>   (validate | collect | ai | curate | archive | build)"""
+"""python -m andolan <command>   (validate | collect | ai | curate | archive | build | share)"""
 import importlib
 import sys
 
-COMMANDS = {"validate": "validate", "collect": "collect", "ai": "ai", "curate": "curate", "archive": "archive", "build": "build"}
+COMMANDS = {"validate": "validate", "collect": "collect", "ai": "ai", "curate": "curate", "archive": "archive", "build": "build", "share": "share"}
 
 
 def main() -> int:

@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-25-freedom-park-bengaluru-e715",
+  "date": "2026-11-25",
+  "headline": "Poultry farmers protested at Freedom Park, demanding that integration companies pay the ₹10 a kg rearing cost fixed by the state, not ₹6.20",
+  "place": "Freedom Park, Bengaluru",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 12.977,
+    "lon": 77.581
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-poultry-farmers-protest-demand-implementation-of-10-per-kg-minimum-rearing-cost-fixed-by-govt/article71742709.ece",
+      "date": "2026-11-25"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

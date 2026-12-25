@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-lucknow-58cc",
+  "date": "2026-12-17",
+  "headline": "Candidates protesting alleged reservation errors in Uttar Pradesh's recruitment of 68,500 assistant teachers won Akhilesh Yadav's support",
+  "place": "Lucknow",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "location": {
+    "lat": 26.85,
+    "lon": 80.95
+  },
+  "cause": "Exams",
+  "sources": [
+    {
+      "outlet": "ThePrint",
+      "url": "https://theprint.in/india/akhilesh-backs-protesting-assistant-teacher-recruitment-aspirants/3129087/",
+      "date": "2026-12-17"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

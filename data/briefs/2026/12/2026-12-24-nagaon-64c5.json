@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-24-nagaon-64c5",
+  "date": "2026-12-24",
+  "headline": "A section of Nagaon Zilla Parishad members held a sit-in outside its office, demanding a judicial inquiry into alleged financial irregularities",
+  "place": "Nagaon",
+  "states": [
+    "Assam"
+  ],
+  "location": {
+    "lat": 26.35,
+    "lon": 92.68
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Sentinel",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-nagaon-zilla-parishad-members-protest-over-financial-irregularities",
+      "date": "2026-12-24"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

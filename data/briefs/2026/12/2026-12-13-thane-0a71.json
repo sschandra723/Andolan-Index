@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-13-thane-0a71",
+  "date": "2026-12-13",
+  "headline": "BJP Yuva Morcha workers protested outside a Congress office in Thane over Rajendra Pal Gautam's 'Jinnah ji' remark, leading to a clash with Congress workers",
+  "place": "Thane",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 19.2,
+    "lon": 72.97
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/jinnah-ji-controversy-leads-to-cong-bjp-clash-in-thane-101797100899583.html",
+      "date": "2026-12-13"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

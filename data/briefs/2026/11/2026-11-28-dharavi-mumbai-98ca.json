@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-28-dharavi-mumbai-98ca",
+  "date": "2026-11-28",
+  "headline": "Dharavi residents observed a bandh and held a 'Dhadak Morcha' with opposition parties against the Adani-led Dharavi redevelopment project",
+  "place": "Dharavi, Mumbai",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 19.04,
+    "lon": 72.855
+  },
+  "cause": "Land",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/dharavi-bandh-today-to-protest-redevelopment-project-101795805095250.html",
+      "date": "2026-11-28"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-ubt-congress-join-protest-rally-against-adani-led-dharavi-redevelopment-project/article71755664.ece",
+      "date": "2026-11-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

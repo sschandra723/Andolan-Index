@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-freedom-park-bengaluru-412b",
+  "date": "2026-12-12",
+  "headline": "The Karnataka Rakshana Vedike and other pro-Kannada groups held a three-day dharna at Freedom Park for reserving private-sector jobs for Kannadigas",
+  "place": "Freedom Park, Bengaluru",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 12.977,
+    "lon": 77.581
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-rakshana-vedike-to-launch-protest-seeking-priority-for-kannadigas-in-private-jobs/article71804967.ece",
+      "date": "2026-12-11"
+    },
+    {
+      "outlet": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/karnataka-rakshana-vedike-launches-3-day-dharna-at-freedom-park-to-reserve-jobs-for-kannadigas-in-private-sector-4251260",
+      "date": "2026-12-12"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

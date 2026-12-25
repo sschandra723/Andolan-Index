@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-thanjavur-4dc0",
+  "date": "2026-12-23",
+  "headline": "Farmers and the Cauvery Rights Retrieval Committee blocked the Thanjavur–Tiruchi road against the Mekedatu dam; many were detained",
+  "place": "Thanjavur",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 10.79,
+    "lon": 79.14
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/farmers-stage-protest-in-thanjavur-against-mekedatu-dam-project/article71845116.ece",
+      "date": "2026-12-23"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

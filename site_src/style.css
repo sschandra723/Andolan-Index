@@ -134,7 +134,7 @@ body::before{background:var(--night)}
   /* when the map zooms in on the lead protest, its neighbours spill left; this keeps the text column clear */
   .stage::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .8s var(--ease);
     background:linear-gradient(90deg,var(--night) 0,var(--night) 31%,rgba(11,13,38,.82) 40%,rgba(11,13,38,0) 53%)}
-  .story[data-step="3"] .stage::after{opacity:1}
+  .story[data-step="3"] .stage::after,.story.regioned .stage::after{opacity:1}
 }
 
 .pin{position:absolute;left:0;top:0;width:calc(var(--r) * 2);height:calc(var(--r) * 2);margin:calc(var(--r) * -1) 0 0 calc(var(--r) * -1);padding:0;border:0;border-radius:50%;background:none;cursor:pointer;pointer-events:auto;
@@ -643,3 +643,96 @@ a.w-mv:hover{color:var(--link)}
 .sh-foot{margin:0;padding:8px 18px 14px;display:flex;justify-content:space-between;gap:12px;font:500 13px/1.3 var(--f-body);color:var(--card-ink-2);border-top:1px solid #e3e5ee}
 .sh-foot a{font-weight:600;color:#2c3291}
 @media (prefers-reduced-motion:reduce){.sheet{transition:none}}
+
+/* ---------- other protests (one-off events) ---------- */
+.sec-links{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0;font:600 15px/1.3 var(--f-body)}
+.oblist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:0 var(--col-gap);border-top:1px solid var(--rule)}
+.ob{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:14px;padding-block:16px;border-bottom:1px solid var(--rule);min-width:0}
+.ob time{font:600 17px/1.4 var(--f-label);color:var(--ink-2)}
+.ob-place{margin:0;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;font-size:15px;line-height:1.35}
+.ob-place b{font-weight:700;color:var(--ink)}
+.ob-place span{color:var(--ink-3);font-size:14px}
+.ob-head{margin:3px 0 0;font:500 17px/1.42 var(--f-body);text-wrap:pretty}
+.ob-src{margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;color:var(--ink-3)}
+.ob-src a{color:var(--link);font-weight:600}
+.ob-more{margin:22px 0 0}
+.ob-none{margin:0;color:var(--ink-2)}
+#ob-all .month:first-child{margin-top:0}
+
+/* ---------- search hits under the movement list ---------- */
+.hits:empty{display:none}
+.hits{margin-top:30px}
+.hits-h{font:700 22px/1.2 var(--f-display);color:var(--ink-2);margin:26px 0 8px}
+.hits-wait,.hits-none{color:var(--ink-2);margin:18px 0 0}
+.hits-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.hits-list a{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,10rem) minmax(0,1fr);gap:4px 18px;padding-block:12px;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;align-items:baseline}
+.hits-list a:hover .h-sum{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.h-mv{display:flex;align-items:center;gap:8px;font-weight:700}
+.h-src{font-size:14px;color:var(--ink-3)}
+.h-sum{line-height:1.45}
+@media (max-width:760px){.hits-list a{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- movement page: where it stands, key moments, reports a week, related ---------- */
+.outcome{padding:18px 20px 16px;border-radius:var(--r-sm,6px);background:var(--raised);border:1px solid var(--raised-line);border-left:5px solid var(--ended)}
+.outcome.o-demands-met,.outcome.o-partly-met{border-left-color:var(--quiet)}
+.outcome.o-not-met,.outcome.o-called-off{border-left-color:var(--active)}
+.mmain .outcome h2{font-size:clamp(22px,1.6vw,26px);margin-bottom:6px}
+.outcome p{margin:0;max-width:62ch}
+.outcome p+p{margin-top:6px}
+.outcome b{font:700 18px/1.3 var(--f-body)}
+.outcome time{margin-left:10px;font:600 16px/1 var(--f-label);color:var(--ink-3)}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule);margin-left:6px}
+.tl li{position:relative;display:grid;grid-template-columns:5rem minmax(0,1fr);gap:12px;padding:0 0 16px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 3px var(--today)}
+.tl time{font:600 17px/1.4 var(--f-label);color:var(--ink-2)}
+.tl p{margin:0;max-width:60ch;line-height:1.5}
+.tl a{font-size:15px;white-space:nowrap}
+.wchart figure{margin:0}
+.wc-plot{position:relative;padding-left:2.4rem}
+.wc-max{position:absolute;left:0;top:-4px;font:600 15px/1 var(--f-label);color:var(--ink-3)}
+.wc-bars{display:grid;grid-template-columns:repeat(var(--n),minmax(2px,1fr));column-gap:2px;height:120px;align-items:end;border-bottom:1px solid var(--ink-3);background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/100% 50%}
+.wc-c{position:relative;height:100%;display:flex;align-items:flex-end;cursor:default}
+.wc-c::after{content:"";position:absolute;inset:-6px -1px 0}
+.wc-c i{display:block;width:100%;max-width:22px;margin-inline:auto;height:var(--h);min-height:0;border-radius:4px 4px 0 0;background:var(--pc,var(--active))}
+.wc-c:hover i{filter:brightness(1.12)}
+.wc-axis{display:grid;grid-template-columns:repeat(var(--n),minmax(2px,1fr));column-gap:2px;margin:7px 0 0;font:600 14px/1 var(--f-label);color:var(--ink-3)}
+.wc-axis span{display:flex;justify-content:center;white-space:nowrap;overflow:visible}
+.wc-axis span.a0{justify-content:flex-start}
+.wc-axis span.a1{justify-content:flex-end}
+.wc-table{margin-top:12px}
+.wc-table summary{cursor:pointer;font-size:15px;color:var(--link)}
+.wc-table table{margin-top:10px;border-collapse:collapse;font-size:15px}
+.wc-table th,.wc-table td{text-align:left;padding:4px 18px 4px 0;border-bottom:1px solid var(--rule)}
+.wc-table td:last-child,.wc-table th:last-child{text-align:right;padding-right:0}
+.more-note{margin:18px 0 0;color:var(--ink-2)}
+.related h3,.m-links h3{font:600 16px/1.3 var(--f-label);color:var(--ink-3);margin:0 0 8px}
+.related ul,.m-links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.related a{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.m-links{font-size:15px;color:var(--ink-3);padding-top:14px;border-top:1px solid var(--rule)}
+
+/* ---------- the week in protests (static pages) ---------- */
+.weekview .mhead{padding-bottom:6px}
+.wk-mv{margin-top:44px}
+.wk-mv h2{font:800 clamp(26px,2.1vw,34px)/1.08 var(--f-display);margin:0 0 4px;letter-spacing:.003em}
+.wk-mv h2 a{color:var(--ink);text-decoration:none}
+.wk-mv h2 a:hover{color:var(--link);text-decoration:underline;text-underline-offset:4px}
+.wk-meta{margin:0 0 10px;color:var(--ink-3);font-size:15px}
+.wk-other .rep-src b{color:var(--ink)}
+
+/* ---------- the map: pins sharing a spot, region buttons ---------- */
+.pin-n{position:absolute;left:0;top:0;z-index:35;min-width:16px;height:16px;padding:0 4px;border-radius:8px;background:rgba(11,13,38,.9);color:var(--night-ink);
+  font:700 10.5px/16px var(--f-body);text-align:center;pointer-events:none;box-shadow:0 0 0 1px rgba(242,243,251,.5);opacity:0;transition:opacity .4s var(--ease)}
+.story[data-step="2"] .pin-n,.story[data-step="6"] .pin-n{opacity:1}
+.story.popping .pin-n{opacity:0}
+.story.regioned .pin-n{opacity:0}
+.story.regioned .pin:not(.in-region){opacity:.14}
+.st.rsel{fill:color-mix(in oklab,var(--saffron) 14%,#2a3180);stroke:var(--saffron);stroke-width:1.2}
+.regions{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px}
+.rg-l{flex-basis:100%;margin:0 0 2px;font:600 15px/1.3 var(--f-label);color:var(--night-ink-3)}
+.rg{font:500 15px/1 var(--f-body);color:var(--night-ink);background:rgba(255,255,255,.07);border:1px solid var(--night-line);border-radius:999px;padding:9px 14px 8px;cursor:pointer;transition:background .2s,border-color .2s}
+.rg:hover{border-color:var(--night-ink-3)}
+.rg[aria-pressed="true"]{background:var(--saffron);border-color:var(--saffron);color:#1b1e4b}
+@media (min-width:901px){.sheet{left:auto;right:28px;bottom:28px;width:min(430px,calc(100vw - 56px));max-height:min(70vh,560px)}}
+/* phones: the map is small and a tap already lists every protest at a spot, so the counts would only crowd it; and the
+   soft edge under the pinned map must not spill onto the section after the story */
+@media (max-width:900px){.pin-n{display:none}.story{overflow:clip}}

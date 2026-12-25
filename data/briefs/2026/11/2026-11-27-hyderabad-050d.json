@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-hyderabad-050d",
+  "date": "2026-11-27",
+  "headline": "A BRS 'biryani protest' against Rahul Gandhi at a Hyderabad restaurant turned into a clash with Congress workers",
+  "place": "Hyderabad",
+  "states": [
+    "Telangana"
+  ],
+  "location": {
+    "lat": 17.39,
+    "lon": 78.49
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "India Today",
+      "url": "https://www.indiatoday.in/india/telangana/story/brs-congress-clash-hyderabad-biryani-protest-telangana-jobs-promise-3047929-2026-11-27",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

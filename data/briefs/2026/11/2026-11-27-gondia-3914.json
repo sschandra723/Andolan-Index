@@ -1,0 +1,23 @@
+{
+  "id": "2026-11-27-gondia-3914",
+  "date": "2026-11-27",
+  "headline": "Residents blocked a road in Gondia district after a speeding police vehicle hit a motorcycle and killed three teenagers",
+  "place": "Gondia",
+  "states": [
+    "Maharashtra"
+  ],
+  "location": {
+    "lat": 21.46,
+    "lon": 80.19
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "ThePrint",
+      "url": "https://theprint.in/india/3-teenagers-killed-as-speeding-police-vehicle-hits-motorcycle-in-gondia-locals-stage-protest/3110423/",
+      "date": "2026-11-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

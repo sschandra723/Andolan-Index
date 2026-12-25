@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-19-gun-park-hyderabad-c637",
+  "date": "2026-12-19",
+  "headline": "Congress workers in Hyderabad marched to Gun Park and protested at the Assembly, demanding a probe into an alleged illegal oocyte racket",
+  "place": "Gun Park, Hyderabad",
+  "states": [
+    "Telangana"
+  ],
+  "location": {
+    "lat": 17.4,
+    "lon": 78.47
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/cong-holds-protest-rally-demanding-probe-into-illegal-oocyte-racket-2015666",
+      "date": "2026-12-19"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-congress-women-protest-against-oocyte-racket-hit-out-at-brs-leaders/article71842445.ece",
+      "date": "2026-12-21"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/brs-questions-police-allowing-congress-protest-at-assembly-raises-it-in-bac/article71840474.ece",
+      "date": "2026-12-21"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

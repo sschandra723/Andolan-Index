@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-14-khandwa-e76e",
+  "date": "2026-12-14",
+  "headline": "About 60 ITI students walked 30 km to the Khandwa collectorate over a shortage of teachers and poor facilities",
+  "place": "Khandwa",
+  "states": [
+    "Madhya Pradesh"
+  ],
+  "location": {
+    "lat": 21.83,
+    "lon": 76.35
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "ThePrint",
+      "url": "https://theprint.in/india/angry-over-mismanagement-at-iti-students-walk-30-km-to-reach-khandwa-collectorate/3126667/",
+      "date": "2026-12-14"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

@@ -82,5 +82,6 @@
     },
     "importance": 10,
     "importance_reason": "1 outlet in the last 48 hours."
-  }
+  },
+  "expires": "2027-01-24"
 }

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-kolkata-a51b",
+  "date": "2026-12-07",
+  "headline": "People protested at a south Kolkata mall over the alleged mistreatment of a young man with autism by security staff",
+  "place": "Kolkata",
+  "states": [
+    "West Bengal"
+  ],
+  "location": {
+    "lat": 22.5,
+    "lon": 88.36
+  },
+  "cause": "Rights",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/kolkata/protests-at-kolkata-mall-over-alleged-mistreatment-of-person-with-autism-police-file-fir/article71785840.ece",
+      "date": "2026-12-07"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-25"
+}

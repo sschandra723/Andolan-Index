@@ -1,0 +1,70 @@
+{
+  "id": "a12f2eb1d1",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/haryana-will-not-allow-power-transmission-poles-to-be-installed-says-tikait-101798139775665.html",
+  "title": "Haryana: Will not allow power transmission poles to be installed, says Tikait",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2345,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Haryana farmers protest against installing power transmission poles in their fields without compensation, demanding fair land rates and an agreement before work begins.",
+    "facts": [
+      {
+        "claim": "Haryana farmers protest against installing power transmission poles in their fields without compensation",
+        "quote": "Extending support to the ongoing agitation against a transmission line in Jind, farmer leader Rakesh Tikait on Thursday warned that farmers would not allow power transmission poles to be installed in their fields without an agreement on compensation."
+      },
+      {
+        "claim": "Farmer leader Rakesh Tikait urged farmers to remain united and continue their agitation peacefully",
+        "quote": "Tikait, who drove a tractor to the protest site, urged farmers to remain united and continue their agitation peacefully and in an organised manner."
+      },
+      {
+        "claim": "Congress leader and former district councillor Satpal Sattu Dhanda also reached the protest site with a combine harvester",
+        "quote": "Congress leader and former district councillor Satpal Sattu Dhanda also reached the protest site with a combine harvester."
+      },
+      {
+        "claim": "INLD leader Abhay Singh Chautala alleged that compensation outside the NCR was over ₹1 crore per acre, while rates within the NCR were lower",
+        "quote": "He claimed that compensation outside the NCR was over ₹1 crore per acre, while rates within the NCR were lower."
+      },
+      {
+        "claim": "Farmer leader Abhimanyu Kohad said protests against transmission lines were continuing in several Haryana districts",
+        "quote": "Farmer leader Abhimanyu Kohad said protests against transmission lines were continuing in several Haryana districts, including Hisar, Bhiwani, Sonipat, Jhajjar, Rohtak and Jind."
+      },
+      {
+        "claim": "The agitation began on November 24 after company personnel started digging pits for the transmission line",
+        "quote": "The agitation began on November 24 after company personnel started digging pits for the transmission line using a JCB machine."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 5,
+    "importance_reason": "Coverage up from 0 to 1 reports this week."
+  }
+}

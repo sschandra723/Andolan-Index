@@ -1,0 +1,75 @@
+{
+  "id": "e2f604cd9e",
+  "url": "https://www.freepressjournal.in/mumbai/east-indian-catholics-protest-ban-on-traditional-carts-during-st-jerome-churchs-centenary-feast-in-kashimira",
+  "title": "East Indian Catholics Protest Ban On Traditional Carts During St Jerome Church’s Centenary Feast In Kashimira",
+  "outlet": "Free Press Journal",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2948,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "East Indian Catholics in Mumbai protested a police ban on traditional bullock carts and horse-drawn carriages for St Jerome's centennial feast, arguing the ban violates their ancestral tradition and cultural identity.",
+    "facts": [
+      {
+        "claim": "police banned horse-drawn carriages and bullock carts for St Jerome's centennial feast",
+        "quote": "Mumbai: The East Indian Catholic community has protested a police ban on horse-drawn carriages and bullock carts for the annual feast of St Jerome at Kashimira on 25 and 26 December."
+      },
+      {
+        "claim": "police cited traffic and safety concerns for the ban",
+        "quote": "Police said the ban was imposed to maintain law and order, regulate traffic and ensure public safety on roads linking Gorai, Uttan, Bhayandar and Kashimira."
+      },
+      {
+        "claim": "community groups argue traffic planning can address concerns without a ban",
+        "quote": "Community groups argue that the objectives can be met through traffic planning and crowd management rather than a complete ban."
+      },
+      {
+        "claim": "traditional bullock carts (reklas) are integral to the festival",
+        "quote": "Traditionally decorated bullock carts (reklas), horse-drawn carriages and other traditional modes of transport have long been integral to the festival, known as Kashimira Cha Sann (or K: Kashi-Mira Cha Sann)."
+      },
+      {
+        "claim": "Tolstoy Gomes described the tradition as ancestral and part of their faith and culture",
+        "quote": "It is an ancestral, native tradition of the Bhumiputra East Indian community, followed for generations as part of our faith, culture and gaothan heritage."
+      },
+      {
+        "claim": "Tarren Mendonca mentioned discussions with police for 15-20 days before the ban",
+        "quote": "I have been talking to the police for the last 15-20 days. There are congested spots on the road from Uttan to Manori during peak hours. We discussed how that can be taken care of and everything was settled, but on Thursday, notices were put up on roads banning carts"
+      },
+      {
+        "claim": "Godfrey Pimenta stated the ban deprives future generations of cultural traditions",
+        "quote": "A blanket prohibition, without adequately exploring alternative arrangements, effectively deprives the present generation of an opportunity to preserve and pass on these traditions to future generations"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Traditionally decorated bullock carts (reklas), horse-drawn carriages and other ”",
+        "name “East Indian Catholics” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

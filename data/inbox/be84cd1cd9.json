@@ -1,0 +1,66 @@
+{
+  "id": "be84cd1cd9",
+  "url": "https://www.hindustantimes.com/india-news/odisha-govt-warns-forest-staff-on-strike-after-colleague-killed-in-elephant-attack-101798210432830.html",
+  "title": "Odisha govt warns forest staff on strike after colleague killed in elephant attack",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "non-gazetted"
+  ],
+  "alternatives": [
+    "karnataka-elephant-protests-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5882,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Odisha government warns forest staff on strike after colleague killed in elephant attack",
+    "facts": [
+      {
+        "claim": "Odisha has told forest officers not to sanction mass leave and warned striking non-gazetted staff of disciplinary action, saying it amounts to a strike.",
+        "quote": "Odisha has told forest officers not to sanction mass leave and warned striking non-gazetted staff of disciplinary action, saying it amounts to a strike."
+      },
+      {
+        "claim": "The agitation began after the death of 31-year-old forest guard Pratibha Bishi in an elephant attack while on duty in the Sundargarh Forest Division on November 27.",
+        "quote": "The agitation began after the death of 31-year-old forest guard Pratibha Bishi in an elephant attack while on duty in the Sundargarh Forest Division on November 27."
+      },
+      {
+        "claim": "The Odisha Non-Gazetted Forest Service Association began its indefinite strike on December 21, pressing for an increase in ex-gratia compensation to ₹25 lakh for forest personnel who die in the line of duty, health cards for staff, a dedicated corpus fund and disciplinary action against former Sundargarh DFO Khushwant Singh.",
+        "quote": "The Odisha Non-Gazetted Forest Service Association began its indefinite strike on December 21, pressing for an increase in ex-gratia compensation to ₹25 lakh for forest personnel who die in the line of duty, health cards for staff, a dedicated corpus fund and disciplinary action against former Sundargarh DFO Khushwant Singh."
+      },
+      {
+        "claim": "More than 8,000 frontline forest personnel are participating in the agitation across Odisha, affecting patrolling and wildlife monitoring in several protected areas during the year-end tourist rush.",
+        "quote": "More than 8,000 frontline forest personnel are participating in the agitation across Odisha, affecting patrolling and wildlife monitoring in several protected areas during the outlet: Hindustan Times"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “More than 8,000 frontline forest personnel are participating in the agitation ac”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "522ab91c8c",
+  "url": "https://www.thehindu.com/news/national/kerala/kanthapurams-centenary-plans-revive-old-samastha-fault-lines/article71853156.ece",
+  "title": "Kanthapuram’s centenary plans revive old Samastha fault lines",
+  "outlet": "The Hindu",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3004,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kanthapuram's faction plans centenary celebrations for Samastha Kerala Jamiyyathul Ulama, reigniting disputes over the organisation's legacy and leadership after a 1989 split.",
+    "facts": [
+      {
+        "claim": "Kanthapuram A.P. Aboobacker Musliar is back in focus as the Sunni faction led by him prepares to celebrate the centenary of Samastha Kerala Jamiyyathul Ulama with a four-day programme at Kooriyad near Vengara in Malappuram district from January 28 to 31, 2027.",
+        "quote": "Kanthapuram A.P. Aboobacker Musliar is back in focus as the Sunni faction led by him prepares to celebrate the centenary of Samastha Kerala Jamiyyathul Ulama with a four-day programme at Kooriyad near Vengara in Malappuram district from January 28 to 31, 2027."
+      },
+      {
+        "claim": "The celebrations have reopened a long-standing dispute over Samastha’s legacy. The religious organisation split in 1989 following differences over the role of the Indian Union Muslim League (IUML) in its leadership and decision-making.",
+        "quote": "The celebrations have reopened a long-standing dispute over Samastha’s legacy. The religious organisation split in 1: The religious organisation split in 1989 following differences over the role of the Indian Union Muslim League (IUML) in its leadership and decision-making."
+      },
+      {
+        "claim": "Mr. Kanthapuram and his supporters walked out of the organisation and formed a separate faction under the same name. They claimed to represent the original Samastha and uphold its founding objectives.",
+        "quote": "Mr. Kanthapuram and his supporters walked out of the organisation and formed a separate faction under the same name. They claimed to represent the original Samastha and uphold its founding objectives."
+      },
+      {
+        "claim": "The traditional Samastha, headquartered at Chelari and led by Syed Jifri Muthukoya Thangal, rejects this claim.",
+        "quote": "The traditional Samastha, headquartered at Chelari and led by Syed Jifri Muthukoya Thangal, rejects this claim."
+      },
+      {
+        "claim": "Mr. Thangal recently said his organisation had nothing to do with the centenary celebrations led by Mr. Kanthapuram and cautioned its followers against associating with the breakaway faction’s programme.",
+        "quote": "Mr. Thangal recently said his organisation had nothing to do with the centenary celebrations led by Mr. Kanthapuram and cautioned its followers against associating with the breakaway faction’s programme."
+      },
+      {
+        "claim": "The event is expected to be a major show of strength, drawing religious scholars and leaders from several countries, besides national and State-level political and religious figures.",
+        "quote": "The event is expected to be a major show of strength, drawing religious scholars and leaders from several countries, besides national and State-level political and religious figures."
+      },
+      {
+        "claim": "Senior IUML leaders, including P.K. Kunhalikutty, are also expected to attend.",
+        "quote": "Senior IUML leaders, including P.K. Kunhalikutty, are also expected to attend."
+      },
+      {
+        "claim": "Their participation is significant given the faction’s changing relationship with the League. The Kanthapuram faction had a strained relationship with the IUML during its early years.",
+        "quote": "Their participation is significant given the faction’s changing relationship with the League. The Kanthapuram faction had a strained relationship with the IUML during its early years."
+      },
+      {
+        "claim": "The Shajara section, which opposes the IUML’s role in Samastha, has emerged as a challenge to the party’s influence.",
+        "quote": "The Shajara section, which opposes the IUML’s role in Samastha, has emerged as a challenge to the party’s influence."
+      },
+      {
+        "claim": "This political shift has also sharpened criticism of Mr. Kanthapuram from sections of the traditional Samastha.",
+        "quote": "This political shift has also sharpened criticism of Mr. Kanthapuram from sections of the traditional Samastha."
+      },
+      {
+        "claim": "Some leaders and supporters have questioned his faction’s claim to the organisation’s historical and religious heritage.",
+        "quote": "Some leaders and supporters have questioned his faction’s claim to the organisation’s historical and religious heritage."
+      },
+      {
+        "claim": "They have raised questions about his family background, religious lineage, and chain of teachers, contrasting these with the credentials of prominent Samastha scholars such as Kanniyath Ahmed Musliar, who died in 1993, and E.K. Aboobacker Musliar, who died in 1996.",
+        "quote": "They have raised questions about his family background, religious lineage, and chain of teachers, contrasting these with the credentials of prominent Samastha scholars such as Kanniyath Ahmed Musliar, who died in 1993, and E.K. Aboobacker Musliar, who died in 1996."
+      },
+      {
+        "claim": "Critics have also accused Mr. Kanthapuram of contributing to divisions within the organisation and drawn parallels between his role and that of Hakeem Faizy Adrissery, who was recently expelled from Samastha.",
+        "quote": "Critics have also accused Mr. Kanthapuram of contributing to divisions within the organisation and drawn parallels between his role and that of Hakeem Faizy Adrissery, who was recently expelled from Samastha."
+      },
+      {
+        "claim": "The centenary claim itself remains contentious. Critics describe the celebration as an attempt to appropriate Samastha’s history and warn that it could deepen divisions within the Sunni community.",
+        "quote": "The centenary claim itself remains contentious. Critics describe the celebration as an attempt to appropriate Samastha’s history and warn that it could deepen divisions within the Sunni community."
+      },
+      {
+        "claim": "For Mr. Kanthapuram, the Kooriyad conference is an opportunity to demonstrate his faction’s organisational strength and political reach.",
+        "quote": "For Mr. Kanthapuram, the Kooriyad conference is an opportunity to demonstrate his faction’s organisational strength and political reach."
+      },
+      {
+        "claim": "But the gathering also underscores a continuing question within the Sunni community: who has the legitimate claim to Samastha’s century-old legacy?",
+        "quote": "But the gathering also underscores a continuing question within the Sunni community: who has the legitimate claim to Samastha’s century-old legacy?"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "15/16",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The celebrations have reopened a long-standing dispute over Samastha’s legacy. T”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

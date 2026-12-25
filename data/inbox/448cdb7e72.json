@@ -1,0 +1,84 @@
+{
+  "id": "448cdb7e72",
+  "url": "https://www.thehindu.com/news/national/kerala/after-18-years-of-protests-a-christmas-of-hope-for-moolamppilly-evictees/article71852304.ece",
+  "title": "After 18 years of protests, a Christmas of hope for Moolamppilly evictees",
+  "outlet": "The Hindu",
+  "published": "2026-12-24",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2481,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "After 18 years of protests, Moolamppilly evictees will not protest this Christmas as the government has initiated time-bound rehabilitation steps, including sand for three marshy sites.",
+    "facts": [
+      {
+        "claim": "For the first time in 18 years, families evicted for the rail and road connectivity projects of the International Container Transshipment Terminal (ICTT) at Vallarpadam will not take to the streets this Christmas to protest against the non-implementation of the Moolamppilly rehabilitation package.",
+        "quote": "For the first time in 18 years, families evicted for the rail and road connectivity projects of the International Container Transshipment Terminal (ICTT) at Vallarpadam will not take to the streets this Christmas to protest against the non-implementation of the Moolamppilly rehabilitation package."
+      },
+      {
+        "claim": "Since their eviction in 2008, the evictees have shunned festive celebrations and instead taken to the streets to protest and demand the fulfilment of promises made under the Moolamppilly package.",
+        "quote": "Since their eviction in 2008, the evictees have shunned festive celebrations and instead taken to the streets to protest and demand the fulfilment of promises made under the Moolamppilly package."
+      },
+      {
+        "claim": "The Moolampilly Coordination Committee, which has been spearheading the protests, said this year’s Christmas offered renewed hope for the displaced families.",
+        "quote": "The Moolampilly Coordination Committee, which has been spearheading the protests, said this year’s Christmas offered renewed hope for the displaced families."
+      },
+      {
+        "claim": "Festive occasions marked by protests",
+        "quote": "Festive occasions marked by protests"
+      },
+      {
+        "claim": "For more than 18 years, the displaced families had observed festive occasions, including Christmas, Easter and Onam, on the streets as a mark of protest.",
+        "quote": "For more than 18 years, the displaced families had observed festive occasions, including Christmas, Easter and Onam, on the streets as a mark of protest."
+      },
+      {
+        "claim": "However, since the present government assumed office, not only have decisions offering hope been taken, but steps have also been initiated to implement them in a time-bound manner, with the necessary funds allocated, the committee said in a statement issued on Christmas Eve.",
+        "quote": "However, since the present government assumed office, not only have decisions offering hope been taken, but steps have also been initiated to implement them in a time-bound manner, with the necessary funds allocated, the committee said in a statement issued on Christmas Eve."
+      },
+      {
+        "claim": "Tender procedures are under way to strengthen three marshy rehabilitation sites using sand provided free of cost by the Cochin Port Authority (CoPA).",
+        "quote": "Tender procedures are under way to strengthen three marshy rehabilitation sites using sand provided free of cost by the Cochin Port Authority (CoPA)."
+      },
+      {
+        "claim": "A total of 184 families allotted plots at these sites — Kattath Kadavu near the Mulavukad Container Road, Thuthiyoor Adarsh Nagar in Vazhakkala village, and Indira Nagar in Kakkanad village, will benefit from the initiative.",
+        "quote": "A total of 184 families allotted plots at these sites — Kattath Kadavu near the Mulavukad Container Road, Thuthiyoor Adarsh Nagar in Vazhakkala village, and Indira Nagar in Kakkanad village, will benefit from the initiative."
+      },
+      {
+        "claim": "As many as 316 families were evicted in 2008 from Mulavukad, Moolamppilly, Kothad, Cheranalloor, Eloor, Manjummal, West Kadungalloor, Elamakkara, Ponekkara and Vaduthala without any immediate rehabilitation arrangements.",
+        "quote": "As many as 316 families were evicted in 2008 from Mulavukad, Moolamppilly, Kothad, Cheranalloor, Eloor, Manjummal, West Kadungalloor, Elamakkara, Ponekkara and Vaduthala without any immediate rehabilitation arrangements."
+      },
+      {
+        "claim": "The rehabilitation package was notified in March that year following strong public protests.",
+        "quote": "The rehabilitation package was notified in March that year following strong public protests."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

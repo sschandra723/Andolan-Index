@@ -1,0 +1,64 @@
+{
+  "id": "c9755a32d9",
+  "url": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-demands-will-be-examined-in-next-budget-says-karnataka-chief-minister-dk-shivakumar/article71856860.ece",
+  "title": "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
+  "outlet": "The Hindu",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "anganwadi"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2181,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "karnataka-anganwadi-protest-2026",
+    "new_movement": null,
+    "summary": "Karnataka Chief Minister D.K. Shivakumar said the government will examine Anganwadi workers' demands during next Budget preparation, urging them to end agitation and resume duties after alleging political interference and demanding Centre increase its contribution from ₹2,750 to ₹8,000 per worker.",
+    "facts": [
+      {
+        "claim": "Karnataka government will examine Anganwadi workers' demands during next Budget preparation",
+        "quote": "The Karnataka government will examine the demands of Anganwadi workers and helpers during the preparation of the next Budget, Chief Minister D.K. Shivakumar said on Friday (December 25, 2026)."
+      },
+      {
+        "claim": "Chief Minister urged Anganwadi workers to end agitation and resume duties",
+        "quote": "Appealing to the workers to end their agitation and resume duties, Mr. Shivakumar said the government recognised their contribution but maintained that demands should be pursued through discussions."
+      },
+      {
+        "claim": "Chief Minister alleged political interference and involvement of officials in protest",
+        "quote": "Mr. Shivakumar alleged that there were indications of political interference and the involvement of some officials in the ongoing protest."
+      },
+      {
+        "claim": "Chief Minister demanded Centre increase contribution from ₹2,750 to ₹8,000 per worker",
+        "quote": "According to him, the Centre currently contributes ₹2,750 towards the monthly honorarium of an Anganwadi worker and ₹1,350 for a helper. He has sought an increase in the Centre’s contribution for workers to ₹8,000."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka government has been negotiating with Anganwadi workers over pay and conditions since November, with workers holding a day-and-night protest at Bengaluru's Freedom Park since 16 December.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "name “Karnataka Chief Minister” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "1 outlet in the last 48 hours; coverage up from 1 to 6 reports this week."
+  }
+}

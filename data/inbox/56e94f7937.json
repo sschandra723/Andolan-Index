@@ -1,0 +1,67 @@
+{
+  "id": "56e94f7937",
+  "url": "https://www.hindustantimes.com/india-news/canada-warns-oci-cardholders-against-anti-government-protests-in-india-could-be-deported-101798161471935.html",
+  "title": "Canada warns OCI cardholders against anti-government protests in India: ‘Could be deported’",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-25",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5801,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Canada has updated its travel advice for India, warning its citizens and OCI cardholders against participating in anti-government protests in India. Violators could face deportation. The advisory classifies India under three risk levels: most of the country is yellow, Manipur is orange, and Jammu and Kashmir and areas near the Pakistan border are red. The warning follows the Union government's amendment of immigration rules to restrict foreign nationals from participating in protests against the government. The issue gained attention after Bollywood actor Imran Khan, an American citizen and OCI cardholder, was issued a 'Leave India' notice by the FRRO in October after he attended a protest in Mumbai.",
+    "facts": [
+      {
+        "claim": "Canada has warned its citizens and OCI cardholders against participating in anti-government protests in India",
+        "quote": "Canada has warned its citizens and Overseas Citizen of India (OCI) cardholders against participating in anti-government protests in India. Violators could be deported, the Canadian government said."
+      },
+      {
+        "claim": "The Canadian government amended immigration rules to restrict foreign nationals from participating in protests against the government",
+        "quote": "The Union government amended immigration rules to restrict the participation of foreign nationals in protests and other activities against the State."
+      },
+      {
+        "claim": "Imran Khan, an American citizen and OCI cardholder, was issued a 'Leave India' notice by the FRRO in October",
+        "quote": "Bollywood actor Imran Khan, an American citizen and OCI cardholder, was issued a 'Leave India' notice by the Foreigners Regional Registration Office (FRRO) in October."
+      },
+      {
+        "claim": "Canada classifies India under three risk levels: yellow, orange, and red",
+        "quote": "Canada has advised its citizens to 'exercise a high degree of caution' while travelling in India, citing the threat of 'terrorist attacks' across the country. The advisory classifies India under three risk levels, depending on the security situation in different regions."
+      },
+      {
+        "claim": "Most of India is marked yellow, Manipur is orange, and Jammu and Kashmir and areas near the Pakistan border are red",
+        "quote": "Most of the country is marked yellow, while Manipur is placed under orange. Jammu and Kashmir and specific areas along the Pakistan border are marked red."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 709 characters; it should be 20 to 400",
+        "quote not in article: “Canada has advised its citizens to 'exercise a high degree of caution' while tra”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; court order reported."
+  }
+}

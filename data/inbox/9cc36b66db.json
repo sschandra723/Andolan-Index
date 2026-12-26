@@ -1,0 +1,91 @@
+{
+  "id": "9cc36b66db",
+  "url": "https://www.thehindu.com/news/national/maharashtra/jarange-hints-at-mumbai-agitation-says-his-fight-is-for-marathas-from-across-maharashtra/article71859660.ece",
+  "title": "Jarange hints at Mumbai agitation, says his fight is for Marathas from across Maharashtra",
+  "outlet": "The Hindu",
+  "published": "2026-12-26",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jarange"
+  ],
+  "alternatives": [
+    "tn-hospital-workers-2026"
+  ],
+  "duplicate_of": "666dd2b0fc",
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2635,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "maratha-quota-jarange-2026",
+    "new_movement": null,
+    "summary": "Maratha quota activist Manoj Jarange announced he might take his hunger strike to Mumbai to protest for statewide Maratha rights, emphasizing his demands include resolving pending government resolutions, withdrawing cases against past protesters, and issuing Kunbi certificates based on 58 lakh records.",
+    "facts": [
+      {
+        "claim": "Manoj Jarange might take his protest to Mumbai",
+        "quote": "Activist Manoj Jarange on Saturday (December 26, 2026) said he might take his protest to Mumbai, asserting that his agitation for Maratha quota concerned the entire State and not any particular district."
+      },
+      {
+        "claim": "He was prepared to travel alone to Mumbai and stage his protest at Azad Maidan",
+        "quote": "Citing the drought situation, Mr. Jarange said he was prepared to travel alone to Mumbai and stage his protest at Azad Maidan in the State capital."
+      },
+      {
+        "claim": "He has been on an indefinite hunger strike since December 19",
+        "quote": "A team of local officials visited Patoda in Beed district, where Mr. Jarange has been on an indefinite hunger strike since December 19, to hold talks with him, but the activist rejected their draft proposal."
+      },
+      {
+        "claim": "His demands include issuing pending government resolutions (GRs), withdrawing cases against protesters from previous Maratha quota agitations and granting Kunbi (OBC) certificates based on 58 lakh records",
+        "quote": "His demands include issuing pending government resolutions (GRs), withdrawing cases against protesters from previous Maratha quota agitations and granting Kunbi (OBC) certificates based on 58 lakh records."
+      },
+      {
+        "claim": "He claimed he was facing considerable difficulties during the hunger strike",
+        "quote": "Mr. Jarange claimed he was facing considerable difficulties during the hunger strike and that the next course of action would be decided after assessing the situation, including the possibility of a State-wide agitation or a protest in Mumbai."
+      },
+      {
+        "claim": "He has been saying for seven months that Marathas should not remain a community that only demands but should become one that gives",
+        "quote": "I have been saying for seven months that Marathas should not remain a community that only demands but should become one that gives. It should think like other smaller communities that seek political power even when they do not have the strength to fight directly,"
+      },
+      {
+        "claim": "He called for greater political representation of the Maratha community, urging at least 150 MLAs with ideological leanings into the Assembly",
+        "quote": "Calling for greater political representation of the Maratha community, the activist said its members should work towards bringing at least 150 MLAs with ideological leanings into the Assembly."
+      },
+      {
+        "claim": "He announced an initiative to mobilise community members under the banner of ‘Maratha Sevak’",
+        "quote": "He also announced an initiative to mobilise community members under the banner of ‘Maratha Sevak’, urging young people to join the effort while keeping their political affiliations aside."
+      },
+      {
+        "claim": "He said the drought in the region would not deter the community’s struggle",
+        "quote": "Mr. Jarange said the drought in the region would not deter the community’s struggle. \"There is a drought, and I believe that whatever struggle we have to undertake for the community should be carried out from here, Patoda. The drought will also pass soon. If I feel the need, I will go to Mumbai alone and sit at Azad Maidan.\""
+      },
+      {
+        "claim": "His brother-in-law (Devendra Fadnavis) is there",
+        "quote": "I have no problem; my brother-in-law (Devendra Fadnavis) is there. People should continue the agitation here,\" he said."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/10",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Mr. Jarange said the drought in the region would not deter the community’s strug”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

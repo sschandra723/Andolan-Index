@@ -1,0 +1,66 @@
+{
+  "id": "f52ac7784b",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/100-years-after-ambedkar-s-protest-congress-burns-copies-of-manusmriti-in-mahad-101798222416446.html",
+  "title": "100 years after Ambedkar’s protest, Congress burns copies of Manusmriti in Mahad",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2195,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "obc-caste-census-2026",
+    "new_movement": null,
+    "summary": "Maharashtra state Congress burned Manusmriti copies in Mahad to commemorate Dr Ambedkar's 100-year protest against caste hierarchy, untouchability and gender inequality.",
+    "facts": [
+      {
+        "claim": "Maharashtra state Congress burnt copies of the Manusmriti at Mahad in Raigad district on Friday to mark the centenary year of Dr Babasaheb Ambedkar’s historic protest",
+        "quote": "The Maharashtra state Congress burnt copies of the Manusmriti at Mahad in Raigad district on Friday to mark the centenary year of Dr Babasaheb Ambedkar’s historic protest."
+      },
+      {
+        "claim": "Dr Ambedkar burnt copies of the book on December 25, 1927 during Mahad Satyagraha conference to protest against caste hierarchy, untouchability and gender inequality conveyed in the text",
+        "quote": "Dr Ambedkar burnt copies of the book on December 25, 1. 1927 during Mahad Satyagraha conference to protest against caste hierarchy, untouchability and gender inequality conveyed in the text"
+      },
+      {
+        "claim": "Speaking about the event, Maharashtra Pradesh Congress Committee president Harshvardhan Sapkal said, “Society has changed considerably over the past 100 years – after Independence, India set aside the Manusmriti and adopted the Constitution. However, building a society that reflects the ideals of the Constitution remains a challenge. Our resolve today should be to create a Manuwadi-free India and a society guided by constitutional values.”",
+        "quote": "Speaking about the event, Maharashtra Pradesh Congress Committee president Harshvardhan Sapkal said, “Society has changed considerably over the past 100 years – after Independence, India set aside the Manusmriti and adopted the Constitution. However, building a society that reflects the ideals of the Constitution remains a challenge. Our resolve today should be to create a Manuwadi-free India and a society guided by constitutional values.”"
+      },
+      {
+        "claim": "He added that while the country has been governed by the Constitution since Independence, “the governments at the Centre and Maharashtra are today guided by the ideology of Manusmriti and ‘Bunch of Thoughts’ by M S Golwalkar, the RSS’s second chief”",
+        "quote": "He added that while the country has been governed by the Constitution since Independence, “the governments at the Centre and Maharashtra are today guided by the ideology of Manusmriti and ‘Bunch of Thoughts’ by M S Golwalkar, the RSS’s second chief”"
+      },
+      {
+        "claim": "We will not allow the progressive, socialist foundations of our society to be weakened under any circumstances. Any attempt to tamper with the constitution will not be tolerated,” Sapkal told the media, adding that Rahul Gandhi was leading the fight to protect the Constitution at the national level, while the Maharashtra Congress was aggressively taking forward his position.",
+        "quote": "We will not allow the progressive, socialist foundations of our society to be weakened under any circumstances. Any attempt to tamper with the constitution will not be tolerated,” Sapkal told the media, adding that Rahul Gandhi was leading the fight to protect the Constitution at the national level, while the Maharashtra Congress was aggressively taking forward his position."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Dr Ambedkar burnt copies of the book on December 25, 1. 1927 during Mahad Satyag”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

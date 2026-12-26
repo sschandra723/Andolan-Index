@@ -1,0 +1,68 @@
+{
+  "id": "d1209eddc2",
+  "url": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece",
+  "title": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+  "outlet": "The Hindu",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Sarva Adivasi Samaj"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4195,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+    "new_movement": null,
+    "summary": "Tribal groups under Sarva Adivasi Samaj stormed Chhattisgarh's Assembly on December 15, demanding 32% tribal reservation, land rights, and protection of tribal political representation.",
+    "facts": [
+      {
+        "claim": "Thousands of tribal protesters under Sarva Adivasi Samaj breached barricades and stormed Chhattisgarh's Assembly on December 15",
+        "quote": "On December 15, during the Winter Session of the Chhattisgarh Assembly, thousands of tribal protesters under the banner of Sarva Adivasi Samaj (SAS), an umbrella body of tribals in Chhattisgarh, breached barricades and stormed the Assembly premises in Nava Raipur during its Winter Session, pressing a 1:15-point charter of demands."
+      },
+      {
+        "claim": "The protest involved vandalism and attacks on police",
+        "quote": "According to the police, they defied prohibitory orders and attacked police officers and personnel on duty by pelting stones and also vandalised government property. Several police officers and personnel, including senior officials, sustained injuries during the incident."
+      },
+      {
+        "claim": "Sarva Adivasi Samaj is an umbrella of 42 tribal groups with lakhs of registered members",
+        "quote": "The Sarv Aadivasi Samaj is an umbrella of 42 tribal groups and claims to have lakhs of registered members across the State, particularly from the tribal regions of Bastar and Sarguja."
+      },
+      {
+        "claim": "The 15-point charter includes demands for 32% tribal reservation, land rights, and protection of tribal political representation",
+        "quote": "The 15-point charter includes restoration of 32% reservation for tribals in jobs and admissions. Then there are those such as demands for a separate Adivasi religious code in the Census, protection of tribal political representation during delimitation, district-level recruitment for local youth and safeguarding of tribal land, forest and water resources."
+      },
+      {
+        "claim": "The protest was part of a larger movement for tribal rights",
+        "quote": "They accuse the government of inaction in some cases and complicity in others while also pointing out the confusion and lack of clarity in some instances."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": true,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “On December 15, during the Winter Session of the Chhattisgarh Assembly, thousand”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "1 outlet in the last 48 hours; injuries reported."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "be9d06443f",
+  "url": "https://www.hindustantimes.com/india-news/bjp-alleges-vip-treatment-for-kerala-minister-at-sabarimala-pilgrimage-thousands-of-devotees-suffered-101798272884275.html",
+  "title": "BJP alleges VIP treatment for Kerala minister at Sabarimala pilgrimage: ‘Thousands of devotees suffered’",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5310,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The BJP in Kerala has alleged that thousands of devotees were forced to halt at the Sabarimala temple at the Pathinettampadi (18 sacred steps) to make way for Kerala Devaswom Minister K Muraleedharan, who came to offer prayers at the holy shrine. The minister offered prayers and reviewed arrangements for the upcoming Mandala Puja amid protests by BJP workers. The BJP claimed pilgrims were already exhausted from the journey but the administration subjected them to unnecessary hassles 'simply to accommodate the Minister’s convenience'. Muraleedharan hit back at the BJP, stating he was going to the temple to offer prayers, not a conference or government program, and that he had never witnessed such agitation in 51 years of visiting the temple. He also referenced past crowd-related deaths at events like the Kumbh Mela. However, BJP state president Rajeev Chandrasekhar disputed the minister's claim, saying pilgrims were stranded in traffic congestion and unhygienic conditions. Kerala's Leader of Opposition Pinarayi Vijayan criticized Muraleedharan's decision to remain at Sabarimala until the Mandala season concludes, accusing him of evading responsibility.",
+    "facts": [
+      {
+        "claim": "Thousands of Ayyappa devotees were forced to halt at the Pathinettampadi (18 sacred steps) to make way for Kerala Devaswom Minister K Muraleedharan",
+        "quote": "Thousands of Ayyappa devotees, who had already been waiting for hours, were once again made to suffer and held back so that Devaswom Minister K. Muraleedharan could conveniently climb the sacred Eighteen Steps, the BJP Keralam said on X."
+      },
+      {
+        "claim": "The minister offered prayers and reviewed arrangements for the upcoming Mandala Puja",
+        "quote": "Muraleedharan offered prayers at the Sabarimala temple and reviewed arrangements for the upcoming Mandala Puja amid a heavy influx of devotees and protests by BJP workers."
+      },
+      {
+        "claim": "The BJP claimed pilgrims were already exhausted from the journey but the administration subjected them to unnecessary hassles 'simply to accommodate the Minister’s convenience'",
+        "quote": "The party claimed pilgrims were already exhausted from the article, but the administration subjected them to unnecessary hassles 'simply to accommodate the Minister’s convenience', calling it a grave injustice for devotees and urging the government to address their difficulties instead of adding to their suffering."
+      },
+      {
+        "claim": "Muraleedharan stated he was going to the temple to offer prayers, not a conference or government program",
+        "quote": "What kind of culture is it to tell devotees who have observed the traditional austerities and are proceeding to the hill shrine to go back? I am not going to a conference or a party or a government programme. I am going to the temple to offer prayers, he told reporters"
+      },
+      {
+        "claim": "Muraleedharan referenced past crowd-related deaths at events like the Kumbh Mela",
+        "quote": "How many devotees died in the rush and overcrowding at the Kumbh Mela? Nothing of that sort has happened here, he was quoted as saying by ANI."
+      },
+      {
+        "claim": "BJP state president Rajeev Chandrasekhar disputed the minister's claim, saying pilgrims were stranded in traffic congestion and unhygienic conditions",
+        "quote": "BJP state president Rajeev Chandrasek: 'Calling weeks of misery 'a little inconvenience' shows the arrogance and apathy of this Congress government.'"
+      },
+      {
+        "claim": "Kerala's Leader of Opposition Pinarayi Vijayan criticized Muraleedharan's decision to remain at Sabarimala until the Mandala season concludes",
+        "quote": "Kerala's Leader of Opposition Pinarayi Vijayan also criticised Muraleedharan's decision to remain at Sabarimala until the Mandala season concludes, accusing him of evading responsibility and misleading the public."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.85,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/7",
+      "names_checked": true,
+      "problems": [
+        "summary is 1169 characters; it should be 20 to 400",
+        "quote not in article: “Thousands of Ayyappa devotees, who had already been waiting for hours, were once”",
+        "quote not in article: “The party claimed pilgrims were already exhausted from the article, but the admi”",
+        "quote not in article: “What kind of culture is it to tell devotees who have observed the traditional au”",
+        "quote not in article: “How many devotees died in the rush and overcrowding at the Kumbh Mela? Nothing o”",
+        "quote not in article: “BJP state president Rajeev Chandrasek: 'Calling weeks of misery 'a little inconv”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

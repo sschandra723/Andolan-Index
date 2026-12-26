@@ -1,0 +1,88 @@
+{
+  "id": "a1d0870840",
+  "url": "https://www.thehindu.com/news/national/karnataka/manusmriti-burnt-at-bidar-protest-speakers-call-for-action-against-madhya-pradesh-lawyer/article71858888.ece",
+  "title": "Manusmriti burnt at Bidar protest; speakers call for action against Madhya Pradesh lawyer",
+  "outlet": "The Hindu",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2101,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "basava-mantapa-book-2026",
+    "new_movement": null,
+    "summary": "A group in Bidar burned Manusmriti copies, condemning its anti-women and discriminatory principles and calling for legal action against a Madhya Pradesh lawyer accused of threatening to burn an Ambedkar effigy if the text was burnt.",
+    "facts": [
+      {
+        "claim": "A group in Bidar organised a programme to burn copies of the Manusmriti",
+        "quote": "The Buddha Basava Ambedkar Vichara Vedike organised a programme to burn copies of the Manusmriti at Dr. B.R. Ambedkar Circle in Bidar on Friday"
+      },
+      {
+        "claim": "Participants condemned what they described as the text’s anti-women and discriminatory principles",
+        "quote": "participants condemning what they described as the text’s anti-women and discriminatory principles"
+      },
+      {
+        "claim": "They raised slogans against the Manusmriti and in support of the Constitution and its principles of equality",
+        "quote": "They raised slogans against the Manusmriti and in support of the Constitution and its principles of equality"
+      },
+      {
+        "claim": "Sidram Shetkar, a leader of the Samvidhana and Vachana Sahitya Samrakshana Samiti, said such programmes should be organised on a larger scale to create awareness among people, particularly the marginalised sections of society",
+        "quote": "Addressing the gathering, Sidram Shetkar, a leader of the Samvidhana and Vachana Sahitya Samrakshana Samiti, said such programmes should be organised on a larger scale to create awareness among people, particularly the marginalised sections of society"
+      },
+      {
+        "claim": "Shivaranappa Huggipatil, a thinker associated with the Buddha Basava Ambedkar Vichara Vedike, said the Manusmriti had been used for centuries to perpetuate social divisions and inequality",
+        "quote": "Shivaranappa Huggipatil, a thinker associated with the Buddha Basava Ambedkar Vichara Vedike, said the Manusmriti had been used for centuries to perpetuate social divisions and inequality"
+      },
+      {
+        "claim": "He recalled that Dr. B.R. Ambedkar had burnt the text as a protest against social discrimination and subsequently championed equality through the Constitution",
+        "quote": "He recalled that Dr. B.R. Ambedkar had burnt the text as a protest against social discrimination and subsequently championed equality through the Constitution"
+      },
+      {
+        "claim": "Referring to remarks attributed to Madhya Pradesh-based lawyer Anil Mishra, he urged the Union and Madhya Pradesh governments to initiate legal action against him",
+        "quote": "Referring to remarks attributed to Madhya Pradesh-based lawyer Anil Mishra, he urged the Union and Madhya Pradesh governments to initiate legal action against him"
+      },
+      {
+        "claim": "Senior activist Vittaldas Pyage said progressive and equality-minded people across the country continued to observe Manusmriti burning programmes every year, following the path shown by Ambedkar",
+        "quote": "Senior activist Vittaldas Pyage said progressive and equality-minded people across the country continued to observe Manusmriti burning programmes every year, following the path shown by Ambedkar"
+      },
+      {
+        "claim": "He also demanded action by the Madhya Pradesh Government against Mishra over his reported remarks that an effigy of Ambedkar would be burnt if the Manusmriti was burnt",
+        "quote": "He also demanded action by the Madhya Pradesh Government against Mishra over his reported remarks that an effigy of Ambedkar would be burnt if the Manusmriti was burnt"
+      },
+      {
+        "claim": "Mahadeva of Mysuru expressed the hope that the Bidar-based organisation would establish branches across the State",
+        "quote": "Mahadeva of Mysuru expressed the hope that the Bidar-based organisation would establish branches across the State"
+      },
+      {
+        "claim": "Vedike convener Mahesh Goranalkar, in his introductory remarks, said the Manusmriti burning programme would be organised on a larger scale next year with the support and participation of people from all communities",
+        "quote": "Vedike convener Mahesh Goranalkar, in his introductory remarks, said the Manusmriti burning programme would be organised on a larger scale next year with the support and participation of people from all communities"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "11/11",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -10,5 +10,59 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3243,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Energy Efficiency Services Limited and APEPDCL signed an MoU to explore two battery storage projects in Andhra Pradesh with a combined capacity of 4 MW/16 MWh, aiming to improve grid stability and replace diesel generators at events.",
+    "facts": [
+      {
+        "claim": "Energy Efficiency Services Limited (EESL) and Eastern Power Distribution Company of Andhra Pradesh Limited (APEPDCL) are exploring two innovative Battery Energy Storage System (BESS) projects with a combined capacity of 4 MW/16 MWh",
+        "quote": "In an initiative aimed at promoting clean energy and modernising the power distribution network, Energy Efficiency Services Limited (EESL) and Eastern Power Distribution Company of Andhra Pradesh Limited (APEPDCL) are exploring two innovative Battery Energy Storage System (BESS) projects with a combined capacity of 4 MW/16 MWh."
+      },
+      {
+        "claim": "The EESL, a joint venture of public sector undertakings under the Union Ministry of Power, and APEPDCL have signed a Memorandum of Understanding (MoU) in New Delhi to explore the deployment of advanced BESS",
+        "quote": "The EESL, a joint venture of public sector undertakings under the Union Ministry of Power, and APEPDCL have signed a Memorandum of Understanding (MoU) in New Delhi to explore the deployment of advanced BESS."
+      },
+      {
+        "claim": "The proposed initiative comprises two distinct projects, including a Substation-Based Battery Energy Storage System. The 3 MW/12 MWh battery storage system is proposed to be set up at a suitable substation",
+        "quote": "The proposed initiative comprises two distinct projects, including a Substation-Based Battery Energy Storage System. The 3 MW/12 MWh battery storage system is proposed to be set up at a suitable substation."
+      },
+      {
+        "claim": "The other one is a unique 1 MW/4 MWh mobile battery storage system proposed as a clean alternative to conventional diesel generator sets used for temporary power requirements during major public meetings, government programmes, conferences and investment summits",
+        "quote": "The other one is a unique 1 MW/4 MWh mobile battery storage system proposed as a clean alternative to conventional diesel generator sets used for temporary power requirements during major public meetings, government programmes, conferences and investment summits."
+      },
+      {
+        "claim": "The mobile BESS can be transported to event locations and deployed to provide reliable electricity without depending on conventional diesel generators, helping reduce diesel consumption, local air pollution, and noise, carbon emissions",
+        "quote": "The mobile BESS can be transported to event locations and deployed to provide reliable electricity without depending on conventional diesel generators, helping reduce diesel consumption, local air pollution, and noise, carbon emissions."
+      },
+      {
+        "claim": "With a combined capacity of 4 MW/16 MWh, these projects could demonstrate the practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based temporary power generation",
+        "quote": "With a combined capacity of 4 MW/16 MWh, these projects could demonstrate the practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based temporary power generation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

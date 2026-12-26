@@ -1,0 +1,92 @@
+{
+  "id": "cfca4f4c73",
+  "url": "https://www.thehindu.com/news/cities/Mangalore/fisherfolk-protest-against-kmbs-tender-notification-malpe-port-observes-bandh/article71859425.ece",
+  "title": "Fisherfolk protest against KMB’s tender notification, Malpe port observes bandh",
+  "outlet": "The Hindu",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3485,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "karnataka-drought-relief-2026",
+    "new_movement": null,
+    "summary": "Fisherfolk in Karnataka protested against a tourism development project on three islands near Malpe port, demanding the Karnataka Maritime Board cancel the tender for eco-tourism to protect fishing livelihoods.",
+    "facts": [
+      {
+        "claim": "Fishing activities at Malpe fisheries harbour in Udupi came to a halt on Saturday as fisherfolk observed bandh and staged a protest",
+        "quote": "Fishing activities at Malpe fisheries harbour in Udupi came to a halt on Saturday as fisherfolk observed bandh and staged a protest urging the State government not to promote tourism in three islands near Malpe port for tourism purposes."
+      },
+      {
+        "claim": "They urged the Karnataka Maritime Board (KMB) to cancel the tender notification issued for the development of Malpe, Ayaba (also called Maltidevi) and Dariya Bhadurgad islands to promote eco-tourism on a public-private partnership (PPP) basis under the Design, Build, Finance, Operate and Transfer (DBFOT) model as it will hamper fishing activities",
+        "quote": "They urged the Karnataka Maritime Board (KMB) to cancel the tender notification issued for the development of Malpe, Ayaba (also called Maltidevi) and Dariya Bhadurgad islands to promote eco-tourism on a public-private partnership (PPP) basis under the Design, Build, Finance, Operate and Transfer (DBFOT) model as it will hamper fishing activities."
+      },
+      {
+        "claim": "The islands should be developed as an ‘outer port’ to as an expansion of Malpe port, they demanded",
+        "quote": "The islands should be developed as an ‘outer port’ to as an expansion of Malpe port, they demanded."
+      },
+      {
+        "claim": "Thousands of fishing boats remained anchored at the Malpe harbour. Shops and business establishments in the Malpe town area remained closed",
+        "quote": "Thousands of fishing boats remained anchored at the Malpe harbour. Shops and business establishments in the Malpe town area remained closed."
+      },
+      {
+        "claim": "Vishwavallabha Tirtha, seer of Udupi Sode Mutt, said that the Mogaveera community is a synonym for unity. He urged everyone to fight with a single, shared goal against the proposed tourism development project",
+        "quote": "Addressing the protesters, Vishwavallabha Tirtha, seer of Udupi Sode Mutt, said that the Mogaveera community is a synonym for unity. He urged everyone to fight with a single, shared goal against the proposed tourism development project."
+      },
+      {
+        "claim": "Privatisation of these islands would jeopardise the livelihoods of the fishermen, he said and demanded that the tender be permanently cancelled, rather than merely being temporarily halted",
+        "quote": "Privatisation of these islands would jeopardise the livelihoods of the fishermen, he said and demanded that the tender be permanently cancelled, rather than merely being temporarily halted."
+      },
+      {
+        "claim": "Dayananda Suvarna, president of the protest committee, said that the islands in question serve as a vital refuge for all types of vessels whenever the sea becomes turbulent",
+        "quote": "Dayananda Suvarna, president of the protest committee, said that the islands in question serve as a vital refuge for all types of vessels whenever the sea becomes turbulent."
+      },
+      {
+        "claim": "The area is a crucial zone for traditional fishing activities, particularly for ‘kairampani’ (traditional shore-seine) operations and local traditional boats",
+        "quote": "The area is a crucial zone for traditional fishing activities, particularly for ‘kairampani’ (traditional shore-seine) operations and local traditional boats."
+      },
+      {
+        "claim": "Maltidevi island has served as a religious centre, worshipped by generations of fishermen",
+        "quote": "Maltidevi island has served as a religious centre, worshipped by generations of fishermen."
+      },
+      {
+        "claim": "Raviraj Suvarna, president of the Malpe Tandelara Sangha (Malpe Boat Captains’ Association), remarked that while developing tourism on these islands might create jobs for 200 to 300 people, it would simultaneously cripple the fishing industry, potentially causing thousands to lose their livelihoods",
+        "quote": "Raviraj Suvarna, president of the Malpe Tandelara Sangha (Malpe Boat Captains’ Association), remarked that while developing tourism on these islands might create jobs for 200 to 300 people, it would simultaneously cripple the fishing industry, potentially causing thousands to lose their livelihoods."
+      },
+      {
+        "claim": "He warned that if this happens, future generations might be reduced to working as labourers in the resorts to be built on these very islands",
+        "quote": "He warned that if this happens, future generations might be reduced to working as labourers in the resorts to be built on these very islands."
+      },
+      {
+        "claim": "Former minister Pramod Madhwaraj noted that the control of the three three islands, currently under the jurisdiction of the Ports Department, should be handed over to the Fisheries Department. No activities other than those related to fishing should be permitted there",
+        "quote": "Former minister Pramod Madhwaraj noted that the control of the three three islands, currently under the jurisdiction of the Ports Department, should be handed over to the Fisheries Department. No activities other than those related to fishing should be permitted there."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

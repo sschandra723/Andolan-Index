@@ -1,0 +1,75 @@
+{
+  "id": "7f6a712927",
+  "url": "https://www.newindianexpress.com/explainers/2026/Dec/26/explained-indias-new-rules-bar-ocis-and-foreigners-from-taking-part-in-protests",
+  "title": "Explained: India's new rules bar OCIs and foreigners from taking part in protests",
+  "outlet": "The New Indian Express",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protesters India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India's new rules bar OCIs and foreigners from taking part in protests",
+    "facts": [
+      {
+        "claim": "On October 10, actor Imran Khan, a US citizen holding an OCI card, was detained near Mumbai’s August Kranti Maidan, where protesters were demanding the removal of the Chief Election Commissioner. His petition said he was a bystander. Four days later, he was told to leave India by October 26.",
+        "quote": "On October 10, actor Imran Khan, a US citizen holding an OCI card, was detained near Mumbai’s August Kranti Maidan, where protesters were demanding the removal of the Chief Election Commissioner. His petition said he was a bystander. Four days later, he was told to leave India by October 28."
+      },
+      {
+        "claim": "The Immigration and Foreigners (Second Amendment) Order, 2026, notified as S.O. 6892(E), took effect on December 21, 2026. It amends the Immigration and Foreigners Order, 2025.",
+        "quote": "The Immigration and Foreigners (Second Amendment) Order, 2026, notified as S.O. 6892(E), took effect on December 21. It amends the Immigration and Foreigners Order, 2025."
+      },
+      {
+        "claim": "The new rules bar foreign citizens, including people of Indian origin, from taking part in or organising protests, marches, and strikes against the state or its development works.",
+        "quote": "It explicitly barring foreign citizens, including people of Indian origin, from taking part in or organising protests, marches, and strikes against the state or its development works."
+      },
+      {
+        "claim": "An NRI (Non-Resident Indian) is an Indian citizen who lives outside India, whereas an OCI (Overseas Citizen of India) is a foreign citizen of Indian origin who has been granted special privileges by the Indian government.",
+        "quote": "An NRI (Non-Resident Indian) is an Indian citizen who lives outside India, whereas an OCI (Overseas Citizen of India) is a foreign citizen of Indian origin who has been granted special privileges by the Indian government."
+      },
+      {
+        "claim": "Violations by foreigners/OCIs will be treated as violations of visa conditions under the Immigration and Foreigners Act, 2025. Refusal of entry or stay, a Leave India direction, removal/deportation, or — under Section 23 — up to three years' imprisonment, a ₹3 lakh fine, or both, are the consequences.",
+        "quote": "Violations by foreigners/OCIs will be treated as violations of visa conditions under the Immigration and Foreigners Act, 2025. Refusal of entry or stay, a Leave India direction, removal/deportation, or — under Section 23 — up to three years' imprisonment, a ₹3 lakh fine, or both, are the consequences."
+      },
+      {
+        "claim": "The Immigration and Foreigners Act, 2025 came into force on September 1, 2025, replacing four laws, the oldest dating to 1920, including the Foreigners Act, 1946.",
+        "quote": "The Immigration and Foreigners Act, 2025 came into force on September 1, 2025, replacing four laws, the oldest dating to 1920, including the Foreigners Act, 1946."
+      },
+      {
+        "claim": "A notification issued on March 4, 2021 already required OCIs special permission for research, journalism, missionary and Tabligh work, mountaineering, certain work with foreign missions and visits to protected areas.",
+        "quote": "A notification issued on March 4, 2021 already required OCIs special permission for research, journalism, missionary and Tabligh work, mountaineering, certain work with foreign missions and visits to protected areas."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “On October 10, actor Imran Khan, a US citizen holding an OCI card, was detained ”",
+        "quote not in article: “It explicitly barring foreign citizens, including people of Indian origin, from ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

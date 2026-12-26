@@ -1,0 +1,51 @@
+{
+  "id": "615784b6b9",
+  "url": "https://timesofindia.indiatimes.com/city/salem/graduate-teachers-association-holds-protest-in-salem/articleshow/136991281.cms",
+  "title": "Graduate teachers' association holds protest in Salem",
+  "outlet": "The Times of India",
+  "published": "2026-12-23",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tamil Nadu"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Graduate teachers' association held a protest in Salem, India.",
+    "facts": [
+      {
+        "claim": "Graduate teachers' association holds protest in Salem",
+        "quote": "Graduate teachers' association holds protest in Salem"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

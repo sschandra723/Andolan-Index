@@ -1,0 +1,88 @@
+{
+  "id": "c3b672ec6f",
+  "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/dmk-and-bjp-have-betrayed-tn-interests-in-cauvery-issue-alleges-manickam-tagore/article71859067.ece",
+  "title": "DMK and BJP have betrayed T.N. interests in Cauvery issue, alleges Manickam Tagore",
+  "outlet": "The Hindu",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2758,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Tamil Nadu Congress Committee president B. Manickam Tagore accused DMK and BJP of betraying Tamil Nadu's interests on Cauvery water disputes, demanding National Board for Wildlife withdraw Karnataka's dam construction permission at Mekedatu.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu Congress Committee (TNCC) president B. Manickam Tagore accused DMK and BJP of betraying Tamil Nadu's interests on Cauvery issue",
+        "quote": "Accusing the DMK and the BJP of betraying Tamil Nadu’s interests on the Cauvery issue, Tamil Nadu Congress Committee (TNCC) president B. Manickam Tagore on Saturday (December 26, 2026) demanded that the National Board for Wildlife (NBWL) withdraw the permission given to Karnataka to conduct investigations for the construction of a dam across the river at Mekedatu."
+      },
+      {
+        "claim": "He criticised AIADMK general secretary Edapaddi K. Palaniswami for staying \"silent\" on the NBWL’s recommendation",
+        "quote": "He criticised AIADMK general secretary Edapaddi K. Palaniswami for staying \"silent\" on the NBWL’s recommendation."
+      },
+      {
+        "claim": "It was a Congress leader, Vazhapadi K. Ramamurthy who resigned as a Union Minister over the issue",
+        "quote": "It was a Congress leader, Vazhapadi K. Ramamurthy who resigned as a Union Minister over the issue."
+      },
+      {
+        "claim": "Prime Minister Narendra Modi had betrayed Tamil Nadu's interest as it was under his government that the NBWL Standing Committee had permitted drilling borewells to carry out investigations for the dam’s construction",
+        "quote": "It was Prime Minister Narendra Modi who had betrayed Tamil Nadu's interest as it was under his government that the NBWL Standing Committee had permitted drilling borewells to carry out investigations for the dam’s construction,"
+      },
+      {
+        "claim": "Whenever there was a dispute between two neighbouring States, it was the Centre’s duty to broker a deal",
+        "quote": "whenever there was a dispute between two neighbouring States, it was the Centre’s duty to broker a deal."
+      },
+      {
+        "claim": "When Karnataka refuses to release water to Tamil Nadu as per the Cauvery Water Disputes Tribunal and the Supreme Court, it is for the Centre to ensure the rulings are adhered to",
+        "quote": "When Karnataka refuses to release water to Tamil Nadu as per the Cauvery Water Disputes Tribunal and the Supreme Court, it is for the Centre to ensure the rulings are adhered to,"
+      },
+      {
+        "claim": "The DMK, which sought votes with a vehement campaign against the BJP, had now extended its support to the Delimitation Act in Parliament",
+        "quote": "He pointed out that the DMK, which sought votes with a vehement campaign against the BJP, had now extended its support to the Delimitation Act in Parliament."
+      },
+      {
+        "claim": "They claim they did so to protect Tamil Nadu’s interest. If that were true, they should have raised the State's three key demands — steps to prevent the construction of the dam at Mekedatu, the attack on Tamil Nadu fishermen by the Sri Lankan Navy, and exemption from NEET for the State",
+        "quote": "They claim they did so to protect Tamil Nadu’s interest. If that were true, they should have raised the State's three key demands — steps to prevent the construction of the dam at Mekedatu, the attack on Tamil Nadu fishermen by the Sri Lankan Navy, and exemption from NEET for the State."
+      },
+      {
+        "claim": "They surrendered to the BJP only to protect themselves from the Directorate of Enforcement and the Central Bureau of Investigation and betrayed the State’s interests",
+        "quote": "They surrendered to the BJP only to protect themselves from the Directorate of Enforcement and the Central Bureau of Investigation and betrayed the State’s interests,"
+      },
+      {
+        "claim": "Calling on the political parties in Tamil Nadu to stand united on the issue, Mr. Tagore said: \"When D.K. Shivakumar, B.S. Yediyurappa, and H.D. Deve Gowda can stand united, why can't leaders in Tamil Nadu raise their voice in unison?\"",
+        "quote": "Calling on the political parties in Tamil Nadu to stand united on the issue, Mr. Tagore said: \"When D.K. Shivakumar, B.S. Yediyurappa, and H.D. Deve Gowda can stand united, why can't leaders in Tamil Nadu raise their voice in unison?\""
+      },
+      {
+        "claim": "He burnt a copy of the \"order of the NBWL\" during the protest and announced that partymen across the State would burn the order on Congress Foundation Day to be observed on December 28",
+        "quote": "He burnt a copy of the \"order of the NBWL\" during the protest and announced that partymen across the State would burn the order on Congress Foundation Day to be observed on December 28."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "11/11",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

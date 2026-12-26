@@ -1,0 +1,56 @@
+{
+  "id": "666dd2b0fc",
+  "url": "https://theprint.in/india/jarange-hints-at-mumbai-agitation-says-his-fight-is-for-marathas-from-across-maharashtra/3137102/",
+  "title": "Jarange hints at Mumbai agitation, says his fight is for Marathas from across Maharashtra",
+  "outlet": "The Print",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: agitation India",
+  "suggested_movement": "maratha-quota-jarange-2026",
+  "score": 2.0,
+  "matched": [
+    "Jarange",
+    "Maratha quota"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "maratha-quota-jarange-2026",
+    "new_movement": null,
+    "summary": "Maratha quota activist Manoj Jarange-Patil began an indefinite hunger strike in Beed district on 19 December, saying the government broke its promises on Kunbi certificates for Marathas.",
+    "facts": [
+      {
+        "claim": "Maratha quota activist Manoj Jarange-Patil began an indefinite hunger strike in Beed district on 19 December",
+        "quote": "Maratha quota activist Manoj Jarange-Patil began an indefinite hunger strike in Beed district on 19 December"
+      },
+      {
+        "claim": "saying the government broke its promises on Kunbi certificates for Marathas",
+        "quote": "saying the government broke its promises on Kunbi certificates for Marathas"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 35,
+    "importance_reason": "3 outlets in the last 48 hours; coverage up from 3 to 4 reports this week."
+  }
+}

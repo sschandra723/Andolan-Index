@@ -1,0 +1,60 @@
+{
+  "id": "5789f1c240",
+  "url": "https://www.lokmattimes.com/national/police-stop-adhir-chowdhury-from-visiting-family-of-truck-driver-killed-in-bengal-encounter-a001-w02/",
+  "title": "Police stop Adhir Chowdhury from visiting family of truck driver killed in Bengal encounter",
+  "outlet": "Lokmat Times",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Bing News: dharna",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3316,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Senior Congress leader Adhir Chowdhury staged a dharna after police blocked his visit to the family of Rubel Sheikh, a truck driver killed in a West Bengal police encounter. Drivers across West Bengal protested the incident, demanding safety assurances and an investigation.",
+    "facts": [
+      {
+        "claim": "Police stopped Adhir Chowdhury from visiting the family of Rubel Sheikh",
+        "quote": "Police said tensions were mounting in Raninagar, where crowds had begun gathering following Sheikh's death. They maintained that the presence of a political leader could further aggravate the situation and therefore asked Chowdhury to return."
+      },
+      {
+        "claim": "Rubel Sheikh was killed in a police encounter in West Bengal",
+        "quote": "Chowdhury was stopped at Islampur in Murshidabad district while on his way to meet the family of Rubel Sheikh, who had been arrested in connection with a school van accident in Nadia and later killed in an encounter."
+      },
+      {
+        "claim": "Truck and bus drivers across West Bengal protested the incident",
+        "quote": "Meanwhile, Sheikh's death sparked protests by truck and bus drivers across several parts of West Bengal on Saturday."
+      },
+      {
+        "claim": "Drivers demanded safety assurances and an investigation",
+        "quote": "The protesting drivers demanded assurances regarding their safety, saying they could not resume operations without adequate security."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

@@ -10,5 +10,51 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3815,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Truck and bus drivers in West Bengal blocked highways after police killed truck driver Rubel Sheikh in an 'encounter' during a road accident that claimed three lives, including two children.",
+    "facts": [
+      {
+        "claim": "Truck and bus drivers in West Bengal blocked highways after police killed truck driver Rubel Sheikh in an 'encounter' during a road accident that claimed three lives, including two children.",
+        "quote": "Heated protests erupted in West Bengal‘s Murshidabad district on Saturday (December 26) over the death of truck driver Rubel Sheikh on Friday (December 25), in a police operation."
+      },
+      {
+        "claim": "Sheikh was the main accused in a tragic accident in Nadia district’s Kaliganj area that claimed three lives, including two children.",
+        "quote": "Sheikh was the main accused in a tragic accident in Nadia district’s Kaliganj area that claimed three lives, including two children."
+      },
+      {
+        "claim": "This was the seventh ‘encounter killing’ in the State in the six months since the Bharatiya Janata Party came to power on May 4.",
+        "quote": "This was the seventh ‘encounter killing’ in the State in the six months since the Bharatiya Janata Party came to power on May 4."
+      },
+      {
+        "claim": "Drivers claimed Sheikh may have fallen asleep due to fatigue of long driving hours which may have led to the accident.",
+        "quote": "Drivers have claimed that Sheikh may have fallen asleep due to fatigue of long driving hours which may have led to the accident."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

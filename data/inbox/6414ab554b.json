@@ -10,5 +10,83 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1933,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "punjab-farmers-protests-2026",
+    "new_movement": null,
+    "summary": "Protesters affiliated with the Punjab Scale, Old Pension, and Bhatte Bahali Morcha pushed against police barricades near CM Bhagwant Mann's residence in Sangrur on December 26, 2026, demanding a meeting with the CM and implementation of the Old Pension Scheme.",
+    "facts": [
+      {
+        "claim": "Protesters affiliated with the Punjab Scale, Old Pension, and Bhatte Bahali Morcha pushed against police barricades near CM Bhagwant Mann's residence in Sangrur",
+        "quote": "The demonstrators, affiliated with the Punjab Scale, Old Pension, and Bhatte Bahali Morcha along with allied unions, pushed against police barricades in an effort to march toward the CM’s residence."
+      },
+      {
+        "claim": "Police briefly detained several protesters after they attempted to breach barricades near the residence of chief minister Bhagwant Mann while pressing for various demands, including a direct meeting with the CM",
+        "quote": "Police briefly detained several protesters after they attempted to breach barricades near the residence of chief minister Bhagwant Mann while pressing for various demands, including a direct meeting with the CM."
+      },
+      {
+        "claim": "Sangrur deputy superintendent of police (DSP) Dalbir Singh confirmed that all detained protesters were subsequently released",
+        "quote": "Sangrur deputy superintendent of police (DSP) Dalbir Singh confirmed that all detained protesters were subsequently released."
+      },
+      {
+        "claim": "He said the situation was resolved after authorities assured the union members of a meeting with a cabinet sub-committee scheduled for December 30 in Chandigarh",
+        "quote": "He said the situation was resolved after authorities assured the union members of a meeting with a cabinet sub-committee scheduled for December 30 in Chandigarh."
+      },
+      {
+        "claim": "Employee union leaders criticised both the Punjab government and the Centre over the non-implementation of the Old Pension Scheme (OPS)",
+        "quote": "Employee union leaders criticised both the Punjab government and the Centre over the non-implementation of the Old Pension Scheme (OPS)."
+      },
+      {
+        "claim": "They accused the Punjab government of betraying state employees by failing to implement the scheme despite issuing a formal notification in November 2022",
+        "quote": "They accused the Punjab government of betraying state employees by failing to implement the scheme despite issuing a formal notification in November 2022."
+      },
+      {
+        "claim": "They also targeted the central government accusing it of becoming a major roadblock in the restoration of the OPS",
+        "quote": "They also targeted the central government accusing it of becoming a major roadblock in the restoration of the OPS."
+      },
+      {
+        "claim": "They called for the merger of computer teachers into the state education department along with all associated service benefits",
+        "quote": "They called for the merger of computer teachers into the state education department along with all associated service benefits."
+      },
+      {
+        "claim": "The leaders pressed for the regularisation of ‘special cadre’ teachers and National Skills Qualifications Framework staff",
+        "quote": "The leaders pressed for the regularisation of ‘special cadre’ teachers and National Skills Qualifications Framework staff"
+      },
+      {
+        "claim": "They demanded that Punjab Civil Services rules be made applicable to them",
+        "quote": "They demanded that Punjab Civil Services rules be made applicable to them."
+      },
+      {
+        "claim": "They also demanded the cancellation of the termination order for 253 teachers out of the 4,161 recruited",
+        "quote": "They also demanded the cancellation of the termination order for 253 teachers out of the 4,161 recruited."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/11",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “They demanded that Punjab Civil Services rules be made applicable to them.”",
+        "number 2026 in the summary does not appear in the article",
+        "number 26 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 25,
+    "importance_reason": "1 outlet in the last 48 hours; coverage up from 3 to 6 reports this week."
+  }
 }

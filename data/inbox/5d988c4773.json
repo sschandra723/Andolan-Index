@@ -11,5 +11,67 @@
   "score": 0,
   "matched": [],
   "alternatives": [],
-  "duplicate_of": "e431c0f7a9"
+  "duplicate_of": "e431c0f7a9",
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1767,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Canada updated its travel advisory for India, warning citizens and OCI cardholders that participating in anti-government protests could be treated as a visa violation leading to deportation.",
+    "facts": [
+      {
+        "claim": "Canada has updated its travel advisory for India, warning its citizens and Overseas Citizen of India (OCI) cardholders that participating in anti-government demonstrations could be treated as a visa or immigration violation and lead to deportation.",
+        "quote": "Canada has updated its travel advisory for India, warning its citizens and Overseas Citizen of India (OCI) cardholders that participating in anti-government demonstrations could be treated as a visa or immigration violation and lead to deportation."
+      },
+      {
+        "claim": "In the fresh update issued on Thursday (December 24, 2.026), the Canadian government said demonstrations, mass gatherings and general strikes, locally known as ‘bandh’ or ‘hartal’, take place frequently in India.",
+        "quote": "In the fresh update issued on Thursday (December 24, 2026), the Canadian government said demonstrations, mass gatherings and general strikes, locally known as ‘bandh’ or ‘hartal’, take place frequently in India."
+      },
+      {
+        "claim": "It cautioned that even peaceful protests could turn violent at any time.",
+        "quote": "It cautioned that even peaceful protests could turn violent at any time."
+      },
+      {
+        "claim": "It is illegal for foreigners, including Overseas Citizen of India (OCI) cardholders, to participate in demonstrations against the Government of India or its projects. This will be considered a visa or immigration violation and could result in your deportation.",
+        "quote": "It is illegal for foreigners, including Overseas Citizen of India (OCI) cardholders, to participate in demonstrations against the Government of India or its projects. This will be considered a visa or immigration violation and could result in your deportation,"
+      },
+      {
+        "claim": "The advisory also flagged the risk of stampedes at religious and political gatherings, noting that such incidents posed a serious threat and could lead to loss of life.",
+        "quote": "The advisory also flagged the risk of stampedes at religious and political gatherings, noting that such incidents posed a serious threat and could lead to loss of life."
+      },
+      {
+        "claim": "It said local authorities might impose curfews and other restrictions at short notice. Suspension of internet services during curfews was a common response to violent unrest, communal tensions and large-scale protests, it added.",
+        "quote": "It said local authorities might impose curfews and other restrictions at short notice. Suspension of internet services during curfews was a common response to violent unrest, communal tensions and large-scale protests, it added."
+      },
+      {
+        "claim": "The Canadian government advised its nationals to avoid areas witnessing demonstrations and large gatherings, follow instructions issued by local authorities, including curfew orders, and monitor local media for updates.",
+        "quote": "The Canadian government advised its nationals to avoid areas witnessing demonstrations and large gatherings, follow instructions issued by local authorities, including curfew orders, and monitor local media for updates."
+      },
+      {
+        "claim": "The advisory came days after India’s Ministry of Home Affairs notified sweeping amendments to immigration rules, explicitly barring foreigners and OCI cardholders from participating in protests, agitations, unlawful assemblies or any other activity in India prejudicial to the interests of the State.",
+        "quote": "The advisory came days after India’s Ministry of Home Affairs notified sweeping amendments to immigration rules, explicitly barring foreigners and OCI cardholders from participating in protests, agitations, unlawful assemblies or any other activity in India prejudicial to the interests of the State."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
 }

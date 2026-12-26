@@ -1,0 +1,85 @@
+{
+  "id": "e5e7ad563d",
+  "url": "https://www.greaterkashmir.com/jammu/carry-forward-legacy-of-mahamana-vajpayee-through-service-to-society-lg-sinha-to-youth-12949394",
+  "title": "Carry forward legacy of Mahamana, Vajpayee through service to society: LG Sinha to youth",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5295,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Lieutenant Governor of Jammu and Kashmir, Manoj Sinha, addressed young Indians on the birth anniversaries of Pandit Madan Mohan Malaviya and Atal Bihari Vajpayee, urging them to carry forward their ideals through service to society. He emphasized the importance of rural roots, knowledge, compassion, and sustained participation in nation-building for achieving Viksit Bharat 2047. The speech highlighted the transformative power of collective resolve and public service, drawing parallels between Malaviya's educational contributions and Vajpayee's democratic and infrastructural achievements. LG Sinha called for young Indians to dedicate a few hours monthly to community service, focusing on village development, cleanliness drives, education, and health awareness, while maintaining a strong connection to their roots.",
+    "facts": [
+      {
+        "claim": "The Lieutenant Governor Manoj Sinha exhorted young Indians to carry forward the ideals of Mahamana Malaviya and Atal Bihari Vajpayee through knowledge, compassion, service and sustained participation in nation-building.",
+        "quote": "Jammu, Dec 25: The Lieutenant Governor Manoj Sinha on Friday exhorted young Indians to carry forward the ideals of Mahamana Malaviya and Atal Bihari Vajpayee through knowledge, compassion, service and sustained participation in nation-building."
+      },
+      {
+        "claim": "He was paying rich tributes to Mahamana Pandit Madan Mohan Malaviya and former Prime Minister Atal Bihari Vajpayee on their birth anniversary at Mahamana Inter College, Ghazipur.",
+        "quote": "He was paying rich tributes to Mahamana Pandit Madan Mohan Malaviya and former Prime Minister Atal Bihari Vajpayee on their birth anniversary at Mahamana Inter College, Ghazipur."
+      },
+      {
+        "claim": "The Lieutenant Governor highlighted how both distinguished personalities, despite belonging to different eras and facing different challenges, shaped India’s destiny through their vision, character and dedication to society.",
+        "quote": "Addressing students and youth on the occasion, the Lieutenant Governor highlighted how both distinguished personalities, despite belonging to different eras and facing different challenges, shaped India’s destiny through their vision, character and dedication to society."
+      },
+      {
+        "claim": "In life, people will not remember you merely for the marks you scored, the rank you secured or the position you attained. They will remember how many lives you transformed, how many people you helped move forward and how you used your knowledge for the larger good.",
+        "quote": "In life, people will not remember you merely for the marks you scored, the rank you secured or the position you attained. They will remember how many lives you transformed, how many people you helped move forward and how you used your knowledge for the larger good."
+      },
+      {
+        "claim": "Mahamana Malaviya ji went from door to door seeking donations to mobilise resources for his great educational dream. Today, I appeal to the youth of India to come forward with a different kind of movement seeking support for Viksit Bharat 2.047, a donation that seeks not money, but time.",
+        "quote": "Mahamana Malaviya ji went from door to door seeking donations to mobilise resources for his great educational dream. Today, I appeal to the youth of India to come forward with a different kind of movement seeking support for Viksit Bharat 2047, a donation that seeks not money, but time."
+      },
+      {
+        "claim": "A village is not merely the first step on the ladder of success. Our villages and small towns are our identity, our strength and the foundation of our character.",
+        "quote": "A village is not merely the first step on the ladder of success. Our villages and small towns are our identity, our strength and the foundation of our character."
+      },
+      {
+        "claim": "I call upon every young Indian to dedicate a few hours every month to the development of their village or hometown.",
+        "quote": "I call upon every young Indian to dedicate a few hours every month to the development of their village or hometown."
+      },
+      {
+        "claim": "Mahamana Malaviya ji and Atal Bihari Vajpayee ji were born 63 years apart, faced different challenges and followed different journeys, yet both demonstrated that history is shaped by those who refuse to surrender to circumstances.",
+        "quote": "Mahamana Malaviya ji and Atal Bihari Vajpayee ji were born 63 years apart, faced different challenges and followed different journeys, yet both demonstrated that history is shaped by those who refuse to surrender to circumstances."
+      },
+      {
+        "claim": "Under the visionary leadership of Prime Minister Narendra Modi ji, India is emerging as a confident nation capable of shaping the global economic order.",
+        "quote": "Under the visionary leadership of Prime Minister Narendra Modi ji, India is emerging as a confident nation capable of shaping the global economic order."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": [
+        "summary is 826 characters; it should be 20 to 400",
+        "name “The Lieutenant Governor of Jammu” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

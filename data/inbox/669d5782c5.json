@@ -1,0 +1,62 @@
+{
+  "id": "669d5782c5",
+  "url": "https://www.indiatoday.in/india/story/punjab-employees-breach-3-barricades-in-protest-outside-bhagwant-manns-sangrur-residence-3068942-2026-12-26",
+  "title": "Punjab employees breach 3 barricades in protest outside Bhagwant Mann's residence",
+  "outlet": "India Today",
+  "published": "2026-12-26",
+  "collected": "2026-12-26",
+  "expires": "2027-01-25",
+  "feed": "India Today",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3496,
+    "fetch_note": null,
+    "drafted": "2026-12-26",
+    "is_protest_in_india": true,
+    "movement": "punjab-farmers-protests-2026",
+    "new_movement": null,
+    "summary": "Punjab government employees breached three police barricades outside Chief Minister Bhagwant Mann's Sangrur residence on December 25, demanding pension restoration, pay scale implementation, and teacher regularisation amid ongoing agitation.",
+    "facts": [
+      {
+        "claim": "Punjab government employees broke through three police barricades",
+        "quote": "Punjab government employees broke through three police barricades during a protest near Chief Minister Bhagwant Mann's Sangrur residence."
+      },
+      {
+        "claim": "The protest was organised on December 25 by the Punjab Scale, Old Pension and Allowances Restoration Front",
+        "quote": "The state-level protest was organised on December 25 by the Punjab Scale, Old Pension and Allowances Restoration Front along with several affiliated employee unions."
+      },
+      {
+        "claim": "Employees demanded restoration of the Old Pension Scheme, implementation of Punjab pay scales, and restoration of dearness allowance",
+        "quote": "The employees are demanding the restoration of the Old Pension Scheme, implementation of Punjab pay scales and restoration of dearness allowance and other allowances."
+      },
+      {
+        "claim": "The protest occurred outside Chief Minister Bhagwant Mann's residence in Sangrur",
+        "quote": "Government employees from various parts of Punjab on Thursday broke through three layers of police barricades during a protest outside Chief Minister Bhagwant Mann's residence in Sangr:ur"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Government employees from various parts of Punjab on Thursday broke through thre”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "Coverage up from 3 to 6 reports this week."
+  }
+}

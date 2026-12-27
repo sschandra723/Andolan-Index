@@ -1,0 +1,77 @@
+{
+  "id": "f2337696f7",
+  "url": "https://www.greaterkashmir.com/jammu/honorarium-hike-for-spos-reflects-pms-persisting-sensitivity-towards-jk-dr-jitendra-12952385",
+  "title": "Honorarium hike for SPOs reflects PM’s persisting sensitivity towards J&K: Dr Jitendra",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "honorarium"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2465,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Union Minister Dr Jitendra Singh stated that increasing SPOs' honorarium shows PM Modi's continued sensitivity to J&K people, recalling Modi's 2014 Diwali spent with flood-affected Kashmiris.",
+    "facts": [
+      {
+        "claim": "enhancement in the honorarium of Special Police Officers (SPOs) reflects Prime Minister Narendra Modi’s continued sensitivity and concern towards the people of Jammu and Kashmir",
+        "quote": "the enhancement in the honorarium of Special Police Officers (SPOs) reflects Prime Minister Narendra Modi’s continued sensitivity and concern towards the people of Jammu and Kashmir"
+      },
+      {
+        "claim": "Prime Minister Modi consistently demonstrated concern for issues affecting Jammu and Kashmir and its people",
+        "quote": "Prime Minister Modi consistently demonstrated concern for issues affecting Jammu and Kashmir and its people"
+      },
+      {
+        "claim": "soon after assuming office in 2014, Prime Minister Modi had chosen to spend his first Diwali as PM among the flood-affected people of Kashmir rather than at his residence",
+        "quote": "soon after assuming office in 2014, Prime Minister Modi had chosen to spend his first Diwali as PM among the flood-affected people of Kashmir rather than at his residence"
+      },
+      {
+        "claim": "the decision to enhance the honorarium of SPOs was another manifestation of the same concern and sensitivity",
+        "quote": "the decision to enhance the honorarium of SPOs was another manifestation of the same concern and sensitivity"
+      },
+      {
+        "claim": "SPOs rendered dedicated service under difficult circumstances, particularly during periods of terrorism, when they performed challenging duties and extended vital support to the Army in safeguarding civilian society",
+        "quote": "SPOs rendered dedicated service under difficult circumstances, particularly during periods of terrorism, when they performed challenging duties and extended vital support to the Army in safeguarding civilian society"
+      },
+      {
+        "claim": "SPOs had long deserved this recognition in view of the nature of their responsibilities and the difficult conditions under which they discharge their duties",
+        "quote": "SPOs had long deserved this recognition in view of the nature of their responsibilities and the difficult conditions under which they discharge their duties"
+      },
+      {
+        "claim": "elected representatives from Jammu and Kashmir had consistently raised this demand and that the decision acknowledged the contribution of these personnel",
+        "quote": "elected representatives from Jammu and Kashmir had consistently raised this demand and that the decision acknowledged the contribution of these personnel"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “the enhancement in the honorarium of Special Police Officers (SPOs) reflects Pri”",
+        "name “Union Minister Dr Jitendra Singh” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

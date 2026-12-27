@@ -1,0 +1,66 @@
+{
+  "id": "a73b286d8b",
+  "url": "https://www.theindiansun.com.au/2026/12/27/indias-new-protest-rules-put-oci-cardholders-at-risk-of-denied-entry/",
+  "title": "India’s new protest rules put OCI cardholders at risk of denied entry",
+  "outlet": "theindiansun",
+  "published": "2026-12-26",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3501,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India's new immigration rules restrict OCI cardholders from participating in protests against the government or its projects, risking denial of entry or stay in the country.",
+    "facts": [
+      {
+        "claim": "India’s Ministry of Home Affairs has introduced explicit restrictions on political demonstrations involving foreign nationals through the Immigration and Foreigners (Second Amendment) Order, 2026",
+        "quote": "India’s Ministry of Home Affairs has introduced explicit restrictions on political demonstrations involving foreign nationals through the Immigration and Foreigners (Second Amendment) Order, 2026, which took effect on 21 December."
+      },
+      {
+        "claim": "The amendment prohibits foreign nationals from participating in or organising protests, marches, strikes and picketing directed against the state or its development works",
+        "quote": "The amendment, published in the Gazette of India, prohibits foreign nationals from participating in or organising protests, marches, strikes and picketing directed against the state or its development works."
+      },
+      {
+        "claim": "Australia has updated its official travel advice for India following the amendment, warning that foreign nationals, including OCI cardholders, could face imprisonment, fines, refusal of visa extensions or deportation for breaching the rules",
+        "quote": "Australia has updated its official travel advice for India following the amendment, warning that foreign nationals, including OCI cardholders, could face imprisonment, fines, refusal of visa extensions or deportation for breaching the rules."
+      },
+      {
+        "claim": "The changes have particular implications for Australians of Indian origin who regularly travel to India, maintain family and business interests there or spend extended periods in the country under the OCI scheme",
+        "quote": "The changes have particular implications for Australians of Indian origin who regularly travel to India, maintain family and business interests there or spend extended periods in the country under the OCI scheme."
+      },
+      {
+        "claim": "The amended order expressly restricts OCI cardholders to activities permitted under section 7B of India’s Citizenship Act, 1955",
+        "quote": "The amended order expressly restricts OCI cardholders to activities permitted under section 7B of India’s Citizenship Act, 1.955."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The amended order expressly restricts OCI cardholders to activities permitted un”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

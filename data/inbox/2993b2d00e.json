@@ -1,0 +1,62 @@
+{
+  "id": "2993b2d00e",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/punjab-government-employees-pensioners-announce-state-level-rally-on-january-9-101798313880608.html",
+  "title": "Punjab government employees, pensioners announce state-level rally on January 9",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2027,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "punjab-farmers-protests-2026",
+    "new_movement": null,
+    "summary": "Punjab government employees and pensioners announced a state-level rally on January 9, 2026, demanding arrears, pension revisions, and regularization of contractual staff after an indefinite strike began on December 21.",
+    "facts": [
+      {
+        "claim": "Punjab government employees and pensioners announced a state-level rally on January 9, 2026",
+        "quote": "The Joint Coordination Committee of the Punjab Employees and Pensioners’ Joint Front and Sanjha Mulazam Manch, Punjab, has announced a state-level mega rally at Dana Mandi near Jalandhar Bypass on January 9 over the government’s alleged failure to address their long-pending demands."
+      },
+      {
+        "claim": "An indefinite strike began on December 21",
+        "quote": "Addressing a press conference, the leaders noted that employees had already announced an indefinite strike on both online and offline work from December 21"
+      },
+      {
+        "claim": "Protests would be staged outside district treasury offices across Punjab from December 29 to 31",
+        "quote": "They added that protests would be staged outside district treasury offices across Punjab from December 29 to 31, while staff at government directorates and the Punjab civil secretariat would also join the stir from December 29."
+      },
+      {
+        "claim": "Demands include release of pending arrears and dearness allowance, pension revision using a 2.59 multiplication factor, restoration of the old pension scheme, and regularisation of contractual employees",
+        "quote": "Their demands include the release of pending arrears and dearness allowance, pension revision using a 2.59 multiplication factor, restoration of the old pension scheme, and regularisation of contractual employees, including scheme workers and National Health Mission staff."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab government employees and pensioners have been demanding pension revisions and regularization of contractual staff since December 2025, escalating into an indefinite strike and state-level rally.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2416f6d733",
+  "url": "https://timesofindia.indiatimes.com/city/bengaluru/cancel-islands-tender-or-fight-will-go-to-bengaluru-mp/articleshow/137063019.cms",
+  "title": "Cancel islands tender or fight will go to Bengaluru: MP",
+  "outlet": "The Times of India",
+  "published": "2026-12-26",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Bing News: dharna",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "An MP stated that if the islands tender is not cancelled, a fight will go to Bengaluru.",
+    "facts": [
+      {
+        "claim": "An MP stated that if the islands tender is not cancelled, a fight will go to Bengaluru.",
+        "quote": "Cancel islands tender or fight will go to Bengaluru: MP"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

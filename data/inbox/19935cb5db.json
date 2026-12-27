@@ -1,0 +1,68 @@
+{
+  "id": "19935cb5db",
+  "url": "https://www.greaterkashmir.com/opinion/when-tech-giants-become-new-power-centres-of-modern-warfare-12954691",
+  "title": "When tech giants become new power centres of modern warfare",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-28",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Meta"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses how technology companies like SpaceX, Palantir, Microsoft, Amazon, and Google are increasingly becoming influential in modern warfare, particularly in the context of the Ukraine-Russia conflict. It highlights SpaceX's Starlink satellite internet service as a critical communication lifeline for Ukrainian forces, but also points to vulnerabilities such as SpaceX imposing speed restrictions on Starlink in Ukraine due to unauthorized drone activity. The article emphasizes the growing role of private technology firms in intelligence gathering, battlefield surveillance, military planning, and cyber defense, with examples like Palantir's AI models for drone detection. It raises questions about the responsibility for national security when private companies control critical infrastructure and the potential for dual-use technologies to become military targets. The piece underscores the need for clarity on how private sector decisions can impact national defense without blurring the lines between civilian and military technology.",
+    "facts": [
+      {
+        "claim": "SpaceX's Starlink satellite internet service has been critical for Ukrainian military communications since the Russia-Ukraine conflict began in February 2022.",
+        "quote": "Since the Russia-Ukraine conflict began in February 2022, Starlink has become a necessary communication lifeline for Ukrainian forces. Its satellite-based internet service has helped military units remain connected, coordinate operations and operate drones."
+      },
+      {
+        "claim": "SpaceX imposed speed restrictions on Starlink in Ukraine in October 2026 due to unauthorized drone activity.",
+        "quote": "According to a BBC report, SpaceX confirmed in October that it had imposed speed restrictions on Starlink in Ukraine, citing unauthorised drone activity and its contractual obligations to the US government."
+      },
+      {
+        "claim": "Palantir Technologies is using AI and data analysis to support Ukrainian military operations, including identifying and intercepting Russian drones.",
+        "quote": "A Reuters news report in May 2026 read that Ukraine had expanded its cooperation with Palantir through a project called Brave1 Dataroom. More than 100 companies were reportedly training over 80 AI models to identify and intercept Russian drones."
+      },
+      {
+        "claim": "Commercial cloud providers like Microsoft, Amazon, and Google have helped Ukraine maintain critical government services during Russian attacks on digital infrastructure.",
+        "quote": "When Russian attacks threatened government data centres and communication systems, commercial cloud providers helped move critical government information and services to secure infrastructure outside the country."
+      },
+      {
+        "claim": "The article raises concerns about a country's dependence on a single private company for critical defense and communication systems.",
+        "quote": "Ukraine is a sovereign country defending its territory, but an important part of its communication system depends on a satellite service owned by a private company in another country."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 1057 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

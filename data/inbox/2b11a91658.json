@@ -1,0 +1,62 @@
+{
+  "id": "2b11a91658",
+  "url": "https://scroll.in/latest/1098014/bengal-the-six-police-gunfight-killings-before-protests-over-truck-drivers-death",
+  "title": "Bengal: The six police ‘gunfight’ killings before protests over truck driver’s death",
+  "outlet": "Scroll.in",
+  "published": "2026-12-27",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Scroll.in",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3313,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "West Bengal has seen seven alleged police gunfight killings since BJP took power in May, with the latest involving lorry driver Rubel Sheikh who died after his truck caused a fatal accident. Bus and truck drivers across the state are protesting, disrupting transport services.",
+    "facts": [
+      {
+        "claim": "West Bengal has witnessed seven deaths in alleged police gunfights since the Bharatiya Janata Party came to power in May",
+        "quote": "West Bengal has witnessed seven deaths in alleged police gunfights since the Bharatiya Janata Party came to power in May."
+      },
+      {
+        "claim": "The latest, involving lorry driver Rubel Sheikh, has triggered protests by bus and truck drivers across the state, disrupting transport services in several districts",
+        "quote": "The latest, involving lorry driver Rubel Sheikh, has triggered protests by bus and truck drivers across the state, disrupting transport services in several districts."
+      },
+      {
+        "claim": "Sheikh was shot dead on Friday, two days after his lorry was involved in an accident in Nadia district that killed two children and their driver",
+        "quote": "Sheikh was shot dead on Friday, two days after his lorry was involved in an accident in Nad: Nadia district that killed two children and their driver."
+      },
+      {
+        "claim": "The police claimed he snatched an officer’s service revolver and opened fire while being taken to hospital",
+        "quote": "The police claimed he snatched an officer’s service revolver and opened fire while being taken to hospital."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Sheikh was shot dead on Friday, two days after his lorry was involved in an acci”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

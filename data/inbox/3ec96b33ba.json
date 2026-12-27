@@ -10,5 +10,55 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2133,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Ankita Bhandari's parents staged a sit-in protest in Dehradun demanding a fair investigation into their daughter's murder and to uncover the identity of an alleged 'VIP' linked to the case. Congress leaders extended solidarity, criticizing the Uttarakhand government for delaying the CBI probe and failing to reveal the 'VIP' identity.",
+    "facts": [
+      {
+        "claim": "Ankita Bhandari's parents staged a sit-in protest in Dehradun",
+        "quote": "Amid biting winter cold, Ankita Bhandari's parents staged a protest near Gandhi Park in Dehradun, demanding a fair investigation into their daughter’s murder and asking to uncover the identity of an alleged \"VIP\" linked to the case."
+      },
+      {
+        "claim": "Congress leaders extended solidarity",
+        "quote": "Senior leaders and workers from the Uttarakhand Congress unit arrived at Gandhi Park late on Saturday (December 26 ,2026) night to extend their solidarity to her grieving parents, Virendra Singh Bhandari and Soni Devi."
+      },
+      {
+        "claim": "Congress criticized the Uttarakhand government for delaying the CBI probe",
+        "quote": "The State government first attempted to destroy evidence, and now it appears to be working to weaken the case. Nearly a year has passed, yet there has been no tangible progress in the CBI investigation,"
+      },
+      {
+        "claim": "Congress demanded the CBI expedite the probe and reveal the 'VIP' identity",
+        "quote": "He demanded that the Chief Minister expedite the Central Bureau of Investigation (CBI) probe, make the identity of the alleged 'VIP' public, and ensure the individual is arrested."
+      },
+      {
+        "claim": "Congress questioned the BJP government's commitment to justice",
+        "quote": "Who exactly is the BJP government trying to protect? Why has there been no concrete progress in the CBI investigation so far? And why has the identity of the so-called 'VIP' not been revealed yet?"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
 }

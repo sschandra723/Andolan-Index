@@ -17,5 +17,51 @@
     "karnataka-sugarcane-2025",
     "panjab-university-staff-2026",
     "pu-bachao-morcha-2025"
-  ]
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 884,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "haryana-sugarcane-2026",
+    "new_movement": null,
+    "summary": "Haryana sugarcane farmers plan to surround Chief Minister Nayab Singh Saini's Chandigarh residence on January 12 after the state government rejected their demand for higher sugarcane prices.",
+    "facts": [
+      {
+        "claim": "Haryana sugarcane farmers plan to surround Chief Minister Nayab Singh Saini's Chandigarh residence on January 12",
+        "quote": "Days after the state government reportedly denied an increase in sugarcane prices, the farmers under the banner of Haryana Sanjha Sangharsh Morcha have decided to gherao the chief minister Nayab Singh Saini’s residence in Chandigarh on January 12."
+      },
+      {
+        "claim": "The farmers at the gathering led a protest march towards CM’s Kurukshetra residence and burnt his effigy",
+        "quote": "The farmers at the gathering led a protest march towards CM’s Kurukshetra residence and burnt his effigy."
+      },
+      {
+        "claim": "Farmer leader Rattan Mann, in consultation with other leaders, announced that the farmers will lift the Kurukshetra protest, which was underway since December 2",
+        "quote": "Farmer leader Rattan Mann, in consultation with other leaders, announced that the farmers will lift the Kurukshetra protest, which was underway since December 2."
+      },
+      {
+        "claim": "Mann also asked the farmers to join the Chandigarh protest in large numbers",
+        "quote": "Mann also asked the farmers to join the Chandigarh protest in large numbers."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Haryana sugarcane farmers have been protesting since mid-November against this season's price of ₹430 a quintal, demanding ₹600.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 25,
+    "importance_reason": "2 outlets in the last 48 hours; coverage up from 0 to 1 reports this week."
+  }
 }

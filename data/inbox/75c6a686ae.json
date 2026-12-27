@@ -1,0 +1,60 @@
+{
+  "id": "75c6a686ae",
+  "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
+  "title": "Demand for four-lane road linking NH 66 Bypass with Infopark in Kochi gathers momentum",
+  "outlet": "The Hindu",
+  "published": "2026-12-28",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3056,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents in Kochi demand fast-tracking a four-lane road linking NH 66 Bypass with Infopark due to worsening traffic, citing a decade-long delay in construction despite a 2013 DPR for the project.",
+    "facts": [
+      {
+        "claim": "demand for fast-tracking a four-lane road linking NH 66 Bypass with Infopark",
+        "quote": "The demand for fast-tracking the project to build a four-lane road linking the Edappally-Aroor NH 66 Bypass in Kochi with Infopark has grown louder in the wake of worsening traffic snarls on the narrow, encroached-upon roads along the stretch."
+      },
+      {
+        "claim": "a decade and a half ago",
+        "quote": "Kuruvilla Mathew, general secretary of the Residents Associations Coordination Council (RACO), said such a proposal had been readied a decade and a half ago."
+      },
+      {
+        "claim": "2013 DPR",
+        "quote": "KITCO had prepared a detailed project report (DPR) for it in 2013."
+      },
+      {
+        "claim": "₹412-crore project cost",
+        "quote": "The ₹412-crore project cost is likely to be revised, based on the alignment that the stakeholders would decide on"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "4a9c483cfd",
+  "url": "https://scroll.in/latest/1097951/parliament-clears-bill-extending-protection-for-unauthorised-structures-in-delhi-till-2030",
+  "title": "Parliament clears bill extending protection for unauthorised structures in Delhi till 2030",
+  "outlet": "Scroll.in",
+  "published": "2026-12-23",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Scroll.in",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4469,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Lok Sabha passed a bill to extend protection for unauthorised structures in Delhi until December 31, 2030. The law covers slum dwellers, street vendors, residents of unauthorised colonies, schools, religious and cultural institutions, and agricultural warehouses. The extension provides the government more time for planned development, road network planning, and regulation. The bill was initially in force until December 31, 2014, and has been extended multiple times. The latest extension was due to expire on December 31, 2026. Additionally, Parliament agreed to hold a debate on Adivasi protests in Chhattisgarh, following protests where thousands stormed the Chhattisgarh Assembly in Raipur. The government also plans to refer the 2026 Banking Corporate Governance Reforms Bill to a parliamentary standing committee after opposition demands.",
+    "facts": [
+      {
+        "claim": "The Lok Sabha passed a bill to extend protection for unauthorised structures in Delhi until December 31, 2030",
+        "quote": "The Lok Sabha on Wednesday passed a bill to extend the protection from punitive action for some unauthorised structures and encroachments in Delhi by four years, until December 31, 2030."
+      },
+      {
+        "claim": "The law covers slum dwellers, street vendors, residents of unauthorised colonies, schools, religious and cultural institutions, and agricultural warehouses",
+        "quote": "The legislation covers slum dwellers, street vendors, residents of unauthorised colonies, schools, religious and cultural institutions, and agricultural warehouses."
+      },
+      {
+        "claim": "The extension provides the government more time for planned development, road network planning, and regulation",
+        "quote": "The extension will give the government more time to undertake planned development in Delhi, draw up road network plans and frame regulations."
+      },
+      {
+        "claim": "The bill was initially in force until December 31, 2014, and has been extended multiple times",
+        "quote": "The law was initially in force till December 31, 2014, and has been extended several times. The latest extension was due to expire on December 31, 2026."
+      },
+      {
+        "claim": "Parliament agreed to hold a debate on Adivasi protests in Chhattisgarh",
+        "quote": "The Union government agreed to the Opposition’s demand to hold a debate in Parliament on the recent Adivasi protests in Chhattisgarh"
+      },
+      {
+        "claim": "Thousands of Adivasi protesters stormed the Chhattisgarh Assembly in Raipur",
+        "quote": "On December 15, thousands of Adivasi protesters had stormed the Chhattisgarh Assembly in Raipur, breaking security barricades and vandalising parts of the building during the Winter Session of the legislature."
+      },
+      {
+        "claim": "The government plans to refer the 2026 Banking Corporate Governance Reforms Bill to a parliamentary standing committee",
+        "quote": "Rijiju on Wednesday said that the government will refer the 2026 Banking Corporate Governance Reforms Bill to a parliamentary standing committee following demands from Opposition parties."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": [
+        "summary is 851 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

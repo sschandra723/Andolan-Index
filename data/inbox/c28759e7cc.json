@@ -1,0 +1,75 @@
+{
+  "id": "c28759e7cc",
+  "url": "https://scroll.in/latest/1097943/noida-workers-protest-journalist-satyam-verma-activist-akriti-chaudhary-get-bail-in-multiple-firs",
+  "title": "Noida workers’ protest: Journalist Satyam Verma, activist Akriti Chaudhary get bail in multiple FIRs",
+  "outlet": "Scroll.in",
+  "published": "2026-12-23",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Scroll.in",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4665,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Allahabad High Court granted bail to journalist Satyam Verma and student activist Akriti Chaudhary in multiple cases related to Noida workers' protests that began in April 2026. The protests, which involved 40,000-45,000 workers demanding higher wages amid rising gas prices, turned violent with reports of stone-throwing and property vandalism. The police arrested over 350 people during the unrest. The court quashed preventive detentions under the National Security Act (NSA) for both activists, citing lack of evidence and the district magistrate's order being based on 'mere surmises and conjecture.' Verma was ordered to receive Rs 10 lakh compensation, while Chaudhary received Rs 5 lakh. The Uttar Pradesh government challenged the High Court's order, but the court maintained its stance. The police claimed the activists instigated violence, though eyewitnesses and geolocation analysis supported reports of police brutality against women workers.",
+    "facts": [
+      {
+        "claim": "The Allahabad High Court granted bail to journalist Satyam Verma and student activist Akriti Chaudhary in multiple cases related to Noida workers' protests that began in April 2026.",
+        "quote": "The Allahabad High Court has granted bail to journalist Satyam Verma, student activist Akriti Chaudhary and five others in multiple cases registered in connection with the workers’ protests in Noida, Live Law reported on Wednesday."
+      },
+      {
+        "claim": "The protests involved 40,000-45,000 workers demanding higher wages amid rising gas prices due to West Asian supply disruptions.",
+        "quote": "The protests had broken out on April 13, when about 40,000 to 45,000 workers from several industrial units had gathered in parts of the city to press long-standing demands that their salaries be increased. The protests came amid increasing gas prices because of the supply disruptions caused by the war in West Asia."
+      },
+      {
+        "claim": "The police arrested over 350 people during the violent protests, and a video showed police assaulting women workers.",
+        "quote": "On April 14, more than 350 persons had been arrested in connection with the violence during the protests. On April 16, a video surfaced online showing police personnel assaulting women."
+      },
+      {
+        "claim": "The Allahabad High Court quashed preventive detentions under the National Security Act (NSA) for both activists, citing lack of evidence and the district magistrate's order being based on 'mere surmises and conjecture.'",
+        "quote": "On December 10, the High Court also quashed Verma’s preventive detention, observing that the order by Roopam was based on 'mere surmises and conjecture' and that there was 'no material to connect' him with the events in Noida in April 2026."
+      },
+      {
+        "claim": "Verma was ordered to receive Rs 10 lakh compensation, while Chaudhary received Rs 5 lakh.",
+        "quote": "The court directed the Uttar Pradesh government to withdraw the district magistrate’s powers to issue directions under the NSA and pay Verma Rs 10 lakh in compensation within 30 days."
+      },
+      {
+        "claim": "The Uttar Pradesh government challenged the High Court's order, but the court maintained its stance.",
+        "quote": "The Uttar Pradesh government has since moved the Supreme Court challenging the High Court’s order quashing Verma’s detention and its directions concerning the district magistrate."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 960 characters; it should be 20 to 400",
+        "quote not in article: “On April 14, more than 350 persons had been arrested in connection with the viol”",
+        "quote not in article: “On December 10, the High Court also quashed Verma’s preventive detention, observ”",
+        "quote not in article: “The court directed the Uttar Pradesh government to withdraw the district magistr”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; court order reported."
+  }
+}

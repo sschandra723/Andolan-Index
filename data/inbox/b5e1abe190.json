@@ -1,0 +1,49 @@
+{
+  "id": "b5e1abe190",
+  "url": "https://www.firstpost.com/explainers/this-week-in-explainers-why-foreigners-oci-cardholders-are-banned-from-protests-in-india-14068918.html",
+  "title": "This Week in Explainers: Why foreigners, OCI cardholders are banned from protests in India",
+  "outlet": "Firstpost",
+  "published": "2026-12-26",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Bing News: protesters India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Foreigners and OCI cardholders are banned from participating in protests in India according to recent regulations.",
+    "facts": [
+      {
+        "claim": "foreigners, OCI cardholders are banned from participating in protests in India",
+        "quote": "This Week in Explainers: Why foreigners, OCI cardholders are banned from protests in India"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

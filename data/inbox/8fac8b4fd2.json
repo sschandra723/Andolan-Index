@@ -1,0 +1,78 @@
+{
+  "id": "8fac8b4fd2",
+  "url": "https://www.hindustantimes.com/india-news/west-bengal-police-encounter-truck-driver-suvendu-adhikari-sparks-protests-political-slugfest-101798338586480.html",
+  "title": "BJP minister in West Bengal questions encounters amid protests over truck driver's killing in police firing",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4788,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "In West Bengal, a truck driver was killed in a police encounter after allegedly snatching a service revolver from a policeman during a minivan accident. This has triggered massive protests by bus and truck drivers across the state, with transport workers' unions calling for a protest march on December 28 and a one-day 'chakka jam' on December 29. Two cabinet ministers, Panchayat Minister Dilip Ghosh and Finance Minister Swapan Dasgupta, questioned the police encounter's legality and competence, with Ghosh stating that 'encounters cannot be the yardstick for a civilised society' and Dasgupta calling it 'illegal'. Chief Minister Suvendu Adhikari defended the encounter by labeling the accused a 'murderer'. The Nadia police have appealed to the district court for a judicial inquiry, and a Calcutta High Court is set to hear a public interest litigation seeking an investigation into the alleged encounter deaths.",
+    "facts": [
+      {
+        "claim": "The police encounter death of a truck driver in West Bengal's Nadia district has triggered massive protests by bus and truck drivers across the state.",
+        "quote": "The police encounter death of a truck driver, who was arrested in connection with a minivan accident in West Bengal’s Nadia district, has triggered massive protests by bus and truck drivers in parts of West Bengal on Saturday, with several transport workers’ unions calling for a protest march to the Transport Department headquarters on December 28 and a one-day “chakka jam” on December 29."
+      },
+      {
+        "claim": "Two cabinet ministers questioned the police encounter's legality and competence.",
+        "quote": "Rubel Sheikh (30), the driver of the truck that rammed into the pool van killing three people, was arrested soon after the incident on December 23. On Friday, he was killed in an encounter with the police after he allegedly snatched a service revolver from a policeman and opened fire, police had said. 'Encounter cannot be yardstick' The encounter has since triggered protests across the state, with thousands blocking National Highway 19, a major connector between Agra and Kolkata. The protest also suspended services in several areas, including Bardhaman, Katwa and Berhampur, said an official familiar with the matter."
+      },
+      {
+        "claim": "Panchayat Minister Dilip Ghosh stated that 'encounters cannot be the yardstick for a civilised society'.",
+        "quote": "Panchayat minister and former state BJP chief Dilip Ghosh questioned the competence of the police, saying: 'Encounters cannot be the yardstick for a civilised society.'"
+      },
+      {
+        "claim": "Finance Minister Swapan Dasgupta termed the encounter illegal.",
+        "quote": "Finance minister Swapan Dasgupta, too, termed the encounter illegal. 'Encounters do not have a legal sanction but it is also true that a section of society supports them,' he told a news channel."
+      },
+      {
+        "claim": "Chief Minister Suvendu Adhikari defended the encounter by labeling the accused a 'murderer'.",
+        "quote": "Chief Minister Suvendu Adhikari had justified the encounter by labelling the accused as a 'murderer'."
+      },
+      {
+        "claim": "The Nadia police have appealed to the district court for a judicial inquiry into the encounter.",
+        "quote": "The Nadia police has appealed to the district court to conduct a judicial inquiry into the encounter and sought a probe by the criminal investigation department (CID)."
+      },
+      {
+        "claim": "A Calcutta High Court is set to hear a public interest litigation seeking an investigation into the alleged encounter deaths.",
+        "quote": "The Calcutta High Court will on Monday hear a public interest litigation (PIL) seeking an investigation into the alleged encounter deaths in West Bengal."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/7",
+      "names_checked": true,
+      "problems": [
+        "summary is 919 characters; it should be 20 to 400",
+        "quote not in article: “Panchayat minister and former state BJP chief Dilip Ghosh questioned the compete”",
+        "quote not in article: “Finance minister Swapan Dasgupta, too, termed the encounter illegal. 'Encounters”",
+        "quote not in article: “Chief Minister Suvendu Adhikari had justified the encounter by labelling the acc”",
+        "name “Panchayat Minister Dilip Ghosh” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; court order reported."
+  }
+}

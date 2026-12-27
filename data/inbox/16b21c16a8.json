@@ -1,0 +1,64 @@
+{
+  "id": "16b21c16a8",
+  "url": "https://www.lokmattimes.com/national/tn-sandhanakoodu-festival-held-at-thiruparankundram-dargah-amid-security-protest-suspended-temporarily-a001-w01/",
+  "title": "TN: Sandhanakoodu Festival Held at Thiruparankundram Dargah Amid Security, Protest Suspended Temporarily",
+  "outlet": "Lokmat Times",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tamil Nadu"
+  ],
+  "alternatives": [
+    "tn-thiruparankundram-deepam-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3627,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "tn-thiruparankundram-deepam-2026",
+    "new_movement": null,
+    "summary": "The Sandhanakoodu festival was held at Thiruparankundram Dargah amid security measures, with the ongoing protest temporarily suspended after the Supreme Court prohibited traditional flag hoisting at a disputed tree.",
+    "facts": [
+      {
+        "claim": "The Sandhanakoodu festival was held successfully at the Hazrat Sultan Sikandar Badusha Dargah atop Thiruparankundram Hill in Madurai",
+        "quote": "Madurai, Tamil Nadu: The annual Sandhanakoodu festival was held successfully at the Hazrat Sultan Sikandar Badusha Dargah atop Thiruparankundram Hill in Madurai amid heightened security arrangements"
+      },
+      {
+        "claim": "The dargah secretary announced that the ongoing protest had been temporarily suspended",
+        "quote": "Madurai, Tamil Nadu: The annual Sandhanakoodu festival was held successfully at the Hazrat Sultan Sikandar Badusha Dargah atop Thiruparankundram Hill in Madurai amid heightened security arrangements, with the dargah secretary announcing that the ongoing protest had been temporarily suspended."
+      },
+      {
+        "claim": "Dargah Secretary Arif Khan expressed disappointment over the Supreme Court's order prohibiting the traditional flag-hoisting ceremony at the disputed tree",
+        "quote": "Speaking to the media, Dargah Secretary Arif Khan expressed mixed emotions over the celebrations, expressing disappointment over the Supreme Court's order prohibiting the traditional flag-hoisting ceremony at the disputed tree outside the shrine."
+      },
+      {
+        "claim": "More than 500 Central Reserve Police Force personnel were deployed for security",
+        "quote": "More than 500 Central Reserve Police Force personnel were deployed in the area as part of the elaborate security arrangements for the festival"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

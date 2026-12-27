@@ -10,5 +10,58 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2326,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "NSUI protested outside Raj Bhavan in Himachal over alleged discriminatory treatment of Rahul Gandhi by BJP and RSS during his visit to West Bengal, claiming barricades and gangajal purification were used against him.",
+    "facts": [
+      {
+        "claim": "NSUI national president Vinod Jakhar alleged that the incident reflected a discriminatory mindset towards Dalits, Adivasis, minorities, OBCs and backward communities",
+        "quote": "NSUI national president Vinod Jakhar alleged that the incident reflected a discriminatory mindset towards Dalits, Adivasis, minorities, OBCs and backward communities"
+      },
+      {
+        "claim": "The National Students’ Union of India (NSUI) on Saturday protested outside Raj Bhavan over the alleged treatment meted out to Congress leader Rahul Gandhi",
+        "quote": "The National Students’ Union of India (NSUI) on Saturday protested outside Raj Bhavan over the alleged treatment meted out to Congress leader Rahul Gandhi"
+      },
+      {
+        "claim": "Addressing the gathering, NSUI national president Vinod Jakhar launched a sharp attack on the BJP and the RSS over the alleged treatment of Rahul Gandhi during his visit to meet the families of workers killed in an incident in West Bengal, claiming that he was stopped by barricades and that the place he visited was subsequently purified with “gangajal”",
+        "quote": "Addressing the gathering, NSUI national president Vinod Jakhar launched a sharp attack on the BJP and the: the RSS over the alleged treatment of Rahul Gandhi during his visit to meet the families of workers killed in an incident in West Bengal, claiming that he was stopped by barricades and that the place he visited was subsequently purified with “gangajal”"
+      },
+      {
+        "claim": "Jakhar alleged that such incidents reflected the BJP-RSS ideology and demanded an apology from both organisations",
+        "quote": "Jakhar alleged that such incidents reflected the BJP-RSS ideology and demanded an apology from both organisations"
+      },
+      {
+        "claim": "Himachal Pradesh chief minister (CM) Sukhvinder Singh Sukhu on Saturday assured that the state government would seriously consider the demand for the restoration of Student Central Association (SCA) elections in the state",
+        "quote": "Himachal Pradesh chief minister (CM) Sukhvinder Singh Sukhu on Saturday assured that the state government would seriously consider the demand for the restoration of Student Central Association (SCA) elections in the state"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Addressing the gathering, NSUI national president Vinod Jakhar launched a sharp ”",
+        "quote not in article: “Jakhar alleged that such incidents reflected the BJP-RSS ideology and demanded a”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
 }

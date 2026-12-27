@@ -1,0 +1,53 @@
+{
+  "id": "94a40feef1",
+  "url": "https://theprint.in/india/maratha-quota-agitation-jarange-warns-of-mumbai-stir-if-demands-remain-unfulfilled/3137556/",
+  "title": "Maratha quota agitation: Jarange warns of Mumbai stir if demands remain unfulfilled",
+  "outlet": "The Print",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Bing News: agitation India",
+  "suggested_movement": "maratha-quota-jarange-2026",
+  "score": 2.0,
+  "matched": [
+    "Jarange",
+    "Maratha quota"
+  ],
+  "alternatives": [],
+  "duplicate_of": "9c076274ea",
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "maratha-quota-jarange-2026",
+    "new_movement": null,
+    "summary": "Maratha quota activist Manoj Jarange-Patil warned that a Mumbai protest would occur if demands for caste-based quotas remain unfulfilled.",
+    "facts": [
+      {
+        "claim": "Maratha quota activist Manoj Jarange-Patil warned that a Mumbai protest would occur if demands for caste-based quotas remain unfulfilled.",
+        "quote": "Maratha quota activist Manoj Jarange-Patil began an indefinite hunger strike in Beed district on 19 December, saying the government broke its promises on Kunbi certificates for Marathas."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Maratha quota activist Manoj Jarange-Patil began an indefinite hunger strike in Beed district on 19 December, saying the government broke its promises on Kunbi certificates for Marathas.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

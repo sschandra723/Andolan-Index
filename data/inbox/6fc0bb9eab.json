@@ -1,0 +1,58 @@
+{
+  "id": "6fc0bb9eab",
+  "url": "https://www.thehindu.com/news/national/jharkhand/bjps-marandi-alleges-jharkhand-government-threatening-job-aspirants-with-legal-notices-over-protests/article71861600.ece",
+  "title": "BJP's Marandi alleges Jharkhand government threatening job aspirants with legal notices over protests",
+  "outlet": "The Hindu",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jharkhand"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2152,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "jharkhand-exam-protests-2026",
+    "new_movement": null,
+    "summary": "Senior BJP leader Babulal Marandi alleged Jharkhand government threatened job aspirants with legal notices for protesting recruitment exam irregularities, urging high court to intervene.",
+    "facts": [
+      {
+        "claim": "Jharkhand government threatened job aspirants with legal notices for taking part in the protest against alleged irregularities in recruitment examinations",
+        "quote": "Senior BJP leader Babulal Marandi has alleged the Jharkhand government was threatening job aspirants with legal notices for taking part in the protest against alleged irregularities in recruitment examinations earlier this year"
+      },
+      {
+        "claim": "Ranchi Sadar Sub-Divisional Magistrate issued notices to 52 individuals",
+        "quote": "The Ranchi Sadar Sub-Divisional Magistrate (SDM) has issued notices to 52 individuals, citing the apprehension of a breach of peace."
+      },
+      {
+        "claim": "Individuals were summoned to explain why they should not be required to execute a bond of Rs 10,000 along with providing two sureties of the same amount",
+        "quote": "They have been summoned to explain why they should not be required to execute a bond of Rs 10,000 along with providing two sureties of the same amount to ensure they maintain peace for one year"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Jharkhand government issued legal notices to 52 job aspirants for protesting recruitment exam irregularities, prompting BJP leader to seek high court intervention.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

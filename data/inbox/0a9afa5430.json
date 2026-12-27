@@ -1,0 +1,49 @@
+{
+  "id": "0a9afa5430",
+  "url": "https://www.ndtv.com/world-news/sheikh-hasina-plans-to-walk-into-bangladesh-via-petrapole-land-border-tells-supporters-on-call-come-to-benapole-12518156",
+  "title": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'",
+  "outlet": "NDTV",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "NDTV",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-27",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Sheikh Hasina, Bangladesh's Prime Minister, plans to walk through the Bangladesh border area to address supporters, according to her recent call.",
+    "facts": [
+      {
+        "claim": "Sheikh Hasina plans to walk through the Bangladesh border area",
+        "quote": "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

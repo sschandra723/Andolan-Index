@@ -1,0 +1,60 @@
+{
+  "id": "f0efd3eaee",
+  "url": "https://www.thehindu.com/news/national/west-bengal/protesters-disrupt-king-screenings-across-west-bengal/article71861577.ece",
+  "title": "Protesters disrupt King screenings across West Bengal",
+  "outlet": "The Hindu",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2385,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Religious protesters disrupted King movie screenings in West Bengal over a fight scene allegedly insulting Goddess Durga, with violence including hall vandalism and poster burning; Chief Minister Suvendu Adhikari stated the scene hurt Sanatanis but criticized violent protest methods.",
+    "facts": [
+      {
+        "claim": "protesters disrupted King screenings in West Bengal",
+        "quote": "Members of multiple religious outfits disrupted screenings of Shah Rukh Khan-starrer King at cinema halls across West Bengal on Saturday (December 26, 2026) over a scene that allegedly hurt religious sentiment."
+      },
+      {
+        "claim": "protesters vandalized halls and burned posters",
+        "quote": "Meanwhile, the protest turned violent at Nadia’s Sangeeta Cinema Hall, Siliguri’s Biswa Deep Cinema Hall and some halls in Malda’s Mathurapur and Paschim Bardhaman’s Durgapur, as demonstrators vandalised the premises and burned the movie posters."
+      },
+      {
+        "claim": "Chief Minister Suvendu Adhikari said the scene hurt Sanatanis",
+        "quote": "Chief Minister Suvendu Adhikari said on Sunday (December 27, 2026) that the very sequence in the film had hurt the Sanatanis."
+      },
+      {
+        "claim": "Chief Minister criticized violent protest methods",
+        "quote": "But the government also does not support the violent way of protest by the demonstrators."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Religious protesters in West Bengal disrupted King movie screenings over a fight scene allegedly insulting Goddess Durga, with violence including hall vandalism and poster burning.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

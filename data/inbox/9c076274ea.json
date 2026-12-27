@@ -1,0 +1,81 @@
+{
+  "id": "9c076274ea",
+  "url": "https://www.hindustantimes.com/cities/others/maratha-quota-agitation-jarange-warns-of-mumbai-stir-if-demands-remain-unfulfilled-101798366194412.html",
+  "title": "Maratha quota agitation: Jarange warns of Mumbai stir if demands remain unfulfilled",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-27",
+  "collected": "2026-12-27",
+  "expires": "2027-01-26",
+  "feed": "Hindustan Times",
+  "suggested_movement": "maratha-quota-jarange-2026",
+  "score": 2.0,
+  "matched": [
+    "Jarange",
+    "Maratha quota"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2420,
+    "fetch_note": null,
+    "drafted": "2026-12-27",
+    "is_protest_in_india": true,
+    "movement": "maratha-quota-jarange-2026",
+    "new_movement": null,
+    "summary": "Maratha quota activist Manoj Jarange warned that if demands remain unfulfilled, the community may march to Mumbai for the third time, ending the hunger strike in Beed district after a meeting with officials.",
+    "facts": [
+      {
+        "claim": "Maratha community may march to Mumbai",
+        "quote": "Beed, If the Maratha community decides to march to Mumbai this time, it will not return until its demands are met, quota activist Manoj Jarange said on Sunday, the ninth day of his indefinite hunger strike in Maharashtra's Beed district."
+      },
+      {
+        "claim": "Jarange has been fasting since December 19",
+        "quote": "Jarange, who has been fasting since December 19, said the government must fix responsibility for issuing certificates to Marathas based on 58 lakh Kunbi records."
+      },
+      {
+        "claim": "Meeting with officials",
+        "quote": "His statement came after a delegation of former minister and NCP leader Prakash Solanke, MLA Suresh Dhas and District Collector Vivek Johnson met him with a draft proposal at the protest site in Patoda."
+      },
+      {
+        "claim": "Government must fix responsibility for issuing certificates",
+        "quote": "Jarange, who has been fasting since December 19, said the government must fix responsibility for issuing certificates to Marathas based on 58 lakh Kunbi records."
+      },
+      {
+        "claim": "Issues concerning ex-gratia and support for families",
+        "quote": "He further said that the issues concerning ex-gratia and support for families of those who gave their lives for quota will be addressed within the next 15 days."
+      },
+      {
+        "claim": "Report on Satara and Aundh gazettes lying on Pune commissioner's table for 11 months",
+        "quote": "Jarange also claimed that a report on the Satara and Aundh gazettes has been lying on the Pune commissioner's table for 11 months."
+      },
+      {
+        "claim": "Government has not taken decisions on report",
+        "quote": "But the government has not taken any decisions on it."
+      },
+      {
+        "claim": "Jarange urged government to ensure colleges do not deny facilities",
+        "quote": "Jarange also urged the government to ensure colleges do not deny facilities to Maratha students availing themselves of Socially and Educationally Backward Classes reservation benefits."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Jarange also claimed that a report on the Satara and Aundh gazettes has been lyi”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

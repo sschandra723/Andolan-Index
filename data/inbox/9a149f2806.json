@@ -1,0 +1,49 @@
+{
+  "id": "9a149f2806",
+  "url": "https://www.ndtv.com/india-news/shoes-thrown-shows-halted-as-hindu-group-protests-king-screening-in-assam-12518771",
+  "title": "Shoes Thrown, Shows Halted As Hindu Group Protests 'King' Screening In Assam",
+  "outlet": "NDTV",
+  "published": "2026-12-27",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "NDTV",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A Hindu group protested in Assam against a film screening titled 'King' that they claim is offensive to Hindu religious beliefs, leading to disruptions including shoes being thrown and show halts.",
+    "facts": [
+      {
+        "claim": "A Hindu group protested in Assam against a film screening titled 'King' that they claim is offensive to Hindu religious beliefs",
+        "quote": "Shoes Thrown, Shows Halted As Hindu Group Protests 'King' Screening In Assam"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

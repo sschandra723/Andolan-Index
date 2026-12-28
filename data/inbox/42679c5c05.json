@@ -1,0 +1,44 @@
+{
+  "id": "42679c5c05",
+  "url": "https://www.moneylife.in/article/india-2026-cockroach-protests-digital-debt-traps-tata-turmoil-tukaram-mundhe-effect-and-unclaimed-funds/82575.html",
+  "title": "India 2026: Cockroach Protests, Digital Debt Traps, Tata Turmoil, Tukaram Mundhe Effect and Unclaimed Funds",
+  "outlet": "Moneylife",
+  "published": "2026-12-24",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Bing News: protesters India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The headline mentions 'Cockroach Protests, Digital Debt Traps, Tata Turmoil, Tukaram Mundhe Effect and Unclaimed Funds' but the article text could not be read. No specific protest movement details are available.",
+    "facts": [],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.1,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

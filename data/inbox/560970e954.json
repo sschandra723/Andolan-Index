@@ -1,0 +1,51 @@
+{
+  "id": "560970e954",
+  "url": "https://timesofindia.indiatimes.com/city/madurai/17-day-protest-called-off-at-thiruparankundram-mosque/articleshow/137069684.cms",
+  "title": "17-day protest called off at Thiruparankundram mosque",
+  "outlet": "The Times of India",
+  "published": "2026-12-26",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Thiruparankundram"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "tn-thiruparankundram-deepam-2026",
+    "new_movement": null,
+    "summary": "Hindu Munnani reported that Tamil Nadu government is not following Madras High Court orders on lighting the Karthigai Deepam at Thiruparankundram Hill, leading to protests across Tamil Nadu in October 2026.",
+    "facts": [
+      {
+        "claim": "Hindu Munnani reported that Tamil Nadu government is not following Madras High Court orders on lighting the Karthigai Deepam at Thiruparankundram Hill",
+        "quote": "Hindu Munnani says the Tamil Nadu government is not obeying Madras High Court orders on lighting the Karthigai Deepam at Thiruparankundram Hill"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protests were part of a larger movement against the Tamil Nadu government's failure to comply with court orders regarding religious rituals at Thiruparankundram Hill.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "1 outlet in the last 48 hours; coverage up from 0 to 1 reports this week."
+  }
+}

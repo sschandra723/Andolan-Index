@@ -1,0 +1,68 @@
+{
+  "id": "2f9730df1b",
+  "url": "https://www.deccanherald.com/world/rest-of-world/machete-protests-closed-gates-foil-sheikh-hasinas-return-bid-dhaka-questions-delhis-role-4270653",
+  "title": "Machete protests, closed gates foil Sheikh Hasina’s return bid; Dhaka questions Delhi’s role",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-28",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Deccan Herald",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Former Bangladesh Prime Minister Sheikh Hasina attempted to return to Bangladesh from India but was blocked at the Petrapole-Benapole border. Activists from the ruling Bangladesh Nationalist Party (BNP) and opposition Jamaat-e-Islami brandished machetes and other weapons, creating a tense situation. Hasina, who was sentenced to death in Dhaka court for 'crimes against humanity' related to the 2024 protests, expressed her determination to return to Bangladesh despite the obstacles. The border crossing, which is South Asia's largest land port, was heavily guarded with chains on the gates to prevent cross-border movement. At least seven people were killed when Awami League supporters were stopped near a bridge. Hasina's last four terms as Prime Minister (2009-2024) were marked by strong India-Bangladesh relations, but the current BNP government under Rahman has strained relations with India. The Indian government provided her with air transport and security cover for the attempt.",
+    "facts": [
+      {
+        "claim": "Sheikh Hasina reached the 'zero line' on the Petrapole-Benapole border",
+        "quote": "Sheikh Hasina reached the ‘zero line’ on the Petrapole-Benapole border on Monday but turned back instead of ending her exile in India, as the gate to Bangladesh remained shut, and the activists of Prime Minister Tarique Rahman’s party and the opposition Jamaat-e-Islami brandished machetes at her from behind the iron bars."
+      },
+      {
+        "claim": "Sheikh Hasina was sentenced to death in Dhaka court for 'crimes against humanity'",
+        "quote": "A court in Dhaka had on November 17, 2025, awarded her a death sentence for 'crimes against humanity' in connection with the police crackdown on protesters in July-August 2024."
+      },
+      {
+        "claim": "At least seven people were killed when Awami League supporters were stopped",
+        "quote": "At least seven people were killed when a convoy of Awami League supporters from Hasina’s home district Gopalganj in southwestern Bangladesh were stopped near a bridge earlier on Monday when they were travelling to the Benapole-Petrapole to receive the party supremo."
+      },
+      {
+        "claim": "The border crossing was heavily guarded with chains on the gates",
+        "quote": "Benapole on the other side of the border wore the look of a fortified battleground, with heavy containers and trucks blocking the approach to and from the land port and the iron gates, which travellers from India generally use to enter Bangladesh, were locked and shackled with massive chains to prevent any cross-border movement."
+      },
+      {
+        "claim": "Hasina's last four terms as Prime Minister (2009-2024) were marked by strong India-Bangladesh relations",
+        "quote": "Hasina’s last four terms at the helm in Dhaka from 2009 until her ouster in August 2024, is seen as a golden chapter in India-Bangladesh relations, marked by unprecedented cooperation in security, trade, connectivity, energy and infrastructure, besides the resolution of the land boundary dispute in 2015."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 991 characters; it should be 20 to 400",
+        "quote not in article: “A court in Dhaka had on November 17, 2025, awarded her a death sentence for 'cri”",
+        "quote not in article: “Hasina’s last four terms at the helm in Dhaka from 2009 until her ouster in Augu”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; court order reported."
+  }
+}

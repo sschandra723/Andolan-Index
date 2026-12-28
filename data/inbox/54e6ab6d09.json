@@ -1,0 +1,72 @@
+{
+  "id": "54e6ab6d09",
+  "url": "https://www.greaterkashmir.com/opinion/king-who-rode-pillion-heir-who-forgot-his-cap-12958303",
+  "title": "King who rode pillion, heir who forgot his cap",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [
+    "jk-statehood-2026",
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5935,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses the contrast between former Prime Minister V. P. Singh and Jammu and Kashmir Chief Minister Omar Abdullah in terms of their political styles and public perception. V. P. Singh, an aristocrat by birth, earned public trust by riding pillion on a motorcycle during campaigns and later resigned from government posts over corruption. Omar Abdullah, from a modest background, won public support through a gesture of humility (removing his cap) but has faced criticism for his impatience and blunt remarks in office, such as calling drivers 'idiots' during a traffic jam. The article highlights the tension between winning hearts through humility and exercising power with modern administrative efficiency, emphasizing that in democracies, public trust is built on the humility shown during campaigns and measured against actions once in power.",
+    "facts": [
+      {
+        "claim": "V. P. Singh rode pillion on a Royal Enfield Bullet motorcycle during his election campaigns in the late 1980s",
+        "quote": "Picture V. P. Singh during his famous election campaigns in the late 1980s. By birth, he was an aristocrat, the 41st Raja Bahadur of Manda in Uttar Pradesh, raised in wealth and elite institutions. Yet when he went to the people for votes, he turned away fleets of luxury cars and jeeps. Instead, he rode pillion on a Royal Enfield Bullet motorcycle through dusty villages and crowded towns."
+      },
+      {
+        "claim": "Omar Abdullah took off his traditional cap and held it out in his hands during the Ganderbal assembly campaign in September 2024",
+        "quote": "During the high stakes Ganderbal assembly campaign in September 2024, right after losing a Lok Sabha election in Baramulla, Abdullah turned to a deeply traditional gesture of humility. Standing before voters, he took off his traditional cap and held it out in his hands, placing his izzat (honor) at the mercy of the electorate."
+      },
+      {
+        "claim": "Omar Abdullah called motorists on the snowbound road to Gulmarg 'idiots' for causing traffic gridlock without winter gear",
+        "quote": "When he recently called motorists on the snowbound road to Gulmarg 'idiots' for causing traffic gridlock without winter gear, it brought another leader to mind: former Prime Minister V. P. Singh."
+      },
+      {
+        "claim": "V. P. Singh resigned as Chief Minister of Uttar Pradesh in 1982 because his government failed to stop violent banditry",
+        "quote": "Admirers of V. P. Singh remember how he resigned as Chief Minister of Uttar Pradesh in 1982 simply because his government failed to stop violent banditry, putting conscience above his chair."
+      },
+      {
+        "claim": "Omar Abdullah's administration has stalled on key promises, including long committee delays over Jammu and Kashmir’s reservation policy",
+        "quote": "Critics of Omar Abdullah, on the other hand, argue that his administration has stalled on key promises, pointing to long committee delays over Jammu and Kashmir’s reservation policy as well as unresolved pledges on job protection, terminated employees, and prisoners."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 860 characters; it should be 20 to 400",
+        "quote not in article: “When he recently called motorists on the snowbound road to Gulmarg 'idiots' for ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

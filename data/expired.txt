@@ -123,3 +123,5 @@ https://www.hindustantimes.com/cities/pune-news/traders-protest-forces-pmc-to-ha
 https://www.sentinelassam.com/breakingnews/meecl-casual-employees-protest-outsourcing-order-demand-withdrawal-before-1st-december   # expired unreviewed on 2026-12-25 (collected 2026-11-24)
 https://www.sentinelassam.com/breakingnews/acta-launches-second-phase-of-statewide-agitation-in-assam-over-ugc-guidelines   # expired unreviewed on 2026-12-25 (collected 2026-11-23)
 https://www.thehindu.com/news/cities/chennai/at-asian-college-of-journalism-pamphlets-turn-into-powerful-tools-of-protest/article71711062.ece   # expired unreviewed on 2026-12-25 (collected 2026-11-18)
+https://www.sentinelassam.com/cities/guwahati-city/aasu-plans-statewide-protests-on-november-30-over-rising-prices-of-essentials   # expired unreviewed on 2026-12-29 (collected 2026-11-28)
+https://www.hindustantimes.com/cities/mumbai-news/residents-protest-metro-11-office-on-bandra-plot-reserved-for-garden-101795806537398.html   # expired unreviewed on 2026-12-29 (collected 2026-11-28)

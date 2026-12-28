@@ -1,0 +1,60 @@
+{
+  "id": "f9b7801cb8",
+  "url": "https://kashmirobserver.net/2026/12/28/india-urges-citizens-in-bangladesh-to-avoid-protest-sites/",
+  "title": "India Urges Citizens in Bangladesh to Avoid Protest Sites",
+  "outlet": "Kashmir Observer",
+  "published": "2026-12-28",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Kashmir Observer",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2360,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India urged citizens in Bangladesh to avoid protest areas amid security concerns as former PM Sheikh Hasina prepares to return from exile, triggering violence and at least five deaths.",
+    "facts": [
+      {
+        "claim": "India urged citizens in Bangladesh to avoid protest areas amid security concerns",
+        "quote": "India on Monday advised its citizens in Bangladesh to exercise utmost caution, restrict their movements and avoid areas witnessing protests and demonstrations amid an evolving security situation in the neighbouring country."
+      },
+      {
+        "claim": "former PM Sheikh Hasina prepares to return from exile",
+        "quote": "Hasina, 79, reached the Benapole-Petrapole border crossing in the early hours of Monday morning."
+      },
+      {
+        "claim": "violence claimed at least five lives",
+        "quote": "At least two people were shot dead on Monday as unrest continued in Bangladesh ahead of Hasina’s planned return, according to a local media report."
+      },
+      {
+        "claim": "clashes left at least 17 seriously injured",
+        "quote": "Clashes between activists of the ruling Bangladesh Nationalist Party (BNP) and Hasina’s Awami League also left at least 17 others seriously injured on Sunday."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Former Bangladesh PM Sheikh Hasina fled to India in August 2024 after student-led protests ended her 15-year rule and was sentenced to death in absentia in November 2025 over the crackdown on protesters.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "b6c46d7fa9",
+  "url": "https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece",
+  "title": "Supreme Court in 2026: On finding finality in questions of urgency",
+  "outlet": "The Hindu",
+  "published": "2026-12-28",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1801,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "delimitation-bills-2026",
+    "new_movement": null,
+    "summary": "The Supreme Court faced challenges in finalizing urgent electoral issues during 2026, including disputes over voter lists from the Special Intensive Revision (SIR) process that led to mass disenfranchisement despite judicial interventions.",
+    "facts": [
+      {
+        "claim": "The Supreme Court faced challenges in finalizing urgent electoral issues during 2026",
+        "quote": "The year 2026 saw a Supreme Court caught between the people’s impatience for swift protection of basic rights and a judiciary struggling to transform urgency into finality."
+      },
+      {
+        "claim": "Mass disenfranchisement became a reality despite judicial interventions to add Aadhaar as the 12th document in the Election Commission of India’s (ECI) Special Intensive Revision (SIR) and a 124-page judgment upholding the exercise in the Bihar case",
+        "quote": "Mass disenfranchisement became a reality despite judicial interventions to add Aadhaar as the 12th document in the Election Commission of India’s (ECI) Special Intensive Revision (SIR) and a 124-page judgment upholding the exercise in the Bihar case."
+      },
+      {
+        "claim": "The court held that the consequences of the SIR must be restricted to the electoral field",
+        "quote": "Though the court held that the consequences of the SIR must be restricted to the electoral field"
+      },
+      {
+        "claim": "Over 16 lakh appeals were filed against inclusion of names cleared by judicial officers during the West Bengal SIR process",
+        "quote": "Over 16 lakh of these appeals were filed against inclusion of names cleared by judicial officers during the West Bengal SIR process."
+      },
+      {
+        "claim": "Electors in Delhi were arbitrarily marked as ‘Absent-Shifted-Dead-Duplicate’ and compelled to re-enroll as fresh voters",
+        "quote": "Parallel loose-ends in the SIR exercise were seen in Delhi where electors arbitrarily marked as ‘Absent-Shifted-Dead-Duplicate’ were compelled to re-enroll as fresh voters."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Supreme Court's handling of the Special Intensive Revision (SIR) process, which aims to update voter rolls, has led to mass disenfranchisement and ongoing legal disputes over voter eligibility and electoral rights.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “The Supreme Court” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

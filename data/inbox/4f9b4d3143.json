@@ -1,0 +1,66 @@
+{
+  "id": "4f9b4d3143",
+  "url": "https://www.outlookindia.com/international/india-security-advisory-nationals-bangladesh-unrest-hasina-return",
+  "title": "Protests, Clashes, Border Tensions: India Warns Nationals In Bangladesh",
+  "outlet": "Outlook India",
+  "published": "2026-12-27",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Bing News: protesters India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2097,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India issued a security advisory for nationals in Bangladesh urging caution amid political unrest, including clashes near Sheikh Hasina's border appearance and bomb attacks.",
+    "facts": [
+      {
+        "claim": "India's MEA has advised nationals in Bangladesh to exercise caution, avoid demonstrations and limit non-essential travel",
+        "quote": "- India's MEA has advised nationals in Bangladesh to exercise caution, avoid demonstrations and limit non-essential travel"
+      },
+      {
+        "claim": "Indian students have been asked to remain inside their hostels and campuses if the security situation deteriorates",
+        "quote": "- Indian students have been asked to remain inside their hostels and campuses if the security situation deteriorates"
+      },
+      {
+        "claim": "The advisory comes amid clashes, political mobilisation and heightened tensions surrounding Sheikh Hasina's proposed return to Bangladesh",
+        "quote": "The advisory comes amid clashes, political mobilisation and heightened tensions surrounding Sheikh Hasina's proposed return to Bangladesh"
+      },
+      {
+        "claim": "Hasina's Return Bid Adds To Bangladesh Tensions",
+        "quote": "Hasina's Return Bid Adds To Bangladesh Tensions"
+      },
+      {
+        "claim": "Hundreds of Awami League supporters gathered near the crossing as Hasina made her public appearance. Three crude bombs were reportedly detonated on the Bangladeshi side, while clashes near Gopalganj left at least one person dead and more than 20 injured, according to a hospital official.",
+        "quote": "Hundreds of Awami League supporters gathered near the crossing as Hasina made her public appearance. Three crude bombs were reportedly detonated on the Bangladeshi side, while clashes near Gopalganj left at least one person dead and more than 2:00 injured, according to a hospital official."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "This is a new protest situation not covered by the provided movement list. The advisory relates to India's response to political unrest in Bangladesh, not domestic Indian protests.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Hundreds of Awami League supporters gathered near the crossing as Hasina made he”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

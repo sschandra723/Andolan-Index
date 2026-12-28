@@ -1,0 +1,70 @@
+{
+  "id": "af1d32e413",
+  "url": "https://www.hindustantimes.com/cities/pune-news/rohit-pawar-announces-agitation-for-naming-pune-ring-road-after-ajit-pawar-101798436064370.html",
+  "title": "Rohit Pawar announces agitation for naming Pune Ring Road after Ajit Pawar",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-28",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Rohit Pawar"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1164,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "maharashtra-drought-relief-protests-2026",
+    "new_movement": null,
+    "summary": "NCP leader Rohit Pawar announced an agitation for naming Pune Ring Road after Ajit Pawar, demanding the state government act before his death anniversary on January 28.",
+    "facts": [
+      {
+        "claim": "Rohit Pawar announced an agitation on January 25-26 to press for naming Pune Ring Road after Ajit Pawar",
+        "quote": "Nationalist Congress Party – Sharadchandra Pawar (NCP-SP) leader Rohit Pawar has announced an agitation on January 25-26 to press for his demand that the Pune Ring Road be named after the late former Maharashtra deputy chief minister Ajit Pawar."
+      },
+      {
+        "claim": "The agitation would be launched at Katewadi, where Ajit Pawar emerged as a political leader",
+        "quote": "In a post on X, Rohit Pawar said the agitation would be launched at Katewadi, where Ajit Pawar’s emerged as a political leader, if the state government did not accede to his demand before Ajit Pawar’s death anniversary on January 28."
+      },
+      {
+        "claim": "Rohit Pawar cited Ajit Pawar’s contribution to Pune’s development and the Ring Road project",
+        "quote": "Rohit Pawar said he pursued his demand for months, citing Ajit Pawar’s contribution to Pune’s development and the Ring Road project."
+      },
+      {
+        "claim": "Rohit Pawar accused the state government of remaining silent on the proposal despite repeated follow-ups",
+        "quote": "He accused the state government, which includes the NCP, of remaining silent on the proposal despite repeated follow-ups."
+      },
+      {
+        "claim": "Rohit Pawar urged the government to complete work on Ajit Pawar’s memorial before the anniversary",
+        "quote": "Rohit Pawar hoped it would be ready by January 28."
+      },
+      {
+        "claim": "Ajit Pawar died in a plane crash near Baramati on January 28, 2026",
+        "quote": "Ajit Pawar, who represented Baramati and held key portfolios in the state government, died in a plane crash near Baramati on January 28, 2026."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "NCP leader Rohit Pawar is organizing an agitation to name Pune Ring Road after Ajit Pawar, who died in a plane crash on January 28, 2026.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

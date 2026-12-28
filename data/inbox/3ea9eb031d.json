@@ -10,5 +10,61 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4039,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Mumbai shopkeepers and fruit vendors oppose relocating fish sellers from Chhatrapati Shivaji Maharaj fish market to Crawford Market, citing hygiene, space, and infrastructure concerns.",
+    "facts": [
+      {
+        "claim": "Mumbai shopkeepers and fruit vendors oppose relocating fish sellers from Chhatrapati Shivaji Maharaj fish market to Crawford Market",
+        "quote": "Banners put up across the market on Saturday by the Mahatma Jyotiba Phule Market Shopkeepers’ Association carried a clear warning: \"We will also protest if the fish market is accommodated in the basement.\""
+      },
+      {
+        "claim": "The opposition is widening with shopkeepers and fruit vendors threatening their own protest",
+        "quote": "MUMBAI: The opposition to the proposed relocation of 157 fish sellers, 30 ice business operators and 87 wholesale fish traders from Chhatrapati Shivaji Maharaj fish market to Mahat: 157 fish sellers, 30 ice business operators and 87 wholesale fish traders"
+      },
+      {
+        "claim": "Shopkeepers listed five objections to the proposed relocation: smell of fish, lack of parking, hygiene concerns, potential business losses, and inadequate drainage and sanitation",
+        "quote": "The association listed five objections to the proposed relocation: the smell of fish spreading across the market, lack of parking for existing shopkeepers, hygiene concerns, potential business losses, and inadequate drainage and sanitation arrangements."
+      },
+      {
+        "claim": "Mukesh Gala, president of the Shopkeepers’ Association, said the decision reflected inadequate planning",
+        "quote": "Mukesh Gala, president of the Shopkeepers’ Association, said the decision reflected inadequate planning, particularly the introduction of a fish market into a precinct housing businesses dealing in other commodities."
+      },
+      {
+        "claim": "Fruit vendors also opposed the proposal, with Tanaji Chavan saying the scale of fish trade makes it unsuitable for a shared facility",
+        "quote": "Tanaji Chavan, president of the Fruit Vendors’ Association, said the scale and nature of the fish trade made it unsuitable for a shared facility. \"Thousands of people visit the fish market, hundreds of trucks enter the premises and hundreds of tonnes of fish are handled. This cannot be accommodated alongside fruit sellers and other businesses without affecting hygiene and our trade,\" he said."
+      },
+      {
+        "claim": "Devendra Tandel, chief organiser of the fish sellers’ protest, said the opposition from existing traders vindicates their stand",
+        "quote": "Devendra Tandel, chief organiser of the fish sellers’ protest, said the opposition from existing traders vindicated their stand. \"Fish trading requires dedicated space, drainage and sanitation facilities,\" he said. \"It cannot be fitted into a common facility through haphazard planning. Since it is not acceptable to either us or the vendors at Crawford Market, the BMC should just drop the plan and instead have a fish market in the place where we are currently functioning from.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “MUMBAI: The opposition to the proposed relocation of 157 fish sellers, 30 ice bu”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "1 outlet in the last 48 hours; new city reported."
+  }
 }

@@ -1,0 +1,66 @@
+{
+  "id": "9b63176695",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/jarangepatil-ends-hunger-strike-gives-govt-3-months-to-fulfil-demands-101798398257265.html",
+  "title": "Jarange-Patil ends hunger strike, gives govt 3 months to fulfil demands",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-28",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Jarange"
+  ],
+  "alternatives": [
+    "tn-hospital-workers-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3959,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "maratha-quota-jarange-2026",
+    "new_movement": null,
+    "summary": "Maratha reservation activist Manoj Jarange-Patil ended his hunger strike after a state government delegation assured him his demands would be met within three months, including resolving Kunbi records and extending OBC benefits to Maratha students.",
+    "facts": [
+      {
+        "claim": "Manoj Jarange-Patil ended his hunger strike after a state government delegation led by cooperation minister Babasaheb Patil assured him that his demands would be met",
+        "quote": "MUMBAI: Maratha reservation activist Manoj Jarange-Patil on Sunday ended his hunger strike after a state government delegation led by cooperation minister Babasaheb Patil assured him that his demands would be met."
+      },
+      {
+        "claim": "Jarange-Patil demanded that all concessions and benefits available to OBCs be extended to Maratha students",
+        "quote": "Jarange-Pat: ...demanded that all concessions and benefits available to OBCs (Other Backward Classes) be extended to Maratha students."
+      },
+      {
+        "claim": "Jarange-Patil gave the government two months to take a decision on the 5.8 million Kunbi records reportedly traced in the Hyderabad Gazette",
+        "quote": "Jarange-Patil has given the government two months to take a decision on the 5.8 million Kunbi records reportedly traced in the Hyderabad Gazette and issue Kunbi certificates to all eligible persons."
+      },
+      {
+        "claim": "Jarange-Patil demanded a separate ministry for the Kunbi-Maratha community on the lines of the OBC ministry",
+        "quote": "We need a separate ministry for the Kunbi-Maratha community on the lines of the OBC ministry"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Jarange-Pat: ...demanded that all concessions and benefits available to OBCs (Ot”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

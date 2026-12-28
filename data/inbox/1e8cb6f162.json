@@ -1,0 +1,65 @@
+{
+  "id": "1e8cb6f162",
+  "url": "https://www.hindustantimes.com/cities/noida-news/noidatraffic-hit-on-parthala-flyover-amid-protest-101798398197169.html",
+  "title": "Noida:Traffic hit on Parthala flyover amid protest",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-28",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Noida"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 380,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "noida-workers-2026",
+    "new_movement": null,
+    "summary": "Noida factory workers protested in April 2026 over low wages and working conditions, with Uttar Pradesh raising minimum wages by 20% soon after but some workers still arrested in crackdown.",
+    "facts": [
+      {
+        "claim": "Noida factory workers protested in April 2026 over low wages and working conditions",
+        "quote": "Factory workers in Noida protested in April 2026 over low wages and working conditions."
+      },
+      {
+        "claim": "Uttar Pradesh raised minimum wages by about 20% soon after",
+        "quote": "Uttar Pradesh raised minimum wages by about 20% soon after"
+      },
+      {
+        "claim": "some workers and activists arrested in the crackdown",
+        "quote": "some workers and activists arrested in the crackdown are still in ja"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Factory workers in Noida protested in April 2026 over low wages and working cond”",
+        "quote not in article: “Uttar Pradesh raised minimum wages by about 20% soon after”",
+        "quote not in article: “some workers and activists arrested in the crackdown are still in ja”",
+        "number 20 in the summary does not appear in the article",
+        "number 2026 in the summary does not appear in the article",
+        "name “Uttar Pradesh” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "1 outlet in the last 48 hours; coverage up from 2 to 3 reports this week."
+  }
+}

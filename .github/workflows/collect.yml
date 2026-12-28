@@ -83,6 +83,9 @@ jobs:
           ollama pull "$OLLAMA_MODEL"
       - name: Draft and check with the AI assistant
         continue-on-error: true   # it still writes the review summary; undrafted stories are drafted on a later run
+        # Each draft is saved as soon as it is written. A slow model once ran past the job's limit and the whole run was
+        # cancelled, losing the stories it had collected; stopping this step in time lets the stories go to the waiting list.
+        timeout-minutes: 90
         run: python -m andolan ai --summary-file "$RUNNER_TEMP/summary.md"
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -90,6 +93,7 @@ jobs:
       - name: Ask the Internet Archive for copies of recent reports
         run: python -m andolan archive --limit 15
         continue-on-error: true
+        timeout-minutes: 15
       - run: python -m andolan validate
       - name: Make sure the site still builds
         run: python -m andolan build --out "$RUNNER_TEMP/site"

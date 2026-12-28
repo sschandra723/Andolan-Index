@@ -1,0 +1,88 @@
+{
+  "id": "458273c5d2",
+  "url": "https://www.thenewsminute.com/tamil-nadu/tn-social-welfare-staff-stage-protest-demand-pension-and-promotion-reforms",
+  "title": "TN Social Welfare staff stage protest, demand pension and promotion reforms",
+  "outlet": "The News Minute",
+  "published": "2026-12-22",
+  "collected": "2026-12-28",
+  "expires": "2027-01-27",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": "tn-hospital-workers-2026",
+  "score": 2.0,
+  "matched": [
+    "Tamil Nadu",
+    "Chennai"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5387,
+    "fetch_note": null,
+    "drafted": "2026-12-28",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Employees of the Tamil Nadu Social Welfare Department staged a state-level protest in Chennai on December 22, 2026, demanding 20 reforms including promotion policy changes, improved pension benefits, and administrative restructuring. The Tamil Nadu Social Welfare Department Employees’ Association (TNSWDEA) claims that six months of discussions with senior officials have yielded no concrete action on their demands.",
+    "facts": [
+      {
+        "claim": "The protest was organized by the Tamil Nadu Social Welfare Department Employees’ Association (TNSWDEA)",
+        "quote": "P Vetrivel, General Secretary of the Tamil Nadu Social Welfare Department Employees’ Association (TNSWDEA), said the association had met the Director, Secretary and Minister several times over the past five to six months to raise its demands."
+      },
+      {
+        "claim": "The association submitted its demands to the department’s Secretary and Social Welfare Director R Brindha Devi on November 18",
+        "quote": "The association submitted its demands to the department’s Secretary and Social Welfare Director R Brindha Devi on November 18."
+      },
+      {
+        "claim": "The association met Social Welfare Minister K Jegadeshwari on December 12",
+        "quote": "The association met Social Welfare Minister K Jegadeshwari on December 12."
+      },
+      {
+        "claim": "The association has 205 Assistant posts but around 700 Junior Assistants and typists work in the department",
+        "quote": "The department had only 205 Assistant posts, while around 700 Junior Assistants and typists were working in the department."
+      },
+      {
+        "claim": "The government has filled 156 posts through direct recruitment",
+        "quote": "The government has now filled 156 posts through direct recruitment."
+      },
+      {
+        "claim": "Retired field-level employees receive only a special pension of Rs 2,000 due to incomplete service under TAPS",
+        "quote": "several retired employees currently receive only a special pension of Rs 2,000 because they have not completed the minimum 10 years of service under the Tamil Nadu Assured Pension Scheme (TAPS)."
+      },
+      {
+        "claim": "The association demands 50% of service as Anganwadi workers and noon meal organisers be counted for pension calculations",
+        "quote": "We have therefore demanded that 50% of their service as Anganwadi workers and noon meal organisers be taken into account and that their pension be calculated accordingly."
+      },
+      {
+        "claim": "Male supervisors are forced to retire without further promotions while female supervisors can get successive promotions",
+        "quote": "Male supervisors are often forced to retire in the same supervisory position without receiving further promotions. However, female supervisors are eligible for successive promotions."
+      },
+      {
+        "claim": "The association has 20 demands including promotion policy changes, improved pension benefits, and administrative restructuring",
+        "quote": "Employees of the Tamil Nadu Social Welfare Department staged a state-level protest in Chennai, on Tuesday, December 22, pressing for the fulfilment of 20 demands, including reforms to promotion policies, improved pension benefits and administrative restructuring."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/9",
+      "names_checked": true,
+      "problems": [
+        "summary is 417 characters; it should be 20 to 400",
+        "quote not in article: “The association met Social Welfare Minister K Jegadeshwari on December 12.”",
+        "quote not in article: “We have therefore demanded that 50% of their service as Anganwadi workers and no”",
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

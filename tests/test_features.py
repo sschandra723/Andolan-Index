@@ -316,7 +316,9 @@ class TestBuildOutputs(Data):
         sir_feed = (self.out / "m" / "anti-sir-2026.xml").read_text(encoding="utf-8")
         self.assertEqual(sir_feed.count("<entry>"), min(50, sum(r["movement"] == "anti-sir-2026" for r in load_reports(self.data))))
         # the week page has the movements' reports and the other protest, and links to its neighbours
-        week = (self.out / "week" / f"{page['week']}.html").read_text(encoding="utf-8")
+        # read the brief's own week: when DAY is a Monday, D1 falls in the week before page["week"]
+        iso = date.fromisoformat(D1).isocalendar()
+        week = (self.out / "week" / f"{iso[0]}-W{iso[1]:02d}.html").read_text(encoding="utf-8")
         self.assertIn("Fish vendors", week)
         self.assertIn("Previous week", week)
         self.assertIn(f"week/{page['week']}.html", (self.out / "sitemap.xml").read_text(encoding="utf-8"))

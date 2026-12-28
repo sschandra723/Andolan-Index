@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-27-dankaur-greater-noida-9aad",
+  "date": "2026-12-27",
+  "headline": "The family of a man killed in a hit-and-run near Dankaur placed his body on the road, demanding the driver's arrest and compensation",
+  "place": "Dankaur, Greater Noida",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "location": {
+    "lat": 28.35,
+    "lon": 77.55
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/noida-news/biker-killed-in-hit-and-run-in-greater-noida-family-holds-protest-101798309979987.html",
+      "date": "2026-12-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-28"
+}

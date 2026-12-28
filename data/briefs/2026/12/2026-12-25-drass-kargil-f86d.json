@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-25-drass-kargil-f86d",
+  "date": "2026-12-25",
+  "headline": "Drivers stranded at Drass by snow protested, demanding evacuation through the Zojila tunnel",
+  "place": "Drass, Kargil",
+  "states": [
+    "Ladakh"
+  ],
+  "location": {
+    "lat": 34.43,
+    "lon": 75.76
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Greater Kashmir",
+      "url": "https://www.greaterkashmir.com/videos/stranded-drivers-stage-protest-at-drass-demand-evacuation-through-zojila-tunnel-12947855",
+      "date": "2026-12-25"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-28"
+}

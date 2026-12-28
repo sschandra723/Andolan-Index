@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-27-shimla-ec21",
+  "date": "2026-12-27",
+  "headline": "NSUI protested outside Raj Bhavan in Shimla over the alleged treatment of Rahul Gandhi in West Bengal",
+  "place": "Shimla",
+  "states": [
+    "Himachal Pradesh"
+  ],
+  "location": {
+    "lat": 31.1,
+    "lon": 77.17
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/himachal-nsui-protests-over-treatment-to-rahul-gandhi-in-west-bengal-101798312920200.html",
+      "date": "2026-12-27"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-28"
+}

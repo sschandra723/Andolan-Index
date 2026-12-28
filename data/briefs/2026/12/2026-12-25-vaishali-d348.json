@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-25-vaishali-d348",
+  "date": "2026-12-25",
+  "headline": "A mahapanchayat in Vaishali gave the Bihar government until 30 December to arrest the accused in a triple murder; protesters burnt effigies of the Chief Minister and a Union minister",
+  "place": "Vaishali",
+  "states": [
+    "Bihar"
+  ],
+  "location": {
+    "lat": 25.69,
+    "lon": 85.22
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/patna-news/vaishali-triple-murder-case-mahapanchayat-gives-ultimatum-to-govt-to-arrest-accused-by-dec-30-101798175188040.html",
+      "date": "2026-12-25"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-28"
+}

@@ -679,3 +679,32 @@ https://www.greaterkashmir.com/sports/world-girmitya-games-will-strengthen-sport
 https://www.thehindu.com/news/cities/bangalore/one-time-settlement-scheme-voluntary-quarry-leases-wont-be-cancelled-for-non-participation-karnataka-mines-division/article71853511.ece   # A government statement; no protest reported
 https://www.greaterkashmir.com/opinion/sikhs-remain-politically-ignored-12945928   # Opinion column; no protest reported
 https://www.telegraphindia.com/entertainment/all-indian-cine-workers-association-calls-for-ban-on-netflixs-pakistani-series-warns-of-protest/cid/2192022   # A threat of a future protest; no protest reported
+https://www.nationalheraldindia.com/international/canada-warns-citizens-oci-cardholders-against-anti-govt-protests-in-india   # Foreign travel advisory on protest rules; no protest reported
+https://www.hindustantimes.com/india-news/canada-warns-oci-cardholders-against-anti-government-protests-in-india-could-be-deported-101798161471935.html   # Foreign travel advisory on protest rules; no protest reported
+https://www.thehindu.com/videos/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71857165.ece   # Foreign travel advisory on protest rules; no protest reported
+https://scroll.in/latest/1097993/canada-warns-citizens-oci-cardholders-against-participation-in-anti-government-protests-in-india   # Foreign travel advisory on protest rules; no protest reported
+https://www.thehindu.com/news/national/why-are-foreigners-now-under-tighter-protest-restrictions-in-india-explained/article71856069.ece   # Explainer on new rules for foreigners at protests; no protest reported
+https://www.newindianexpress.com/explainers/2026/Dec/26/explained-indias-new-rules-bar-ocis-and-foreigners-from-taking-part-in-protests   # Explainer on new rules for foreigners at protests; no protest reported
+https://www.theindiansun.com.au/2026/12/27/indias-new-protest-rules-put-oci-cardholders-at-risk-of-denied-entry/   # Report on new rules for foreigners at protests; no protest reported
+https://www.firstpost.com/explainers/this-week-in-explainers-why-foreigners-oci-cardholders-are-banned-from-protests-in-india-14068918.html   # Weekly explainer round-up; no protest reported
+https://scroll.in/latest/1097951/parliament-clears-bill-extending-protection-for-unauthorised-structures-in-delhi-till-2030   # Legislation on unauthorised structures; no protest reported
+https://www.greaterkashmir.com/srinagar/dps-srinagars-class-iv-student-zargar-mehran-strikes-gold-at-national-wushu-championship-2026-12948385   # Sports story
+https://www.thehindu.com/news/national/kerala/kanthapurams-centenary-plans-revive-old-samastha-fault-lines/article71853156.ece   # Religious organisation's internal dispute; no protest reported
+https://www.greaterkashmir.com/todays-paper/page-9/scert-kashmir-organises-conference-on-ai-powered-career-guidance-app-12946644   # Education conference; not a protest
+https://nenow.in/north-east-news/assam/assam-dibrugarh-farmer-turns-to-commercial-potato-cultivation-targets-250-tonnes-this-season.html   # Agriculture feature; not a protest
+https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece   # Business news; not a protest
+https://www.greaterkashmir.com/jammu/carry-forward-legacy-of-mahamana-vajpayee-through-service-to-society-lg-sinha-to-youth-12949394   # Official speech; not a protest
+https://www.greaterkashmir.com/jammu/tradition-progress-not-opposing-forces-lg-manoj-sinha-12952380   # Official speech; not a protest
+https://www.greaterkashmir.com/jammu/honorarium-hike-for-spos-reflects-pms-persisting-sensitivity-towards-jk-dr-jitendra-12952385   # Minister's statement; not a protest
+https://www.greaterkashmir.com/politics/ensure-immediate-snow-clearance-restoration-of-essential-services-altaf-bukhari-12954732   # Party leader's statement on snow clearance; no protest reported
+https://www.greaterkashmir.com/opinion/when-tech-giants-become-new-power-centres-of-modern-warfare-12954691   # Opinion on technology and war abroad; not a protest in India
+https://www.ndtv.com/world-news/sheikh-hasina-plans-to-walk-into-bangladesh-via-petrapole-land-border-tells-supporters-on-call-come-to-benapole-12518156   # Bangladesh politics; not a protest in India
+https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss   # Protests in Bangladesh, not India
+https://www.ndtv.com/india-news/anupam-khers-be-a-nice-indian-advice-to-rahul-gandhi-after-congress-protest-12513367   # Celebrity's remark on a politician; no protest reported
+https://timesofindia.indiatimes.com/india/solution-to-our-problems-lies-with-nda-sanjay-nishad-rules-out-split-amid-quota-row/articleshow/137075003.cms   # Party leader's statement on alliance politics; no protest reported
+https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html   # Party whip for a parliamentary debate; no protest reported
+https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece   # Residents' demand for a road; no protest reported
+https://www.thehindu.com/news/national/kerala/after-18-years-of-protests-a-christmas-of-hope-for-moolamppilly-evictees/article71852304.ece   # Evictees say they will not protest this year; no protest reported
+https://timesofindia.indiatimes.com/city/bengaluru/wim-condemns-notices-against-anganwadi-workers/articleshow/137017481.cms   # A statement condemning notices; no protest reported
+https://www.hindustantimes.com/cities/chandigarh-news/canada-warns-citizens-oci-cardholders-against-joining-anti-govt-protests-in-india-101798223976488.html   # Same story as 3941db645b: Foreign travel advisory on protest rules; no protest reported
+https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece   # Same story as e431c0f7a9: Foreign travel advisory on protest rules; no protest reported

@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-28",
+  "counts": {
+    "new_movements": 0,
+    "updated_movements": 2,
+    "approved": 17,
+    "folded_copies": 5,
+    "briefs": 18,
+    "brief_stories": 19,
+    "rejected": 29,
+    "expired": 0,
+    "still_waiting": 52
+  },
+  "feeds": {
+    "(not recorded)": {
+      "other protest": 2,
+      "rejected": 1
+    },
+    "Al Jazeera": {
+      "rejected": 1
+    },
+    "Bing News: agitation India": {
+      "approved": 2
+    },
+    "Bing News: dharna": {
+      "approved": 1
+    },
+    "Bing News: protest India": {
+      "other protest": 1,
+      "rejected": 4
+    },
+    "Bing News: protest Tamil Nadu": {
+      "approved": 2,
+      "other protest": 1
+    },
+    "Bing News: protesters India": {
+      "rejected": 3
+    },
+    "Deccan Herald": {
+      "approved": 1
+    },
+    "Greater Kashmir": {
+      "other protest": 1,
+      "rejected": 7
+    },
+    "Hindustan Times": {
+      "approved": 5,
+      "other protest": 8,
+      "rejected": 3
+    },
+    "India Today": {
+      "approved": 1
+    },
+    "NDTV": {
+      "rejected": 2
+    },
+    "Northeast Now": {
+      "other protest": 1,
+      "rejected": 1
+    },
+    "Scroll.in": {
+      "approved": 1,
+      "rejected": 2
+    },
+    "The Hindu": {
+      "approved": 8,
+      "other protest": 5,
+      "rejected": 4
+    },
+    "Times of India": {
+      "approved": 1,
+      "rejected": 1
+    }
+  },
+  "decisions": {
+    "drafted_by": "ai",
+    "approve": [
+      {
+        "id": "2ba73010a8",
+        "movement": "lakshadweep-cargo-protests-2026",
+        "summary": "India Today reported growing protests in Lakshadweep against tighter limits on cargo from the mainland, which residents say cause shortages, and against the 2026 town planning and redevelopment regulation.",
+        "read": false
+      },
+      {
+        "id": "c1e0eaccc8",
+        "movement": "chinakuri-mine-blast-protests-2026",
+        "summary": "Families of workers trapped in the Chinakuri No. 3 mine protested outside the mine near Asansol over what they called the lack of visible progress in draining it; officials said partial pumping had begun.",
+        "place": "Asansol",
+        "read": false
+      },
+      {
+        "id": "6fc0bb9eab",
+        "movement": "jharkhand-exam-protests-2026",
+        "summary": "BJP leader Babulal Marandi accused the Jharkhand government of threatening job aspirants with legal notices; the Ranchi Sadar SDM issued notices to 52 people over the recruitment-exam protest, citing a possible breach of peace.",
+        "place": "Ranchi",
+        "read": false
+      },
+      {
+        "id": "6c694810ba",
+        "movement": "karnataka-drought-relief-2026",
+        "summary": "KPCC president B.K. Hariprasad said the Congress would hold division-level protests in Raichur, Belagavi and Mysuru in January to press the Centre for drought relief, saying six requests for ₹23,000 crore had gone unanswered.",
+        "read": false
+      },
+      {
+        "id": "c28759e7cc",
+        "movement": "noida-workers-2026",
+        "summary": "The Allahabad High Court granted bail to a journalist, a student activist and five others in several cases filed over the April workers' protests in Noida; the UP government has gone to the Supreme Court against an earlier order in one of the cases.",
+        "read": false
+      },
+      {
+        "id": "435affc3e6",
+        "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+        "summary": "Chief Minister Vishnu Deo Sai said the Sarva Adivasi Samaj had planned a peaceful demonstration and now wants those who entered and vandalised the Assembly identified and punished; 21 people have been arrested.",
+        "read": false
+      },
+      {
+        "id": "d1209eddc2",
+        "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+        "kind": "explainer",
+        "summary": "The Hindu explains the 15 December Assembly siege and the Sarva Adivasi Samaj's 15-point charter, including restoring 32% reservation for tribals; police say protesters defied prohibitory orders and attacked personnel.",
+        "read": false
+      },
+      {
+        "id": "a41cb7a464",
+        "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+        "summary": "After a meeting of the committee set up on the Sarva Adivasi Samaj's demands, Minister Ramvichar Netam said the Tribal Welfare Department's name would not change for now and STs would get 32% reservation in recruitment, in line with the Supreme Court's interim order.",
+        "read": false
+      },
+      {
+        "id": "8e2495daf4",
+        "movement": "haryana-sugarcane-2026",
+        "summary": "Farmers under the Haryana Sanjha Sangharsh Morcha marched towards the Chief Minister's Kurukshetra residence and burnt his effigy, and decided to lift the sit-in there and gherao his Chandigarh residence on 12 January instead.",
+        "place": "Kurukshetra",
+        "read": false,
+        "also": [
+          "0193d0b93f"
+        ]
+      },
+      {
+        "id": "666dd2b0fc",
+        "movement": "maratha-quota-jarange-2026",
+        "summary": "Manoj Jarange said he might take his protest to Azad Maidan in Mumbai, saying his agitation concerned Marathas across the state; he rejected a draft proposal brought by local officials to Patoda.",
+        "place": "Patoda, Beed",
+        "read": false
+      },
+      {
+        "id": "a2563011df",
+        "movement": "maratha-quota-jarange-2026",
+        "summary": "As the fast entered its eighth day the government sent BJP MLA Suresh Dhas and officials to Jarange and released a report saying it had issued about 7.79 lakh caste certificates and withdrawn most cases against Maratha protesters.",
+        "place": "Patoda, Beed",
+        "read": false
+      },
+      {
+        "id": "9c076274ea",
+        "movement": "maratha-quota-jarange-2026",
+        "summary": "On the ninth day of his fast Jarange said that if Marathas marched to Mumbai again they would not return until their demands were met, after a delegation including MLA Suresh Dhas brought him a draft proposal.",
+        "place": "Patoda, Beed",
+        "read": false
+      },
+      {
+        "id": "56afd37a56",
+        "movement": "maratha-quota-jarange-2026",
+        "summary": "Jarange called off his hunger strike on the ninth day after government assurances, including making Kunbi records public and withdrawing the remaining 80 cases against Maratha protesters within three months, and warned of a Mumbai agitation if they are not kept.",
+        "place": "Patoda, Beed",
+        "read": false
+      },
+      {
+        "id": "c9755a32d9",
+        "movement": "karnataka-anganwadi-protest-2026",
+        "summary": "Chief Minister D.K. Shivakumar said the workers' demands would be examined while preparing the next Budget and urged them to end the agitation; he alleged political interference in the protest.",
+        "read": false
+      },
+      {
+        "id": "e22b8ca4e7",
+        "movement": "karnataka-anganwadi-protest-2026",
+        "summary": "Anganwadi workers and helpers called off their 11-day protest after a written assurance that their demand for a higher honorarium would be considered in the State Budget.",
+        "place": "Freedom Park, Bengaluru",
+        "read": false,
+        "also": [
+          "a85689c00e"
+        ]
+      },
+      {
+        "id": "16b21c16a8",
+        "movement": "tn-thiruparankundram-deepam-2026",
+        "summary": "The Sandhanakoodu festival was held at the dargah atop Thiruparankundram Hill under heavy security, and the protest held there was suspended after the Supreme Court barred the traditional flag hoisting; the dargah secretary voiced disappointment.",
+        "place": "Thiruparankundram, Madurai",
+        "read": false,
+        "also": [
+          "560970e954"
+        ]
+      },
+      {
+        "id": "7376168adf",
+        "movement": "nishad-sc-status-protest-2026",
+        "summary": "Days after the 17 December protest in Lucknow, Nishad Party chief Sanjay Nishad launched a statewide campaign for Scheduled Caste status for fishing communities, the Times of India reported.",
+        "read": false
+      }
+    ],
+    "briefs": [
+      {
+        "ids": [
+          "458273c5d2"
+        ],
+        "headline": "Tamil Nadu Social Welfare Department employees held a state-level protest in Chennai for changes to promotions and pensions",
+        "place": "Chennai",
+        "states": [
+          "Tamil Nadu"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 13.08,
+          "lon": 80.27
+        }
+      },
+      {
+        "ids": [
+          "3027b66995"
+        ],
+        "headline": "A mahapanchayat in Vaishali gave the Bihar government until 30 December to arrest the accused in a triple murder; protesters burnt effigies of the Chief Minister and a Union minister",
+        "place": "Vaishali",
+        "states": [
+          "Bihar"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 25.69,
+          "lon": 85.22
+        }
+      },
+      {
+        "ids": [
+          "5afa103d17"
+        ],
+        "headline": "Farmers' leaders in Belagavi protested against private finance companies evicting farmers who cannot repay loans and petitioned the deputy commissioner",
+        "place": "Belagavi",
+        "states": [
+          "Karnataka"
+        ],
+        "cause": "Agriculture",
+        "location": {
+          "lat": 15.85,
+          "lon": 74.5
+        }
+      },
+      {
+        "ids": [
+          "949435c7a8"
+        ],
+        "headline": "Drivers stranded at Drass by snow protested, demanding evacuation through the Zojila tunnel",
+        "place": "Drass, Kargil",
+        "states": [
+          "Ladakh"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 34.43,
+          "lon": 75.76
+        }
+      },
+      {
+        "ids": [
+          "a12f2eb1d1"
+        ],
+        "headline": "Farmers in Jind continued an agitation against a power transmission line through their fields, demanding fair compensation; Rakesh Tikait joined them",
+        "place": "Jind",
+        "states": [
+          "Haryana"
+        ],
+        "cause": "Land",
+        "location": {
+          "lat": 29.32,
+          "lon": 76.31
+        }
+      },
+      {
+        "ids": [
+          "be84cd1cd9"
+        ],
+        "headline": "Odisha's non-gazetted forest staff went on an indefinite strike for higher ex-gratia after a forest guard was killed by an elephant; the government warned them of disciplinary action",
+        "place": "Odisha",
+        "states": [
+          "Odisha"
+        ],
+        "cause": "Labour"
+      },
+      {
+        "ids": [
+          "e2f604cd9e"
+        ],
+        "headline": "East Indian Catholics protested a police ban on bullock carts and horse carriages at St Jerome's centenary feast in Kashimira",
+        "place": "Kashimira, Mira-Bhayandar",
+        "states": [
+          "Maharashtra"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 19.27,
+          "lon": 72.87
+        }
+      },
+      {
+        "ids": [
+          "b32e22e2db"
+        ],
+        "headline": "Villagers blocking a road over drinking-water shortage in Mangeana, Sirsa, clashed with police; three villagers were injured",
+        "place": "Mangeana, Sirsa",
+        "states": [
+          "Haryana"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 29.95,
+          "lon": 74.73
+        }
+      },
+      {
+        "ids": [
+          "d2650653a9",
+          "be9d06443f"
+        ],
+        "headline": "BJP workers protested against Devaswom Minister K. Muraleedharan over overcrowding and poor facilities for Sabarimala pilgrims as he travelled to the shrine",
+        "place": "Sabarimala, Pathanamthitta",
+        "states": [
+          "Keralam"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 9.43,
+          "lon": 77.08
+        }
+      },
+      {
+        "ids": [
+          "a1d0870840"
+        ],
+        "headline": "The Buddha Basava Ambedkar Vichara Vedike burnt copies of the Manusmriti at Ambedkar Circle in Bidar and sought action against a Madhya Pradesh lawyer",
+        "place": "Bidar",
+        "states": [
+          "Karnataka"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 17.91,
+          "lon": 77.52
+        }
+      },
+      {
+        "ids": [
+          "f13cc8c971"
+        ],
+        "headline": "The Dalit Sangharsha Samiti burnt copies of the Manusmriti at Jagat Circle in Kalaburagi on the 99th anniversary of Ambedkar's Mahad protest",
+        "place": "Kalaburagi",
+        "states": [
+          "Karnataka"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 17.33,
+          "lon": 76.83
+        }
+      },
+      {
+        "ids": [
+          "f52ac7784b"
+        ],
+        "headline": "The Maharashtra Congress burnt copies of the Manusmriti at Mahad to mark the centenary year of Ambedkar's protest there",
+        "place": "Mahad, Raigad",
+        "states": [
+          "Maharashtra"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 18.08,
+          "lon": 73.42
+        }
+      },
+      {
+        "ids": [
+          "3ec96b33ba"
+        ],
+        "headline": "Ankita Bhandari's parents staged a sit-in near Gandhi Park in Dehradun for a fair investigation into her murder; Congress leaders joined them",
+        "place": "Dehradun",
+        "states": [
+          "Uttarakhand"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 30.325,
+          "lon": 78.04
+        }
+      },
+      {
+        "ids": [
+          "67f63116bb"
+        ],
+        "headline": "The Kamatapur State Demand Council began an indefinite hunger strike in Bongaigaon for a Kamatapur state and ST status for the Koch-Rajbongshi",
+        "place": "Bongaigaon",
+        "states": [
+          "Assam"
+        ],
+        "cause": "Autonomy",
+        "location": {
+          "lat": 26.48,
+          "lon": 90.56
+        }
+      },
+      {
+        "ids": [
+          "9e939f4ae7"
+        ],
+        "headline": "The family of a man killed in a hit-and-run near Dankaur placed his body on the road, demanding the driver's arrest and compensation",
+        "place": "Dankaur, Greater Noida",
+        "states": [
+          "Uttar Pradesh"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 28.35,
+          "lon": 77.55
+        }
+      },
+      {
+        "ids": [
+          "f7e0d31556"
+        ],
+        "headline": "NSUI protested outside Raj Bhavan in Shimla over the alleged treatment of Rahul Gandhi in West Bengal",
+        "place": "Shimla",
+        "states": [
+          "Himachal Pradesh"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 31.1,
+          "lon": 77.17
+        }
+      },
+      {
+        "ids": [
+          "22cde94c96"
+        ],
+        "headline": "The Khasi Hills Bazar Bus Association resumed services in Shillong after temporarily suspending its agitation",
+        "place": "Shillong",
+        "states": [
+          "Meghalaya"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 25.574,
+          "lon": 91.88
+        }
+      },
+      {
+        "ids": [
+          "5bb07ce3df"
+        ],
+        "headline": "DYFI activists protested in front of the Government Press demanding action against an official booked on rape charges",
+        "place": "Keralam",
+        "states": [
+          "Keralam"
+        ],
+        "cause": "Rights"
+      }
+    ],
+    "reject": {
+      "3941db645b": "Foreign travel advisory on protest rules; no protest reported",
+      "56e94f7937": "Foreign travel advisory on protest rules; no protest reported",
+      "e431c0f7a9": "Foreign travel advisory on protest rules; no protest reported",
+      "e4f2e8c24d": "Foreign travel advisory on protest rules; no protest reported",
+      "cc9c8572cd": "Explainer on new rules for foreigners at protests; no protest reported",
+      "7f6a712927": "Explainer on new rules for foreigners at protests; no protest reported",
+      "a73b286d8b": "Report on new rules for foreigners at protests; no protest reported",
+      "b5e1abe190": "Weekly explainer round-up; no protest reported",
+      "4a9c483cfd": "Legislation on unauthorised structures; no protest reported",
+      "43694333b7": "Sports story",
+      "522ab91c8c": "Religious organisation's internal dispute; no protest reported",
+      "618bda64c5": "Education conference; not a protest",
+      "bfc2d8097e": "Agriculture feature; not a protest",
+      "4a6ccf2e7f": "Business news; not a protest",
+      "e5e7ad563d": "Official speech; not a protest",
+      "adba70c10a": "Official speech; not a protest",
+      "f2337696f7": "Minister's statement; not a protest",
+      "886ac8bd8c": "Party leader's statement on snow clearance; no protest reported",
+      "19935cb5db": "Opinion on technology and war abroad; not a protest in India",
+      "0a9afa5430": "Bangladesh politics; not a protest in India",
+      "63f9890198": "Protests in Bangladesh, not India",
+      "a5dbaec1b3": "Celebrity's remark on a politician; no protest reported",
+      "c4cac94621": "Party leader's statement on alliance politics; no protest reported",
+      "d7dfbbb542": "Party whip for a parliamentary debate; no protest reported",
+      "75c6a686ae": "Residents' demand for a road; no protest reported",
+      "448cdb7e72": "Evictees say they will not protest this year; no protest reported",
+      "14b4d2f2d6": "A statement condemning notices; no protest reported"
+    },
+    "expire": [],
+    "new_movements": [],
+    "movement_updates": {
+      "maratha-quota-jarange-2026": {
+        "ended": "2026-12-27",
+        "outcome": {
+          "status": "called off",
+          "date": "2026-12-27",
+          "text": "Jarange called off his fast on the ninth day after government assurances on Kunbi records and on withdrawing the remaining cases against protesters within three months, The Hindu reported; he warned of a Mumbai agitation if they are not kept."
+        }
+      },
+      "karnataka-anganwadi-protest-2026": {
+        "ended": "2026-12-26",
+        "outcome": {
+          "status": "called off",
+          "date": "2026-12-26",
+          "text": "The workers called off their 11-day protest after a written assurance that their demand for a higher honorarium would be considered in the next State Budget, The Hindu and Deccan Herald reported."
+        }
+      }
+    }
+  }
+}

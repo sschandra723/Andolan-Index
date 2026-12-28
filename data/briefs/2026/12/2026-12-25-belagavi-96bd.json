@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-25-belagavi-96bd",
+  "date": "2026-12-25",
+  "headline": "Farmers' leaders in Belagavi protested against private finance companies evicting farmers who cannot repay loans and petitioned the deputy commissioner",
+  "place": "Belagavi",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 15.85,
+    "lon": 74.5
+  },
+  "cause": "Agriculture",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/farmers-protest-against-private-lenders-over-evictions-amid-debt-crisis/article71855849.ece",
+      "date": "2026-12-25"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-28"
+}

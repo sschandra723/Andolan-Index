@@ -1,0 +1,75 @@
+{
+  "id": "2609d77a9c",
+  "url": "https://www.hindustantimes.com/cities/others/tiger-kills-second-person-in-four-days-in-dudhwa-buffer-zone-sparks-protest-101798482038500.html",
+  "title": "Second tiger attack death in 4 days in Dudhwa buffer area, protest staged",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-28",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2393,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents of Dudhwa buffer zone staged a protest demanding immediate capture of a tiger after its second fatal attack in four days, following deaths of two men in the same forest range.",
+    "facts": [
+      {
+        "claim": "Second tiger attack death in 4 days in Dudhwa buffer area",
+        "quote": "A tiger killed a 25-year-old man in Dudhwa, its second fatal attack in four days; residents protested as officials prepared to capture it."
+      },
+      {
+        "claim": "Residents protested on Palia-Sampurnanagar highway",
+        "quote": "The second tiger attack leading to human casualty within four days triggered severe resentment among the locals who staged a protest on Palia-Sampurnanagar highway, demanding immediate capture of the big cat."
+      },
+      {
+        "claim": "Tiger killed 25-year-old man Ravi from Singahi Khurd village",
+        "quote": "In a second fatal attack within four days by a tiger in Sampurnanagar forest range of Dudhwa buffer zone on Monday evening, a 25-year youth identified as Ravi of Singahi Khurd village, was killed in a sugarcane field when he had gone there to collect fodder, forest officials said."
+      },
+      {
+        "claim": "Tiger killed 30-year-old man Chhotu on December 24",
+        "quote": "On December 24, a 30-year-old man Chhotu was killed in a tiger attack in Kabirganj village."
+      },
+      {
+        "claim": "Tiger killed 65-year-old Munshi Prasad on August 29",
+        "quote": "Earlier, on August 29, a 65-year Munshi Prasad had also fallen victim to a tiger in the same forest zone."
+      },
+      {
+        "claim": "Dudhwa buffer zone authorities initiated capture operation",
+        "quote": "Confirming Monday’s incident, deputy director, Dudhwa buffer zone Kirti Chaudhary expressed grief over the death and said the forest department had already initiated steps to capture the animal."
+      },
+      {
+        "claim": "Permission to capture tiger received",
+        "quote": "After the December 24 incident, permission to capture the conflict animal had been sought from the competent authority”, she said. \"permission to capture the big cat has been received today and an operation to tranquilise and capture the tiger will be launched from Tuesday.\""
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/7",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “After the December 24 incident, permission to capture the conflict animal had be”",
+        "name “Residents of Dudhwa” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

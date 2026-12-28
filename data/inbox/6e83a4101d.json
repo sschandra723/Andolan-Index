@@ -1,0 +1,79 @@
+{
+  "id": "6e83a4101d",
+  "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+  "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
+  "outlet": "The Hindu",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5685,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Lok Sabha witnessed a sharp exchange between the Treasury and Opposition benches on Monday (December 28, 2026) as it took up a discussion on tribal issues, with the Congress accusing the government of ignoring Adivasi rights and Parliamentary Affairs Minister Kiren Rijiju countering that the Congress had neglected the community despite ruling the country for nearly 60 years. Leader of the Opposition Rahul Gandhi accused the Narendra Modi-led government of 'attacking the rights of the tribals'. Union Tribal Affairs Minister Jual Oram countered that the Congress had not appointed any tribal leaders until 1966 and that tribal affairs were handled by a division of the Ministry of Home Affairs under the Congress regime. The debate focused on tribal unrest in Chhattisgarh, land acquisition, and the perceived dilution of gram sabha powers. Several Adivasi MPs from the ruling NDA wore traditional attire. BJP fielded tribal MPs to defend the government's stance, citing the elimination of Naxalism in Bastar and recent civic polls. Congress MPs accused the government of changing the vishay (title of the discussion) and demanded the Opposition be allowed to initiate the debate. The discussion was held under Rule 193 on 'Ensuring Dignity, Opportunities and Inclusive Development of Tribals — Journey towards Viksit Bharat'.",
+    "facts": [
+      {
+        "claim": "The Lok Sabha witnessed a sharp exchange between the Treasury and Opposition benches on Monday (December 28, 2026)",
+        "quote": "The Lok Sabha witnessed a sharp exchange between the Treasury and Opposition benches on Monday (December 28, 20260 as it took up a discussion on tribal issues, with the Congress accusing the government of ignoring Adivasi rights and Parliamentary Affairs Minister Kiren Rijiju countering that the Congress had neglected the community despite ruling the country for nearly 60 years."
+      },
+      {
+        "claim": "Rahul Gandhi accused the Narendra Modi-led government of 'attacking the rights of the tribals'",
+        "quote": "Leader of the Opposition Rahul Gandhi accused the Narendra Modi-led government of “attacking the rights of the tribals”."
+      },
+      {
+        "claim": "Union Tribal Affairs Minister Jual Oram said the Congress had not appointed any tribal leaders until 1966",
+        "quote": "Union Tribal Affairs Minister Jual Oram said the Congress had not appointed any tribal leaders until 1966."
+      },
+      {
+        "claim": "The word 'Vanvasi' does not appear in the Constitution",
+        "quote": "Mr. Oram said the word does not appear in the Constitution. “The word is Scheduled Tribe or anusuchit janjati,” he said."
+      },
+      {
+        "claim": "The BJP fielded its tribal MPs to make the government’s case",
+        "quote": "The BJP fielded its tribal MPs to make the government’s case."
+      },
+      {
+        "claim": "Bastar has been declared Naxal-free",
+        "quote": "Bastar has been declared Naxal-free. This is a historic milestone,"
+      },
+      {
+        "claim": "3.5 lakh tribals in Chhattisgarh had received land titles covering three lakh hectares",
+        "quote": "3.5 lakh tribals in Chhattisgarh had received land titles covering three lakh hectares."
+      },
+      {
+        "claim": "Congress MP Sukhdeo Bhagat alleged that Chief Minister Vishnu Deo Sai described tribal protesters as 'dimagi naxals'",
+        "quote": "Congress MP Sukhdeo Bhagat alleged that when tribal protesters had submitted a 15-point charter of demands to the Chhattisgarh government, Chief Minister Vishnu Deo Sai described them as 'dimagi naxals'."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "summary is 1334 characters; it should be 20 to 400",
+        "quote not in article: “Congress MP Sukhdeo Bhagat alleged that when tribal protesters had submitted a 1”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

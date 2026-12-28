@@ -1,0 +1,63 @@
+{
+  "id": "2df8ea20b5",
+  "url": "https://www.greaterkashmir.com/opinion/before-the-future-makes-it-inevitable-12958324",
+  "title": "Before the future makes it inevitable",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5980,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article calls for integrating AI literacy as a compulsory subject in Jammu and Kashmir schools, arguing that AI has already become a significant part of students' lives despite the education system's slow adaptation. It highlights the OECD and World Bank data showing that AI usage among students is widespread but critical AI literacy skills are lacking. The author emphasizes that education should prepare children for the technology-driven world they will enter, not the outdated world of the past. The piece stresses the need for immediate action to ensure equitable access to AI education, especially in rural areas like Kupwara, and warns against treating AI as a mere technological trend rather than a fundamental life skill.",
+    "facts": [
+      {
+        "claim": "According to the OECD’s 2025 education data, only 14% of students reported not using AI for schoolwork across OECD countries.",
+        "quote": "OECD’s 2025 education data: only 14% of students reported not using AI for schoolwork across OECD countries."
+      },
+      {
+        "claim": "The World Bank’s 2025 report found that 75% of employers preferred a less experienced candidate with generative AI skills over a more experienced candidate without them.",
+        "quote": "World Bank’s 2025 report on digital skills and AI: 75% of employers preferred a less experienced candidate with generative AI skills over a more experienced candidate without them."
+      },
+      {
+        "claim": "UNESCO has developed AI competency frameworks for both students and teachers, emphasizing human-centred thinking, ethics, understanding AI systems, and practical application.",
+        "quote": "UNESCO — AI competency frameworks for students and teachers: emphasizing human-centred thinking, ethics, understanding AI systems, and practical application."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/3",
+      "names_checked": true,
+      "problems": [
+        "summary is 736 characters; it should be 20 to 400",
+        "quote not in article: “OECD’s 2025 education data: only 14% of students reported not using AI for schoo”",
+        "quote not in article: “World Bank’s 2025 report on digital skills and AI: 75% of employers preferred a ”",
+        "quote not in article: “UNESCO — AI competency frameworks for students and teachers: emphasizing human-c”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "1c27b6e1a5",
+  "url": "https://www.greaterkashmir.com/opinion/pakistans-imperial-trap-in-balochistan-12958333",
+  "title": "Pakistan’s Imperial Trap in Balochistan",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses Pakistan's internal imperialism in Balochistan, focusing on the Reko Diq mining project. Despite Pakistan's claims of security and control, the Balochistan Liberation Front (BLF) attacked the project on December 4, 2026, capturing hostages and killing eight workers. The attack highlights the lack of local representation in Balochistan's governance and the exploitation of natural resources by the Pakistani state. The article argues that Pakistan's military and civilian authorities have failed to address local grievances, instead blaming foreign powers for insurgent actions. This has led to a broader resistance movement in Balochistan, with implications for Pakistan's relations with Afghanistan, China, and international investors.",
+    "facts": [
+      {
+        "claim": "Reko Diq is a major copper and gold mining project in Balochistan, Pakistan.",
+        "quote": "Reko Diq is reckoned among Pakistan’s largest copper and gold mining projects. It sits in Balochistan, the province that holds the country’s richest mineral reserves—and an active insurgency directed against the state’s writ."
+      },
+      {
+        "claim": "The Balochistan Liberation Front (BLF) attacked the Reko Diq project on December 4, 2026.",
+        "quote": "The Reko Diq mining project drew international attention when it was attacked on December 4, 2026, by a local insurgent group, the Balochistan Liberation Front (BLF)."
+      },
+      {
+        "claim": "The attack resulted in the capture of nearly two dozen hostages and the death of eight workers.",
+        "quote": "The attackers captured nearly two dozen hostages and killed eight of them—five Pakistanis, two South Africans, and one Australian."
+      },
+      {
+        "claim": "Pakistan’s army chief, Field Marshal Asim Munir, had assured security for the project at the Pakistan Minerals Investment Forum 2026.",
+        "quote": "Pakistan’s army chief, Field Marshal Asim Munir, had assured a mining industry conference—the Pakistan Minerals Investment Forum 2026 (PMIF 26), held on November 12–13 in Islamabad—that Pakistan is taking, and will keep taking, every possible measure to secure the entire mining ecosystem."
+      },
+      {
+        "claim": "The Balochistan government, led by Mir Sarfraz Bugti of the Pakistan Peoples Party (PPP), is not seen as a true representative of the local population.",
+        "quote": "The provincial administration headed by Mir Sarfraz Bugti of the Pakistan Peoples Party (PPP) is not seen or acknowledged as a true representative of the local population."
+      },
+      {
+        "claim": "Pakistan has blamed Afghanistan for the attack and conducted airstrikes that killed civilians, including women and children.",
+        "quote": "Pakistan’s Foreign Office and army have also alleged, without offering an iota of evidence, that attacks carried out by militant groups based in Afghanistan were orchestrated by India."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": true,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 760 characters; it should be 20 to 400",
+        "name “Despite Pakistan” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; injuries reported."
+  }
+}

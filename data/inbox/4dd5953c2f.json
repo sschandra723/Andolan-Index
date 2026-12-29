@@ -1,0 +1,60 @@
+{
+  "id": "4dd5953c2f",
+  "url": "https://nagalandpost.com/india-advises-citizens-in-bangladesh-amid-unrest/",
+  "title": "India advises citizens in Bangladesh amid unrest",
+  "outlet": "Nagaland Post",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Nagaland Post",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2484,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "India advises citizens in Bangladesh to avoid protest areas due to deteriorating security following Sheikh Hasina's homecoming attempt and subsequent violence.",
+    "facts": [
+      {
+        "claim": "India advises citizens in Bangladesh to exercise utmost caution, restrict their movements and avoid areas witnessing protests and demonstrations",
+        "quote": "India on Monday advised its citizens in Bangladesh to exercise utmost caution, restrict their movements and avoid areas witnessing protests and demonstrations in view of the deteriorating security situation in that country."
+      },
+      {
+        "claim": "Around 13,000 Indians are currently staying in Bangladesh",
+        "quote": "According to estimates, around 13,000 Indians are currently staying in Bangladesh."
+      },
+      {
+        "claim": "Violence in Bangladesh has claimed at least 10 people since Saturday",
+        "quote": "The announcement of Hasina’s homecoming triggered violence and unrest across Bangladesh, which has claimed the lives of at least 10 people since Saturday."
+      },
+      {
+        "claim": "Clashes between activists of the ruling Bangladesh Nationalist Party (BNP) and Hasina’s Awami League left at least 17 others seriously injured",
+        "quote": "Clashes between activists of the ruling Bangladesh Nationalist Party (BNP) and Hasina’s Awami League also left at least 17 others seriously injured on Sunday."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Sheikh Hasina's attempted return to Bangladesh from India triggered violence and unrest in Bangladesh, resulting in at least 10 deaths and 17 serious injuries.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

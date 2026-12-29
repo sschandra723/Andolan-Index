@@ -1,0 +1,84 @@
+{
+  "id": "45a0f8d99b",
+  "url": "https://www.sentinelassam.com/north-east-india-news/arunachal-news/ansu-calls-12-hour-bandh-on-jan-5-over-alleged-irregularities-in-rs-1500-crore-education-programme",
+  "title": "ANSU Calls 12-Hour Bandh on Jan 5 Over Alleged Irregularities in Rs 1,500-Crore Education Programme",
+  "outlet": "The Sentinel",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "The Sentinel",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1608,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The All Nyishi Students' Union (ANSU) called a 12-hour bandh on January 5 in Arunachal Pradesh over alleged irregularities in the Rs 1,500-crore Mission Shikshit Arunachal education program implementation, demanding Education Minister P D Sona's resignation and replacement of the education secretary.",
+    "facts": [
+      {
+        "claim": "ANSU called a 12-hour bandh on January 5 across Nyishi-inhabited districts of Arunachal Pradesh, including the Itanagar Capital Region",
+        "quote": "The All Nyishi Students' Union (ANSU) has called a 12-hour bandh on January 5 across Nyishi-inhabited districts of Arunachal Pradesh, including the Itanagar Capital Region"
+      },
+      {
+        "claim": "over alleged irregularities in the implementation of the Rs 1,500-crore Mission Shikshit Arunachal programme",
+        "quote": "over alleged irregularities in the implementation of the Rs 1,500-crore Mission Shikshit Arunachal programme"
+      },
+      {
+        "claim": "The union renewed its demand for the resignation of Education Minister P D Sona and the replacement of the education secretary",
+        "quote": "The union renewed its demand for the resignation of Education Minister P D Sona and the replacement of the education secretary"
+      },
+      {
+        "claim": "alleging that the government had failed to respond to its 10-day ultimatum issued on December 12",
+        "quote": "alleging that the government had failed to respond to its 10-day ultimatum issued on December 12"
+      },
+      {
+        "claim": "The deadline expired on December 22 without a positive response",
+        "quote": "The deadline expired on December 22 without a positive response"
+      },
+      {
+        "claim": "ANSU alleged that a December 23 directive asking deputy commissioners to submit comprehensive proposals for the 2026-29 period indicated an attempt to push through a funding proposal that it had earlier opposed",
+        "quote": "ANSU alleged that a December 23 directive asking deputy commissioners to submit comprehensive proposals for the 2026-29 period indicated an attempt to push through a funding proposal that it had earlier opposed"
+      },
+      {
+        "claim": "The union expressed concern that committing the entire Rs 1,500-crore allocation in one phase could bypass procedural safeguards and undermine transparency and financial discipline",
+        "quote": "The union expressed concern that committing the entire Rs 1,500-crore allocation in one phase could bypass procedural safeguards and undermine transparency and financial discipline"
+      },
+      {
+        "claim": "The students' body demanded strict compliance with the approved standard operating procedure (SOP) and the release of Rs 500 crore each in 2026-27, 2027-28 and 2028-29",
+        "quote": "The students' body demanded strict compliance with the approved standard operating procedure (SOP) and the release of Rs 500 crore each in 2026-27, 2027-28 and 2028-29"
+      },
+      {
+        "claim": "ANSU said it had also submitted representations to the planning commissioner seeking directions to ensure that the Education Department followed the prescribed procedures",
+        "quote": "ANSU said it had also submitted representations to the planning commissioner seeking directions to ensure that the Education Department followed the prescribed procedures"
+      },
+      {
+        "claim": "It maintained that its agitation aimed to ensure transparent and accountable utilisation of funds under the education programme",
+        "quote": "It maintained that its agitation aimed to ensure transparent and accountable utilisation of funds under the education programme"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

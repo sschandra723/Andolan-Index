@@ -1,0 +1,82 @@
+{
+  "id": "3e544e95fa",
+  "url": "https://www.thehindu.com/news/national/west-bengal/wb-encounter-killing-left-leaders-call-for-chakka-jam-let-them-try-dares-suvendu/article71865145.ece",
+  "title": "W.B. ‘encounter’ killing: Left leaders call for chakka jam; let them try, dares Suvendu",
+  "outlet": "The Hindu",
+  "published": "2026-12-28",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3448,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Trade unions in West Bengal called for a transport strike to protest the alleged police encounter killing of truck driver Rubel Sheikh, who died on December 25 after a road accident. Chief Minister Suvendu Adhikari warned of police action against the strike.",
+    "facts": [
+      {
+        "claim": "Trade and worker unions aligned with the Left parties have called for a chakka jam (transport strike) across West Bengal on Tuesday to protest the alleged encounter killing of truck driver Rubel Sheikh on December 25.",
+        "quote": "Trade and worker unions aligned with the Left parties have called for a chakka jam (transport strike) across West Bengal on Tuesday to protest the alleged encounter killing of truck driver Rubel Sheikh on December 25."
+      },
+      {
+        "claim": "Chief Minister Suvendu Adhikari warned of police action against the proposed strike and threatened to 'put them [protesters] in their place'.",
+        "quote": "Chief Minister Suvendu Adhikari warned of police action against the proposed strike and threatened to 'put them [protesters] in their place'."
+      },
+      {
+        "claim": "The killing of Sheikh, an accused in a road accident in Nadia district on December 23 that claimed three lives, has drawn condemnation from Opposition leaders and human rights groups.",
+        "quote": "The killing of Sheikh, an accused in a road accident in Nadia district on December 23 that claimed three lives, has drawn condemnation from Opposition leaders and human rights groups."
+      },
+      {
+        "claim": "It was the seventh 'encounter killing' in the State since the Bharatiya Janata Party (BJP) came to power in May.",
+        "quote": "It was the seventh 'encounter killing' in the State since the Bharatiya Janata Party (BJP) came to power in May."
+      },
+      {
+        "claim": "The Calcutta High Court ordered the Deputy Inspector General of West Bengal Police’s Criminal Investigation Department (CID) to conduct a detailed investigation into Sheikh’s death.",
+        "quote": "The Calcutta High Court on Monday ordered the Deputy Inspector General of West Bengal Police’s Criminal Investigation Department (CID) to conduct a detailed investigation into Sheikh’s death."
+      },
+      {
+        "claim": "A Division Bench of Justice Reetobroto Kumar Mitra and Justice Sudib Deb also directed that the probe report be submitted in 10 days while admitting a public interest litigation plea seeking an independent and impartial investigation into the case and registration of a first information report against the police officers involved in the incident.",
+        "quote": "A Division Bench of Justice Reetobroto Kumar Mitra and Justice Sudib Deb also directed that the probe report be submitted in 10 days while admitting a public interest litigation plea seeking an independent and impartial investigation into the case and registration of a first information report against the police officers involved in the incident."
+      },
+      {
+        "claim": "Earlier in the day, Kolkata witnessed commotion as a delegation of trade and transport unions heading towards the State Transport Department headquarters was intercepted by the police and its members detained.",
+        "quote": "Earlier in the day, Kolkata witnessed commotion as a delegation of trade and transport unions heading towards the State Transport Department headquarters was intercepted by the police and its members detained."
+      },
+      {
+        "claim": "We wanted to give a deputation to the Transport Minister [Arjun Singh], which is our basic right. But they picked us up and stuffed us in police vans. We do not support the [December 23] accident, but the government should follow due process to identify the accused and award them punishment under law,” Anadi Sahu, Centre of Indian Trade Unions (CITU) State chief, said from Lalbazar, Kolkata Police headquarters, where he was detained.",
+        "quote": "We wanted to give a deputation to the Transport Minister [Arjun Singh], which is our basic right. But they picked us up and stuffed us in police vans. We do not support the [December 23] accident, but the government should follow due process to identify the accused and award them punishment under law,” Anadi Sahu, Centre of Indian Trade Unions (CITU) State chief, said from Lalbazar, Kolkata Police headquarters, where he was detained."
+      },
+      {
+        "claim": "Drivers across the State have called for a ‘no hands on steering’ day on Tuesday to demand protection and safety against such police action.",
+        "quote": "Drivers across the State have called for a ‘no hands on steering’ day on Tuesday to demand protection and safety against such police action."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "8/9",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Chief Minister Suvendu Adhikari warned of police action against the proposed str”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

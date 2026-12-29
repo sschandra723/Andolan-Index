@@ -12,5 +12,101 @@
   "matched": [
     "Budgam"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2598,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "The Jammu and Kashmir High Court stayed an order requiring the J&K administration to pay Rs 10 lakh compensation to a man used as a human shield by the Indian Army in 2017, stating the administration cannot be held responsible for Army actions.",
+    "facts": [
+      {
+        "claim": "The Jammu and Kashmir and Ladakh High Court stayed an order directing the Jammu and Kashmir administration to pay Rs 10 lakh in compensation to a man who was used as a human shield by the Indian Army in 2",
+        "quote": "The Jammu and Kashmir and Ladakh High Court has stayed an order directing the Jammu and Kashmir administration to pay Rs 10 lakh in compensation to a man who was used as a human shield by the Indian Army in 2017."
+      },
+      {
+        "claim": "The court said the Jammu and Kashmir administration could not be “held responsible for the acts committed by the Indian Army”",
+        "quote": "The court said the Jammu and Kashmir administration could not be “held responsible for the acts committed by the Indian Army”."
+      },
+      {
+        "claim": "During the Lok Sabha bye-elections in Srinagar in April 2017, the Indian Army had tied a civilian, Farooq Ahmad Dar, to the front of a jeep allegedly to deter protesters in Budgam district",
+        "quote": "During the Lok Sabha bye-elections in Srinagar in April 2017, the Indian Army had tied a civilian, Farooq Ahmad Dar, to the front of a jeep allegedly to deter protesters in Budgam district."
+      },
+      {
+        "claim": "The Army had claimed that Dar was throwing stones at security personnel",
+        "quote": "The Army had claimed that Dar was throwing stones at security personnel."
+      },
+      {
+        "claim": "However, Dar denied the claim and said that he had actually been detained while on his way to a condolence meeting",
+        "quote": "However, Dar denied the claim and said that he had actually been detained while on his way to a condolence meeting."
+      },
+      {
+        "claim": "A video showed Dar tied to an Army jeep with a note pinned to his chest that read, “This will be the fate of stone-pelters”",
+        "quote": "A video showed Dar tied to an Army jeep with a note pinned to his chest that read, “This will be the fate of stone-pelters.”"
+      },
+      {
+        "claim": "He was returning after casting his vote in his village, Chill, when the Army picked him up, a police complaint in April 2017 said",
+        "quote": "He was returning after casting his vote in his village, Chill, when the Army picked him up, a police complaint in April 2017 said."
+      },
+      {
+        "claim": "Major Leetul Gogoi, the Indian Army officer who gave the order to tie up Dar to the jeep, was given an award by General Bipin Rawat, the then chief of Army staff",
+        "quote": "Major Leetul Gogoi, the Indian Army officer who gave the order to tie up Dar to the jeep, was given an award by General Bipin Rawat, the then chief of Army staff."
+      },
+      {
+        "claim": "In July 2017, the erstwhile Jammu and Kashmir State Human Rights Commission had ordered the state government to pay Rs 10 lakh as compensation to Dar",
+        "quote": "In July 2017, the erstwhile Jammu and Kashmir State Human Rights Commission had ordered the state government to pay Rs 10 lakh as compensation to Dar."
+      },
+      {
+        "claim": "The National Human Rights Commission upheld the order in May 2026",
+        "quote": "The National Human Rights Commission upheld the order in May 2026, Bar and Bench reported."
+      },
+      {
+        "claim": "The Jammu and Kashmir State Human Rights Commission was abolished in 2019, after the abrogation of Article 370 of the Constitution which gave special status to the erstwhile state of Jammu and Kashmir",
+        "quote": "The Jammu and Kashmir State Human Rights Commission was abolished in 2019, after the abrogation of Article 370 of the Constitution which gave special status to the erstwhile state of Jammu and Kashmir."
+      },
+      {
+        "claim": "The High Court’s order staying the compensation directive was passed on November 16 by a division bench of Justices Sanjeev Kumar and Mohd Yousuf Wani",
+        "quote": "The High Court’s order staying the compensation directive was passed on November 16 by a division bench of Justices Sanjeev Kumar and Mohd Yousuf Wani."
+      },
+      {
+        "claim": "It directed the administration to deposit 50% of the compensation amount with the court registry within four weeks",
+        "quote": "It directed the administration to deposit 50% of the compensation amount with the court registry within four weeks."
+      },
+      {
+        "claim": "The court observed that the State Human Rights Commission had not held the erstwhile state government, now the Union Territory administration, or any of its agencies responsible for the incident",
+        "quote": "The court observed that the State Human Rights Commission had not held the erstwhile state government, now the Union Territory administration, or any of its agencies responsible for the incident."
+      },
+      {
+        "claim": "It added: “It is contended that the occurrence in question was found attributable entirely to the Indian Army and, therefore, the petitioners cannot be held responsible for the acts committed by the Indian Army.”",
+        "quote": "It added: “It is contended that the occurrence in question was found attributable entirely to the Indian Army and, therefore, the petitioners cannot be held responsible for the acts committed by the Indian Army.”"
+      },
+      {
+        "claim": "The matter will be heard again on February 2",
+        "quote": "The matter will be heard again on February 2."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "16/16",
+      "names_checked": true,
+      "problems": [
+        "name “Kashmir High Court” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

@@ -1,0 +1,70 @@
+{
+  "id": "5b142e5d58",
+  "url": "https://www.hindustantimes.com/cities/pune-news/rohit-pawar-threatens-agitation-over-demand-to-name-pune-ring-road-after-ajit-pawar-101798483895303.html",
+  "title": "Rohit Pawar threatens agitation over demand to name Pune Ring Road after Ajit Pawar",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Rohit Pawar"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1590,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "maharashtra-drought-relief-protests-2026",
+    "new_movement": null,
+    "summary": "NCP (SP) MLA Rohit Pawar threatened a public agitation demanding the Pune Ring Road be named after late deputy chief minister Ajit Pawar, citing his contributions to Pune's development and the Ring Road project.",
+    "facts": [
+      {
+        "claim": "Rohit Pawar threatened a public agitation",
+        "quote": "Rohit Pawar said he had been pursuing the proposal for several months, citing Ajit Pawar’s contribution to Pune’s development and the Ring Road project"
+      },
+      {
+        "claim": "Rohit Pawar demanded the Pune Ring Road be named after Ajit Pawar",
+        "quote": "Ahead of the first death anniversary of former deputy chief minister Ajit Pawar on January 28, NCP (SP) MLA Rohit Pawar has threatened a public agitation demanding that the Pune Ring Road be named after the late leader."
+      },
+      {
+        "claim": "Rohit Pawar cited Ajit Pawar’s contributions to Pune’s development and the Ring Road project",
+        "quote": "Rohit Pawar said he had been pursuing the proposal for several months, citing Ajit Pawar’s contribution to Pune’s development and the Ring Road project."
+      },
+      {
+        "claim": "Rohit Pawar accused the state government of failing to act despite repeated follow-ups",
+        "quote": "He accused the state government of failing to act despite repeated follow-ups."
+      },
+      {
+        "claim": "The proposed agitation comes amid the NCP’s preparations for a gathering in Baramati on January 28 to pay tribute to Ajit Pawar",
+        "quote": "The proposed agitation comes amid the NCP’s preparations for a gathering in Baramati on January 28 to pay tribute to Ajit Pawar."
+      },
+      {
+        "claim": "Rohit Pawar stated the government should name the Pune Ring Road after Ajit Pawar before January 28",
+        "quote": "The government should decide to name the Pune Ring Road after Ajitdada before then; otherwise, the government should take note that a major public protest will be held on 25/26 January in Katewadi, where Ajitdada’s leadership first emerged"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "NCP (SP) MLA Rohit Pawar is threatening a public agitation to demand the Pune Ring Road be named after late deputy chief minister Ajit Pawar, citing his contributions to Pune's development and the Ring Road project.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

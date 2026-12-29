@@ -1,0 +1,68 @@
+{
+  "id": "a23568fd7d",
+  "url": "https://www.greaterkashmir.com/kashmir/sonamargs-winter-tourism-dream-buried-under-snow-exposing-gaps-in-preparedness-12958746",
+  "title": "Sonamarg’s winter tourism dream buried under snow, exposing gaps in preparedness",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Omar Abdullah"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5206,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Sonamarg, a high-altitude tourist destination in Kashmir, has been severely impacted by heavy snowfall, leading to stranded tourists and disrupted connectivity. The snowfall, which has blanketed parts of the resort with 10–12 feet of snow, has exposed gaps in infrastructure and emergency preparedness for winter tourism. Despite the inauguration of the 6.5-km Sonamarg (Z-Morh) Tunnel in 2025, challenges remain in maintaining operational connectivity, including heavy snow accumulation on internal roads, extreme temperatures, power disruptions, and limited winter-ready accommodation. Residents and tourism stakeholders emphasize that transforming Sonamarg into a year-round destination requires more than just road infrastructure; it demands comprehensive planning for extreme weather conditions, including dedicated snow-clearance machinery, heated shelters, reliable power, and emergency services. The government has prioritized restoring road connectivity, but the current situation highlights the need for holistic preparedness to ensure safe and sustainable winter tourism.",
+    "facts": [
+      {
+        "claim": "Sonamarg has been blanketed with 10–12 feet of fresh snow",
+        "quote": "nearly 10–12 feet of fresh snow blanketing parts of the resort"
+      },
+      {
+        "claim": "The Sonamarg (Z-Morh) Tunnel was inaugurated in January 2025",
+        "quote": "The inauguration of the 6.5-kilometre Sonamarg (Z-Morh) Tunnel in January 2025"
+      },
+      {
+        "claim": "Tourists were stranded near the western portal of the Gagangir-Sonamarg Tunnel",
+        "quote": "several tourists were stranded near the western portal of the Gagangir-Sonamarg Tunnel"
+      },
+      {
+        "claim": "The region's traditional seasonal closure during winter due to heavy snowfall",
+        "quote": "Sonamarg traditionally remained closed during winter because of its geographical conditions and heavy accumulation of snow"
+      },
+      {
+        "claim": "The government's ambition to promote Sonamarg as a year-round destination",
+        "quote": "the government’s ambition to promote it as a year-round destination"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 1082 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

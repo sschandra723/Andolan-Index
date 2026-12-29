@@ -10,5 +10,57 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2230,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The BJP plans a January 5 protest in Udupi against the Karnataka government's repeal of anti-cow slaughter and anti-conversion laws, accusing the Congress of an 'anti-Hindu agenda'.",
+    "facts": [
+      {
+        "claim": "BJP to stage massive protest against Congress govt. in Udupi on January 5",
+        "quote": "Accusing the Congress-led State government of pursuing an \"anti-Hindu agenda\", president of Dakshina Kannada unit of the BJP Satish Kumpala said here on Monday that the party will organise a massive protest against the government in Udupi on January 5, 2.027."
+      },
+      {
+        "claim": "Assam Chief Minister Himanta Biswa Sarma will be among leaders who will take part in the protest",
+        "quote": "Assam Chief Minister Himanta Biswa Sarma will be among leaders who will take part in the protest, he said."
+      },
+      {
+        "claim": "The BJP will protest against the government repealing anti-cow slaughter law, the anti-conversion law and adopting Karnataka Regulation of Use of Government Premises and Public Property Bill",
+        "quote": "Mr. Kumpala addressed a protest organised by the Mangaluru City South unit of the BJP near the Mini Vidhana Soudha in the city to condemn the government repealing anti-cow slaughter law, the anti-conversion law and adopting Karnataka Regulation of Use of Government Premises and Public Property Bill."
+      },
+      {
+        "claim": "The Congress, which came to power on the back of its 'guarantee' schemes, is now pursuing an 'anti-Hindu agenda' by invoking the Goonda Act, issuing externment orders, and filing cases against Hindu youth",
+        "quote": "He said that the previous BJP government had taken sincere steps to protect cows and prevent untoward incidents by adopting the anti-conversion and anti-cow slaughter laws. The Congress, which came to power on the back of its 'guarantee' schemes, is now pursuing an \"anti-Hindu agenda\" by invoking the Goonda Act, issuing externment orders, and filing cases against Hindu youth, he alleged."
+      },
+      {
+        "claim": "The BJP leader warned that if these laws are not withdrawn, the party will intensify its agitation by extending it to village level",
+        "quote": "The BJP leader warned that if these laws are not withdrawn, the party will intensify its agitation by extending it to village level."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Accusing the Congress-led State government of pursuing an \"anti-Hindu agenda\", p”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

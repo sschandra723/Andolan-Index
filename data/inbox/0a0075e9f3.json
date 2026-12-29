@@ -10,5 +10,99 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2551,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Railway employees across India will observe a nationwide protest week from January 4-8, 2027, demanding restoration of the Old Pension Scheme, additional posts for new railway assets, and an end to outsourcing, following the National Federation of Indian Railwaymen's call.",
+    "facts": [
+      {
+        "claim": "Railway employees across the country will observe ‘All India Protest Week’ from January 4 to 8, 2027",
+        "quote": "Railway employees across the country will observe ‘All India Protest Week’ from January 4 to 8, 2027"
+      },
+      {
+        "claim": "demanding restoration of the Old Pension Scheme (OPS), creation of additional posts to maintain newly developed railway assets and operate new services",
+        "quote": "demanding restoration of the Old Pension Scheme (OPS), creation of additional posts to maintain newly developed railway assets and operate new services"
+      },
+      {
+        "claim": "and an end to outsourcing",
+        "quote": "and an end to outsourcing"
+      },
+      {
+        "claim": "Criticising the Centre’s “callous attitude” towards long-pending grievances of the workforce",
+        "quote": "Criticising the Centre’s “callous attitude” towards long-pending grievances of the workforce"
+      },
+      {
+        "claim": "the federation has also demanded the withdrawal of the ban on creating new posts, filling of existing vacancies and an end to the surrender of posts without consultation with recognised railway unions",
+        "quote": "the federation has also demanded the withdrawal of the ban on creating new posts, filling of existing vacancies and an end to the surrender of posts without consultation with recognised railway unions"
+      },
+      {
+        "claim": "It has flagged delays in conducting departmental examinations, filling promotion quota vacancies and implementing cadre restructuring recommendations that have been pending since November 2023",
+        "quote": "It has flagged delays in conducting departmental examinations, filling promotion quota vacancies and implementing cadre restructuring recommendations that have been pending since November 2023"
+      },
+      {
+        "claim": "NFIR general secretary M. Raghavaiah, in a press release, said the decision to observe the protest week was taken at the federation’s working committee meeting held in Bilaspur in August 2.026",
+        "quote": "NFIR general secretary M. Raghavaiah, in a press release, said the decision to observe the protest week was taken at the federation’s working committee meeting held in Bilaspur in August 2026"
+      },
+      {
+        "claim": "The federation argued that the responsibilities of railway employees were comparable to those of defence personnel safeguarding the country’s borders",
+        "quote": "The federation argued that the responsibilities of railway employees were comparable to those of defence personnel safeguarding the country’s borders"
+      },
+      {
+        "claim": "justifying its demand for restoration of OPS",
+        "quote": "justifying its demand for restoration of OPS"
+      },
+      {
+        "claim": "It pointed out that two successive Railway Ministers had recommended restoring the scheme",
+        "quote": "It pointed out that two successive Railway Ministers had recommended restoring the scheme"
+      },
+      {
+        "claim": "The federation expressed concern over staff shortages, particularly in maintenance and operational departments",
+        "quote": "The federation expressed concern over staff shortages, particularly in maintenance and operational departments"
+      },
+      {
+        "claim": "and demanded implementation of prescribed manpower norms across railway departments",
+        "quote": "and demanded implementation of prescribed manpower norms across railway departments"
+      },
+      {
+        "claim": "It also highlighted delays in recruitment through Railway Recruitment Boards and Railway Recruitment Cells, which were affecting promotions and career advancement opportunities for existing employees",
+        "quote": "It also highlighted delays in recruitment through Railway Recruitment Boards and Railway Recruitment Cells, which were affecting promotions and career advancement opportunities for existing employees"
+      },
+      {
+        "claim": "Other demands include payment of risk and hardship allowances, revision of kilometrage allowance for running staff and income tax exemption on its travel allowance component",
+        "quote": "Other demands include payment of risk and hardship allowances, revision of kilometrage allowance for running staff and income tax exemption on its travel allowance component"
+      },
+      {
+        "claim": "NFIR also raised concerns over delayed inter-railway transfers, unresolved family pension claims, recoveries from retiring employees and inadequate promotion opportunities for persons with disabilities",
+        "quote": "NFIR also raised concerns over delayed inter-railway transfers, unresolved family pension claims, recoveries from retiring employees and inadequate promotion opportunities for persons with disabilities"
+      },
+      {
+        "claim": "The federation has directed its affiliated unions to organise protest meetings across railway establishments and encourage employees to wear protest badges and armbands during the week next month",
+        "quote": "The federation has directed its affiliated unions to organise protest meetings across railway establishments and encourage employees to wear protest badges and armbands during the week next month"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "16/16",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
 }

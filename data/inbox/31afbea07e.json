@@ -13,5 +13,115 @@
     "Akhil Gogoi",
     "Raijor Dal"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3160,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "assam-land-revenue-protests-2026",
+    "new_movement": null,
+    "summary": "Akhil Gogoi, Sivasagar MLA and Raijor Dal president, demands Assam Chief Minister Himanta Biswa Sarma announce a second flood compensation list by December 29, warning of public agitation if not met.",
+    "facts": [
+      {
+        "claim": "Akhil Gogoi, Sivasagar MLA and Raijor Dal president, gave Assam Chief Minister Himanta Biswa Sarma until December 29 to announce a second list of beneficiaries for flood rehabilitation compensation",
+        "quote": "Doomdooma: Raijor Dal president and Sivasagar MLA Akhil Gogoi on Saturday gave Assam Chief Minister Himanta Biswa Sarma until December 29 to announce a second list of beneficiaries for flood rehabilitation compensation."
+      },
+      {
+        "claim": "Gogoi warned that his party would launch a public agitation from December 30 if the government failed to meet the demand",
+        "quote": "He warned that his party would launch a public agitation from December 30 if the government failed to meet the demand."
+      },
+      {
+        "claim": "Gogoi referred to a written assurance given by the Chief Minister on October 14 and alleged that the government had failed to fulfil its commitment to compensate the remaining families affected by the July 19 floods in Upper Assam",
+        "quote": "Gogoi referred to a written assurance given by the Chief Minister on October  14 and alleged that the government had failed to fulfil its commitment to compensate the remaining families affected by the July 19 floods in Upper Assam."
+      },
+      {
+        "claim": "After the first list of 57,000, a second list will also be prepared for rehabilitation grant on the basis of claim and objection from deprived families",
+        "quote": "After the first list of 57,000, a second list will also be prepared for rehabilitation grant on the basis of claim and objection from deprived families"
+      },
+      {
+        "claim": "1,30,404 families across Sivasagar, Charaideo, Jorhat and Golaghat districts had received immediate flood relief of Rs 15,000 and Rs 5,000",
+        "quote": "Addressing a press conference at Kaziranga, Gogoi said 1,30,404 families across Sivasagar, Charaideo, Jorhat and Golaghat districts had received immediate flood relief of Rs 15,000 and Rs 5,000."
+      },
+      {
+        "claim": "Of these, only 55,426 families were included in the compensation exercise announced on December 23",
+        "quote": "Of these, only 55,426 families were included in the compensation exercise announced on December 23, he said."
+      },
+      {
+        "claim": "74,465 families had been left out of the compensation list and demanded that the government announce assistance for all remaining affected households by December 29",
+        "quote": "Gogoi claimed that 74,465 families had been left out of the compensation list and demanded that the government announce assistance for all remaining affected households by December 29."
+      },
+      {
+        "claim": "The Chief Minister must announce by Tuesday, December 29, that all the remaining affected families will receive compensation. Otherwise, we will launch a massive public movement from Wednesday",
+        "quote": "The Chief Minister must announce by Tuesday, December 29, that all the remaining affected families will receive compensation. Otherwise, we will launch a massive public movement from Wednesday"
+      },
+      {
+        "claim": "Sivasagar had 93,708 families eligible for immediate flood assistance, but only 44,582 had received compensation",
+        "quote": "According to the district-wise figures he presented, Sivasagar had 93,708 families eligible for immediate flood assistance, but only 44,582 had received compensation."
+      },
+      {
+        "claim": "In Charaideo, 7,846 of the 24,667 relief beneficiaries received compensation",
+        "quote": "In Charaideo, 7,846 of the 24,667 relief beneficiaries received compensation."
+      },
+      {
+        "claim": "The corresponding figures were 437 out of 9,420 in Jorhat and 218 out of 2,609 in Golaghat",
+        "quote": "The corresponding figures were 437 out of 9,420 in Jorhat and 218 out of 2,609 in Golaghat."
+      },
+      {
+        "claim": "Gogoi said the government had transferred compensation amounts to 55,426 beneficiaries, but only 53,083 had received the money",
+        "quote": "Gogoi said the government had transferred compensation amounts to 55,426 beneficiaries, but only 53,083 had received the money."
+      },
+      {
+        "claim": "He also alleged irregularities in the preparation of the beneficiary list and called for an independent, high-level inquiry into the survey process",
+        "quote": "He also alleged irregularities in the preparation of the beneficiary list and called for an independent, high-level inquiry into the survey process."
+      },
+      {
+        "claim": "He accused some teachers, BJP ward members, panchayat presidents and village headmen of manipulating the survey and excluding eligible flood-affected households",
+        "quote": "He accused some teachers, BJP ward members, panchayat presidents and village headmen of manipulating the survey and excluding eligible flood-affected households."
+      },
+      {
+        "claim": "He demanded action against those found responsible and a fresh survey to identify families left out of the list",
+        "quote": "He demanded action against those found responsible and a fresh survey to identify families left out of the list."
+      },
+      {
+        "claim": "Gogoi said the government’s December 23 compensation announcement came after sustained public demonstrations, including his 14-day hunger strike outside the Assam Legislative Assembly",
+        "quote": "Referring to the protests following the July 19 floods, Gogoi said the government’s December 23 compensation announcement came after sustained public demonstrations, including his 14-day hunger strike outside the Assam Legislative Assembly."
+      },
+      {
+        "claim": "He said he withdrew the strike on October 15 after ministers Keshab Mahanta and Pijush Hazarika met him and conveyed the Chief Minister’s written assurances",
+        "quote": "He said he withdrew the strike on October 15 after ministers Keshab Mahanta and Pijush Hazarika met him and conveyed the Chief Minister’s written assurances."
+      },
+      {
+        "claim": "Gogoi also blamed illegal coal mining in the hills of Nagaland, inadequate embankments along the Dikhow river and illegal stone mining in and along the riverbed for worsening the floods",
+        "quote": "Gogoi also blamed illegal coal mining in the hills of Nagaland, inadequate embankments along the Dikhow river and illegal stone mining in and along the riverbed for worsening the floods."
+      },
+      {
+        "claim": "He alleged that political representatives, including ministers and legislators, were involved in illegal coal and stone mining syndicates",
+        "quote": "He alleged that political representatives, including ministers and legislators, were involved in illegal coal and stone mining syndicates."
+      },
+      {
+        "claim": "He demanded an immediate halt to these activities",
+        "quote": "He demanded an immediate halt to these activities."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "20/20",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
 }

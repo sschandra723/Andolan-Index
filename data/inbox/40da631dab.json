@@ -10,5 +10,67 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1356,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Confederation of University Employees Organisations, Kerala, plans a state-wide protest on December 29 against B. Ashok's remarks about CET, demanding his removal, withdrawal of remarks, an apology, and revocation of the suspension of three Maharaja's College teachers.",
+    "facts": [
+      {
+        "claim": "The Confederation of University Employees Organisations, Kerala, has called for a State-wide protest at all universities on Tuesday (December 29) against the remarks of B. Ashok, Principal Secretary, Higher Education department, on the College of Engineering, Trivandrum (CET).",
+        "quote": "The Confederation of University Employees Organisations, Kerala, has called for a State-wide protest at all universities on Tuesday (December 29) against the remarks of B. Ashok, Principal Secretary, Higher Education department, on the College of Engineering, Trivandrum (CET)."
+      },
+      {
+        "claim": "It has also asked him to withdraw his remarks against CET and issue a public apology to the academic community.",
+        "quote": "It has also asked him to withdraw his remarks against CET and issue a public apology to the academic community."
+      },
+      {
+        "claim": "The organisation has also demanded the immediate revocation of the “politically motivated suspension of the three Maharaja’s College teachers.”",
+        "quote": "The organisation has also demanded the immediate revocation of the “politically motivated suspension of the three Maharaja’s College teachers.”"
+      },
+      {
+        "claim": "The Confederation has termed Mr. Ashok’s remarks irresponsible and derogatory.",
+        "quote": "The Confederation has termed Mr. Ashok’s remarks irresponsible and derogatory."
+      },
+      {
+        "claim": "The remarks reflected an elitist mindset and a calculated attempt to discredit public institutions and advance the agenda of privatisation, it noted.",
+        "quote": "The remarks reflected an elitist mindset and a calculated attempt to discredit public institutions and advance the agenda of privatisation, it noted."
+      },
+      {
+        "claim": "CET provides merit-based, world-class technical education to students across social and economic backgrounds, the organisation said.",
+        "quote": "CET provides merit-based, world-class technical education to students across social and economic backgrounds, the organisation said."
+      },
+      {
+        "claim": "Claims about poor placements are equally baseless, with leading companies such as Google, Microsoft and Ashok Leyland recruiting its graduates.",
+        "quote": "Claims about poor placements are equally baseless, with leading companies such as Google, Microsoft and Ashok Leyland recruiting its graduates."
+      },
+      {
+        "claim": "Describing a vibrant academic institution with a democratic and creative student environment as a “gorilla battlefield” is an insult to its students, teachers and the entire academic community, it said.",
+        "quote": "Describing a vibrant academic institution with a democratic and creative student environment as a “gorilla battlefield” is an insult to its students, teachers and the entire academic community, it said."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

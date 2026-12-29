@@ -1,0 +1,74 @@
+{
+  "id": "80b9b3b94b",
+  "url": "https://www.deccanherald.com/india/gujarat/after-online-campaign-hits-one-lakh-gujarat-youths-to-protest-in-state-capital-to-end-liquor-prohibition-4271613",
+  "title": "After online campaign hits one lakh, Gujarat youths to protest in state capital to end liquor prohibition",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Deccan Herald",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5240,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A group under the banner of 'Daru Bandi Hatao Andolan' (DBHAndolan) has called for a physical protest in Gandhinagar on December 30 to repeal Gujarat's liquor prohibition law. The movement, which started after a hooch tragedy in Bhavnagar that claimed 13 lives and a police raid in Rajkot, has gained over one lakh supporters through an Instagram campaign. Organizers demand the repeal of the prohibition law and compensation of Rs1 crore for each of the 13 families affected. The protest is the first physical meet following the online campaign, with organizers claiming the movement is strictly apolitical and expects 1500-2000 participants. Police have not granted permission but estimate 1000-1500 people may attend. The movement is inspired by the Bhavnagar tragedy and Rajkot police raid, and the timing coincides with New Year celebrations when alcohol demand peaks. The Supreme Court had previously highlighted that despite being a dry state, Gujarat has witnessed at least ten mass hooch tragedies claiming over 600 lives.",
+    "facts": [
+      {
+        "claim": "The movement has gained over one lakh supporters through an Instagram campaign",
+        "quote": "more than one lakh people started following my page that means people are against the law - Dhruv Goswami"
+      },
+      {
+        "claim": "The movement demands repeal of the prohibition law and Rs1 crore compensation for each of the 13 families affected",
+        "quote": "We have two major demands- repeal the prohibition law and pay Rs1 crore each in compensation to the families of 13 people who died after consuming spurious liquor in Bhavnagar - Dhruv Goswami"
+      },
+      {
+        "claim": "The protest is scheduled for December 30 in Gandhinagar",
+        "quote": "An Instagram handle named 'Daru Bandi Hatao Andolan' or 'DBHAndolan' has given a call to gather at Satyagraha Chhavani in Gandhinagar on December 30"
+      },
+      {
+        "claim": "The movement started after a hooch tragedy in Bhavnagar that claimed 13 lives and a police raid in Rajkot",
+        "quote": "The protest will also be the first test of the group’s appeal, which gained traction following a hooch tragedy in Bhavnagar that claimed 13 lives and a police raid in Rajkot"
+      },
+      {
+        "claim": "The Supreme Court had previously highlighted that Gujarat has witnessed at least ten mass hooch tragedies claiming over 600 lives",
+        "quote": "Earlier in September this year, a Supreme Court judgement had highlighted that despite being a dry state, Gujarat witnessed at least ten mass hooch tragedies which claimed over 600 lives"
+      },
+      {
+        "claim": "The BJP government has relaxed the law by allowing liquor in bars and restaurants in GIFT City",
+        "quote": "This year, the Bhupendra Patel-led BJP government further relaxed the law by allowing liquor to be served in bars and restaurants in Gujarat International Finance Tec-City (GIFT City)"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 1031 characters; it should be 20 to 400",
+        "quote not in article: “more than one lakh people started following my page that means people are agains”",
+        "quote not in article: “We have two major demands- repeal the prohibition law and pay Rs1 crore each in ”",
+        "quote not in article: “An Instagram handle named 'Daru Bandi Hatao Andolan' or 'DBHAndolan' has given a”",
+        "name “The Supreme Court” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; court order reported."
+  }
+}

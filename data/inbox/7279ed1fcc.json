@@ -1,0 +1,64 @@
+{
+  "id": "7279ed1fcc",
+  "url": "https://www.thehindu.com/news/cities/Delhi/left-parties-student-groups-protest-alleged-us-attack-on-cuba-at-delhis-teen-murti-several-detained/article71868297.ece",
+  "title": "M.A. Baby, Left leaders protest U.S. military strike on Cuba in Delhi; several detained",
+  "outlet": "The Hindu",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3882,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Left parties and student groups protested in Delhi against U.S. military strike on Cuba, with 18 detained by police.",
+    "facts": [
+      {
+        "claim": "Several members of Left parties staged a protest in Delhi to condemn the U.S. military attack on Cuba",
+        "quote": "Several members of Left parties on Tuesday (December 29, 2026) staged a protest in Delhi to condemn the U.S. military attack on Cuba and express solidarity with its people."
+      },
+      {
+        "claim": "At least 18 protesters were detained by Delhi Police",
+        "quote": "At least 18 protesters were detained by the Delhi Police and taken away on buses."
+      },
+      {
+        "claim": "Protesters included CPI, CPI(M), and CPI(ML) members",
+        "quote": "The demonstration at the Teen Murti roundabout was attended by members of the Communist Party of India (CPI), the Communist Party of India (Marxist) [CPI(M)] and the Communist Party of India (Marxist-Leninist) [CPI(ML)]."
+      },
+      {
+        "claim": "M.A. Baby called for stronger condemnation of U.S. action and support for Cuba",
+        "quote": "CPI(M) general secretary M.A. Baby called on the Indian government to condemn the U.S. action in stronger terms and extend unequivocal support to Cuba."
+      },
+      {
+        "claim": "Student and youth organisations joined the demonstration",
+        "quote": "Student and youth organisations, including the Krantikari Yuva Sangathan (KYS), Disha Students’ Organisation, Revolutionary Workers’ Party of India (RWPI) and Naujawan Bharat Sabha, also joined the demonstration."
+      }
+    ],
+    "signals": {
+      "detentions": true,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 25,
+    "importance_reason": "A movement not tracked yet; detentions reported."
+  }
+}

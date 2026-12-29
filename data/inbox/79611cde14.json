@@ -1,0 +1,60 @@
+{
+  "id": "79611cde14",
+  "url": "https://newsable.asianetnews.com/india/pottalurani-residents-protest-over-fish-processing-units-stench-articleshow-6dim6zu",
+  "title": "Pottalurani residents protest over fish processing units' stench",
+  "outlet": "Asianet Newsable",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3203,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Residents of Pottalurani village in Tamil Nadu's Thoothukudi district have protested for 959 days against three fish waste processing units, citing health and environmental impacts that disrupt agriculture and daily life.",
+    "facts": [
+      {
+        "claim": "protested for 959 days",
+        "quote": "Residents of Pottalurani village in Tamil Nadu's Thoothukudi district have been staging a continuous protest for 956 days, demanding the closure of three fish waste processing units operating in the vicinity"
+      },
+      {
+        "claim": "1,500 to 2,000 households affected",
+        "quote": "around 1,500 to 2,000 households were affected"
+      },
+      {
+        "claim": "alleged health and environmental impacts",
+        "quote": "the foul smell emanating from the facilities causes breathing difficulties and environmental pollution"
+      },
+      {
+        "claim": "villagers dependent on agriculture",
+        "quote": "The resident said that around 1,500 to 2,000 households were affected and that even agricultural activities had been disrupted due to the unbearable stench"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "4550add2e7",
+  "url": "https://www.cnbctv18.com/world/bangladesh-summons-indian-high-commissioner-protests-sheikh-hasinas-appearance-near-benapole-petrapole-border-20062298.htm",
+  "title": "Bangladesh summons Indian High Commissioner, protests Sheikh Hasina’s appearance near Benapole-Petrapole border",
+  "outlet": "CNBCTV18",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3059,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bangladesh formally summoned India's High Commissioner to protest alleged use of Indian government resources to facilitate former PM Sheikh Hasina's border appearance near Benapole-Petrapole.",
+    "facts": [
+      {
+        "claim": "Bangladesh formally summoned Indian High Commissioner to Bangladesh Dinesh Trivedi",
+        "quote": "Bangladesh’s Ministry of Foreign Affairs on Tuesday summoned Indian High Commissioner to Bangladesh Dinesh Trivedi to lodge a strong diplomatic protest over the alleged use of Indian government resources to facilitate former prime minister Sheikh Hasina’s controversial appearance near the Benapole-Petrapole border."
+      },
+      {
+        "claim": "Bangladesh rejected 'Breakfast Meeting' account",
+        "quote": "Responding to reports in sections of the Indian media that described the meeting as a breakfast engagement, Kobir categorically rejected that characterisation and confirmed that the Indian High Commissioner had been formally summoned."
+      },
+      {
+        "claim": "The protest followed a high-level national unity meeting led by Prime Minister Tarique Rahman",
+        "quote": "The diplomatic move came amid controversy surrounding Hasina’s appearance near the Benapole-Petrapole border and allegations concerning the use of Indian government resources to facilitate it."
+      },
+      {
+        "claim": "State Minister for Foreign Affairs Humaiun Kobir conveyed the protest to Trivedi",
+        "quote": "State Minister for Foreign Affairs Humaiun Kobir conveyed the protest to Trivedi after summoning him to the state guesthouse Padma."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Bangladesh's diplomatic protest over alleged facilitation of former PM Sheikh Hasina's border appearance using Indian resources follows a national unity meeting chaired by Prime Minister Tarique Rahman.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

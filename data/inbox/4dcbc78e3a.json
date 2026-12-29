@@ -1,0 +1,54 @@
+{
+  "id": "4dcbc78e3a",
+  "url": "https://www.hindustantimes.com/cities/delhi-news/sainik-farm-residents-protest-against-land-survey-by-delhi-development-authority-101798538948119.html",
+  "title": "Sainik Farm residents protest against land survey by Delhi development authority",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-29",
+  "collected": "2026-12-29",
+  "expires": "2027-01-28",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2814,
+    "fetch_note": null,
+    "drafted": "2026-12-29",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents in Delhi's Sainik Farm area protested against a land survey by the Delhi Development Authority (DDA) alleging forced acquisition of private land without compensation, with the DDA stating it was taking over vacant acquired land not covered by litigation.",
+    "facts": [
+      {
+        "claim": "Sainik Farm residents protested against a land survey by the Delhi Development Authority",
+        "quote": "Scores of residents in the Sainik Farm area protested on Tuesday against a land survey exercise conducted by the Delhi Development Authority , alleging that the authority and the Delhi government's revenue department are trying to acquire private land in the area."
+      },
+      {
+        "claim": "Residents claim they have lived in the area for 30 years and the matter was settled in court in 2010",
+        "quote": "There are senior citizens here; we have been living here for the past 30 years. The matter was settled in 2 as the 13 villages, they are just targeting our village; this is our entire savings,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Residents in Delhi's Sainik Farm area have been protesting against land acquisition by the Delhi Development Authority since 2010, with the DDA claiming it is taking over vacant acquired land not covered by litigation.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "1/2",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “There are senior citizens here; we have been living here for the past 30 years. ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

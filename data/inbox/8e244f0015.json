@@ -10,5 +10,67 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1103,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Tamil Nadu revenue officials protested in Thoothukudi demanding 17-point demands including immediate release of promotion lists, enhanced pay, and increased compassionate appointment reservations.",
+    "facts": [
+      {
+        "claim": "Tamil Nadu Revenue Official’s Association staged a protest in Thoothukudi on Tuesday pressing for a 17-point charter of demands",
+        "quote": "Tamil Nadu Revenue Official’s Association staged a protest in Thoothukudi on Tuesday pressing for a 17-point charter of demands."
+      },
+      {
+        "claim": "Revenue administration activities were affected across the district due to the protest",
+        "quote": "Revenue administration activities were affected across the district due to the protest."
+      },
+      {
+        "claim": "The key demands include the immediate release of the promotion list for district revenue officers and deputy collectors for 2026-2027 without further delay",
+        "quote": "The key demands include the immediate release of the promotion list for district revenue officers and deputy collectors for 2026-2027 without further delay."
+      },
+      {
+        "claim": "They also called for enhanced pay and special pay for officials at all levels, taking into account their workload and the nature of their duties",
+        "quote": "They also called for enhanced pay and special pay for officials at all levels, taking into account their workload and the nature of their duties"
+      },
+      {
+        "claim": "Increasing the reservation limit for compassionate appointments to 25% and creating one deputy tahsildar post in every taluk to handle certificate related works",
+        "quote": "increasing the reservation limit for compassionate appointments to 25% and creating one deputy tahsildar post in every taluk to handle certificate related works"
+      },
+      {
+        "claim": "In response to the association’s call, more than 400 revenue officials, including tahsildars participated in the protest across the district",
+        "quote": "In response to the association’s call, more than 400 revenue officials, including tahsildars participated in the protest across the district."
+      },
+      {
+        "claim": "A large number of revenue officials participated in the protest held at the Collectorate",
+        "quote": "A large number of revenue officials participated in the protest held at the Collectorate."
+      },
+      {
+        "claim": "The protest affected the functioning of revenue offices, including Collectorate, Revenue Divisional Offices and taluk offices across the district",
+        "quote": "The protest affected the functioning of revenue offices, including Collectorate, Revenue Divisional Offices and taluk offices across the district."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Tamil Nadu revenue officials demanded 17-point charter including immediate release of promotion lists, enhanced pay, and increased compassionate appointment reservations.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
 }

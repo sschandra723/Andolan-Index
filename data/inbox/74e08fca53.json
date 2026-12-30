@@ -1,0 +1,56 @@
+{
+  "id": "74e08fca53",
+  "url": "https://www.thehindu.com/news/cities/puducherry/left-parties-stage-protest-against-us-strike-on-cuba/article71871637.ece",
+  "title": "Left parties stage protest against U.S. strike on Cuba",
+  "outlet": "The Hindu",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 632,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Left parties in India staged a protest near Swadheshi Mill complex on December 30, 2026, condemning the US military strike on Cuba.",
+    "facts": [
+      {
+        "claim": "Workers belonging to the Communist Party of India, Communist Party of India (Marxist) and Communist Party of India (Marxist-Leninist) held a demonstration near the Swadheshi Mill complex on December 30, 2026",
+        "quote": "Workers belonging to the Communist Party of India, Communist Party of India ( Marxist) and Communist Party of India (Marxist-Leninist) on Wednesday (December 30, 2026) held a demonstration near the Swadheshi Mill complex to condemn the military attack launched by the United States on Cuba."
+      },
+      {
+        "claim": "The protest condemned the US military strike on Cuba",
+        "quote": "to condemn the military attack launched by the United States on Cuba"
+      },
+      {
+        "claim": "The protest raised slogans against US President Donald Trump and imperialism",
+        "quote": "Holding placards condemning the US for violating the sovereignty of Cuba, the workers raised slogans against US President Donald Trump and imperialism."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

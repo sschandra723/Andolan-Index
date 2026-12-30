@@ -1,0 +1,52 @@
+{
+  "id": "751a4f1289",
+  "url": "https://www.sentinelassam.com/cities/guwahati-city/cpi-m-leads-protest-in-assam-against-us-strike-on-cuba-calls-for-indian-governments-intervention",
+  "title": "CPI-M Leads Protest in Assam Against US Strike on Cuba, Calls for Indian Government's Intervention",
+  "outlet": "The Sentinel",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "The Sentinel",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2645,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "assam-land-revenue-protests-2026",
+    "new_movement": null,
+    "summary": "CPI(M) Assam staged a protest in Guwahati against US military strikes on Cuba, demanding India condemn the action and support Cuban sovereignty.",
+    "facts": [
+      {
+        "claim": "CPI(M) Assam staged a protest in Guwahati against US military strikes on Cuba",
+        "quote": "The Assam State Committee of the Communist Party of India (Marxist) staged a protest at Guwahati Club on Tuesday against the US military strike on Cuba, demanding that the Indian government condemn the action and use diplomatic channels to exert pressure on Washington."
+      },
+      {
+        "claim": "demanding that the Indian government condemn the action and support Cuban sovereignty",
+        "quote": "demanding that the Indian government condemn the action and use diplomatic channels to exert pressure on Washington."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "CPI(M) Assam called for protests across Assam and other parts of India to support Cuba's sovereignty against US military actions.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

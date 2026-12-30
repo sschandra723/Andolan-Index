@@ -10,5 +10,69 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3334,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "uppsc-pcs-2026-protest",
+    "new_movement": null,
+    "summary": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+    "facts": [
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "Aspirants of Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination on Tuesday (December 29, 2026) protested and clashed with police when they attempted to reach the Uttar Pradesh Education Service Selection Commission (UPESSC) office in Prayagraj."
+      },
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "The aspirants are demanding re-examination citing the question paper was generated using AI and was of very poor standard."
+      },
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "Candidates claim question papers were generated using AI (Artificial Intelligence), that the papers were excessively long, the examination pattern was altered, and that some questions were outside the syllabus."
+      },
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "Pankaj Pandey, convener of the Sanyukt Pratiyogi Chhatra Hunkar Manch, an organisation based in Prayagraj representing candidates, said, “we are demanding re-examination. When we moved from protest site to the Education Commission office, police used force to target students and detained several of us. We are emphasising that the question paper was prepared through AI and lacked in standard. But, the commission and the government are not listening to us. Prime years of serious aspirants are being wasted due to negligence of the recruitment body”."
+      },
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "Another aspirant Dharmendra Pathak said, “the options in question paper were larger than the question itself. Any independent investigation will confirm the allegation that it was prepared fully by AI. Such wrongdoing by the commission has ruined us. We demand re-examination and proper monitoring by experts”."
+      },
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "In view of the protest, Opposition parties demanded a detailed investigation and an audit of the UPESSC functioning and standard of question paper."
+      },
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "‘If candidates are on street accusing the commission of preparing the question paper through AI, it is a serious matter, which needs a detailed investigation by independent experts. We have no trust in the State government; the recruitment commission is ruining life of lakhs of aspirants,’ said senior Congress leader Anil Yadav."
+      },
+      {
+        "claim": "Aspirants protest in Prayagraj over TGT-PGT exam paper quality, claiming AI-generated questions and poor standards, demanding re-examination and independent investigation.",
+        "quote": "Amid allegations, UPESSC Chairman Prashant Kumar said the question papers were neither prepared using AI nor sourced from any question bank."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “‘If candidates are on street accusing the commission of preparing the question p”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

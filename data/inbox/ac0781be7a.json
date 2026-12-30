@@ -10,5 +10,55 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1667,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Malpe Meenugarara Sangha and Save Port Struggle Committee condemned interruptions to G. Shankar's speech at a protest meeting in Malpe on December 26, where some people created confusion and prevented him from speaking. They warned of an indefinite agitation if the government does not build a breakwater to protect Malpe's natural harbour.",
+    "facts": [
+      {
+        "claim": "The Malpe Meenugarara Sangha and Save Port Struggle Committee condemned interruptions to G. Shankar's speech at a protest meeting in Malpe on December 26",
+        "quote": "The Malpe Meenugarara Sangha and the Save Port Struggle Committee on Tuesday expressed regret over an incident in which some people created confusion and interrupted the speech of Mogaveera leader G. Shankar during a protest meeting held in Malpe on December 26."
+      },
+      {
+        "claim": "Some people created confusion and prevented G. Shankar from speaking",
+        "quote": "It was regrettable that Mr. Shankar, a prominent leader of the fishermen’s community who had been guiding the struggle, was not allowed to speak at the meeting as some people created confusion."
+      },
+      {
+        "claim": "The fishermen have a legitimate demand for the construction of a breakwater covering the three islands to protect Malpe’s natural harbour",
+        "quote": "The fishermen have a legitimate demand for the construction of a breakwater covering the three islands to protect Malpe’s natural harbour."
+      },
+      {
+        "claim": "The government should seriously consider this demand and fulfil it",
+        "quote": "The government should seriously consider this demand and fulfil it."
+      },
+      {
+        "claim": "The fishermen warned that they would resort to an indefinite agitation",
+        "quote": "Otherwise, the fishermen warned that they would resort to an indefinite agitation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The Malpe fishermen are protesting against tourism development initiatives on three islands that protect Malpe’s natural harbour, demanding a breakwater to safeguard their harbour.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

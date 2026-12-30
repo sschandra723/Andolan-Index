@@ -1,0 +1,69 @@
+{
+  "id": "0e277be229",
+  "url": "https://www.greaterkashmir.com/national/om-birla-pulls-up-rahul-gandhi-for-making-unsubstantiated-allegations-in-lok-sabha-12961886",
+  "title": "Om Birla pulls up Rahul Gandhi for making unsubstantiated allegations in Lok Sabha",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "tribal rights"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5029,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Lok Sabha Speaker Om Birla reprimanded Congress leader Rahul Gandhi for making unsubstantiated allegations against fellow members without prior notice and in violation of House rules. The Speaker emphasized the need for members to follow established parliamentary procedures and decorum. Parliamentary Affairs Minister Kiren Rijiju assured compliance with the Speaker's decisions and urged senior Congress leaders to educate Gandhi on parliamentary rules. Congress members protested and staged a walkout led by deputy leader Gaurav Gogoi, chanting slogans such as 'Adani ki dalali band karo'. Gandhi had accused the government of undermining tribal rights, claiming the BJP-RSS used 'Vanvasi' instead of 'Adivasi' and handed over 1.5 lakh acres of tribal land to Adani, which triggered strong protests from the ruling alliance.",
+    "facts": [
+      {
+        "claim": "Lok Sabha Speaker Om Birla took exception to Rahul Gandhi making unsubstantiated allegations against fellow members without prior notice and in violation of House rules",
+        "quote": "Lok Sabha Speaker Om Birla on Tuesday took exception to Congress leader Rahul Gandhi making unsubstantiated allegations against fellow members without giving prior notice and in violation of House rules and asked all members to follow established procedures."
+      },
+      {
+        "claim": "The Speaker emphasized that Article 105 of the Constitution guarantees freedom of speech but the privilege is subject to well-established rules and procedures",
+        "quote": "Making a suo motu statement in the House, Birla said Article 105 of the Constitution guarantees freedom of speech to members in Parliament, but the privilege is subject to the well-established rules and procedures governing the functioning of the House."
+      },
+      {
+        "claim": "Parliamentary Affairs Minister Kiren Rijiju assured the Speaker that NDA members would abide by his decisions and urged senior Congress leaders to explain parliamentary rules to Gandhi",
+        "quote": "Parliamentary Affairs Minister Kiren Rijiju assured him that NDA members would abide by his decisions and urged senior Congress leaders to explain parliamentary rules to Gandhi."
+      },
+      {
+        "claim": "Congress members protested against the Speaker’s remarks and staged a walkout led by deputy leader Gaurav Gogoi",
+        "quote": "Congress members protested against the Speaker’s remarks and later staged a walkout led by deputy leader Gaurav Gogoi and others, raising slogans such as ‘Adani ki dalali band karo’."
+      },
+      {
+        "claim": "Rahul Gandhi accused the government of undermining tribal rights, claiming the BJP-RSS used 'Vanvasi' instead of 'Adivasi' and handed over 1.5 lakh acres of tribal land to Adani",
+        "quote": "Gandhi had said the tribal unrest in Chhattisgarh was 'just the beginning' and accused Prime Minister Narendra Modi, Union Home Minister Amit Shah and industrialist Gautam Adani of targeting tribal rights. He also alleged that the BJP-RSS used the term 'Vanvasi' instead of 'Adivasi' to undermine the rights of tribal communities. Gandhi further claimed that the government had handed over '1.5 lakh acres of tribal land', an area 15 times the size of Delhi, to Adani."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 827 characters; it should be 20 to 400",
+        "quote not in article: “Gandhi had said the tribal unrest in Chhattisgarh was 'just the beginning' and a”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

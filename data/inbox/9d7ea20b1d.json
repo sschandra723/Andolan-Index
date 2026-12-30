@@ -10,5 +10,105 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3313,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "The Cockroach Janta Party urged villagers in Maharashtra's Dharashiv district to protest over water shortages, education, and rural infrastructure amid drought, demanding a dam construction at the Terna and Savala rivers' confluence.",
+    "facts": [
+      {
+        "claim": "Dharashiv , The Cockroach Janta Party has accused the state government of being insensitive to the plight of drought-hit farmers",
+        "quote": "Dharashiv , The Cockroach Janta Party has accused the state government of being insensitive to the plight of drought-hit farmers"
+      },
+      {
+        "claim": "Amid drought, Dipke and CJP office-bearers interacted with villagers in Takli and Karajkheda in Dharashiv district under the 'Kya Bolti Public?' campaign on Monday night",
+        "quote": "Amid drought, Dipke and CJP office-bearers interacted with villagers in Takli and Karajkheda in D: Dharashiv district under the 'Kya Bolti Public?' campaign on Monday night"
+      },
+      {
+        "claim": "Discussions focused on drought, water scarcity, farmer suicides, crop insurance, education and basic rural infrastructure",
+        "quote": "Discussions focused on drought, water scarcity, farmer suicides, crop insurance, education and basic rural infrastructure"
+      },
+      {
+        "claim": "The state government has declared drought in 316 out of 358 talukas and launched mitigation measures",
+        "quote": "The state government has declared drought in 316 out of 358 talukas and launched mitigation measures"
+      },
+      {
+        "claim": "The government has announced a special relief package of ₹57,557 crore for farmers in drought-affected areas, with cultivators set to receive financial assistance of ₹2,000 per month from January to May",
+        "quote": "The government has announced a special relief package of ₹57,557 crore for farmers in drought-affected areas, with cultivators set to receive financial assistance of ₹2,000 per month from January to May"
+      },
+      {
+        "claim": "During the interaction, Dipke appealed to residents of seven to eight villages to unite and launch a movement demanding the construction of a dam at the confluence of the Terna and Savala rivers",
+        "quote": "During the interaction, Dipke appealed to residents of seven to eight villages to unite and launch a movement demanding the construction of a dam at the confluence of the Terna and Savala rivers"
+      },
+      {
+        "claim": "He also asked people to unite and collectively fight for solutions to issues concerning farmers, water, education and basic rural infrastructure",
+        "quote": "He also asked people to unite and collectively fight for solutions to issues concerning farmers, water, education and basic rural infrastructure"
+      },
+      {
+        "claim": "He said the proposed dam, estimated to cost ₹1.5 crore, remains stalled due to lack of funds, urging villagers to unite and organise a march to the Dharashiv collectorate",
+        "quote": "He said the proposed dam, estimated to cost ₹1.5 crore, remains stalled due to lack of funds, urging villagers to unite and organise a march to the Dharashiv collectorate"
+      },
+      {
+        "claim": "During the interaction, schoolgirls from Karajkheda highlighted the serious issue of a missing door in the toilet at the Zilla Parishad school",
+        "quote": "During the interaction, schoolgirls from Karajkheda highlighted the serious issue of a missing door in the toilet at the Zilla Parishad school"
+      },
+      {
+        "claim": "In Karajkheda, farmers expressed dissatisfaction over seed-related issues, lack of guaranteed prices, crop insurance and alleged irregularities in weighing sugarcane",
+        "quote": "In Karajkheda, farmers expressed dissatisfaction over seed-related issues, lack of guaranteed prices, crop insurance and alleged irregularities in weighing sugarcane"
+      },
+      {
+        "claim": "CJP national organisation chief Ajinkya Shinde criticised the government's policies towards farmers",
+        "quote": "CJP national organisation chief Ajinkya Shinde criticised the government's policies towards farmers"
+      },
+      {
+        "claim": "The government asks farmers to celebrate Diwali with ₹5,000, but how can a family manage its expenses with such a small amount?",
+        "quote": "The government asks farmers to celebrate Diwali with ₹5,000, but how can a family manage its expenses with such a small amount?"
+      },
+      {
+        "claim": "The government continues to ignore demands related to crop insurance, loan waivers and incentive grants for farmers who regularly repay their loans",
+        "quote": "The government continues to ignore demands related to crop insurance, loan waivers and incentive grants for farmers who regularly repay their loans"
+      },
+      {
+        "claim": "Shinde further demanded that fodder camps be started immediately, as drought-hit farmers are being forced to sell their livestock due to the shortage of fodder",
+        "quote": "Shinde further demanded that fodder camps be started immediately, as drought-hit farmers are being forced to sell their livestock due to the shortage of fodder"
+      },
+      {
+        "claim": "CJP national executive member Mehr Pasricha said the government must give equal attention to basic issues in rural areas, just as it does to urban development",
+        "quote": "CJP national executive member Mehr Pasricha said the government must give equal attention to basic issues in rural areas, just as it does to urban development"
+      },
+      {
+        "claim": "Farmers, agricultural labourers and rural students are facing serious challenges, and students must receive quality education and essential facilities",
+        "quote": "Farmers, agricultural labourers and rural students are facing serious challenges, and students must receive quality education and essential facilities"
+      },
+      {
+        "claim": "Highlighting the legacy of social reformer Savitribai Phule, she appealed to people to unite and fight for their rights",
+        "quote": "Highlighting the legacy of social reformer Savitribai Phule, she appealed to people to unite and fight for their rights"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "16/17",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Amid drought, Dipke and CJP office-bearers interacted with villagers in Takli an”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
 }

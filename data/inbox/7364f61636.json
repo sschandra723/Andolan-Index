@@ -1,0 +1,60 @@
+{
+  "id": "7364f61636",
+  "url": "https://www.indiatoday.in/india/video/controversy-over-relocation-of-pv-narasimha-rao-statue-in-hyderabad-ytvd-3071993-2026-12-30",
+  "title": "P V Narasimha Rao statue relocated in Hyderabad sparks protests from daughter and political debate",
+  "outlet": "India Today",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "India Today",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1575,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "P V Narasimha Rao's statue relocation in Hyderabad sparked protests from his daughter, a BRS MLC, who criticized the Congress government's decision to move it to a less prominent location for a road widening project.",
+    "facts": [
+      {
+        "claim": "P V Narasimha Rao statue relocated in Hyderabad",
+        "quote": "The relocation of the statue and portrait of former Indian Prime Minister P V Narasimha Rao in Hyderabad has led to controversy."
+      },
+      {
+        "claim": "Rao's daughter, a BRS MLC, protested the move",
+        "quote": "Rao's daughter, a BRS MLC, protested the move expressing disappointment and questioning the respect shown by the current Congress government."
+      },
+      {
+        "claim": "GHMC officials defended the decision as part of a road widening project",
+        "quote": "GHMC officials defended the decision as part of a road widening project"
+      },
+      {
+        "claim": "The new location was neither dignified nor prominent for a leader of Rao's stature",
+        "quote": "critics argued the new location was neither dignified nor prominent for a leader of Rao's stature"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The relocation of P V Narasimha Rao's statue in Hyderabad has caused controversy between his daughter, a BRS MLC, and the Congress government, with the GHMC citing road widening as the reason for the move.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

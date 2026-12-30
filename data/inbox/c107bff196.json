@@ -1,0 +1,54 @@
+{
+  "id": "c107bff196",
+  "url": "https://www.deccanherald.com/india/karnataka/mysuru/karnataka-resolve-hd-kote-farmers-land-issue-in-15-days-or-face-protest-says-narayanaswamy-4272578",
+  "title": "Karnataka: Resolve HD Kote farmers' land issue in 15 days or face protest says Narayanaswamy",
+  "outlet": "Deccan Herald",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "Deccan Herald",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "farmers"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 372,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "karnataka-sugarcane-2025",
+    "new_movement": null,
+    "summary": "Karnataka's opposition leader warned that HD Kote farmers who haven't received land will protest within 15 days if the issue isn't resolved.",
+    "facts": [
+      {
+        "claim": "147 farmer families are yet to receive land",
+        "quote": "147 farmer families are yet to receive land"
+      },
+      {
+        "claim": "Leader of the Opposition in the Legislative Council Chalavadi Narayanaswamy",
+        "quote": "Leader of the Opposition in the Legislative Council Chalavadi Narayanaswamy."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka's opposition leader warned that HD Kote farmers who haven't received land will protest within 15 days if the issue isn't resolved.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

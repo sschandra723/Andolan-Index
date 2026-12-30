@@ -1,0 +1,68 @@
+{
+  "id": "2e39b83012",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-seeks-action-over-chittoor-mlas-alleged-remarks-on-woman/article71872275.ece",
+  "title": "YSRCP seeks action over Chittoor MLA’s alleged remarks on woman",
+  "outlet": "The Hindu",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1145,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "YSRCP leaders staged a dharna demanding action against Chittoor TDP MLA Gurajala Jagan Mohan Rao after an audio clip allegedly showed him urging a woman to be implicated in a false ganja case.",
+    "facts": [
+      {
+        "claim": "Chittoor TDP MLA Gurajala Jagan Mohan Rao is facing backlash after an audio clip surfaced allegedly containing objectionable remarks about a woman and urging her to be implicated in a false ganja case.",
+        "quote": "Chittoor TDP MLA Gurajala Jagan Mohan Rao is facing backlash after an audio clip surfaced allegedly containing objectionable remarks about a woman and urging her to be implicated in a false ganja case."
+      },
+      {
+        "claim": "According to the audio clip circulating on social media, the MLA allegedly urged one of his followers to prevail upon the police to register a ganja case against the woman and send her to jail.",
+        "quote": "According to the audio clip circulating on social media, the MLA allegedly urged one of his followers to prevail upon the police to register a ganja case against the woman and send her to jail."
+      },
+      {
+        "claim": "The alleged conversation has drawn strong criticism from YSR Congress Party (YSRCP) leaders, who demanded action against the legislator.",
+        "quote": "The alleged conversation has drawn strong criticism from YSR Congress Party (YSRCP) leaders, who demanded action against the legislator."
+      },
+      {
+        "claim": "Dismissing the allegations, the MLA described the audio clip as AI-generated and rejected the charges.",
+        "quote": "Dismissing the allegations, the MLA described the audio clip as AI-generated and rejected the charges."
+      },
+      {
+        "claim": "Led by Chittoor YSRCP in-charge M.C. Vijayananda Reddy, party leaders and supporters staged a dharna at Gandhi Bomma Circle, condemning the alleged remarks and demanding a thorough investigation.",
+        "quote": "Led by Chittoor YSRCP in-charge M.C. Vijayananda Reddy, party leaders and supporters staged a dharna at Gandhi Bomma Circle, condemning the alleged remarks and demanding a thorough investigation."
+      },
+      {
+        "claim": "Mr. Vijayananda Reddy demanded that Chief Minister N. Chandrababu Naidu sack the MLA, stating that such conduct by an elected representative was unacceptable. He also called for an impartial investigation into the audio clip and appropriate action based on its findings.",
+        "quote": "Mr. Vijayananda Reddy demanded that Chief Minister N. Chandrababu Naidu sack the MLA, stating that such conduct by an elected representative was unacceptable. He also called for an impartial investigation into the audio clip and appropriate action based on its findings."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

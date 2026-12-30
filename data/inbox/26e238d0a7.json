@@ -10,5 +10,83 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2202,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "assam-land-revenue-protests-2026",
+    "new_movement": null,
+    "summary": "Around 50 NEPMU workers protested outside IOC office in Guwahati demanding action on financial, social and workplace welfare issues, submitting a six-point charter of demands.",
+    "facts": [
+      {
+        "claim": "Around 50 petroleum and distribution sector workers under the North East Petroleum Mazdoor Union (NEPMU) staged a protest outside the Indian Oil Corporation (IOC) office at Noonmati in Guwahati on Tuesday, December 29",
+        "quote": "Guwahati: Around 50 petroleum and distribution sector workers under the North East Petroleum Mazdoor Union (NEPMU) staged a protest outside the Indian Oil Corporation (IOC) office at Noonmati in Guwahati on Tuesday, December 29,"
+      },
+      {
+        "claim": "Following the demonstration, the union submitted a six-point charter of demands to the company's Executive Director",
+        "quote": "Following the demonstration, the union submitted a six-point charter of demands to the company's Executive Director."
+      },
+      {
+        "claim": "The protest was organized to highlight longstanding grievances concerning workers' rights and welfare across the petroleum and distribution sectors in the Northeast",
+        "quote": "The protest was organized to highlight longstanding grievances concerning workers' rights and welfare across the petroleum and distribution sectors in the Northeast."
+      },
+      {
+        "claim": "The participating workers called for concrete measures to address issues affecting their financial conditions, social welfare and workplace facilities",
+        "quote": "The participating workers called for concrete measures to address issues affecting their financial conditions, social welfare and workplace facilities."
+      },
+      {
+        "claim": "NEPMU, which is affiliated with the All India Trade Union Congress (AITUC), has been raising concerns over what it describes as the neglect of workers' rights and welfare in the sector",
+        "quote": "NEPMU, which is affiliated with the All India Trade Union Congress (AITUC), has been raising concerns over what it describes as the neglect of workers' rights and welfare in the sector."
+      },
+      {
+        "claim": "The Tuesday demonstration brought these concerns directly before the management of Indian Oil Corporation",
+        "quote": "The Tuesday demonstration brought these concerns directly before the management of Indian Oil Corporation."
+      },
+      {
+        "claim": "Following the protest, a delegation representing the union met with company officials and submitted a formal memorandum outlining its six-point charter of demands",
+        "quote": "Following the protest, a delegation representing the union met with company officials and submitted a formal memorandum outlining its six-point charter of demands."
+      },
+      {
+        "claim": "The memorandum covered three broad areas of concern: financial issues, social welfare and workplace-related matters",
+        "quote": "The memorandum covered three broad areas of concern: financial issues, social welfare and workplace-related matters."
+      },
+      {
+        "claim": "The union's delegation also pressed for concrete action from the company's management, seeking an early resolution to the issues raised by the workers",
+        "quote": "The union's delegation also pressed for concrete action from the company's management, seeking an early resolution to the issues raised by the workers."
+      },
+      {
+        "claim": "The submission of the memorandum marked the formal presentation of the union's demands to IOC's senior management",
+        "quote": "The submission of the memorandum marked the formal presentation of the union's demands to IOC's senior management."
+      },
+      {
+        "claim": "The protest comes against the backdrop of continuing concerns raised by petroleum and distribution sector workers in the Northeast over their rights and welfare",
+        "quote": "The protest comes against the backdrop of continuing concerns raised by petroleum and distribution sector workers in the Northeast over their rights and welfare."
+      },
+      {
+        "claim": "Through the demonstration and subsequent meeting with officials, NEPMU sought to draw management's attention to these issues and secure measures to address them",
+        "quote": "Through the demonstration and subsequent meeting with officials, NEPMU sought to draw management's attention to these issues and secure measures to address them."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": "This protest is related to the petroleum and distribution sector workers in the Northeast, which is part of the Assam region. The NEPMU is affiliated with AITUC, a national trade union organization. The protest is part of ongoing concerns about workers' rights and welfare in the petroleum sector in the Northeast.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 25,
+    "importance_reason": "2 outlets in the last 48 hours; new city reported."
+  }
 }

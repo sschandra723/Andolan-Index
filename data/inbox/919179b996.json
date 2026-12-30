@@ -1,0 +1,57 @@
+{
+  "id": "919179b996",
+  "url": "https://theprint.in/world/bangladesh-summons-indian-envoy-protests-hasinas-return-bid-17-killed-in-violence-over-4-days/3139592/",
+  "title": "Bangladesh summons Indian envoy, protests Hasina’s return bid; 17 killed in violence over 4 days",
+  "outlet": "The Print",
+  "published": "2026-12-29",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "Bing News: protesters India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bangladesh has summoned India's envoy and reported 17 deaths in violence over four days, amid protests against Hasina's return bid.",
+    "facts": [
+      {
+        "claim": "Bangladesh summons Indian envoy",
+        "quote": "Bangladesh summons Indian envoy"
+      },
+      {
+        "claim": "17 killed in violence over 4 days",
+        "quote": "17 killed in violence over 4 days"
+      },
+      {
+        "claim": "protests against Hasina's return bid",
+        "quote": "protests against Hasina's return bid"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Bangladesh has summoned India's envoy and reported 17 deaths in violence over four days, amid protests against Hasina's return bid.",
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

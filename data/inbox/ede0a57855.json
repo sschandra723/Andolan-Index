@@ -1,0 +1,66 @@
+{
+  "id": "ede0a57855",
+  "url": "https://www.greaterkashmir.com/politics/govt-successfully-curbed-terrorism-in-jk-mha-12966185",
+  "title": "Govt successfully curbed terrorism in J&K: MHA",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2790,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Union Minister Nityanand Rai claimed the government successfully curbed terrorism in Kashmir with a zero-tolerance policy, citing a 94% success rate for NIA terror investigations and reduced stone-pelting. BJP MP Sat Sharma asked for sharing J&K's experience in combating LWE with other states.",
+    "facts": [
+      {
+        "claim": "government successfully curbed terrorism in Kashmir",
+        "quote": "the government was dealing with terrorism with an iron hand and had successfully curbed terrorism in Kashmir"
+      },
+      {
+        "claim": "zero-tolerance policy against terrorism producing tangible results",
+        "quote": "the government’s zero-tolerance policy against terrorism was producing tangible results on the ground"
+      },
+      {
+        "claim": "NIA terror investigations have 94% success rate",
+        "quote": "the National Investigation Agency (NIA) was successfully investigating terror-related cases, with a reported success rate of 94 per cent"
+      },
+      {
+        "claim": "reduced stone-pelting and unlawful activities",
+        "quote": "the end of stone-pelting, action against terrorism supporters, a decline in unlawful activities"
+      },
+      {
+        "claim": "fewer sacrifices by security personnel",
+        "quote": "considerably fewer sacrifices by security personnel"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The article discusses J&K's experience in combating terrorism and LWE, with BJP MP Sat Sharma requesting knowledge sharing with other states affected by LWE to replicate strategies for peace and development.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "name “Union Minister Nityanand Rai” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

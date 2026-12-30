@@ -10,5 +10,89 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2222,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Defence Research and Development Organisation successfully tested an advanced Pinaka long-range guided rocket at maximum range, meeting the Army's requirements for operational flexibility and precision.",
+    "facts": [
+      {
+        "claim": "DRDO successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket (LRGR) at its desired maximum range",
+        "quote": "The Defence Research and Development Organisation (DRDO) on Tuesday (December 29, 2026) successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket (LRGR) at its desired maximum range, meeting the Indian Army’s Provisional Staff Qualitative Requirements (PSQR)."
+      },
+      {
+        "claim": "The trial was conducted from the Integrated Test Range (ITR) at Chandipur, Odisha",
+        "quote": "The trial was conducted from the Integrated Test Range (ITR) at Chandipur, Odisha."
+      },
+      {
+        "claim": "The advanced rocket was propelled from an in-service Pinaka launcher, demonstrating the system’s capability to fire different variants of Pinaka rockets with varying ranges from the same launcher",
+        "quote": "According to the Ministry of Defence, the advanced rocket was propelled from an in-service Pinaka launcher, demonstrating the system’s capability to fire different variants of Pinaka rockets with varying ranges from the same launcher."
+      },
+      {
+        "claim": "The development is expected to enhance the operational flexibility of the Army’s artillery units",
+        "quote": "The development is expected to enhance the operational flexibility of the Army’s artillery units."
+      },
+      {
+        "claim": "During the flight trial, the rocket demonstrated all planned in-flight manoeuvres and hit the designated target with precision, following its predicted trajectory",
+        "quote": "During the flight trial, the rocket demonstrated all planned in-flight manoeuvres and hit the designated target with precision, following its predicted trajectory."
+      },
+      {
+        "claim": "All range instrumentation deployed at the test site tracked the rocket throughout its flight",
+        "quote": "All range instrumentation deployed at the test site tracked the rocket throughout its flight, it added."
+      },
+      {
+        "claim": "The advanced variant incorporates specialised guidance and control technologies developed indigenously by DRDO",
+        "quote": "The advanced variant incorporates specialised guidance and control technologies developed indigenously by DRDO."
+      },
+      {
+        "claim": "The successful demonstration marks a significant milestone in India’s capability to design and develop long-range guided rocket systems with enhanced precision and strike range",
+        "quote": "The successful demonstration marks a significant milestone in India’s capability to design and develop long-range guided rocket systems with enhanced precision and strike range."
+      },
+      {
+        "claim": "The Pinaka LRGR has been designed by DRDO’s Armament Research and Development Establishment (ARDE), in association with the High Energy Materials Research Laboratory (HEMRL), with support from the Defence Research and Development Laboratory (DRDL) and Research Centre Imarat (RCI)",
+        "quote": "The Pinaka LRGR has been designed by DRDO’s Armament Research and Development Establishment (ARDE), in association with the High Energy Materials Research Laboratory (HEMRL), with support from the Defence Research and Development Laboratory (DRDL) and Research Centre Imarat (RCI)."
+      },
+      {
+        "claim": "The flight trial was co-ordinated by ITR and the Proof & Experimental Establishment (PXE)",
+        "quote": "The flight trial was co-ordinated by ITR and the Proof & Experimental Establishment (PXE)."
+      },
+      {
+        "claim": "Defence Minister Rajnath Singh congratulated DRDO, the Indian Army, and the industry on the successful demonstration",
+        "quote": "Defence Minister Rajnath Singh congratulated DRDO, the Indian Army, and the industry on the successful demonstration."
+      },
+      {
+        "claim": "He described the achievement as a major step towards ‘Aatmanirbharta’ (self-reliance) in critical defence technologies and said the development of long-range guided rockets with deep-strike capability would further strengthen national security",
+        "quote": "He described the achievement as a major step towards ‘Aatmanirbharta’ (self-reliance) in critical defence technologies and said the development of long-range guided rockets with deep-strike capability would further strengthen national security."
+      },
+      {
+        "claim": "Defence Secretary Rajesh Kumar Singh and DRDO Chairman Jagannath Nayak also congratulated the teams involved in the trial for achieving the mission objectives",
+        "quote": "Defence Secretary Rajesh Kumar Singh and DR: DRDO Chairman Jagannath Nayak also congratulated the teams involved in the trial for achieving the mission objectives."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "12/13",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Defence Secretary Rajesh Kumar Singh and DR: DRDO Chairman Jagannath Nayak also ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

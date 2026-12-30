@@ -1,0 +1,64 @@
+{
+  "id": "d6a41343e2",
+  "url": "https://www.wionews.com/india-news/aap-deshbhakt-ho-rahul-gandhi-backs-prayagraj-tgt-pgt-students-protest-over-ai-question-paper-targets-bjp-and-rss-1798638909168",
+  "title": "'Aap deshbhakt ho': Rahul Gandhi backs Prayagraj TGT-PGT students protest over 'AI question paper', targets BJP and RSS",
+  "outlet": "WION",
+  "published": "2026-12-30",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2871,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "uppsc-pcs-2026-protest",
+    "new_movement": null,
+    "summary": "Rahul Gandhi backed TGT-PGT students protesting in Uttar Pradesh over alleged AI-generated exam papers, urging them to remain fearless against BJP and RSS.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi backed teaching aspirants protesting in Uttar Pradesh over alleged AI-generated exam papers",
+        "quote": "Leader of the Opposition in Lok Sabha, Rahul Gandhi, on Wednesday (Dec 30) backed teaching aspirants protesting in Uttar Pradesh over alleged Artificial Intelligence (AI)-generated exam papers."
+      },
+      {
+        "claim": "Rahul Gandhi urged students to remain fearless against BJP and RSS",
+        "quote": "Accusing the Bharatiya Janata Party (BJP) and the Rashtriya Swayamsevak Sangh (RSS) of systematically dismantling higher education, he urged students to remain fearless."
+      },
+      {
+        "claim": "Students demanded cancellation of TGT, PGT, and Assistant Professor examinations and re-examination based on textbooks and syllabi",
+        "quote": "The aspirants protested and demanded the cancellation of the TGT, PGT, and Assistant Professor examinations and a re-examination based on prescribed textbooks and syllabi."
+      },
+      {
+        "claim": "Police detained several protesting candidates and cleared the demonstration site",
+        "quote": "On Tuesday, police detained several protesting candidates and cleared the demonstration site, saying the aspirants had not obtained permission to hold the protest there."
+      },
+      {
+        "claim": "Prayagraj Police Commissioner Mohit Agarwal said candidates had not obtained permission to hold the protest",
+        "quote": "Prayagraj Police Commissioner Mohit Agarwal said the candidates had been informed that the location was not a designated protest site and that a formal notice had been issued before the demonstration was cleared."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

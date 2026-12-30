@@ -1,0 +1,64 @@
+{
+  "id": "2d35572901",
+  "url": "https://www.thehindu.com/news/national/karnataka/nagarhole-tribals-seek-written-explanation-from-karnataka-govt-over-missing-national-park-record/article71873466.ece",
+  "title": "Nagarhole tribals seek written explanation from Karnataka govt. over ‘missing’ National Park record",
+  "outlet": "The Hindu",
+  "published": "2026-12-30",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Bing News: dharna",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2033,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "attappady-infant-deaths-2026",
+    "new_movement": null,
+    "summary": "Nagarhole tribals demand written explanation from Karnataka government over missing statutory records for Nagarhole National Park and Tiger Reserve declaration on their ancestral land.",
+    "facts": [
+      {
+        "claim": "Nagarhole tribals have been on an indefinite dharna for the past 12 days",
+        "quote": "The Nagarhole tribals, who have been on an indefinite dharna for the past 12 days, have urged the Government to provide a written explanation for the reported absence of statutory records pertaining to the declaration of Nagarhole National Park and Tiger Reserve on their \"ancestral land\"."
+      },
+      {
+        "claim": "The tribals demand statutory records under Sections 35 and 38V of the Wild Life (Protection) Act, 1972",
+        "quote": "In a statement issued here, the Nagarhole Adivasi Jamma Paale Hakku Sthapana Samithi (NAJPHSS) said the tribals had embarked on an indefinite agitation demanding the statutory records pertaining to the declaration of Nagarhole National Park and Tiger Reserve under Sections 35 and 38V of the Wild Life (Protection) Act, 1972."
+      },
+      {
+        "claim": "Authorities provided only documents of intention and final notification, not mandatory steps under Section 35",
+        "quote": "However, the authorities could provide only documents pertaining to the intention to establish the National Park and the final notification establishing it. \"...No documents or records of the numerous mandatory steps required to be undertaken under Section 35 of the Wild Life (Protection) Act, 1972, between the intent to set up a National Park and its final notification are available as the National Park was established without any separate application of mind\""
+      },
+      {
+        "claim": "The tribals consider the park declaration a compounding of historical theft and injustice",
+        "quote": "\"We recognise the establishment of the National Park and subsequently Tiger Reserve on our ancestral lands as a compounding of historical theft and injustice committed against our rights, our lives, and our lands\""
+      },
+      {
+        "claim": "Virajpet MLA A S Ponnanna acknowledged government lacks the documents",
+        "quote": "The tribals’ organisation also claimed that Virajpet MLA A S Ponnanna, who visited them on December 28, had acknowledged that the government did not possess the documents they were demanding."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "14f1475cd6",
+  "url": "https://www.thehindu.com/news/national/karnataka/sfi-members-stage-protest-seeking-road-to-university-in-haveri/article71873084.ece",
+  "title": "SFI members stage protest seeking road to university in Haveri",
+  "outlet": "The Hindu",
+  "published": "2026-12-30",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2012,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "karnataka-school-mergers-2026",
+    "new_movement": null,
+    "summary": "SFI members protested in Haveri demanding road construction from Hosahalli to university campus due to poor road conditions hindering students and staff.",
+    "facts": [
+      {
+        "claim": "SFI members staged a protest in Haveri on Wednesday",
+        "quote": "Some members of Students Federation of India (SFI) staged a protest in Haveri on Wednesday demanding the construction of a road from Hosahalli to the university campus."
+      },
+      {
+        "claim": "They submitted a memorandum to Registrar Nagaraj L. and also, the Additional Deputy Commissioner",
+        "quote": "They submitted a memorandum to Registrar Nagaraj L. and also, the Additional Deputy Commissioner."
+      },
+      {
+        "claim": "President of the SFI University unit Pooja Barki stated that the university is making preparations for the Inter-South Zone Women’s Kho-Kho Tournament scheduled to begin on January 3",
+        "quote": "President of the SFI University unit Pooja Barki stated that the university is making preparations for the Inter-South Zone Women’s Kho-Kho Tournament scheduled to begin on January 3."
+      },
+      {
+        "claim": "Girl students and athletes from universities across various States are expected to arrive to participate in the tournament. However, the road connecting the university has fallen into a state of complete disrepair causing severe hardship for students, teaching and non-teaching staff and members of the public visiting the university",
+        "quote": "Girl students and athletes from universities across various States are expected to arrive to participate in the tournament. However, the road connecting the university has fallen into a state of complete disrepair causing severe hardship for students, teaching and non-teaching staff and members of the public visiting the university, she said."
+      },
+      {
+        "claim": "The poor condition of this road is likely to cause embarrassment for athletes and guests arriving from other States for the tournament. It needs to be repaired",
+        "quote": "The poor condition of this road is likely to cause embarrassment for athletes and guests arriving from other States for the tournament. It needs to be repaired, she said."
+      },
+      {
+        "claim": "DYFI district president Basavaraja S. stated that the event taking place at Haveri University will host athletes from 98 universities from across six States, alongside Ministers, dignitaries and officials",
+        "quote": "DYFI district president Basavaraja S. stated that the event taking place at Haveri University will host athletes from 98 universities from across six States, alongside Ministers, dignitaries and officials."
+      },
+      {
+        "claim": "He urged officials to immediately inspect the site and undertake repairs on the road stretching from Hosahalli to the university at Kerimattihalli",
+        "quote": "He urged officials to immediately inspect the site and undertake repairs on the road stretching from Hosahalli to the university at Kerimattihalli."
+      },
+      {
+        "claim": "The authorities and the district administration must take immediate action to construct a permanent road that serves not only the upcoming sports event but also facilitates the university’s ongoing academic and athletic activities",
+        "quote": "The authorities and the district administration must take immediate action to construct a permanent road that serves not only the upcoming sports event but also facilitates the university’s ongoing academic and athletic activities,” he said."
+      },
+      {
+        "claim": "SFI secretary Shambuling Savadatti and vice-president Kantesh Haller emphasized that alongside the success of sports events, priority must be given to the development of the university’s infrastructure",
+        "quote": "SFI secretary Shambuling Savadatti and vice-president Kantesh Haller emphasized that alongside the success of sports events, priority must be given to the development of the university’s infrastructure."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "This protest relates to infrastructure issues at Haveri University, which is part of the broader Karnataka school merger context. The SFI is a student organization that has been active in educational and infrastructure advocacy in Karnataka.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

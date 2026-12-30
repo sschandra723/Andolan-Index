@@ -1,0 +1,72 @@
+{
+  "id": "af3dfebdfe",
+  "url": "https://www.greaterkashmir.com/national/pm-describes-2026-as-year-india-delivered-sets-tone-for-new-year-12962800",
+  "title": "PM describes 2026 as 'year India delivered', sets tone for new year",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Makar Dwar"
+  ],
+  "alternatives": [
+    "farmers-india-us-trade-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4026,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Prime Minister Modi described 2026 as 'the year India delivered' in a year-in-review presentation highlighting poverty reduction, economic growth, and security achievements.",
+    "facts": [
+      {
+        "claim": "India lifted nearly 50 crore people out of poverty between 2011 and 2:023",
+        "quote": "India achieved 'one of the largest poverty reductions in its history, lifting nearly 50 crore people out of poverty between 2011 and 2023'"
+      },
+      {
+        "claim": "India delivered 7.9% real GDP growth in Q2 FY 2026-27",
+        "quote": "India delivered '7.9% real GDP growth' in Q2 FY 2026-27"
+      },
+      {
+        "claim": "India delivered 126 Naxal-free districts, eliminating Left-Wing Extremism (LWE) impact",
+        "quote": "India delivered 126 Naxal-free districts, bringing the number of LWE-affected districts to zero"
+      },
+      {
+        "claim": "India achieved zero India-born terrorists in Jammu and Kashmir",
+        "quote": "after 35 years of terror, India delivered a new era of peace, with zero India-born terrorists remaining in the region"
+      },
+      {
+        "claim": "India completed the 1,506-kilometre Western Dedicated Freight Corridor",
+        "quote": "after a 20-year delay, the 1,506-kilometre Western Dedicated Freight Corridor was completed in 2026"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “India achieved 'one of the largest poverty reductions in its history, lifting ne”",
+        "quote not in article: “India delivered '7.9% real GDP growth' in Q2 FY 2026-27”",
+        "name “Prime Minister Modi” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "6e1dbf5f52",
+  "url": "https://www.sentinelassam.com/cities/guwahati-city/petroleum-workers-protest-outside-ioc-office-in-noonmati-area-of-guwahati",
+  "title": "Petroleum workers protest outside IOC office in Noonmati area of Guwahati",
+  "outlet": "The Sentinel",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "The Sentinel",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 805,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "assam-land-revenue-protests-2026",
+    "new_movement": null,
+    "summary": "Petroleum workers in Assam protested outside IOC office in Guwahati demanding action on long-standing grievances.",
+    "facts": [
+      {
+        "claim": "50 petroleum sector workers",
+        "quote": "Around 50 petroleum sector workers gathered"
+      },
+      {
+        "claim": "protest organised by NEPMU under AITUC",
+        "quote": "The protest, organised by the North East Petroleum Mazdoor Union (NEPMU) under the banner of the All India Trade Union Congress (AITUC)"
+      },
+      {
+        "claim": "demands for financial, social and workplace improvements",
+        "quote": "highlighted the financial, social and workplace-related challenges faced by workers in the petroleum and distribution sectors"
+      },
+      {
+        "claim": "submitted memorandum with six demands",
+        "quote": "Following the protest, a delegation of union representatives submitted a memorandum containing six demands to IOC's Executive Director"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

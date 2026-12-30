@@ -1,0 +1,64 @@
+{
+  "id": "2edf5e01eb",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/waris-punjab-de-to-hold-statewide-protests-against-aap-for-opposing-amritpal-s-parole-101798571688510.html",
+  "title": "Waris Punjab De to hold statewide protests against AAP for opposing Amritpal’s parole",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2596,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "punjab-farmers-protests-2026",
+    "new_movement": null,
+    "summary": "Waris Punjab De plans statewide protests in Punjab against AAP government for opposing Amritpal Singh's custodial parole to attend Parliament's winter session.",
+    "facts": [
+      {
+        "claim": "Waris Punjab De to hold statewide protests against AAP for opposing Amritpal’s parole",
+        "quote": "The Akali Dal (Waris Punjab De) and the family of jailed Khadoor Sahib MP Amritpal Singh will take out protest marches across Punjab on Wednesday against the Aam Aadmi Party (AAP) government’s move to oppose Amritpal’s custodial parole to attend Parliament’s winter session from December 28 to 30."
+      },
+      {
+        "claim": "protest marches will cover all district headquarters, villages and assembly constituencies",
+        "quote": "The protest marches directed against the AAP government for deliberately opposing Amritpal’s custodial parole will cover all district headquarters, villages and assembly constituencies,"
+      },
+      {
+        "claim": "effigies of AAP, Punjab chief minister and AAP national convener will be burnt",
+        "quote": "Padri said effigies of the AAP, Punjab chief minister Bhagwant Mann and AAP national convener Arvind Kejriwal would also be burnt during the demonstrations."
+      },
+      {
+        "claim": "Punjab and Haryana high court quashed Amritsar court order granting custodial parole",
+        "quote": "The Punjab and Haryana high court on Sunday night quashed an Amritsar court order granting custodial parole to Amritpal to attend the last three days of Parliament’s winter session from December  28 to 30."
+      },
+      {
+        "claim": "Amritpal Singh has been jailed since April 2023",
+        "quote": "Amritpal, who heads Waris Punjab De, has been lodged in the Dibrugarh central jail since his arrest in April 2023 following an attack on the Ajnala police station in Amritsar district in February 2023."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

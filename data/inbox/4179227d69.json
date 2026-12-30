@@ -1,0 +1,68 @@
+{
+  "id": "4179227d69",
+  "url": "https://www.thehindu.com/news/cities/Delhi/a-year-of-protests-and-online-mobilisation-that-pushed-delhi-police-to-rethink-policing/article71869963.ece",
+  "title": "A year of protests and online mobilisation that pushed Delhi Police to rethink policing",
+  "outlet": "The Hindu",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4574,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "delhi-lawyers-challan-protest-2026",
+    "new_movement": null,
+    "summary": "Delhi Police plans to overhaul its social media intelligence unit with younger tech-savvy staff and 24/7 surveillance after a year of protests highlighted social media's role in mobilizing demonstrations and shaping public perception of police actions.",
+    "facts": [
+      {
+        "claim": "Delhi Police planning major overhaul of social media intelligence wing",
+        "quote": "The Delhi Police is planning a major overhaul of its social media intelligence wing, with a proposed induction of younger, more technology-savvy personnel, upgraded infrastructure and stronger round-the-clock surveillance"
+      },
+      {
+        "claim": "Protests highlighted social media's role in mobilizing demonstrations",
+        "quote": "The proposed changes follow a year in which a series of protests and incidents highlighted the growing role of social media in mobilising people, circulating footage and shaping public perception of police action."
+      },
+      {
+        "claim": "July protests led by Cockraoch Janta Party prompted police to reassess online response",
+        "quote": "The July protests led by Cockraoch Janta Party (CJP) at Jantar Mantar, in particular, prompted the force to reassess its online response after officials realised that mobilisation was largely being driven through social media platforms"
+      },
+      {
+        "claim": "Police aim to replace at least eight personnel with younger tech-savvy officials",
+        "quote": "An official familiar with the proposed changes said the force was looking to replace at least eight existing personnel in the social media intelligence wing with younger officials who were more adept at handling technology"
+      },
+      {
+        "claim": "Social media inputs increasingly used to identify cases",
+        "quote": "The police have not shared figures on the number of cases initiated through social media inputs, but officials said the volume of such cases had increased significantly this year."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The police have not shared figures on the number of cases initiated through soci”",
+        "number 24 in the summary does not appear in the article",
+        "number 7 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

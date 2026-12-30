@@ -1,0 +1,83 @@
+{
+  "id": "5fec6e9b7e",
+  "url": "https://scroll.in/article/1098077/why-the-custodial-killing-of-a-truck-driver-has-sparked-solidarity-protests-in-bengal",
+  "title": "Why the custodial killing of a truck driver has sparked solidarity protests in Bengal",
+  "outlet": "Scroll.in",
+  "published": "2026-12-30",
+  "collected": "2026-12-30",
+  "expires": "2027-01-29",
+  "feed": "Scroll.in",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-30",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Debashish Gayen, a 42-year-old bus driver in Kolkata, joined a strike in solidarity with transport workers across West Bengal who protested the custodial killing of Rubel Sheikh, a 30-year-old truck driver from Murshidabad. Sheikh was shot dead by police in an alleged gunfight on December 25, 2026, after being accused of death by negligence in a road accident that killed three people and injured over a dozen. Unlike previous 'encounters' where the accused had criminal records or were accused of rape and murder, Sheikh had no criminal history and was arrested for a crime that only attracts up to five years in prison. The killing has sparked widespread protests across Bengal, with truckers and drivers expressing solidarity, questioning the BJP government's motives (including allegations of using the incident to divert attention from the Chinakuri coal mine blast), and demanding an investigation. Police detained protesters, including Arijit Banerjee, a 55-year-old motorbike taxi driver, who claimed the killing was 'planned' to shift focus from the coal mine disaster. Political observers are divided on whether this could become a political challenge for Chief Minister Suvendu Adhikari's BJP government.",
+    "facts": [
+      {
+        "claim": "Rubel Sheikh was shot dead by police in an alleged gunfight on December 25, 2026",
+        "quote": "Sheikh was shot dead by the police in an alleged gunfight on December 25, a little over a day after Chief Minister Suvendu Adhikari called him a 'murderer'."
+      },
+      {
+        "claim": "Sheikh was driving a truck that killed three people and injured over a dozen others in a horrific accident in Nadia district",
+        "quote": "He was driving a truck that killed three people and injured over a dozen others in a horrific accident in Nadia district last week."
+      },
+      {
+        "claim": "Sheikh was arrested and accused of death by negligence, a crime that attracts imprisonment of five years at maximum",
+        "quote": "He was arrested and accused of death by negligence, a crime that attracts imprisonment of five years at maximum."
+      },
+      {
+        "claim": "This was the seventh 'encounter' since the BJP came to power in West Bengal in May 2026",
+        "quote": "Since the Bharatiya Janata Party came to power in the state in May, Sheikh’s death was the seventh such 'encounter' – a colloquial term for a death in police custody suspected to be an extra-judicial killing."
+      },
+      {
+        "claim": "Four of those killed in previous encounters were Muslims",
+        "quote": "Four of those killed this way were Muslims."
+      },
+      {
+        "claim": "Debashish Gayen, a 42-year-old bus driver, joined a strike in solidarity with transport workers",
+        "quote": "Debashish Gayen, 42, has been in the transport business for over two decades. Before the pandemic, he used to be a bus conductor. Now, he drives one of the many buses that connect Kolkata airport to Howrah railway station."
+      },
+      {
+        "claim": "The killing has sparked protests across Bengal since Saturday",
+        "quote": "Since the killing set off protests across Bengal. They have been underway since Saturday."
+      },
+      {
+        "claim": "The BJP government has been accused of using the incident to divert attention from the Chinakuri coal mine blast",
+        "quote": "Gayen alleged that the state government had approved the so-called encounter to 'divert attention' from the Chinakuri coal mine blast near Asansol, which left at least 42 people dead."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/8",
+      "names_checked": true,
+      "problems": [
+        "summary is 1217 characters; it should be 20 to 400",
+        "quote not in article: “Sheikh was shot dead by the police in an alleged gunfight on December 25, a litt”",
+        "quote not in article: “Since the Bharatiya Janata Party came to power in the state in May, Sheikh’s dea”",
+        "quote not in article: “Since the killing set off protests across Bengal. They have been underway since ”",
+        "quote not in article: “Gayen alleged that the state government had approved the so-called encounter to ”",
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

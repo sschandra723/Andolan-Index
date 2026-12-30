@@ -10,5 +10,83 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2191,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Revenue officials in Krishnagiri district began a two-day sit-in protest demanding 10-point demands including promotion lists, job vacancies, and salary upgrades from the Tamil Nadu government.",
+    "facts": [
+      {
+        "claim": "revenue officials in Krishnagiri district commenced their two-day sit-in protest on Tuesday (December 29, 2026)",
+        "quote": "Urging the State government to fulfil their 10-point demands, revenue officials in Krishnagiri district commenced their two-day sit-in protest on Tuesday (December 29, 2026)"
+      },
+      {
+        "claim": "more than 100 officials participated in the protest organised in front of the Krishnagiri Collectorate between 10 a.m. and 6 p.m.",
+        "quote": "On behalf of the Tamil Nadu Revenue Officials Association (TNROA), more than 100 officials participated in the protest organised in front of the Krishnagiri Collectorate between 10 a.m. and 6 p.m."
+      },
+      {
+        "claim": "Across the State, over 16,000 revenue officials took casual leave and participated",
+        "quote": "Across the State, over 16,000 revenue officials took casual leave and participated."
+      },
+      {
+        "claim": "Their primary demands include releasing the list of promotions for district revenue officers for 2026-27 before December 30",
+        "quote": "Their primary demands include releasing the list of promotions for district revenue officers for 2026-27 before December 30"
+      },
+      {
+        "claim": "withdrawing the decision to reduce vacancies of 43 district revenue officers",
+        "quote": "withdrawing the decision to reduce vacancies of 43 district revenue officers"
+      },
+      {
+        "claim": "releasing the promotion list of Deputy Collector for 2026-27",
+        "quote": "releasing the promotion list of Deputy Collector for 2026-27"
+      },
+      {
+        "claim": "a duration of two months should be given to the Social Protection Scheme wing for uploading the digital life certificate of beneficiaries under the Indira Gandhi National Old Age Pension Scheme",
+        "quote": "a duration of two months should be given to the Social Protection Scheme wing for uploading the digital life certificate of beneficiaries under the Indira Gandhi National Old Age Pension Scheme"
+      },
+      {
+        "claim": "The cases between the junior revenue inspectors and typists should be sped up and the integrated seniority list should be released soon",
+        "quote": "The cases between the junior revenue inspectors and typists should be sped up and the integrated seniority list should be released soon"
+      },
+      {
+        "claim": "more than 3,000 vacancies for the post of office assistant in the Revenue and Disaster Management Department should be filled",
+        "quote": "more than 3,000 vacancies for the post of office assistant in the Revenue and Disaster Management Department should be filled"
+      },
+      {
+        "claim": "the abolished 38 senior Revenue Inspector posts in the Disaster Management wing should be reinstated",
+        "quote": "the abolished 38 senior Revenue Inspector posts in the Disaster Management wing should be reinstated"
+      },
+      {
+        "claim": "travel expenses for the firka Revenue Inspector be increased to ₹2,000",
+        "quote": "travel expenses for the firka Revenue Inspector be increased to ₹2,000"
+      },
+      {
+        "claim": "₹24,000 be provided as a maintenance fund per year for the maintenance of residences and offices",
+        "quote": "₹24,000 be provided as a maintenance fund per year for the maintenance of residences and offices"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "12/12",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

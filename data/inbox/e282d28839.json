@@ -1,0 +1,62 @@
+{
+  "id": "e282d28839",
+  "url": "https://www.greaterkashmir.com/kashmir/once-again-kashmiris-demonstrated-true-essence-of-kashmiriyat-farooq-abdullah-12965765",
+  "title": "Once again, Kashmiris demonstrated true essence of 'Kashmiriyat': Farooq Abdullah",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-30",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "National Conference"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3433,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "National Conference President Farooq Abdullah praised Kashmiris' humanitarian spirit and hospitality during heavy snowfall and rains, highlighting their compassion and the government's efforts in saving lives and restoring services.",
+    "facts": [
+      {
+        "claim": "Kashmiris opened the doors of their homes and mosques to tourists, voluntarily providing them accommodation, food and every possible assistance",
+        "quote": "Kashmiris opened the doors of their homes and mosques to tourists, voluntarily providing them accommodation, food and every possible assistance"
+      },
+      {
+        "claim": "Farooq Abdullah described the spirit of compassion and hospitality as a reflection of Kashmir's centuries-old cultural and civilisational traditions",
+        "quote": "This spirit of compassion and hospitality has once again highlighted the humanitarian values of the people of Kashmir, not only across the country but also internationally"
+      },
+      {
+        "claim": "The elected government mobilised the entire administrative machinery and concerned departments to undertake restoration work on a war footing",
+        "quote": "Despite this, the elected government mobilised the entire administrative machinery and concerned departments to undertake restoration work on a war footing."
+      },
+      {
+        "claim": "Nearly 90 percent of electricity and drinking water supplies were restored after heavy snowfall and rains",
+        "quote": "the dedication with which snow clearance operations were carried out and nearly 90 percent of electricity and drinking water supplies restored reflected the hard work, commitment and sense of responsibility of the administration"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

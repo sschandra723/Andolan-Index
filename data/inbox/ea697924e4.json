@@ -10,5 +10,77 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2060,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "attappady-infant-deaths-2026",
+    "new_movement": null,
+    "summary": "Tribals in Nagarhole demand statutory records related to forest declaration as national park and tiger reserve, entering tenth day of protest. The Nagarhole Adivasi Jamma Paale Hakku Sthapana Samithi claims Karnataka Congress continues historical injustice despite speaking about Forest Rights Act, 2006.",
+    "facts": [
+      {
+        "claim": "protest by tribals at Nanchi Gate in Nagarhole, demanding statutory records related to the declaration of the forests as a national park and tiger reserve, entered its tenth day on Monday",
+        "quote": "The protest by tribals at Nanchi Gate in Nagarhole, demanding statutory records related to the declaration of the forests as a national park and tiger reserve, entered its tenth day on Monday."
+      },
+      {
+        "claim": "A large number of tribals from about 15 Forest Rights Committees from villages across Mysuru and Kodagu districts have come together under the aegis of the Nagarhole Adivasi Jamma Paale Hakku Sthapana Samithi to demand the recognition and settlement of Adivasi forest rights",
+        "quote": "A large number of tribals from about 15 Forest Rights Committees from villages across Mysuru and Kodagu districts have come together under the aegis of the Nagarhole Adivasi Jamma Paale Hakku Sthapana Samithi to demand the recognition and settlement of Adivasi forest rights."
+      },
+      {
+        "claim": "The samithi pointed out that the Congress leadership in Delhi speaks about protecting and respecting the Forest Rights Act, 2006, a historic legislation enacted under the Congress-led UPA government to undo the historical injustice suffered by Adivasi and other traditional forest-dwelling communities",
+        "quote": "The samithi pointed out that the Congress leadership in Delhi speaks about protecting and respecting the Forest Rights Act, 2006, a historic legislation enacted under the Congress-led UPA government to undo the historical injustice suffered by Adivasi and other traditional forest-dwelling communities."
+      },
+      {
+        "claim": "At the other end, the same Congress party, in power in Karnataka, is presiding over the continuation of that very injustice in Nagarahole",
+        "quote": "At the other end, the same Congress party, in power in Karnataka, is presiding over the continuation of that very injustice in Nagarahole,"
+      },
+      {
+        "claim": "The samithi described as a \"deliberate misrepresentation of law\" the argument by Forest Department officials that, under the Wildlife (Protection) Act, 1972, the documents cannot be provided in response to requests made under the Forest Rights Act",
+        "quote": "The samithi described as a \"deliberate misrepresentation of law\" the argument by Forest Department officials that, under the Wildlife (Protection) Act, 1972, the documents cannot be provided in response to requests made under the Forest Rights Act."
+      },
+      {
+        "claim": "The Forest Department is now brazenly claiming that the very Adivasi communities it forcibly displaced have no interest in seeking these records",
+        "quote": "The Forest Department is now brazenly claiming that the very Adivasi communities it forcibly displaced have no interest in seeking these records,"
+      },
+      {
+        "claim": "Solidarity: The Karnataka Rajya Raitha Sangha and Hasiru Sene have expressed solidarity with their cause, with its leader Manju Kiran visiting the protest site and addressing the gathering in support of their demands",
+        "quote": "Solidarity\nHowever, the samithi claimed that the Karnataka Rajya Raitha Sangha and Hasiru Sene have expressed solidarity with their cause, with its leader Manju Kiran visiting the protest site and addressing the gathering in support of their demands."
+      },
+      {
+        "claim": "The organisations also contributed rice and vegetables to the community kitchens sustaining the indefinite agitation by the tribals",
+        "quote": "The organisations also contributed rice and vegetables to the community kitchens sustaining the indefinite agitation by the tribals."
+      },
+      {
+        "claim": "Members of the Bhim Army, along with its State president Raghu C, also visited the protest site recently and addressed the gathering",
+        "quote": "Members of the Bhim Army, along with its State president Raghu C, also visited the protest site recently and addressed the gathering."
+      },
+      {
+        "claim": "The indefinite protest will continue until the authorities provide a comprehensive and legally accountable response",
+        "quote": "The indefinite protest will continue until the authorities provide a comprehensive and legally accountable response,"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": [
+        "name “Karnataka Congress” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
 }

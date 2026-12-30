@@ -1,0 +1,62 @@
+{
+  "id": "ef740d72c6",
+  "url": "https://www.hindustantimes.com/india-news/students-asking-questions-met-with-batons-rahul-gandhi-slams-up-govt-over-protests-ai-generated-teaching-aspirants-101798638160412.html",
+  "title": "'Students asking questions met with batons': Rahul Gandhi slams UP govt over protests",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-30",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4573,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "uppsc-pcs-2026-protest",
+    "new_movement": null,
+    "summary": "Congress MP Rahul Gandhi criticized the Uttar Pradesh government for using AI to generate exam papers for the December 2026 TGT-PGT examinations, which led to protests by teaching aspirants. Gandhi accused the government of 'ruining' students' futures and blamed the BJP and RSS for destroying India's education system. The protests, which entered their sixth day, involve aspirants demanding cancellation of the exams and re-examination over allegations of AI-generated out-of-syllabus questions. Police detained several candidates and cleared the demonstration site, stating the protest lacked permission.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi accused the Uttar Pradesh government of using AI to generate exam papers for the December 2: TGT-PGT examinations",
+        "quote": "They used AI to make the exam paper, questions came from outside the syllabus, and when students asked questions, they were met with batons"
+      },
+      {
+        "claim": "The protests entered their sixth day on Wednesday",
+        "quote": "protests entered its sixth day on Wednesday"
+      },
+      {
+        "claim": "Aspirants are demanding cancellation of the December 2026 TGT-PGT examinations and a re-examination",
+        "quote": "demanding that the commission provide references for the questions and allow them to discuss the matter directly with its scholars and members"
+      },
+      {
+        "claim": "Police detained several protesting candidates and cleared the demonstration site",
+        "quote": "police detained several protesting candidates and cleared the demonstration site, saying the aspirants had not obtained permission for the protest"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "summary is 607 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

@@ -10,5 +10,82 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1934,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "uppsc-pcs-2026-protest",
+    "new_movement": {
+      "name": "uppsc-pcs-2026-protest",
+      "short_name": "uppsc-pcs-2026-protest",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "places": "Prayagraj"
+    },
+    "summary": "Aspirants continue protesting in Prayagraj over alleged irregularities in TGT-PGT exams, demanding re-examination and an investigation into AI-generated question papers, out-of-syllabus content, and altered exam patterns.",
+    "facts": [
+      {
+        "claim": "Aspirants continue to protest in Prayagraj",
+        "quote": "Aspirants of the Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continue to protest on Wednesday (December 30, 2026) in Prayagraj, alleging irregularities in the examination held between December 15-24."
+      },
+      {
+        "claim": "alleging irregularities in the examination held between December 15-24",
+        "quote": "Aspirants of the Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continue to protest on Wednesday (December 30, 2026) in Prayagraj, alleging irregularities in the examination held between December 15-24."
+      },
+      {
+        "claim": "demanding re-examination and an investigation into AI-generated question papers, out-of-syllabus content, and altered exam patterns",
+        "quote": "The students say the protest will continue until their demands are accepted, which include re-examination, a detailed investigation into allegations that the question paper was prepared using Artificial Intelligence (AI), out-of-syllabus questions, excessively long questions, and an altered examination pattern."
+      },
+      {
+        "claim": "alleged blackout in social media and mainstream media due to government pressure",
+        "quote": "The aspirants alleged that their protest has faced a blackout in social media and mainstream media due to government pressure."
+      },
+      {
+        "claim": "Vikas Kushwaha, a TGT candidate, said independent subject experts and noted academicians support claims that question paper is too long and prepared through AI",
+        "quote": "\"Even independent subject experts and noted academicians are openly expressing support for our claims that the question paper is too long and prepared through AI, but the authorities are not listening to us; we want a re-examination and an overhaul of the present system of question paper preparation, which is opaque,\" said Vikas Kushwaha, a TGT candidate."
+      },
+      {
+        "claim": "UPESSC said every step from question paper preparation to resolution of objections is conducted in accordance with SOP",
+        "quote": "The Uttar Pradesh Education Service Selection Commission (UPESSC), the recruitment body, has said every step—from the preparation of question papers to the resolution of objections raised against the answer keys—is conducted in accordance with a prescribed Standard Operating Procedure (SOP)."
+      },
+      {
+        "claim": "Congress party alleged voices are being crushed through police repression",
+        "quote": "Congress party alleged voices are also being crushed through police repression."
+      },
+      {
+        "claim": "Unemployed young people have been protesting continuously for 6 days amid severe cold",
+        "quote": "In Prayagraj, Uttar Pradesh, unemployed young people have been protesting continuously for 6 days amid severe cold."
+      },
+      {
+        "claim": "They have just one demand: re-exams for 4 exams, including TGT-PGT",
+        "quote": "They have just one demand: re-exams for 4 exams, including TGT-PGT."
+      },
+      {
+        "claim": "Yogi government has sworn not to listen to young people's demands",
+        "quote": "But the Yogi government has sworn not to listen to the young people’s demands."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
 }

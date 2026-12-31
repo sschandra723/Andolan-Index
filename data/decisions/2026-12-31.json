@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-31",
+  "counts": {
+    "new_movements": 0,
+    "updated_movements": 0,
+    "approved": 12,
+    "folded_copies": 4,
+    "briefs": 32,
+    "brief_stories": 47,
+    "rejected": 51,
+    "expired": 0,
+    "still_waiting": 73
+  },
+  "feeds": {
+    "(not recorded)": {
+      "other protest": 1
+    },
+    "Al Jazeera": {
+      "rejected": 2
+    },
+    "Bing News: dharna": {
+      "approved": 1
+    },
+    "Bing News: protest India": {
+      "other protest": 1,
+      "rejected": 5
+    },
+    "Bing News: protest Tamil Nadu": {
+      "other protest": 4
+    },
+    "Bing News: protesters India": {
+      "other protest": 1,
+      "rejected": 6
+    },
+    "Deccan Herald": {
+      "rejected": 2
+    },
+    "Greater Kashmir": {
+      "other protest": 1,
+      "rejected": 14
+    },
+    "Hindustan Times": {
+      "approved": 5,
+      "other protest": 11,
+      "rejected": 5
+    },
+    "India Today": {
+      "other protest": 2
+    },
+    "Kashmir Observer": {
+      "rejected": 2
+    },
+    "NDTV": {
+      "other protest": 1
+    },
+    "Nagaland Post": {
+      "approved": 1,
+      "other protest": 1,
+      "rejected": 4
+    },
+    "Northeast Now": {
+      "other protest": 1
+    },
+    "Scroll.in": {
+      "rejected": 2
+    },
+    "The Hindu": {
+      "approved": 6,
+      "other protest": 18,
+      "rejected": 7
+    },
+    "The Sentinel": {
+      "approved": 1,
+      "other protest": 4
+    },
+    "The Shillong Times": {
+      "approved": 2,
+      "other protest": 1
+    },
+    "Times of India": {
+      "rejected": 2
+    }
+  },
+  "decisions": {
+    "drafted_by": "ai",
+    "approve": [
+      {
+        "id": "f463978c53",
+        "movement": "karnataka-school-mergers-2026",
+        "summary": "Parents in Hubballi protested against the closure of a government school under the State's KPS-MAGNET scheme, The Hindu reported.",
+        "read": false,
+        "place": "Hubballi"
+      },
+      {
+        "id": "e143040c49",
+        "movement": "karnataka-school-mergers-2026",
+        "summary": "Several organisations held a taluk-level protest outside the Block Education Officer's office in Aland, Kalaburagi district, demanding the withdrawal of the decision to merge 17 government schools under the KPS-MAGNET scheme.",
+        "read": false,
+        "place": "Aland, Kalaburagi"
+      },
+      {
+        "id": "741ef166f1",
+        "movement": "karnataka-drought-relief-2026",
+        "summary": "At a Karnataka Pradesh Youth Congress protest at Freedom Park in Bengaluru, former Chief Minister Siddaramaiah accused the Centre of discriminating against the State on drought relief, tax devolution and grants, including a ₹5,495-crore special grant.",
+        "read": false,
+        "place": "Bengaluru"
+      },
+      {
+        "id": "ace0313ff5",
+        "movement": "karnataka-conversion-cattle-laws-2026",
+        "summary": "The BJP's Mangaluru City South unit protested near the Mini Vidhana Soudha against the repeal of the anti-cow slaughter and anti-conversion laws, and the party announced a larger protest in Udupi on 5 January.",
+        "read": false,
+        "place": "Mangaluru"
+      },
+      {
+        "id": "7a8e5d2577",
+        "movement": "haryana-sugarcane-2026",
+        "summary": "Haryana agriculture minister Shyam Singh Rana said the farmers' protests outside sugar mills had cost cane growers, who he said had to sell at ₹200–225 a quintal while mills were shut, against the state advised price of ₹430.",
+        "read": false
+      },
+      {
+        "id": "0304daa623",
+        "movement": "shillong-ropeway-2026",
+        "summary": "The Khasi Students' Union said it would join the women-led Joint Action Committee's agitation against the Shillong Peak ropeway whenever asked, and warned the Meghalaya government against ignoring it.",
+        "read": false,
+        "place": "Shillong"
+      },
+      {
+        "id": "d005ce3c06",
+        "movement": "shillong-ropeway-2026",
+        "summary": "The Voice of the People Party accused the Meghalaya government of destroying the Lum Shyllong forest, a protected forest since British rule, for the ₹151-crore ropeway; the Joint Action Committee wants the project scrapped or moved.",
+        "read": false,
+        "place": "Shillong"
+      },
+      {
+        "id": "9b63176695",
+        "movement": "maratha-quota-jarange-2026",
+        "summary": "Manoj Jarange-Patil ended his hunger strike after a government delegation led by cooperation minister Babasaheb Patil assured him his demands would be met; he gave the government time to act on the Kunbi records, Hindustan Times reported.",
+        "read": false
+      },
+      {
+        "id": "d3fdba9c30",
+        "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+        "summary": "Former minister Amarjeet Bhagat, himself named in an FIR over the Assembly incident, held a sit-in outside Raipur Central Jail after he was refused permission to meet 21 jailed tribal protesters.",
+        "read": false,
+        "place": "Raipur"
+      },
+      {
+        "id": "e1419ee154",
+        "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+        "summary": "BJP MP Vijay Baghel alleged that the Opposition had planted anti-social elements among tribal protesters and instigated them to enter the Chhattisgarh Assembly complex.",
+        "read": false,
+        "place": "Raipur"
+      },
+      {
+        "id": "6e83a4101d",
+        "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+        "summary": "The Lok Sabha debated tribal issues on 28 December, two weeks after protesters entered the Chhattisgarh Assembly; Rahul Gandhi accused the government of attacking tribal rights, and the government said the Congress had neglected tribal people.",
+        "read": false,
+        "place": "New Delhi",
+        "also": [
+          "cd1d38e7e1",
+          "c0381200cb",
+          "30af726060"
+        ]
+      },
+      {
+        "id": "41b6cf8f90",
+        "movement": "chhattisgarh-adivasi-assembly-protest-2026",
+        "summary": "In the Rajya Sabha debate on tribal issues, Mallikarjun Kharge said calling tribal protesters 'dimagi naxals' was an insult and the Chhattisgarh Assembly incident a warning; Tribal Affairs Minister Jual Oram said the Congress had neglected tribal people.",
+        "read": false,
+        "place": "New Delhi",
+        "also": [
+          "efbe2cdc21"
+        ]
+      }
+    ],
+    "briefs": [
+      {
+        "ids": [
+          "8b3815f147",
+          "0e0e5f6677",
+          "b0f7c905ea",
+          "af248a7cd4"
+        ],
+        "headline": "Chutia community members and the All Assam Chutia Students' Union protested at the Assam Congress office over a Youth Congress post they called derogatory; chairs were broken",
+        "place": "Guwahati",
+        "states": [
+          "Assam"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 26.14,
+          "lon": 91.77
+        },
+        "date": "2026-12-30"
+      },
+      {
+        "ids": [
+          "952d520851",
+          "2edf5e01eb"
+        ],
+        "headline": "Akali Dal (Waris Punjab De) workers protested across Punjab against the state government for opposing custodial parole for jailed MP Amritpal Singh to attend Parliament",
+        "place": "Punjab",
+        "states": [
+          "Punjab"
+        ],
+        "cause": "Other",
+        "date": "2026-12-30"
+      },
+      {
+        "ids": [
+          "9a8be791d5",
+          "29bd34334f",
+          "d24837482f",
+          "8e244f0015",
+          "4a217987d0"
+        ],
+        "headline": "Tamil Nadu revenue officials took mass casual leave and held two-day sit-ins at district Collectorates over promotions, vacancies, pay and workload",
+        "place": "District Collectorates across Tamil Nadu",
+        "states": [
+          "Tamil Nadu"
+        ],
+        "cause": "Labour",
+        "date": "2026-12-29"
+      },
+      {
+        "ids": [
+          "7279ed1fcc",
+          "a93ceab7bd"
+        ],
+        "headline": "Left parties, student and youth groups protested at Teen Murti roundabout in New Delhi against the US military strike on Cuba; police detained at least 18, The Hindu reported",
+        "place": "New Delhi",
+        "states": [
+          "Delhi"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 28.6024,
+          "lon": 77.1985
+        },
+        "date": "2026-12-29"
+      },
+      {
+        "ids": [
+          "6fe727e909"
+        ],
+        "headline": "The Students' Federation of India protested outside the US Embassy in New Delhi against the US strike on Cuba; police detained the protesters",
+        "place": "New Delhi",
+        "states": [
+          "Delhi"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 28.5975,
+          "lon": 77.1868
+        }
+      },
+      {
+        "ids": [
+          "f0b804be15"
+        ],
+        "headline": "Left parties protested outside the US Consulate in Chennai, demanding an end to US aggression against Cuba",
+        "place": "Chennai",
+        "states": [
+          "Tamil Nadu"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 13.0524,
+          "lon": 80.2508
+        }
+      },
+      {
+        "ids": [
+          "751a4f1289"
+        ],
+        "headline": "The CPI(M)'s Assam committee protested at Guwahati Club against the US strike on Cuba and asked the Indian government to condemn it",
+        "place": "Guwahati",
+        "states": [
+          "Assam"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 26.18,
+          "lon": 91.76
+        }
+      },
+      {
+        "ids": [
+          "74e08fca53"
+        ],
+        "headline": "CPI, CPI(M) and CPI(ML) workers demonstrated near the Swadeshi Mill complex in Puducherry against the US military attack on Cuba",
+        "place": "Puducherry",
+        "states": [
+          "Puducherry"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 11.93,
+          "lon": 79.83
+        }
+      },
+      {
+        "ids": [
+          "69f60b632c"
+        ],
+        "headline": "Left parties formed a human chain in front of Thoothukudi's Old Bus Stand to condemn US action against Cuba",
+        "place": "Thoothukudi",
+        "states": [
+          "Tamil Nadu"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 8.8,
+          "lon": 78.13
+        }
+      },
+      {
+        "ids": [
+          "302ede43eb"
+        ],
+        "headline": "CITU held a protest rally and public meeting at Jagadamba Junction in Visakhapatnam condemning the US attacks on Cuba",
+        "place": "Visakhapatnam",
+        "states": [
+          "Andhra Pradesh"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 17.71,
+          "lon": 83.3
+        }
+      },
+      {
+        "ids": [
+          "32569fde0a"
+        ],
+        "headline": "CPI(M) workers protested at Mahaveera Circle in Hassan condemning the US strikes on Cuba",
+        "place": "Hassan",
+        "states": [
+          "Karnataka"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 13.0,
+          "lon": 76.1
+        }
+      },
+      {
+        "ids": [
+          "f0efd3eaee",
+          "153877f155",
+          "644a46589b",
+          "b15323d8ef",
+          "a6cd09feaa"
+        ],
+        "headline": "Bajrang Dal and other Hindu groups disrupted screenings of the film 'King' across West Bengal over a scene they said hurt religious sentiment; some halls were vandalised",
+        "place": "Kolkata, Siliguri, Krishnanagar, Malda and Durgapur",
+        "states": [
+          "West Bengal"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 22.57,
+          "lon": 88.36
+        },
+        "date": "2026-12-26"
+      },
+      {
+        "ids": [
+          "9c35cbc829"
+        ],
+        "headline": "ASHA workers in Sangrur, protesting outside the DC's office for 16 days for a pay rise, were detained after blocking a road near the residence of the Chief Minister's officer on special duty",
+        "place": "Sangrur",
+        "states": [
+          "Punjab"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 30.25,
+          "lon": 75.84
+        }
+      },
+      {
+        "ids": [
+          "0dd8e85629"
+        ],
+        "headline": "Police in Thane moved the niece of a murdered Shiv Sena (UBT) office-bearer to hospital on the tenth day of her hunger strike for the arrest of the alleged mastermind",
+        "place": "Thane",
+        "states": [
+          "Maharashtra"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 19.22,
+          "lon": 72.98
+        }
+      },
+      {
+        "ids": [
+          "3223754058"
+        ],
+        "headline": "SpiceJet ground staff protested outside the airline's Gurugram headquarters over salaries they said were six months overdue and delayed provident fund payments",
+        "place": "Gurugram",
+        "states": [
+          "Haryana"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 28.46,
+          "lon": 77.03
+        }
+      },
+      {
+        "ids": [
+          "2609d77a9c"
+        ],
+        "headline": "Residents blocked the Palia–Sampurnanagar highway after a second fatal tiger attack in four days in the Dudhwa buffer zone, demanding the tiger be captured",
+        "place": "Sampurnanagar, Lakhimpur Kheri",
+        "states": [
+          "Uttar Pradesh"
+        ],
+        "cause": "Environment",
+        "location": {
+          "lat": 28.5,
+          "lon": 80.6
+        }
+      },
+      {
+        "ids": [
+          "1fd294e4e8"
+        ],
+        "headline": "Families of inmates protested at Neemka jail in Faridabad, alleging a deputy jailer tortured prisoners and demanded money; he was moved out of the jail",
+        "place": "Faridabad",
+        "states": [
+          "Haryana"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 28.33,
+          "lon": 77.27
+        }
+      },
+      {
+        "ids": [
+          "7ae922a1b9",
+          "1e8cb6f162"
+        ],
+        "headline": "Residents and a farmer leader protested near Noida's Parthala flyover, demanding electricity connections for floodplain areas; police booked about 200 people over the traffic disruption",
+        "place": "Noida",
+        "states": [
+          "Uttar Pradesh"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 28.585,
+          "lon": 77.425
+        },
+        "date": "2026-12-28"
+      },
+      {
+        "ids": [
+          "4dcbc78e3a"
+        ],
+        "headline": "Residents of Sainik Farm in Delhi protested against a DDA land survey, alleging the authority wants to take over private land; the DDA said it was taking over vacant acquired land",
+        "place": "Sainik Farm, New Delhi",
+        "states": [
+          "Delhi"
+        ],
+        "cause": "Land",
+        "location": {
+          "lat": 28.5,
+          "lon": 77.2
+        }
+      },
+      {
+        "ids": [
+          "4eb8ab0025"
+        ],
+        "headline": "Teacher candidates protested outside the State Council of Educational Research and Training in Lucknow, demanding recruitment against what they said were 60,958 vacant posts",
+        "place": "Lucknow",
+        "states": [
+          "Uttar Pradesh"
+        ],
+        "cause": "Exams",
+        "location": {
+          "lat": 26.85,
+          "lon": 80.95
+        }
+      },
+      {
+        "ids": [
+          "64cc40105e"
+        ],
+        "headline": "Transporters across Uttar Pradesh held a 24-hour strike called by the UP Motor Transporters Association against the e-challan system",
+        "place": "Lucknow",
+        "states": [
+          "Uttar Pradesh"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 26.85,
+          "lon": 80.95
+        }
+      },
+      {
+        "ids": [
+          "26e238d0a7",
+          "6e1dbf5f52"
+        ],
+        "headline": "About 50 workers of the AITUC-affiliated North East Petroleum Mazdoor Union protested outside the Indian Oil office at Noonmati in Guwahati and submitted a six-point charter",
+        "place": "Noonmati, Guwahati",
+        "states": [
+          "Assam"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 26.19,
+          "lon": 91.79
+        },
+        "date": "2026-12-29"
+      },
+      {
+        "ids": [
+          "b596ca07b7"
+        ],
+        "headline": "The All India BSNL Pensioners' Welfare Association held a two-day dharna outside the Controller of Communication Accounts office in Thiruvananthapuram over pension revision",
+        "place": "Thiruvananthapuram",
+        "states": [
+          "Keralam"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 8.5,
+          "lon": 76.95
+        }
+      },
+      {
+        "ids": [
+          "14f1475cd6"
+        ],
+        "headline": "SFI members protested in Haveri demanding a road from Hosahalli to the university campus",
+        "place": "Haveri",
+        "states": [
+          "Karnataka"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 14.79,
+          "lon": 75.4
+        }
+      },
+      {
+        "ids": [
+          "d4bc109000"
+        ],
+        "headline": "Residents of MGR Nagar near Arani blocked a road, blaming broken streetlights for repeated accidents",
+        "place": "Arani, Tiruvannamalai",
+        "states": [
+          "Tamil Nadu"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 12.67,
+          "lon": 79.28
+        }
+      },
+      {
+        "ids": [
+          "d266219e57"
+        ],
+        "headline": "Members of the Reddy Sangha marched in Belagavi against Karnataka Rakshana Vedike leader T.A. Narayan Gowda over remarks about the Reddy community, demanding an apology",
+        "place": "Belagavi",
+        "states": [
+          "Karnataka"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 15.85,
+          "lon": 74.5
+        }
+      },
+      {
+        "ids": [
+          "9f5e344187"
+        ],
+        "headline": "Van, auto and car drivers protested at Thanjavur railway station against an F-taxi booking centre inside the station",
+        "place": "Thanjavur",
+        "states": [
+          "Tamil Nadu"
+        ],
+        "cause": "Labour",
+        "location": {
+          "lat": 10.78,
+          "lon": 79.13
+        }
+      },
+      {
+        "ids": [
+          "47ba88f476"
+        ],
+        "headline": "Congress supporters in black masks protested at a party event in Alappuzha against the reinstatement of ADGP M.R. Ajith Kumar",
+        "place": "Alappuzha",
+        "states": [
+          "Keralam"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 9.49,
+          "lon": 76.33
+        }
+      },
+      {
+        "ids": [
+          "2e39b83012"
+        ],
+        "headline": "YSRCP leaders protested in Chittoor demanding action against TDP MLA Gurajala Jagan Mohan Rao over an audio clip in which he allegedly urged that a woman be framed in a false case",
+        "place": "Chittoor",
+        "states": [
+          "Andhra Pradesh"
+        ],
+        "cause": "Rights",
+        "location": {
+          "lat": 13.22,
+          "lon": 79.1
+        }
+      },
+      {
+        "ids": [
+          "ccb9f1443a"
+        ],
+        "headline": "Police in Mansa removed the body of an alleged drug victim from a protest held by his family",
+        "place": "Mansa",
+        "states": [
+          "Punjab"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 29.99,
+          "lon": 75.4
+        }
+      },
+      {
+        "ids": [
+          "f079837ba3"
+        ],
+        "headline": "Drought-hit farmers in Tenkasi and Virudhunagar protested for relief",
+        "place": "Tenkasi and Virudhunagar",
+        "states": [
+          "Tamil Nadu"
+        ],
+        "cause": "Agriculture",
+        "location": {
+          "lat": 8.96,
+          "lon": 77.3
+        }
+      },
+      {
+        "ids": [
+          "6daf2ac531"
+        ],
+        "headline": "Villagers in Budgam district protested to press the administration to trace a local driver missing after an avalanche at Drass; he was later found alive",
+        "place": "Budgam",
+        "states": [
+          "Jammu and Kashmir"
+        ],
+        "cause": "Other",
+        "location": {
+          "lat": 34.02,
+          "lon": 74.72
+        }
+      }
+    ],
+    "reject": {
+      "f0c07b58bd": "Not about a protest",
+      "ede0a57855": "Not about a protest",
+      "ce86071986": "Not about a protest",
+      "f1f1e52afb": "Not about a protest",
+      "e282d28839": "Not about a protest",
+      "d1cdcb1378": "Not about a protest",
+      "af3dfebdfe": "Not about a protest",
+      "f6df77982a": "Not about a protest",
+      "d7d374ce78": "Not about a protest",
+      "a23568fd7d": "Not about a protest",
+      "5301b63566": "Not about a protest",
+      "bcbf9e0ac6": "Not about a protest",
+      "ae3e71e819": "Not about a protest",
+      "e90ca1acc8": "Opinion piece; no protest reported",
+      "7f236c5f26": "Opinion piece; no protest reported",
+      "54e6ab6d09": "Opinion piece; no protest reported",
+      "2df8ea20b5": "Opinion piece; no protest reported",
+      "49a51d3739": "Opinion piece; no protest reported",
+      "d0ac1f22e6": "Year-end round-up or feature; no new protest reported",
+      "389aa4fb65": "Year-end round-up or feature; no new protest reported",
+      "cc85a35b62": "Year-end round-up or feature; no new protest reported",
+      "61e51e2275": "Year-end round-up or feature; no new protest reported",
+      "c6f9200c63": "Year-end round-up or feature; no new protest reported",
+      "16d324beb8": "Year-end round-up or feature; no new protest reported",
+      "42679c5c05": "Year-end round-up or feature; no new protest reported",
+      "b6c46d7fa9": "Year-end round-up or feature; no new protest reported",
+      "016432cc1d": "Year-end round-up or feature; no new protest reported",
+      "4179227d69": "Report on police planning after the year's protests; no new protest reported",
+      "d95612d73f": "Report on a police procedure for protests; no protest reported",
+      "f6cbbae543": "Photo round-up of protests filed separately",
+      "1c27b6e1a5": "About Pakistan, not India",
+      "02d81415df": "Events in Bangladesh, not a protest in India",
+      "28b2fffa54": "Events in Bangladesh, not a protest in India",
+      "0247939785": "Events in Bangladesh, not a protest in India",
+      "e774de9f32": "Events in Bangladesh, not a protest in India",
+      "919179b996": "Events in Bangladesh, not a protest in India",
+      "4550add2e7": "Events in Bangladesh, not a protest in India",
+      "759ce1bfcb": "Events in Bangladesh, not a protest in India",
+      "9d7150e516": "Events in Bangladesh, not a protest in India",
+      "2f9730df1b": "Events in Bangladesh, not a protest in India",
+      "f9b7801cb8": "Travel advisory for Bangladesh; no protest in India",
+      "e222a6b673": "Travel advisory for Bangladesh; no protest in India",
+      "4dd5953c2f": "Travel advisory for Bangladesh; no protest in India",
+      "486a6ff98f": "Travel advisory for Bangladesh; no protest in India",
+      "3c7a8791ac": "Travel advisory for Bangladesh; no protest in India",
+      "4f9b4d3143": "Travel advisory for Bangladesh; no protest in India",
+      "0e277be229": "Opposition protest inside Parliament during a debate, not a street protest",
+      "d5c9979608": "Opposition protest inside Parliament during a debate, not a street protest",
+      "7b3ac6a17e": "Opposition protest inside Parliament during a debate, not a street protest",
+      "85246f4609": "Councillors' protest inside a council meeting, not a street protest",
+      "e43193e8a9": "Councillors' protest inside a council meeting, not a street protest"
+    },
+    "expire": [],
+    "new_movements": [],
+    "movement_updates": {}
+  }
+}

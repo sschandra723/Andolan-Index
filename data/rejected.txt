@@ -708,3 +708,54 @@ https://www.thehindu.com/news/national/kerala/after-18-years-of-protests-a-chris
 https://timesofindia.indiatimes.com/city/bengaluru/wim-condemns-notices-against-anganwadi-workers/articleshow/137017481.cms   # A statement condemning notices; no protest reported
 https://www.hindustantimes.com/cities/chandigarh-news/canada-warns-citizens-oci-cardholders-against-joining-anti-govt-protests-in-india-101798223976488.html   # Same story as 3941db645b: Foreign travel advisory on protest rules; no protest reported
 https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece   # Same story as e431c0f7a9: Foreign travel advisory on protest rules; no protest reported
+https://www.greaterkashmir.com/srinagar/electric-division-rajbagh-restores-power-in-freezing-conditions-12966865   # Not about a protest
+https://www.greaterkashmir.com/politics/govt-successfully-curbed-terrorism-in-jk-mha-12966185   # Not about a protest
+https://nagalandpost.com/wildlife-division-launchespilot-project-to-deter-elephants/   # Not about a protest
+https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece   # Not about a protest
+https://www.greaterkashmir.com/kashmir/once-again-kashmiris-demonstrated-true-essence-of-kashmiriyat-farooq-abdullah-12965765   # Not about a protest
+https://www.greaterkashmir.com/srinagar/slapping-colleague-high-court-rejects-bank-officers-plea-against-compulsory-retirement-12962340   # Not about a protest
+https://www.greaterkashmir.com/national/pm-describes-2026-as-year-india-delivered-sets-tone-for-new-year-12962800   # Not about a protest
+https://www.hindustantimes.com/india-news/10-indian-banks-report-cyber-incidents-in-december-full-list-what-happened-and-should-you-worry-101798526130880.html   # Not about a protest
+https://www.thehindu.com/news/national/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket-at-maximum-range/article71869755.ece   # Not about a protest
+https://www.greaterkashmir.com/kashmir/sonamargs-winter-tourism-dream-buried-under-snow-exposing-gaps-in-preparedness-12958746   # Not about a protest
+https://www.hindustantimes.com/india-news/bandhan-bank-cyber-attack-cyber-security-incident-axis-bank-kotak-mahindra-cyberattack-101798519999326.html   # Not about a protest
+https://www.greaterkashmir.com/kashmir/mirwaiz-slams-dual-government-over-snowfall-preparedness-lauds-people-for-helping-stranded-tourists-12956691   # Not about a protest
+https://scroll.in/latest/1098041/hc-stays-order-directing-j-k-to-pay-rs-10-lakh-compensation-to-man-used-as-human-shield-by-army   # Not about a protest
+https://www.greaterkashmir.com/opinion/from-hope-to-constraint-kashmirs-year-of-reaffirmation-12966711   # Opinion piece; no protest reported
+https://www.greaterkashmir.com/opinion/think-before-you-vote-12961797   # Opinion piece; no protest reported
+https://www.greaterkashmir.com/opinion/king-who-rode-pillion-heir-who-forgot-his-cap-12958303   # Opinion piece; no protest reported
+https://www.greaterkashmir.com/opinion/before-the-future-makes-it-inevitable-12958324   # Opinion piece; no protest reported
+https://www.thehindu.com/videos/indias-new-oci-rules-can-overseas-indians-protest-the-hindu-editorial/article71864599.ece   # Opinion piece; no protest reported
+https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece   # Year-end round-up or feature; no new protest reported
+https://www.hindustantimes.com/india-news/rewind-2026-youth-protests-and-the-politics-of-tomorrow-101798682301091.html   # Year-end round-up or feature; no new protest reported
+https://scroll.in/article/1098090/how-self-absorbed-gen-z-protestors-beat-big-media-in-the-communication-game-in-2026   # Year-end round-up or feature; no new protest reported
+https://www.thehindu.com/news/national/kerala/how-2026-reshaped-keralams-gen-z-protests-ai-and-migration-anxieties/article71871116.ece   # Year-end round-up or feature; no new protest reported
+https://nagalandpost.com/2026-another-difficult-year-for-press-freedom-egi/   # Year-end round-up or feature; no new protest reported
+https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss   # Year-end round-up or feature; no new protest reported
+https://www.moneylife.in/article/india-2026-cockroach-protests-digital-debt-traps-tata-turmoil-tukaram-mundhe-effect-and-unclaimed-funds/82575.html   # Year-end round-up or feature; no new protest reported
+https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece   # Year-end round-up or feature; no new protest reported
+https://timesofindia.indiatimes.com/india/from-railway-safety-to-changes-in-gst-laws-key-bills-passed-during-parliament-winter-session-2026/articleshow/137166638.cms   # Year-end round-up or feature; no new protest reported
+https://www.thehindu.com/news/cities/Delhi/a-year-of-protests-and-online-mobilisation-that-pushed-delhi-police-to-rethink-policing/article71869963.ece   # Report on police planning after the year's protests; no new protest reported
+https://indianexpress.com/article/india/money-trail-in-focus-police-research-body-readies-sop-to-tackle-orchestrated-protests-11026261/   # Report on a police procedure for protests; no protest reported
+https://www.outlookindia.com/national/in-photos-protests-rock-india-as-us-strikes-cuba   # Photo round-up of protests filed separately
+https://www.greaterkashmir.com/opinion/pakistans-imperial-trap-in-balochistan-12958333   # About Pakistan, not India
+https://www.tribuneindia.com/news/world/islami-andolan-activists-stage-march-to-indian-high-commission-in-dhaka-protest-hasinas-failed-attempt-to-return-home/   # Events in Bangladesh, not a protest in India
+https://www.indiatoday.in/world/video/anti-india-protests-in-bangladesh-and-escalating-us-cuba-tensions-ytvd-3071518-2026-12-30   # Events in Bangladesh, not a protest in India
+https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss   # Events in Bangladesh, not a protest in India
+https://kashmirobserver.net/2026/12/29/bangladesh-summons-indian-envoy-over-hasinas-failed-return-bid/   # Events in Bangladesh, not a protest in India
+https://theprint.in/world/bangladesh-summons-indian-envoy-protests-hasinas-return-bid-17-killed-in-violence-over-4-days/3139592/   # Events in Bangladesh, not a protest in India
+https://www.cnbctv18.com/world/bangladesh-summons-indian-high-commissioner-protests-sheikh-hasinas-appearance-near-benapole-petrapole-border-20062298.htm   # Events in Bangladesh, not a protest in India
+https://www.republicworld.com/global-news/dhaka-protesters-target-indian-mission-announce-siege-on-december-31-2026-12-28-144275   # Events in Bangladesh, not a protest in India
+https://www.wionews.com/world/bangladesh-protests-target-india-s-diplomatic-mission-ncp-demands-closure-of-high-commission-islami-andolan-announces-december-31-siege-1798471355931   # Events in Bangladesh, not a protest in India
+https://www.deccanherald.com/world/rest-of-world/machete-protests-closed-gates-foil-sheikh-hasinas-return-bid-dhaka-questions-delhis-role-4270653   # Events in Bangladesh, not a protest in India
+https://kashmirobserver.net/2026/12/28/india-urges-citizens-in-bangladesh-to-avoid-protest-sites/   # Travel advisory for Bangladesh; no protest in India
+https://timesofindia.indiatimes.com/india/exercise-caution-avoid-areas-witnessing-protests-mea-issues-advisory-for-indian-nationals-in-bangladesh-amid-unrest/articleshow/137099661.cms   # Travel advisory for Bangladesh; no protest in India
+https://nagalandpost.com/india-advises-citizens-in-bangladesh-amid-unrest/   # Travel advisory for Bangladesh; no protest in India
+https://www.greaterkashmir.com/national/exercise-utmost-caution-india-advises-nationals-in-bangladesh-amid-evolving-security-situation-12956079   # Travel advisory for Bangladesh; no protest in India
+https://www.deccanherald.com/world/asia/india-advises-citizens-in-bangladesh-to-restrict-movement-avoid-protest-sites-amid-unrest-4269709   # Travel advisory for Bangladesh; no protest in India
+https://www.outlookindia.com/international/india-security-advisory-nationals-bangladesh-unrest-hasina-return   # Travel advisory for Bangladesh; no protest in India
+https://www.greaterkashmir.com/national/om-birla-pulls-up-rahul-gandhi-for-making-unsubstantiated-allegations-in-lok-sabha-12961886   # Opposition protest inside Parliament during a debate, not a street protest
+https://nagalandpost.com/railways-bill-sparks-oppn-protest/   # Opposition protest inside Parliament during a debate, not a street protest
+https://www.hindustantimes.com/india-news/bill-to-bolster-rail-safety-passed-in-rajya-sabha-amid-protests-by-opposition-101798516750713.html   # Opposition protest inside Parliament during a debate, not a street protest
+https://www.hindustantimes.com/cities/delhi-news/mcd-house-clears-21-items-on-agenda-amid-protests-101798483112884.html   # Councillors' protest inside a council meeting, not a street protest
+https://www.thehindu.com/news/cities/Tiruchirapalli/tiruchi-corporation-council-meeting-adjourned-amid-protests-over-stalled-civic-work/article71872906.ece   # Councillors' protest inside a council meeting, not a street protest

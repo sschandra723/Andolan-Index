@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-30-puducherry-ebc5",
+  "date": "2026-12-30",
+  "headline": "CPI, CPI(M) and CPI(ML) workers demonstrated near the Swadeshi Mill complex in Puducherry against the US military attack on Cuba",
+  "place": "Puducherry",
+  "states": [
+    "Puducherry"
+  ],
+  "location": {
+    "lat": 11.93,
+    "lon": 79.83
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/puducherry/left-parties-stage-protest-against-us-strike-on-cuba/article71871637.ece",
+      "date": "2026-12-30"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

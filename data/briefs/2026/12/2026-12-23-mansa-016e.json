@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-mansa-016e",
+  "date": "2026-12-23",
+  "headline": "Police in Mansa removed the body of an alleged drug victim from a protest held by his family",
+  "place": "Mansa",
+  "states": [
+    "Punjab"
+  ],
+  "location": {
+    "lat": 29.99,
+    "lon": 75.4
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/cops-remove-body-of-alleged-drug-victim-from-protest-by-family-in-punjab-mansa-12503187",
+      "date": "2026-12-23"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

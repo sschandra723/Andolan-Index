@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-29-arani-tiruvannamalai-ff14",
+  "date": "2026-12-29",
+  "headline": "Residents of MGR Nagar near Arani blocked a road, blaming broken streetlights for repeated accidents",
+  "place": "Arani, Tiruvannamalai",
+  "states": [
+    "Tamil Nadu"
+  ],
+  "location": {
+    "lat": 12.67,
+    "lon": 79.28
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Lokmat Times",
+      "url": "https://www.lokmattimes.com/national/tamil-nadu-arani-residents-stage-road-blockade-protest-over-non-functional-streetlights-following-repeated-accidents-a001-w01/",
+      "date": "2026-12-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

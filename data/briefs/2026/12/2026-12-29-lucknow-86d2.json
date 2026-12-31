@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-29-lucknow-86d2",
+  "date": "2026-12-29",
+  "headline": "Transporters across Uttar Pradesh held a 24-hour strike called by the UP Motor Transporters Association against the e-challan system",
+  "place": "Lucknow",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "location": {
+    "lat": 26.85,
+    "lon": 80.95
+  },
+  "cause": "Labour",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/lucknow-news/transporters-strike-68000-trucks-remain-off-roads-in-lucknow-adjoining-districts-101798557046950.html",
+      "date": "2026-12-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

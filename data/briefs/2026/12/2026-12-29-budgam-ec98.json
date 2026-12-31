@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-29-budgam-ec98",
+  "date": "2026-12-29",
+  "headline": "Villagers in Budgam district protested to press the administration to trace a local driver missing after an avalanche at Drass; he was later found alive",
+  "place": "Budgam",
+  "states": [
+    "Jammu and Kashmir"
+  ],
+  "location": {
+    "lat": 34.02,
+    "lon": 74.72
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Greater Kashmir",
+      "url": "https://www.greaterkashmir.com/kashmir/snow-buried-him-for-four-days-but-he-survived-budgam-driver-found-alive-in-drass-12960011",
+      "date": "2026-12-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

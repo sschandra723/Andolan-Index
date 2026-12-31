@@ -1,0 +1,64 @@
+{
+  "id": "f0c07b58bd",
+  "url": "https://www.greaterkashmir.com/srinagar/electric-division-rajbagh-restores-power-in-freezing-conditions-12966865",
+  "title": "Electric Division Rajbagh restores power in freezing conditions",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2655,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Electricity workers in Kashmir restored power after heavy snowfall, working in freezing temperatures to fix damaged transformers and ensure electricity for affected households.",
+    "facts": [
+      {
+        "claim": "Electric Division Rajbagh personnel restored electricity in areas affected by snowfall",
+        "quote": "Srinagar, Dec 30: Demonstrating exemplary commitment to public service, personnel of the Kashmir Power Distribution Corporation Limited (KPDCL), Electric Division Rajbagh, have been working round the clock to restore electricity supply in areas affected by the unprecedented snowfall witnessed over the past week."
+      },
+      {
+        "claim": "Engineers worked in sub-zero temperatures",
+        "quote": "Braving sub-zero temperatures, reportedly touching –9°C, engineers and frontline line staff have been undertaking extensive restoration works"
+      },
+      {
+        "claim": "Transformers were replaced in multiple areas",
+        "quote": "including the replacement of damaged distribution transformers across Baghat, Rawalpora, Azad Basti, Budshahnagar, Natipora, Allochi Bagh and Batamaloo"
+      },
+      {
+        "claim": "A transformer breakdown affected 60 households",
+        "quote": "The 250 kVA distribution transformer developed a technical snag shortly after electricity supply had been restored following the heavy snowfall. The breakdown threatened to leave nearly 60 households without electricity for a second consecutive day."
+      },
+      {
+        "claim": "The transformer was fixed by midnight",
+        "quote": "the replacement work was successfully completed well past midnight, ensuring restoration of electricity supply to the affected households despite the freezing conditions and difficult working hours."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

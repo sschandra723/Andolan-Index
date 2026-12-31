@@ -1,0 +1,72 @@
+{
+  "id": "d0ac1f22e6",
+  "url": "https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece",
+  "title": "Top 10 most-read articles of The Hindu in 2026",
+  "outlet": "The Hindu",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=CJP"
+  ],
+  "alternatives": [
+    "neet-jantar-mantar-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Hindu's top 10 most-read articles of 2026, highlighting key political events and issues in India. The year saw significant developments including municipal elections in Mumbai, assembly elections in Kerala and Tamil Nadu, the Special Intensive Revision (SIR) of electoral rolls in West Bengal, and student-led protests.",
+    "facts": [
+      {
+        "claim": "The BJP and Eknath Shinde-led Shiv Sena alliance secured a clear majority in the Brihanmumbai Municipal Corporation (BMC) elections on January 16, 2026, winning 118 of the 227 seats.",
+        "quote": "Breaching the Thackeray family’s bastion, the BJP and Eknath Shinde-led Shiv Sena alliance secured a clear majority in the Brihanmumbai Municipal Corporation (BMC) elections on January 16, 2026, winning 118 of the 227 seats."
+      },
+      {
+        "claim": "The Congress-led United Democratic Front (UDF) won the 2026 Kerala Assembly elections, ending 10 years of Left Democratic Front (LDF) rule.",
+        "quote": "The Congress-led United Democratic Front (UDF) won the 2026 Kerala Assembly elections, ending 10 years of Left Democratic Front (LDF) rule."
+      },
+      {
+        "claim": "Tamil Nadu Governor Rajendra Vishwanath Arlekar appointed Mr. Vijay as Chief Minister-designate on Saturday (May 9, 2026), after he secured the support of 120 MLAs-elect in the 234-member Assembly.",
+        "quote": "Tamil Nadu Governor Rajendra Vishwanath Arlekar appointed Mr. Vijay as Chief Minister-designate on Saturday (May 9, 2026), after he secured the support of 120 MLAs-elect in the 234-member Assembly."
+      },
+      {
+        "claim": "The Election Commission of India (ECI) began publishing the electoral rolls following the Special Intensive Revision (SIR) in West Bengal in phases on Saturday (February 28, 2026).",
+        "quote": "The Election Commission of India (ECI) began publishing the electoral rolls following the Special Intensive Revision (SIR) in West Bengal in phases on Saturday (February 28, 2026)."
+      },
+      {
+        "claim": "The Madras High Court held that, in a Hindu family, the daughter of a coparcener would acquire rights equal to those of a son in coparcenary property only if she was alive on September 9, 2005.",
+        "quote": "The Madras High Court held that, in a Hindu family, the daughter of a coparcener (a person who acquires a legal right to ancestral property by birth) would acquire rights equal to those of a son in coparcenary property only if she was alive on September 9, 2005, when the Hindu Succession (Amendment) Act, 2005, came into force."
+      },
+      {
+        "claim": "School students, college students, competitive examination aspirants and parents gathered at Jantar Mantar in New Delhi on Saturday (June 6, 2026), for a protest organised by supporters of the Cockroach Janta Party (CJP).",
+        "quote": "School students, college students, competitive examination aspirants and parents were among those who gathered at Jantar Mantar in New Delhi on Saturday (June 6, 2026), for a protest organised by supporters of the Cockroach Janta Party (CJP)."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 25,
+    "importance_reason": "A movement not tracked yet; court order, new city reported."
+  }
+}

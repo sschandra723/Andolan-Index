@@ -1,0 +1,68 @@
+{
+  "id": "0e0e5f6677",
+  "url": "https://www.indiatoday.in/india/story/assam-chutia-community-row-iyc-regrets-deleted-post-congress-office-vandalism-3072319-2026-12-31",
+  "title": "Youth Congress expresses regret for post after Assam's Chutia community protests",
+  "outlet": "India Today",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "India Today",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Youth Congress"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4461,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "assam-land-revenue-protests-2026",
+    "new_movement": null,
+    "summary": "The Youth Congress expressed regret over a derogatory social media post targeting Assam's Chutia community, reaffirmed support for its Scheduled Tribe (ST) status demand, and accused the BJP of spreading misinformation. The controversy led to protests by the All Assam Chutia Students' Union (AACSU) at Congress headquarters in Guwahati, where they vandalized furniture and staged a sit-in.",
+    "facts": [
+      {
+        "claim": "Youth Congress expressed regret over a derogatory social media post about Assam's indigenous Chutia community",
+        "quote": "The Youth Congress on Wednesday expressed regret over a derogatory social media post about Ass: ... The Youth Congress on Wednesday expressed regret over a derogatory social media post about Assam's indigenous Chutia community, acknowledging that its wording, which linked the community's name to an abusive Hindi term, had hurt the sentiments of its members."
+      },
+      {
+        "claim": "Reaffirmed support for Chutia community's long-standing demand for Scheduled Tribe (ST) status",
+        "quote": "While reaffirming the Congress's support for the community's long-standing demand for Scheduled Tribe (ST) status, the youth wing accused the BJP of spreading misinformation about the deleted post and said its respect for the community's history and aspirations remained unchanged."
+      },
+      {
+        "claim": "Accused BJP of spreading misinformation about the deleted post",
+        "quote": "The Youth Congress on Wednesday expressed regret over a derogatory social media post about Assam's indigenous Chutia community, acknowledging that its wording, which linked the community's name to an abusive Hindi term, had hurt the sentiments of its members."
+      },
+      {
+        "claim": "AACSU stormed Congress headquarters in Guwahati and vandalized furniture",
+        "quote": "The protesters raised slogans against the Congress and vandalised furniture, breaking several chairs in the courtyard."
+      },
+      {
+        "claim": "Congress president Gaurav Gogoi distanced himself from the controversial remarks",
+        "quote": "Assam Congress president Gaurav Gogoi distanced himself from the controversial remarks, saying he disagreed with the post and had spoken to the Youth Congress's national president about the matter."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The Youth Congress on Wednesday expressed regret over a derogatory social media ”"
+      ]
+    },
+    "importance": 40,
+    "importance_reason": "4 outlets in the last 48 hours."
+  }
+}

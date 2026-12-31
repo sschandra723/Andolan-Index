@@ -1,0 +1,68 @@
+{
+  "id": "6085f5e243",
+  "url": "https://www.sentinelassam.com/north-east-india-news/meghalaya-news/fkjgp-accuses-meghalaya-govt-of-ignoring-mothers-protest-seeks-dialogue-on-community-concerns",
+  "title": "FKJGP Accuses Meghalaya Govt of Ignoring Mothers’ Protest, Seeks Dialogue on Community Concerns",
+  "outlet": "The Sentinel",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "The Sentinel",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1384,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "meghalaya-deficit-teachers-2026",
+    "new_movement": null,
+    "summary": "The Federation of Khasi Jaintia and Garo People accused Meghalaya government of ignoring mothers' protests and urged dialogue on community concerns.",
+    "facts": [
+      {
+        "claim": "FKJGP accused Meghalaya Government of ignoring the ongoing protest by mothers",
+        "quote": "The Federation of Khasi Jaintia and Garo People (FKJGP) on Wednesday accused the Meghalaya Government of ignoring the ongoing protest by mothers and urged it to initiate meaningful dialogue to address community concerns."
+      },
+      {
+        "claim": "FKJGP Vice-President Kitboklang Nongphlang made remarks while paying tribute to freedom fighter U Kiang Nangbah",
+        "quote": "FKJGP Vice-President Kitboklang Nongphlang made the remarks while paying tribute to freedom fighter U Kiang Nangbah on his 164th death anniversary at Barik."
+      },
+      {
+        "claim": "Nongphlang alleged government was using force and divisive tactics against indigenous community",
+        "quote": "He said the sacrifices of the Khasi leader continued to inspire the community and urged younger people to become educated and responsible leaders. Nongphlang alleged that the government was using force and divisive tactics against the indigenous community while young people continued to raise concerns over their rights and future."
+      },
+      {
+        "claim": "Recalling 2022 employment-related protests, Nongphlang mentioned several leaders faced arrest",
+        "quote": "Recalling the 2022 employment-related protests organised by the FKJGP and Khasi Students' Union (KSU), he said several leaders had faced arrest following disturbances during the demonstrations, while cases against some remained pending."
+      },
+      {
+        "claim": "Nongphlang questioned alleged unequal application of law and entry of outsiders in connection with coal mine collapses",
+        "quote": "He also questioned the alleged unequal application of the law and raised concerns over the entry of outsiders into Meghalaya in connection with recent coal mine collapses in East Jaintia Hills, including whether they possessed the required documents and authorisations."
+      },
+      {
+        "claim": "Nongphlang questioned prompt payment of compensation in coal mine collapse cases",
+        "quote": "He further questioned the prompt payment of compensation in such cases."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "FKJGP has been protesting for teachers' rights in Meghalaya since 2026, with the current protest involving mothers.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

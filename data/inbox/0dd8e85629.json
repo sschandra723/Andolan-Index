@@ -1,0 +1,64 @@
+{
+  "id": "0dd8e85629",
+  "url": "https://www.thehindu.com/news/national/maharashtra/thane-police-shift-murdered-sena-ubt-leaders-niece-to-hospital-on-10th-day-of-her-fast/article71875300.ece",
+  "title": "Thane police shift murdered Sena (UBT) leader’s niece to hospital on 10th day of her fast",
+  "outlet": "The Hindu",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2089,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Thane police shifted Khushboo Purnekar, niece of murdered Shiv Sena (UBT) leader, to hospital after her 10-day hunger strike for her uncle's killer's arrest.",
+    "facts": [
+      {
+        "claim": "Thane police shifted Khushboo Purnekar to hospital",
+        "quote": "The Thane police on Thursday (December 31, 2026) morning forcibly shifted Khushboo Purnekar, niece of murdered Shiv Sena (UBT) division head Pradeep Purnekar, to hospital after her health deteriorated, an official said."
+      },
+      {
+        "claim": "Khushboo Purnekar has been on hunger strike since December 22",
+        "quote": "Ms. Purnekar has been on a hunger strike since December 22 to press for the arrest of the alleged mastermind behind her uncle’s killing and strict punishment for those involved."
+      },
+      {
+        "claim": "Police acted after medical report of health deterioration",
+        "quote": "Police acted after receiving a report from medical officers documenting the deterioration of her health, it said."
+      },
+      {
+        "claim": "She was shifted to Sir J J Hospital, Mumbai",
+        "quote": "She was initially shifted to the District Civil Hospital, Thane, for medical evaluation. Taking into account her current clinical status and the seriousness of her condition, the attending doctors referred her to Sir J J Hospital, Mumbai, for advanced and specialised medical care"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Khushboo Purnekar's hunger strike is part of a larger campaign for justice after her uncle's murder by a group linked to Shiv Sena (UBT).",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": [
+        "number 10 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

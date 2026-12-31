@@ -1,0 +1,64 @@
+{
+  "id": "9c35cbc829",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/asha-workers-detained-for-blocking-road-in-sangrur-101798661944787.html",
+  "title": "Asha workers detained for blocking road in Sangrur",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "ASHA"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1249,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "assam-teachers-da-protest-2026",
+    "new_movement": null,
+    "summary": "Asha workers blocked a road in Sangrur for 16 days demanding a salary hike from ₹2,500 to ₹5,000, leading to police detaining them at Longowal police station.",
+    "facts": [
+      {
+        "claim": "Asha workers blocked a road in Sangrur for 16 days",
+        "quote": "Seeking a hike in their monthly salary from ₹2,500 to ₹5,000, workers have been protesting outside the deputy commissioner’s (DC) office for 16 days."
+      },
+      {
+        "claim": "Asha workers demanded a salary hike from ₹2,500 to ₹5,000",
+        "quote": "Seeking a hike in their monthly salary from ₹2,500 to ₹5,000, workers have been protesting outside the deputy commissioner’s (DC) office for 16 days."
+      },
+      {
+        "claim": "Police detained them at Longowal police station",
+        "quote": "Protesters associated with the Asha Workers and Facilitators Union, under Sanjha Morcha Punjab, were detained and taken to the Longowal police station in Sangrur after they blocked the road at Gharachon village near the residence of Rajbir Singh Ghuman, officer on special duty to chief minister Bhagwant Mann, said police."
+      },
+      {
+        "claim": "They were detained because they were blocking the road",
+        "quote": "Sangur senior superintendent of police Surender Lamba said protesters were detained because they were blocking the road, causing inconvenience to the public."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Asha workers in Punjab have been protesting for 16 days demanding a salary hike from ₹2,500 to ₹5,000, leading to police detaining them at Longowal police station.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Sangur senior superintendent of police Surender Lamba said protesters were detai”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

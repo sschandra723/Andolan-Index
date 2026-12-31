@@ -1,0 +1,58 @@
+{
+  "id": "50788be1b1",
+  "url": "https://www.lokmattimes.com/national/thoothukudi-villagers-stage-956-day-protest-seeking-closure-of-three-fish-waste-processing-units-a001-w01/",
+  "title": "Thoothukudi Villagers Stage 956-Day Protest Seeking Closure of Three Fish Waste Processing Units",
+  "outlet": "Lokmat Times",
+  "published": "2026-12-29",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tamil Nadu"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3260,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "tn-fishermen-arrests-2025",
+    "new_movement": null,
+    "summary": "Residents of Pottalurani village in Tamil Nadu's Thoothukudi district have staged a 956-day protest demanding closure of three fish waste processing units causing severe pollution and health issues.",
+    "facts": [
+      {
+        "claim": "956-day protest",
+        "quote": "Residents of Pottalurani village in Tamil Nadu's Thoothukudi district have been staging a continuous protest for 956 days, demanding the closure of three fish waste processing units operating in the vicinity."
+      },
+      {
+        "claim": "1,500 to 2,000 households affected",
+        "quote": "According to residents, around 1,500 to 2,000 households are directly affected by the unbearable stench"
+      },
+      {
+        "claim": "Agricultural activities disrupted",
+        "quote": "The villagers, who have now been protesting for over 950 days, have earnestly urged Chief Minister C. Joseph Vijay to listen to their grievances and order the immediate shutdown of these companies."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

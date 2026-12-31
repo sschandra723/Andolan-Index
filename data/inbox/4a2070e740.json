@@ -1,0 +1,49 @@
+{
+  "id": "4a2070e740",
+  "url": "https://www.greaterkashmir.com/videos/tulail-residents-protest-in-srinagar-accuse-government-of-failure-after-gurez-avalanche-12970616",
+  "title": "Tulail Residents Protest in Srinagar, Accuse Government of Failure After Gurez Avalanche",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents in Srinagar accuse the government of failing to address avalanche aftermath in Gurez, sparking protests.",
+    "facts": [
+      {
+        "claim": "Tulail Residents Protest in Srinagar, Accuse Government of Failure After Gurez Avalanche",
+        "quote": "Tulail Residents Protest in Srinagar, Accuse Government of Failure After Gurez Avalanche"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.8,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

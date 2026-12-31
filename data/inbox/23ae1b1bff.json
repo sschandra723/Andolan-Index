@@ -10,5 +10,51 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2927,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Hundreds of Islami Andolan Bangladesh supporters marched towards the Indian High Commission in Dhaka, accusing New Delhi of interfering in Bangladesh's internal affairs and sheltering former prime minister Sheikh Hasina. Police stopped the procession near Malibagh railway crossing.",
+    "facts": [
+      {
+        "claim": "Hundreds of Islami Andolan Bangladesh supporters marched towards the Indian High Commission in Dhaka",
+        "quote": "Hundreds of Islami Andolan Bangladesh supporters marched towards the Indian High Commission in Dhaka on Thursday."
+      },
+      {
+        "claim": "They accused New Delhi of meddling in Bangladesh's internal affairs and sheltering former prime minister Sheikh Hasina",
+        "quote": "They accused New Delhi of meddling in Bangladesh's internal affairs and sheltering former prime minister Sheikh Hasina."
+      },
+      {
+        "claim": "Police stopped them short of the mission",
+        "quote": "Police stopped them short of the mission."
+      },
+      {
+        "claim": "The demonstration followed Sheikh Hasina's failed attempt to return to Bangladesh and renewed diplomatic tensions between New Delhi and Dhaka",
+        "quote": "The demonstration followed Sheikh Hasina's failed attempt to return to Bangladesh and renewed diplomatic tensions between New Delhi and Dhaka"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Dhaka police stopped the procession near Malibagh railway crossing, several kilometres before the diplomatic mission, after the demonstration followed Sheikh Hasina's failed attempt to return to Bangladesh and renewed diplomatic tensions between New Delhi and Dhaka.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

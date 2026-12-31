@@ -10,5 +10,49 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1737,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Residents in Bandipur's Guz area protest outside the Deputy Commissioner's office demanding urgent evacuation due to heavy snowfall and avalanches, with over 30 deaths and 60 missing persons reported.",
+    "facts": [
+      {
+        "claim": "Local civilians from Bandipur’s Guz area are protesting outside the Deputy Commissioner's office, demanding the evacuation of those trapped by heavy snow and avalanches.",
+        "quote": "Local civilians from Bandipur’s Guz area are protesting outside the Deputy Commissioner's office, demanding the evacuation of those trapped by heavy snow and avalanches."
+      },
+      {
+        "claim": "Despite government advisories, evacuation efforts were delayed, prompting anger among villagers worried about the safety of their families.",
+        "quote": "Despite government advisories, evacuation efforts were delayed, prompting anger among villagers worried about the safety of their families."
+      },
+      {
+        "claim": "Rescue operations by the Indian Army continue amid difficult conditions as over 30 deaths and 60 missing persons are reported.",
+        "quote": "Rescue operations by the Indian Army continue amid difficult conditions as over 3:30 deaths and 60 missing persons are reported."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Heavy snowfall and avalanches in Bandipur's Guz area have trapped residents, leading to protests for evacuation despite government advisories and delayed rescue efforts.",
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/3",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Rescue operations by the Indian Army continue amid difficult conditions as over ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

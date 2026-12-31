@@ -1,0 +1,56 @@
+{
+  "id": "65db41b699",
+  "url": "https://www.greaterkashmir.com/videos/hunargaah-a-shared-creative-space-in-srinagar-bringing-artists-together-12970344",
+  "title": "HunarGaah: A shared creative space in Srinagar bringing artists together",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 555,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Artists in Srinagar established HunarGaah, a shared creative space in Alamgari Bazar to collaborate and exhibit work, founded by Iftikhar Jaffar in 2024.",
+    "facts": [
+      {
+        "claim": "Artists in Srinagar established HunarGaah, a shared creative space in Alamgari Bazar to collaborate and exhibit work",
+        "quote": "In Srinagar’s Alamgari Bazar, a group of artists has come together to create HunarGaah, a shared creative space where they can work, exchange ideas and exhibit their work."
+      },
+      {
+        "claim": "Founded in 2024 by artist and former art teacher Iftikhar Jaffar",
+        "quote": "Founded in 2024 by artist and former art teacher Iftikhar Jaffar"
+      },
+      {
+        "claim": "Aims to bring artists from different creative disciplines together and provide them with a platform to showcase their work",
+        "quote": "the initiative aims to bring artists from different creative disciplines together and provide them with a platform to showcase their work"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

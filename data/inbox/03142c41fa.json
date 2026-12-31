@@ -1,0 +1,56 @@
+{
+  "id": "03142c41fa",
+  "url": "https://www.hindustantimes.com/india-news/bangladesh-police-stop-march-to-indian-high-commission-over-sheikh-hasina-in-dhaka-101798728856573.html",
+  "title": "Bangladesh police stop march to Indian High Commission over Hasina in Dhaka",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2139,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Bangladesh police stopped a march by Islami Andolan Bangladesh members to the Indian High Commission in Dhaka, protesting India's alleged interference in Bangladesh's affairs.",
+    "facts": [
+      {
+        "claim": "Bangladesh police stopped march to Indian High Commission",
+        "quote": "Hundreds of members of a hardline Bangladeshi party protesting against India's so-called interference in the country's affairs tried to march to the Indian high commission in Dhaka on Thursday but were stopped by police before they reached the mission."
+      },
+      {
+        "claim": "Protesters led by IAB amir Syed Rezaul Karim",
+        "quote": "The protesters led by IAB amir Syed Rezaul Karim shouted anti-India slogans and accused New Delhi of sheltering Hasina and allowing her to carry out political activities from Indian soil."
+      },
+      {
+        "claim": "Protest came three days after former Bangladesh prime minister Sheikh Hasina tried to return home",
+        "quote": "The protest came three days after former Bangladesh prime minister Sheikh Hasina and hundreds of members of her Awami League party tried to return home by crossing the border in West Bengal but were turned back by Bangladeshi authorities."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Bangladesh police stopped a march by Islami Andolan Bangladesh members to the Indian High Commission in Dhaka, protesting India's alleged interference in Bangladesh's affairs.",
+    "confidence": 0.85,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

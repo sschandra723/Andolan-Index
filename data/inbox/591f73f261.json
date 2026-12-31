@@ -1,0 +1,60 @@
+{
+  "id": "591f73f261",
+  "url": "https://www.thehindu.com/news/cities/Kochi/thripunithura-sn-junction-poothotta-road-four-laning-project-picks-up-steam/article71877260.ece",
+  "title": "Thripunithura S.N. Junction-Poothotta road four-laning project picks up steam",
+  "outlet": "The Hindu",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2557,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kerala government has published a notification to complete land acquisition for widening Thripunithura SN Junction-Poothotta road into a four-lane corridor, after delays including shifts of surveyors to coastal highway projects in 2025.",
+    "facts": [
+      {
+        "claim": "Kerala government published 11(1) notification under Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+        "quote": "After a lull, work on widening the 13.40-km Thripunithura SN Junction-Poothotta road into a four-lane corridor has gathered pace, with the Keralam government publishing the 11(1) notification under the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013, to complete the pending land acquisition for the project."
+      },
+      {
+        "claim": "13 hectares required for the project",
+        "quote": "An estimated 13 hectares are required for the project, which is being executed by the Kerala Road Fund Board (KRFB)."
+      },
+      {
+        "claim": "Widening suffered delays including in 2025 when surveyors shifted to coastal highway project",
+        "quote": "The widening of the crucial road linking Ernakulam and Kottayam districts to 22 metres had suffered delays, including in 2025, when surveyors deployed for the project were shifted to the coastal highway project."
+      },
+      {
+        "claim": "Fresh environmental impact assessment conducted after minor changes to alignment at nine junctions",
+        "quote": "A fresh environmental impact assessment (EIA) was conducted following minor changes to the alignment proposed at nine junctions along the corridor to ensure smoother traffic flow."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "39fdda5d04",
+  "url": "https://www.ndtv.com/india-news/1-lakh-online-followers-just-three-on-the-ground-protest-against-gujarat-liquor-ban-wraps-up-in-10-minutes-12535222",
+  "title": "1 Lakh Online Followers, Just 3 On The Ground: Protest Against Gujarat Liquor Ban Wraps Up In 10 Minutes",
+  "outlet": "NDTV",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "NDTV",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A protest against Gujarat's liquor ban ended quickly with only three people present on the ground despite having 100,000 online followers.",
+    "facts": [
+      {
+        "claim": "1 Lakh Online Followers",
+        "quote": "1 Lakh Online Followers"
+      },
+      {
+        "claim": "Just 3 On The Ground",
+        "quote": "Just 3 On The Ground"
+      },
+      {
+        "claim": "Protest Against Gujarat Liquor Ban",
+        "quote": "Protest Against Gujarat Liquor Ban"
+      },
+      {
+        "claim": "Wraps Up In 10 Minutes",
+        "quote": "Wraps Up In 10 Minutes"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

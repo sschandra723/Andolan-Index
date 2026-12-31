@@ -1,0 +1,52 @@
+{
+  "id": "0905382fc5",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+  "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+  "outlet": "Al Jazeera",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Al Jazeera",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 297,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Aspiring teachers in Uttar Pradesh protest over alleged AI-generated exam papers, demanding re-examination, while the state government denies the claims.",
+    "facts": [
+      {
+        "claim": "Hundreds of aspiring teachers are protesting in the Indian state of Uttar Pradesh over allegations of AI-generated question papers, demanding a re-examination.",
+        "quote": "Hundreds of aspiring teachers are protesting in the Indian state of Uttar Pradesh over allegations of AI-generated question papers, demanding a re-examination."
+      },
+      {
+        "claim": "The state government, ruled by Modi’s party, the BJP, has denied the allegation.",
+        "quote": "The state government, ruled by Modi’s party, the BJP, has denied the allegation."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

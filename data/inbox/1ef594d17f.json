@@ -1,0 +1,64 @@
+{
+  "id": "1ef594d17f",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/azad-backs-protesting-community-toilet-caretakers-in-up-warns-of-fresh-agitation-101798715766831.html",
+  "title": "Azad backs protesting community toilet caretakers in UP, warns of fresh agitation",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2564,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "up-nhm-staff-2026",
+    "new_movement": null,
+    "summary": "Aazad Samaj Party chief Chandra Shekhar Azad backed community toilet caretakers in UP protesting for honorariums, low wages and job security after 32 days of demonstrations, warning of fresh agitation if grievances aren't addressed by Friday morning.",
+    "facts": [
+      {
+        "claim": "Aazad Samaj Party chief Chandra Shekhar Azad extended support to community toilet caretakers",
+        "quote": "Azad Samaj Party chief Chandra Shekhar Azad on Thursday extended support to community toilet caretakers protesting at Eco Garden here, demanding a concrete resolution to their pending honorariums, low wages and job security."
+      },
+      {
+        "claim": "Protesters have been holding daytime demonstrations and overnight sit-ins for 32 days",
+        "quote": "The protesters, mostly women, have been holding daytime demonstrations and overnight sit-ins at the designated protest site for the last 32 days, braving the winter chill."
+      },
+      {
+        "claim": "Azad warned of fresh agitation if workers' grievances are not heard by 10:30 am on Friday",
+        "quote": "Azad said the government has been given time till 10.30 am on Friday, and warned that another round of agitation would be launched if the workers' grievances are not heard by then."
+      },
+      {
+        "claim": "Workers are entitled to ₹6,000 monthly honorarium but payments delayed for months or years",
+        "quote": "Azad said the workers were entitled to an honorarium of ₹6,000 per month, but the payments were being delayed for several months and, in some cases, years."
+      },
+      {
+        "claim": "Azad alleged corruption in payment mechanism with demands for commissions",
+        "quote": "Alleging corruption in the payment mechanism, Azad claimed that the money released by the government was routed through groups, and the workers faced demands for commissions at different levels."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

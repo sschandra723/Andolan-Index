@@ -1,0 +1,49 @@
+{
+  "id": "61ba61710e",
+  "url": "https://www.news18.com/world/bangladesh-anti-india-protests-tarique-rahman-jamaat-ncp-sheikh-hasina-dhaka-protests-ws-l-10490588.html",
+  "title": "Bangladesh Protests: Tarique Rahman Using Jamaat, NCP As Street Pressure Against India? Intel Inputs Reveal Bigger Picture",
+  "outlet": "News18",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2026-12-31",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The headline mentions Bangladesh protests involving Tarique Rahman using Jamaat and NCP as street pressure against India, but the article text could not be read. No specific protest details in India are provided.",
+    "facts": [
+      {
+        "claim": "Bangladesh Protests: Tarique Rahman Using Jamaat, NCP As Street Pressure Against India? Intel Inputs Reveal Bigger Picture",
+        "quote": "Bangladesh Protests: Tarique Rahman Using Jamaat, NCP As Street Pressure Against India? Intel Inputs Reveal Bigger Picture"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

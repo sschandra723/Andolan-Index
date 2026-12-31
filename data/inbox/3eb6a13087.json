@@ -1,0 +1,63 @@
+{
+  "id": "3eb6a13087",
+  "url": "https://www.indiatoday.in/india/gujarat/story/gujarat-liquor-ban-protest-draws-three-in-gandhinagar-3072645-2026-12-31",
+  "title": "1 lakh Instagram supporters, but just 3 turn up to protest Gujarat liquor ban",
+  "outlet": "India Today",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "India Today",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2392,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "gorkhaland-hunger-strike-2026",
+    "new_movement": null,
+    "summary": "A Gujarat-based movement with over 100,000 Instagram followers called for a protest against the state's liquor ban but only three people attended the Gandhinagar demonstration on December 30, which police detained shortly after starting.",
+    "facts": [
+      {
+        "claim": "over one lakh Instagram followers",
+        "quote": "A Gujarat movement to lift prohibition, backed by over one lakh Instagram followers, drew just three protesters at a Gandhinagar demonstration on December 30."
+      },
+      {
+        "claim": "just three protesters",
+        "quote": "A Gujarat movement to lift prohibition, backed by over one lakh Instagram followers, failed to translate into a show of strength on the ground, with just three people turning up for a protest in Gandhinagar on Tuesday."
+      },
+      {
+        "claim": "police detained the three",
+        "quote": "Police detained the three members shortly after the protest began."
+      },
+      {
+        "claim": "organisers blamed police restrictions and cold weather",
+        "quote": "The protesters later claimed that more people could have joined had the police allowed them to continue the demonstration. They also blamed the cold weather for the poor turnout."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The movement aims to lift Gujarat's liquor ban, which has been in place since 2021, and is part of a broader campaign to reform state policies through social media and grassroots mobilization.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “A Gujarat movement to lift prohibition, backed by over one lakh Instagram follow”",
+        "number 100000 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "a13b91ee1d",
+  "url": "https://thelogicalindian.com/protests-accross-india-2026-139021/",
+  "title": "A Year Of Dissent: The Protests And People’s Movements That Brought India To The Streets In 2026",
+  "outlet": "The Logical Indian",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "NEET"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "In 2026, India witnessed a diverse range of protests across various sectors, including education, labor, environmental issues, and political concerns. The year saw 23,709 protests by mid-October, a 13.6% increase from 2025. Key protests included the NEET paper leak controversy, demands for higher wages in Noida, opposition to electoral roll revisions, and land rights movements in Madhya Pradesh and Arunachal Pradesh. The protests highlighted growing public demands for transparency, accountability, and better governance. While some issues led to government responses, others remained unresolved, reflecting the complex challenges of addressing public grievances in India.",
+    "facts": [
+      {
+        "claim": "In April 2026, industrial workers in Noida and Greater Noida took to the streets demanding higher minimum wages, payment for overtime, shorter working hours, and better workplace facilities.",
+        "quote": "In April, industrial workers in Noida and Greater Noida took to the streets demanding higher minimum wages, payment for overtime, shorter working hours and better workplace facilities. Workers also raised concerns about salary deductions and the rising cost of living. The demonstrations escalated into incidents of vandalism and clashes, prompting police intervention."
+      },
+      {
+        "claim": "The NEET-UG 2026 exam was cancelled on May 12 due to a suspected paper leak.",
+        "quote": "The controversy triggered demonstrations by student organisations, including the NSUI, SFI and ABVP, with candidates demanding accountability and stronger safeguards for competitive examinations. On May 12, the National Testing Agency (NTA), with the Centre’s approval, cancelled the examination and announced a fresh test."
+      },
+      {
+        "claim": "In Jharkhand, job aspirants staged a 26-day agitation in Ranchi over alleged irregularities in recruitment examinations.",
+        "quote": "In Jharkhand, job aspirants staged a 26-day agitation in Ranchi over alleged irregularities in recruitment examinations conducted by the Jharkhand Public Service Commission and Jharkhand Staff Selection Commission. The state government subsequently cancelled 22 examinations, placed six on hold and ordered investigations into 17 others."
+      },
+      {
+        "claim": "In Madhya Pradesh, tribal families affected by the Ken-Betwa river-linking project organised the ‘Chita Andolan’, Jal Satyagraha and other symbolic demonstrations.",
+        "quote": "In Madhya Pradesh, tribal families affected by the Ken-Betwa river-linking project organised the ‘Chita Andolan’, Jal Satyagraha and other symbolic demonstrations, demanding fair compensation, rehabilitation and recognition of their rights."
+      },
+      {
+        "claim": "In Arunachal Pradesh’s Siang Valley, indigenous communities opposed the proposed 11,200 MW Siang Upper Multipurpose Project.",
+        "quote": "In Arunachal Pradesh’s Siang Valley, indigenous communities opposed the proposed 11,200 MW Siang Upper Multipurpose Project, raising concerns about displacement, ancestral land and the ecological impact of a large dam."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": true,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 676 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 25,
+    "importance_reason": "A movement not tracked yet; injuries, court order reported."
+  }
+}

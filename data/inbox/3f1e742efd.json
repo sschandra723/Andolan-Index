@@ -1,0 +1,66 @@
+{
+  "id": "3f1e742efd",
+  "url": "https://www.hindustantimes.com/india-news/thane-police-detain-slain-shiv-sena-ubt-leaders-niece-on-hunger-strike-admit-her-to-a-hospital-in-mumbai-101798696427353.html",
+  "title": "Thane police detain slain Shiv Sena UBT leaders' niece on hunger strike, admit her to a hospital in Mumbai",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "hunger strike"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3055,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "auto-taxi-drivers-2026",
+    "new_movement": null,
+    "summary": "Thane police detained Khushboo Purnekar, niece of slain Shiv Sena UBT leader Pradeep Purnekar, who was on hunger strike since December 22 demanding action against a Shiv Sena corporator accused of her uncle's murder. Police shifted her to a hospital in Mumbai citing health deterioration.",
+    "facts": [
+      {
+        "claim": "Thane police detained Khushboo Purnekar",
+        "quote": "Thane police detained Khushboo Purnekar, niece of slain Shiv Sena (UBT) leader Pradeep Purnekar, in Maharashtra's Thane and shifted her to a hospital"
+      },
+      {
+        "claim": "Khushboo had been on an indefinite hunger strike since December 22",
+        "quote": "Khushboo, who had been on an indefinite hunger strike since December 2:2 demanding action against a Shiv Sena corporator in connection with her uncle's murder"
+      },
+      {
+        "claim": "Police shifted her to Sir J J Hospital in Mumbai",
+        "quote": "She was subsequently referred to Sir J J Hospital in Mumbai for advanced medical treatment"
+      },
+      {
+        "claim": "Police cited deterioration in her health",
+        "quote": "The police on Thursday morning detained Khushboo Purnekar... citing deterioration in her health"
+      }
+    ],
+    "signals": {
+      "detentions": true,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "1/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Thane police detained Khushboo Purnekar, niece of slain Shiv Sena (UBT) leader P”",
+        "quote not in article: “Khushboo, who had been on an indefinite hunger strike since December 2:2 demandi”",
+        "quote not in article: “The police on Thursday morning detained Khushboo Purnekar... citing deterioratio”"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "2 outlets in the last 48 hours; detentions reported."
+  }
+}

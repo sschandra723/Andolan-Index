@@ -1,0 +1,64 @@
+{
+  "id": "1204d16ddd",
+  "url": "https://www.thehindu.com/news/national/karnataka/praja-seve-andolan-in-ilkal-tomorrow/article71872863.ece",
+  "title": "Praja Seve Andolan in Ilkal tomorrow",
+  "outlet": "The Hindu",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 694,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "A Praja Seve Andolan protest will take place in Ilkal taluk on Saturday, where officials will address public grievances and resolve issues on the spot.",
+    "facts": [
+      {
+        "claim": "A Praja Seve Andolan will be held in Ilkal taluk on Saturday",
+        "quote": "A Praja Seve Andolan will be held in Ilkal taluk on Saturday."
+      },
+      {
+        "claim": "Minister for Small Scale Industries and in-charge of Bagalkot District Vijayanand Kashappanavar will chair the meeting at the Tahsildar office at 11 a.m.",
+        "quote": "Minister for Small Scale Industries and in-charge of Bagalkot District Vijayanand Kashappanavar will chair the meeting at the Tahsildar office at 11 a.m."
+      },
+      {
+        "claim": "The public will have an opportunity to submit grievances regarding personal or public issues and seek resolutions through the government departments concerned.",
+        "quote": "The public will have an opportunity to submit grievances regarding personal or public issues and seek resolutions through the government departments concerned."
+      },
+      {
+        "claim": "Applications can be submitted to avail oneself of benefits under various pro-people government schemes.",
+        "quote": "Applications can be submitted to avail oneself of benefits under various pro-people government schemes."
+      },
+      {
+        "claim": "Officials from the departments concerned will be present to prioritize public grievances and, wherever possible, resolve issues on the spot by taking the necessary action.",
+        "quote": "Officials from the departments concerned will be present to prioritize public grievances and, wherever possible, resolve issues on the spot by taking the necessary action."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

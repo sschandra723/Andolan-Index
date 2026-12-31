@@ -1,0 +1,81 @@
+{
+  "id": "1586fd0f5b",
+  "url": "https://india.mongabay.com/2026/12/between-mineral-riches-and-denied-rights-adivasis-protest/",
+  "title": "Between mineral riches and denied rights, Adivasis protest",
+  "outlet": "Mongabay India",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Mongabay India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chhattisgarh's tribal communities are protesting against the state government's failure to address poverty, malnutrition, and rights issues despite the state's mineral wealth. The protest, which began with a storming of the Legislative Assembly on December 15, 2026, highlights deep grievances related to the PESA Act, Forest Rights Act, and land rights. The tribal communities demand a ban on mining privatization, a law to curb land mafia, effective implementation of PESA and FRA, mandatory gram sabha consent, and 32% reservation for tribal communities. The ruling BJP frames the protest as a political conspiracy, while tribal organizations and opposition parties blame administrative failures. The state's mineral revenue has grown significantly (from ₹429 crores in 2000 to ₹16,625 crores by 2025-26), but tribal areas like Bastar and Surguja remain among the most impoverished in the state, with high rates of child stunting, low literacy, and poor health indicators.",
+    "facts": [
+      {
+        "claim": "Chhattisgarh was formed on November 1, 2000",
+        "quote": "Chhattisgarh was formed on November 1, 2000. Around the same time, Jharkhand and Uttarakhand also came into existence."
+      },
+      {
+        "claim": "Chhattisgarh accounts for about 17% of the nation’s total mineral production and nearly 21% of its coal production",
+        "quote": "Chhattisgarh accounts for about 17% of the nation’s total mineral production and nearly 21% of its coal production."
+      },
+      {
+        "claim": "The tribal population in Chhattisgarh stood at around 30% (2011 census)",
+        "quote": "According to the 2011 census, the tribal population in the state stood at around 30%."
+      },
+      {
+        "claim": "Multidimensional poverty in Chhattisgarh stands at nearly 16% (National Family Health Survey)",
+        "quote": "The National Family Health Survey shows multidimensional poverty in Chhattisgarh stands at nearly 16%."
+      },
+      {
+        "claim": "Child stunting rate in Bastar (tribal district) is 48% (vs 34.6% across the state)",
+        "quote": "Stunting among children is 34.6% across the state, but reaches around 48% in Bastar."
+      },
+      {
+        "claim": "Full immunisation coverage in Bastar is 57.3% (vs 79.7% across the state)",
+        "quote": "Full immunisation coverage is 79.7% for the state, but only 57.3% in Bastar."
+      },
+      {
+        "claim": "Literacy rates in tribal-dominated districts like Sukma and Bijapur are 44.35% and 50.69% (vs 74.53% across the state)",
+        "quote": "Literacy rates, recorded at 74.53% for the state, are 44.35% in Sukma and 50.69% in Bijapur, also tribal dominated areas."
+      },
+      {
+        "claim": "The District Mineral Foundation Trust (DMFT) received ₹13,101 crores by 2023-24",
+        "quote": "By 2023-24, the District Mineral Foundation Trust had received ₹13,101 crores under the District Mineral Foundation Trust (DMFT)"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/8",
+      "names_checked": true,
+      "problems": [
+        "summary is 975 characters; it should be 20 to 400",
+        "quote not in article: “The National Family Health Survey shows multidimensional poverty in Chhattisgarh”",
+        "quote not in article: “Full immunisation coverage is 79.7% for the state, but only 57.3% in Bastar.”",
+        "number 2026 in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "4031405016",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/upper-caste-groups-hold-protest-in-lucknow-against-ugc-equity-rules/article71876829.ece",
+  "title": "Upper Caste groups hold protest in Lucknow against UGC equity rules",
+  "outlet": "The Hindu",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "=UGC"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1682,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "obc-caste-census-2026",
+    "new_movement": null,
+    "summary": "Upper caste groups in Lucknow protested against UGC equity rules, halting traffic for over an hour and attempting to march to the Chief Minister's residence, demanding the rules be withdrawn.",
+    "facts": [
+      {
+        "claim": "Hundreds of people associated with the Shri Rajput Karni Sena and the Savarna Morcha, considered upper caste groups, protested in Lucknow on Thursday (December 31, 2026) against the University Grants Commission’s (UGC) equity regulations, and brought traffic to a halt for over an hour in the central part of the city, with long queues of vehicles.",
+        "quote": "Hundreds of people associated with the Shri Rajput Karni Sena and the Savarna Morcha, considered upper caste groups, protested in Lucknow on Thursday (December 31, 2026) against the University Grants Commission’s (UGC) equity regulations, and brought traffic to a halt for over an hour in the central part of the city, with long queues of vehicles."
+      },
+      {
+        "claim": "They clashed with police at the 1090 crossing, broke through barricades and attempted to march toward the Chief Minister’s residence.",
+        "quote": "They clashed with police at the 1090 crossing, broke through barricades and attempted to march toward the Chief Minister’s residence."
+      },
+      {
+        "claim": "Many protesters were detained by the police and put in buses before being sent to Eco Garden.",
+        "quote": "Many protesters were detained by the police and put in buses before being sent to Eco Garden."
+      },
+      {
+        "claim": "Sarvesh Pandey of the Savarna Morcha said, 'We organised a protest in Lucknow over UGC rules. We were taken to Eco Garden after being detained. Such action will have no impact on our morale. We want complete withdrawal of UGC rules. Either these rules will be taken back or the government will have to go.'",
+        "quote": "Sarvesh Pandey of the Savarna Morcha said, 'We organised a protest in Lucknow over UGC rules. We were taken to Eco Garden after being detained. Such action will have no impact on our morale. We want complete withdrawal of UGC rules. Either these rules will be taken back or the government will have to go.'"
+      },
+      {
+        "claim": "Vishal Mishra, another protester, said, 'The UGC Equity Regulations, 2026 were notified by the UGC under the garb of addressing discrimination within higher education institutions (HEIs). They were open to misuse and would have created broader division in university campuses with stringent measures. We want the government to notify its scrapping.'",
+        "quote": "Vishal Mishra, another protester, said, 'The UGC Equity Regulations, 2026 were notified by the UGC under the garb of addressing discrimination within higher education institutions (HEIs). They were open to misuse and would have created broader division in university campuses with stringent measures. We want the government to notify its scrapping.'"
+      },
+      {
+        "claim": "Analysts view the protest as a continuation of ongoing resentment over the regulations. 'The UGC issue has been resonating in the rural parts of Uttar Pradesh. Many social organisations linked to the upper castes have been targeting the Bharatiya Janata Party (BJP) over the issue. We need to see today’s protest as a continuation of the resentment,' said Asad Rizvi, a political observer based in Lucknow.",
+        "quote": "Analysts view the protest as a continuation of ongoing resentment over the regulations. 'The UGC issue has been resonating in the rural parts of Uttar Pradesh. Many social organisations linked to the upper castes have been targeting the Bharatiya Janata Party (BJP) over the issue. We need to see today’s protest as a continuation of the resentment,' said Asad Rizvi, a political observer based in Lucknow."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Sarvesh Pandey of the Savarna Morcha said, 'We organised a protest in Lucknow ov”",
+        "quote not in article: “Vishal Mishra, another protester, said, 'The UGC Equity Regulations, 2026 were n”",
+        "quote not in article: “Analysts view the protest as a continuation of ongoing resentment over the regul”"
+      ]
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

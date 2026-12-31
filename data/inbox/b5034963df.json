@@ -1,0 +1,64 @@
+{
+  "id": "b5034963df",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/youth-protest-in-prayagraj-continues-demand-for-tgt-pgt-re-exam-grows-louder/article71876603.ece",
+  "title": "Youth protest in Prayagraj continues, demand for TGT-PGT re-exam grows louder",
+  "outlet": "The Hindu",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2480,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "uppsc-pcs-2026-protest",
+    "new_movement": null,
+    "summary": "TGT-PGT exam aspirants in Prayagraj continued protesting on December 31, 2026, demanding re-examination and investigation into alleged AI-generated questions and syllabus violations.",
+    "facts": [
+      {
+        "claim": "TGT-Post Graduate Teacher exam aspirants continued to protest on Thursday (December 31, 2026) in Prayagraj",
+        "quote": "Trained Graduate Teacher (TGT)-Post Graduate Teacher (PGT) exam aspirants continued to protest on Thursday (December 31, 2026) in Prayagraj, alleging irregularities in the examination held between December 15-24, 2026."
+      },
+      {
+        "claim": "Candidates maintained that their protest would continue till their demands were accepted, including a re-examination and a detailed probe into allegations that the question paper had been prepared with Artificial Intelligence (AI)",
+        "quote": "Our demands have been very clear from the first day — we want a re-examination. What the administration is doing — using force against us (aspirants) — is a total atrocity. Many subject experts supported our claim that the question paper was prepared using AI and a large portion of the paper was from outside the syllabus. Despite clear evidence, the Commission is not listening to us. Prime years of serious aspirants are being wasted due to the negligence of the recruitment body,"
+      },
+      {
+        "claim": "The U.P. TGT and PGT examinations are State-level recruitment tests conducted by Uttar Pradesh Education Service Selection Commission (UPESSC) to fill teaching posts in government and aided high schools and intermediate colleges",
+        "quote": "The U.P. TGT and PGT examinations are State-level recruitment tests conducted by Uttar Pradesh Education Service Selection Commission (UPESSC) to fill teaching posts in government and aided high schools and intermediate colleges."
+      },
+      {
+        "claim": "The exams were held in December 2026 to fill 23,123 posts in government and government-aided institutes",
+        "quote": "The exams were held in December 2026 to fill 23,123 posts in government and government-aided institutes."
+      },
+      {
+        "claim": "Nearly 7.71 lakh and 3.29 lakh candidates appeared for the TGT and PGT exams, respectively",
+        "quote": "Nearly 7.71 lakh and 3.29 lakh candidates appeared for the TGT and PGT exams, respectively."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "23dc30fc3f",
+  "url": "https://timesofindia.indiatimes.com/india/jk-avalanche-opposition-slams-govt-lg-as-gurez-residents-protest-claim-no-ndrf-team-has-reached-village/articleshow/137204245.cms",
+  "title": "J&K avalanche: Opposition slams govt, LG as Gurez residents protest, claim no NDRF team has reached village",
+  "outlet": "Times of India",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Times of India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "J&K residents protest against government and local leader after claiming no National Disaster Response Force team has reached their village following an avalanche.",
+    "facts": [
+      {
+        "claim": "J&K residents protest against government and local leader",
+        "quote": "J&K residents protest"
+      },
+      {
+        "claim": "claim no NDRF team has reached village",
+        "quote": "claim no NDRF team has reached village"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

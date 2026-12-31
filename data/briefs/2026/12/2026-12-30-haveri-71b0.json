@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-30-haveri-71b0",
+  "date": "2026-12-30",
+  "headline": "SFI members protested in Haveri demanding a road from Hosahalli to the university campus",
+  "place": "Haveri",
+  "states": [
+    "Karnataka"
+  ],
+  "location": {
+    "lat": 14.79,
+    "lon": 75.4
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/sfi-members-stage-protest-seeking-road-to-university-in-haveri/article71873084.ece",
+      "date": "2026-12-30"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

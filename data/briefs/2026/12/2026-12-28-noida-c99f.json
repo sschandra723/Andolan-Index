@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-28-noida-c99f",
+  "date": "2026-12-28",
+  "headline": "Residents and a farmer leader protested near Noida's Parthala flyover, demanding electricity connections for floodplain areas; police booked about 200 people over the traffic disruption",
+  "place": "Noida",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "location": {
+    "lat": 28.585,
+    "lon": 77.425
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/noida-news/noidatraffic-hit-on-parthala-flyover-amid-protest-101798398197169.html",
+      "date": "2026-12-28"
+    },
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/noida-news/farmer-leader-200-others-booked-after-protest-near-parthala-flyover-101798484084623.html",
+      "date": "2026-12-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

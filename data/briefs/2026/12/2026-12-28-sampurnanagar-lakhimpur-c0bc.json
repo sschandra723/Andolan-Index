@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-28-sampurnanagar-lakhimpur-c0bc",
+  "date": "2026-12-28",
+  "headline": "Residents blocked the Palia–Sampurnanagar highway after a second fatal tiger attack in four days in the Dudhwa buffer zone, demanding the tiger be captured",
+  "place": "Sampurnanagar, Lakhimpur Kheri",
+  "states": [
+    "Uttar Pradesh"
+  ],
+  "location": {
+    "lat": 28.5,
+    "lon": 80.6
+  },
+  "cause": "Environment",
+  "sources": [
+    {
+      "outlet": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/others/tiger-kills-second-person-in-four-days-in-dudhwa-buffer-zone-sparks-protest-101798482038500.html",
+      "date": "2026-12-28"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-30-visakhapatnam-cb15",
+  "date": "2026-12-30",
+  "headline": "CITU held a protest rally and public meeting at Jagadamba Junction in Visakhapatnam condemning the US attacks on Cuba",
+  "place": "Visakhapatnam",
+  "states": [
+    "Andhra Pradesh"
+  ],
+  "location": {
+    "lat": 17.71,
+    "lon": 83.3
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Visakhapatnam/citu-condemns-us-attacks-on-cuba-stages-protests-in-visakhapatnam/article71873167.ece",
+      "date": "2026-12-30"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

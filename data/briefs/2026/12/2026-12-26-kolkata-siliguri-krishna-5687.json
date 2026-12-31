@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-26-kolkata-siliguri-krishna-5687",
+  "date": "2026-12-26",
+  "headline": "Bajrang Dal and other Hindu groups disrupted screenings of the film 'King' across West Bengal over a scene they said hurt religious sentiment; some halls were vandalised",
+  "place": "Kolkata, Siliguri, Krishnanagar, Malda and Durgapur",
+  "states": [
+    "West Bengal"
+  ],
+  "location": {
+    "lat": 22.57,
+    "lon": 88.36
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "NDTV",
+      "url": "https://www.ndtv.com/india-news/vandalism-at-bengal-cinema-halls-over-a-scene-in-srks-king-12515958",
+      "date": "2026-12-26"
+    },
+    {
+      "outlet": "The Shillong Times",
+      "url": "https://theshillongtimes.com/2026/12/26/bengal-shah-rukh-khan-starrer-king-screening-halted-following-protests/",
+      "date": "2026-12-26"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/protesters-disrupt-king-screenings-across-west-bengal/article71861577.ece",
+      "date": "2026-12-27"
+    },
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-cm-suvendu-says-king-scene-hurt-hindu-sentiments-opposes-vandalism-protests-in-cinemas/article71861645.ece",
+      "date": "2026-12-27"
+    },
+    {
+      "outlet": "Nagaland Post",
+      "url": "https://nagalandpost.com/protests-across-wb-against-king-cm-says-film-hurt-hindu-sentiments-but-dont-support-vandalism/",
+      "date": "2026-12-28"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-28-new-delhi-2b75",
+  "date": "2026-12-28",
+  "headline": "The Students' Federation of India protested outside the US Embassy in New Delhi against the US strike on Cuba; police detained the protesters",
+  "place": "New Delhi",
+  "states": [
+    "Delhi"
+  ],
+  "location": {
+    "lat": 28.5975,
+    "lon": 77.1868
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "Outlook India",
+      "url": "https://www.outlookindia.com/national/us-attack-on-cuba-donald-trump-news-sfi-protest-delhi-marco-rubio",
+      "date": "2026-12-28"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-29-new-delhi-4a6c",
+  "date": "2026-12-29",
+  "headline": "Left parties, student and youth groups protested at Teen Murti roundabout in New Delhi against the US military strike on Cuba; police detained at least 18, The Hindu reported",
+  "place": "New Delhi",
+  "states": [
+    "Delhi"
+  ],
+  "location": {
+    "lat": 28.6024,
+    "lon": 77.1985
+  },
+  "cause": "Other",
+  "sources": [
+    {
+      "outlet": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/left-parties-student-groups-protest-alleged-us-attack-on-cuba-at-delhis-teen-murti-several-detained/article71868297.ece",
+      "date": "2026-12-29"
+    },
+    {
+      "outlet": "Oneindia",
+      "url": "https://www.oneindia.com/new-delhi/delhi-protest-over-us-strikes-on-cuba-left-parties-take-to-streets-several-demonstrators-detained-8303153.html",
+      "date": "2026-12-29"
+    }
+  ],
+  "drafted_by": "ai",
+  "added": "2026-12-31"
+}

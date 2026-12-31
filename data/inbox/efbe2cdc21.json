@@ -10,5 +10,65 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Congress President Mallikarjun Kharge accused the BJP and RSS of destroying 'Adivasis' (tribal communities) by undermining their rights to water, forests, and land, and claimed that terming tribal protesters as 'dimaagi naxals' is an insult. He highlighted tribal uprisings in Chhattisgarh, Ladakh, Arunachal Pradesh, and other BJP-ruled states, where tribal rights have been eroded through weakened laws like the PESA Act, Forest Rights Act, and land acquisition laws. Kharge argued that the BJP's philosophy has led to the marginalization of tribal communities, with their reservation quotas reduced from 32% to 20% in some states. He emphasized that tribal communities are the 'most democratic' and that the term 'Adivasi' (original inhabitant) is being misrepresented by the RSS as 'Vanvasi' (forest-dweller). Kharge warned of serious consequences if the government fails to address tribal grievances, citing the Chhattisgarh assembly storming as a warning.",
+    "facts": [
+      {
+        "claim": "The BJP and RSS philosophy has destroyed 'Adivasis' (tribal communities).",
+        "quote": "Adivasis were destroyed because of RSS and BJP’s philosophy, said Kharge."
+      },
+      {
+        "claim": "Terming tribal protesters as 'dimaagi naxals' is an insult to them.",
+        "quote": "Terming tribals 'Dimaagi naxals' is their insult. What has happened in the Chhattisgarh assembly is a warning."
+      },
+      {
+        "claim": "Tribal protests have occurred in BJP-ruled states including Chhattisgarh, Madhya Pradesh, Maharashtra, Odisha, and Jharkhand.",
+        "quote": "Madhya Pradesh, Maharashtra, Odisha, Jharkhand, and Chhattisgarh account for nearly 50 per cent of the country’s tribal population. In four of these (states), there is a BJP government..."
+      },
+      {
+        "claim": "The BJP has weakened key tribal rights laws like the PESA Act, Forest Rights Act, and land acquisition laws.",
+        "quote": "The PESA Act, the land acquisition law and the Forest Rights Act have been weakened during the NDA regime..."
+      },
+      {
+        "claim": "The term 'Adivasi' means 'original inhabitant' (indigenous), not 'Vanvasi' (forest-dweller) as the RSS claims.",
+        "quote": "Kharge claimed that 'Adivasi' means 'original inhabitant' (indigenous). However, the RSS and the BJP have introduced the term 'Vanvasi' (forest-dweller)."
+      },
+      {
+        "claim": "Tribal reservation quotas have been reduced from 32% to 20% in some states.",
+        "quote": "Their reservation was reduced from 32 per cent to 20 per cent, and how will they remain silent?"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 961 characters; it should be 20 to 400",
+        "quote not in article: “Adivasis were destroyed because of RSS and BJP’s philosophy, said Kharge.”",
+        "quote not in article: “Madhya Pradesh, Maharashtra, Odisha, Jharkhand, and Chhattisgarh account for nea”",
+        "quote not in article: “The PESA Act, the land acquisition law and the Forest Rights Act have been weake”",
+        "quote not in article: “Kharge claimed that 'Adivasi' means 'original inhabitant' (indigenous). However,”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

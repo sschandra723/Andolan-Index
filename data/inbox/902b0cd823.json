@@ -1,0 +1,52 @@
+{
+  "id": "902b0cd823",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/bjp-threatens-protests-against-increased-stamp-duty-in-himachal-101798659544552.html",
+  "title": "BJP threatens protests against increased stamp duty in Himachal",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1502,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "BJP Himachal president Rajeev Bindal accused Congress government of increasing stamp duty to ₹500 for affidavits and ₹5,000 for agreements, threatening protests to withdraw the policy and restore previous ration quotas.",
+    "facts": [
+      {
+        "claim": "increased stamp duty to ₹500 for affidavits and ₹5,000 for agreements",
+        "quote": "A common citizen is now being forced to spend ₹500 on an affidavit and up to ₹5,000 on an agreement"
+      },
+      {
+        "claim": "threatening protests to withdraw the policy and restore previous ration quotas",
+        "quote": "Demanding immediate withdrawal of the increased stamp duty and restoration of the previous ration quota, he said that the BJP would fight against these policies from the streets to the assembly and take the struggle to every village of the state"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

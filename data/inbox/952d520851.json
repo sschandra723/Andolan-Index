@@ -1,0 +1,72 @@
+{
+  "id": "952d520851",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/waris-punjab-de-holds-protests-over-cancellation-of-amritpal-s-parole-101798661765548.html",
+  "title": "Waris Punjab De holds protests over cancellation of Amritpal’s parole",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2439,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "punjab-farmers-protests-2026",
+    "new_movement": null,
+    "summary": "Akali Dal (Waris Punjab De) activists held protests across Punjab to oppose the state government's cancellation of Amritpal Singh's parole for attending Parliament, accusing the AAP government of obstructing his legal rights.",
+    "facts": [
+      {
+        "claim": "Akali Dal (Waris Punjab De) activists held demonstrations across Punjab on Wednesday to protest against the state government for opposing party chief Amritpal Singh’s custodial parole",
+        "quote": "Activists of Akali Dal (Waris Punjab De) held demonstrations across Punjab on Wednesday to protest against the state government for opposing party chief Amritpal Singh’s custodial parole."
+      },
+      {
+        "claim": "The Punjab and Haryana high court quashed the parole granted to the Khadoor Sahib MP by an Amritsar court to attend the winter session of Parliament from December 28 to 30, after the state government challenged the order",
+        "quote": "Following a special sitting on Sunday night, the Punjab and Haryana high court on Monday quashed the parole granted to the Khadoor Sahib MP by an Amritsar court to attend the winter session of Parliament from December 28 to 30, after the state government challenged the order."
+      },
+      {
+        "claim": "The Punjab government argued that transporting Amritpal from Assam’s Dibrugarh Central Jail to Parliament could trigger a public order situation",
+        "quote": "The Punjab government argued that transporting Amritpal from Assam’s Dibrugarh Central Jail to Parliament could trigger a public order situation."
+      },
+      {
+        "claim": "Senior WPD leader Manpreet Singh Ayali, who led a protest march at Mullanpur Dakha in Ludhiana on Wednesday, said the state government’s move had caused resentment among the Sikh community",
+        "quote": "Senior WPD leader Manpreet Singh Ayali, who led a protest march at Mullanpur Dakha in Ludhiana on Wednesday, said the state government’s move had caused resentment among the Sikh community."
+      },
+      {
+        "claim": "Led by the outfit’s spokesperson Shamsher Singh Padri, a large number of party supporters also gathered outside the office of local AAP candidate Dinesh Bassi near the Golden Gate in Amritsar",
+        "quote": "Led by the outfit’s spokesperson Shamsher Singh Padri, a large number of party supporters also gathered outside the office of local AAP candidate Dinesh Bassi near the Golden Gate in Amritsar."
+      },
+      {
+        "claim": "Padri accused the AAP government of deliberately obstructing an elected Member of Parliament from exercising his legal rights",
+        "quote": "Padri accused the AAP government of deliberately obstructing an elected Member of Parliament from exercising his legal rights."
+      },
+      {
+        "claim": "Amritpal, who won the Khadoor Sahib Lok Sabha seat as an Independent while in detention, has been lodged in Dibrugarh jail since his arrest in April 2023 in connection with the Ajnala police station attack case",
+        "quote": "Amritpal, who won the Khadoor Sahib Lok Sabha seat as an Independent while in detention, has been lodged in Dibrugarh jail since his arrest in April 2023 in connection with the Ajnala police station attack case."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

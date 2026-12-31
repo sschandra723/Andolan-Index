@@ -1,0 +1,58 @@
+{
+  "id": "4a2e5ee2e3",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/tgt-pgt-row-rahul-accuses-uttar-pradesh-government-of-ruining-students-future-akhilesh-says-youth-disillusioned/article71875375.ece",
+  "title": "TGT-PGT row: Rahul accuses Uttar Pradesh government of ruining students' future; Akhilesh says youth disillusioned",
+  "outlet": "The Hindu",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Uttar Pradesh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3230,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "uppsc-pcs-2026-protest",
+    "new_movement": null,
+    "summary": "Congress leader Rahul Gandhi accused Uttar Pradesh government of using AI to set TGT and PGT exams with out-of-syllabus questions, while Samajwadi Party chief Akhilesh Yadav claimed youth were 'holding torches' under BJP. Protests continued in Prayagraj over alleged exam irregularities.",
+    "facts": [
+      {
+        "claim": "Rahul Gandhi accused Uttar Pradesh government of using AI to set TGT and PGT exams with out-of-syllabus questions",
+        "quote": "The government set the papers using AI, gave a paper with questions outside the syllabus and ruined the future of students. The RSS and BJP together are engaged in destroying India's education system."
+      },
+      {
+        "claim": "Samajwadi Party chief Akhilesh Yadav claimed youth were 'holding torches' under BJP",
+        "quote": "The passing year has been strange under the BJP; the hands of disillusioned youth are holding torches!"
+      },
+      {
+        "claim": "Protests continued in Prayagraj over alleged exam irregularities",
+        "quote": "Candidates are protesting in Prayagraj alleging AI-generated and out-of-syllabus questions in the December tests, demanding their cancellation and fresh exams."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

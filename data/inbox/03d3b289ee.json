@@ -1,0 +1,70 @@
+{
+  "id": "03d3b289ee",
+  "url": "https://www.hindustantimes.com/cities/chandigarh-news/rice-millers-threaten-strike-demand-paddy-allocation-to-smaller-units-101798661464306.html",
+  "title": "Rice millers threaten strike, demand paddy allocation to smaller units",
+  "outlet": "Hindustan Times",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Chandigarh"
+  ],
+  "alternatives": [
+    "pu-bachao-morcha-2025"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1430,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "punjab-farmers-protests-2026",
+    "new_movement": null,
+    "summary": "Punjab rice millers threaten an indefinite strike demanding paddy allocation for smaller units and quality assessment mechanisms, as the 2023-24 policy allowing two paddy stacks for mills under six tonnes was discontinued in 2024-25.",
+    "facts": [
+      {
+        "claim": "Rice millers across Punjab threaten to go on an indefinite strike if their demands, including paddy allocation and a mechanism for assessing rice quality, are not addressed",
+        "quote": "Rice millers across Punjab on Wednesday threatened to go on an indefinite strike if their long-pending demands, including paddy allocation and a mechanism for assessing rice quality, were not addressed."
+      },
+      {
+        "claim": "The 2023-24 policy allowed rice mills with a milling capacity of six tonnes to have two stacks of paddy, while those with a capacity below six tonnes were allotted one stack, with each stack weighing 174 tonnes",
+        "quote": "Addressing a press conference in Chandigarh, Tarsem Saini, president of the Federation of All-India Rice Millers Association, said a provision under the 2023-24 pan-India policy allowed rice mills with a milling capacity of six tonnes to have two stacks of paddy, while those with a capacity below six tonnes were allotted one stack, with each stack weighing 174 tonnes."
+      },
+      {
+        "claim": "The provision was discontinued in 2024-25, allegedly benefiting larger millers",
+        "quote": "However, the provision was discontinued in 2.024-25, allegedly benefiting larger millers."
+      },
+      {
+        "claim": "Nearly 5,000 rice mills could be affected due to these issues",
+        "quote": "Gurdeep Singh Cheema, president of the Punjab Rice Millers Association, said nearly 5,000 rice mills could be affected due to these issues."
+      },
+      {
+        "claim": "Automated grain analyzer (AGA) machines to assess rice quality were not being used regularly at the depots",
+        "quote": "The associations also alleged that automated grain analyzer (AGA) machines to assess rice quality were not being used regularly at the depots."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Punjab rice millers are demanding paddy allocation for smaller units and quality assessment mechanisms after the 2023-24 policy allowing two stacks for mills under six tonnes was discontinued in 2024-25.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “However, the provision was discontinued in 2.024-25, allegedly benefiting larger”"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

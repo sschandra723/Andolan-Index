@@ -1,0 +1,68 @@
+{
+  "id": "6e3ef958a1",
+  "url": "https://www.greaterkashmir.com/srinagar/jkeega-warns-of-protests-over-proposed-salary-linkage-12966840",
+  "title": "JKEEGA warns of protests over proposed salary linkage",
+  "outlet": "Greater Kashmir",
+  "published": "2026-12-31",
+  "collected": "2026-12-31",
+  "expires": "2027-01-30",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4185,
+    "fetch_note": null,
+    "drafted": "2026-12-31",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "JKEEGA warns of protests over proposed salary linkage to power corporations' financial health, demanding independent government funding for employee salaries.",
+    "facts": [
+      {
+        "claim": "JKEEGA seeks intervention from Lieutenant Governor, Chief Minister and Chief Secretary over proposed salary linkage to JPDCL and KPDCL",
+        "quote": "The Jammu and Kashmir Electrical Engineering Graduates Association (JKEEGA) has sought the intervention of the Lieutenant Governor, Chief Minister and Chief Secretary over a reported proposal to link the salary disbursement of government employees serving in the power sector with the revenue realisation and financial health of Jammu Power Distribution Corporation Limited (JPDCL) and Kashmir Power Distribution Corporation Limited (KPDCL)."
+      },
+      {
+        "claim": "Under the proposed arrangement, consumer revenue collections and government tariff subsidies would be routed through the corporations' bank accounts",
+        "quote": "Under the proposed arrangement, consumer revenue collections and government tariff subsidies would be routed through the corporations’ bank accounts, from which power purchase costs, salaries and other operational expenses would be met."
+      },
+      {
+        "claim": "JKEEGA objects to salary entitlements being dependent on revenue position, cash flow or financial performance of the corporations",
+        "quote": "JKEEGA has objected to the arrangement, maintaining that the salary entitlements of government employees cannot be made dependent on the revenue position, cash flow or financial performance of the corporations."
+      },
+      {
+        "claim": "Employees remain protected government liabilities under Government Order No. 199-PDD of 2019 and S.O. 109 dated March 20, 2020",
+        "quote": "The Association said the employees continue to be government employees under Government Order No. 199-PDD of 2019 and S.O. 109 dated March 20, 2020, and their salary, pensionary benefits and other service-related entitlements remain protected government liabilities."
+      },
+      {
+        "claim": "JKEEGA demands independent government Grant-in-Aid mechanism for salary disbursement without routing through operational revenue accounts",
+        "quote": "JKEEGA has demanded an independent and dedicated government Grant-in-Aid mechanism for salary disbursement, with assured monthly release of funds, without routing employees’ salaries through the operational revenue accounts of the corporations."
+      },
+      {
+        "claim": "JKEEGA warns of peaceful and democratic protests across Jammu and Kashmir if government fails to provide assurances",
+        "quote": "Warning against any move that compromises salary security or service interests, the Association said it would be compelled to launch peaceful and democratic protests across Jammu and Kashmir if the government failed to provide satisfactory assurances and take concrete steps to address its concerns."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

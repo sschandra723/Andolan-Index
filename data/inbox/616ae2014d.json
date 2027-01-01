@@ -1,0 +1,82 @@
+{
+  "id": "616ae2014d",
+  "url": "https://kashmirlife.net/ganderbal-driver-killed-in-minamarg-avalanche-laid-to-rest-468329/",
+  "title": "Ganderbal Driver Killed in Minamarg Avalanche Laid to Rest",
+  "outlet": "Kashmir Life",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Kashmir Life",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Kargil"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1578,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "none",
+    "new_movement": null,
+    "summary": "The family and residents of Ganderbal staged protests demanding early burial for a truck driver killed in a Minamarg avalanche, after his remains were delayed for six days due to weather and logistics.",
+    "facts": [
+      {
+        "claim": "The mortal remains of Parvez Ahmad Buhroo, a truck driver from Ganderbal who died in the Minamarg avalanche, reached his native village on Friday, six days after the incident, following appeals and protests by his family and local residents seeking their early return for burial.",
+        "quote": "SRINAGAR: The mortal remains of Parvez Ahmad Buhroo, a truck driver from Ganderbal who died in the Minamarg avalanche, reached his native village on Friday, six days after the incident, following appeals and protests by his family and local residents seeking their early return for burial."
+      },
+      {
+        "claim": "His body was airlifted from Kargil to Srinagar and subsequently transported by ambulance to his ancestral village in the Patishalabugh area of Ganderbal district, where a large number of people gathered for his funeral prayers.",
+        "quote": "His body was airlifted from Kargil to Srinagar and subsequently transported by ambulance to his ancestral village in the Patishalabugh area of Ganderbal district, where a large number of people gathered for his funeral prayers."
+      },
+      {
+        "claim": "Buhroo, a father of two, was among those caught in the avalanche at Minamarg along the Sonamarg-Kargil route.",
+        "quote": "Buhroo, a father of two, was among those caught in the avalanche at Minamarg along the Sonamarg-Kargil route."
+      },
+      {
+        "claim": "His death had left his family waiting for several days for his mortal remains to be brought home.",
+        "quote": "His death had left his family waiting for several days for his mortal remains to be brought home."
+      },
+      {
+        "claim": "According to accounts shared by his family in local media reports, his last telephone conversation was at around 11 pm, after which contact with him was lost.",
+        "quote": "According to accounts shared by his family in local media reports, his last telephone conversation was at around 11 pm, after which contact with him was lost."
+      },
+      {
+        "claim": "Although his body had been recovered, its transportation was delayed amid difficult weather conditions and logistical constraints, leaving the family awaiting an airlift from Kargil.",
+        "quote": "Although his body had been recovered, its transportation was delayed amid difficult weather conditions and logistical constraints, leaving the family awaiting an airlift from Kargil."
+      },
+      {
+        "claim": "As the wait continued, his relatives and residents of Shalabugh and Patishalabugh staged protests, including outside the Deputy Commissioner’s office in Ganderbal, demanding that the administration arrange an early airlift of his mortal remains.",
+        "quote": "As the wait continued, his relatives and residents of Shalabugh and Patishalabugh staged protests, including outside the Deputy Commissioner’s office in Ganderbal, demanding that the administration arrange an early airlift of his mortal remains."
+      },
+      {
+        "claim": "The family had repeatedly appealed to the authorities to expedite the process so that he could be laid to rest in his native village.",
+        "quote": "The family had repeatedly appealed to the authorities to expedite the process so that he could be laid to rest in his native village."
+      },
+      {
+        "claim": "His return on Friday brought an end to the family’s six-day wait, with a large gathering of residents joining the funeral prayers.",
+        "quote": "His return on Friday brought an end to the family’s six-day wait, with a large gathering of residents joining the funeral prayers."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

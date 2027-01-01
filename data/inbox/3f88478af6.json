@@ -1,0 +1,64 @@
+{
+  "id": "3f88478af6",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/prayagraj-dm-cops-hold-talks-with-protesting-tgt-pgt-aspirants-101798819053336.html",
+  "title": "Prayagraj DM, cops hold talks with protesting TGT-PGT aspirants",
+  "outlet": "Hindustan Times",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2480,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "uppsc-pcs-2026-protest",
+    "new_movement": null,
+    "summary": "Protesters in Prayagraj demanded cancellation of TGT and PGT recruitment exams for government-aided schools over alleged AI-generated questions, continuing for eight days with police and district magistrate holding talks.",
+    "facts": [
+      {
+        "claim": "Protesters demanded cancellation of TGT and PGT recruitment exams for government-aided secondary schools",
+        "quote": "candidates’ protest demanding cancellation of TGT and PGT recruitment exams for government-aided secondary schools"
+      },
+      {
+        "claim": "Allegations of AI-generated question papers",
+        "quote": "alleging that questions were outside the prescribed syllabus and had been generated using AI"
+      },
+      {
+        "claim": "Protest continued for eighth day in a row",
+        "quote": "Stir continues for eighth day in a row"
+      },
+      {
+        "claim": "Rapid Action Force deployed at protest site",
+        "quote": "For the first time since the agitation began, the Rapid Action Force (RAF) was deployed at the protest site"
+      },
+      {
+        "claim": "Administration seeks seven days to resolve grievances",
+        "quote": "the administration would inform them of the decision taken within seven days"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Students protested over alleged AI-generated questions in TGT and PGT exams for government-aided schools, demanding cancellation of the recruitment process.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 30,
+    "importance_reason": "3 outlets in the last 48 hours."
+  }
+}

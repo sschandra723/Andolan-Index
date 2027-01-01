@@ -1,0 +1,71 @@
+{
+  "id": "16a88182a3",
+  "url": "https://www.hindustantimes.com/india-news/locals-protest-seek-urgent-evacuation-in-gurez-as-bad-weather-hits-avalanche-search-ops-cm-heckled-101798802553918.html",
+  "title": "Locals protest, seek urgent evacuation in Gurez as bad weather hits avalanche search ops; CM heckled",
+  "outlet": "Hindustan Times",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Locals in Gurez, Jammu and Kashmir, are protesting for urgent evacuation of stranded people following a devastating avalanche that killed at least 42 people in Gund Gul Sheikh village. The avalanche occurred on December 27-28, and fresh snowfall forecasts have raised fears of more avalanches. Chief Minister Omar Abdullah was heckled by angry locals who demanded immediate evacuation and rescue efforts, especially for vulnerable groups like children. Rescue teams, including NDRF and Army personnel, have been deployed, but many people are still stranded due to poor communication and infrastructure. BJP leaders and workers were detained by police as they tried to reach Bandipora to assess the situation.",
+    "facts": [
+      {
+        "claim": "At least 42 bodies have been recovered from Gurez after an avalanche hit Gund Gul Sheikh village on the night of December 27, 28",
+        "quote": "At least 42 bodies have been recovered from Gurez after an avalanche hit Gund Gul Sheikh village on the night of December 27, 28. Track live updates on Gurez avalanche"
+      },
+      {
+        "claim": "Many people are said to be stranded in the area as fresh forecast for snowfall in the coming days has triggered fears of more avalanches",
+        "quote": "Many people are said to be stranded in the area as fresh forecast for snowfall in the coming days has triggered fears of more avalanches."
+      },
+      {
+        "claim": "CM Omar Abdullah was allegedly heckled by angry locals on Friday as they sought urgent evacuation and relief efforts after a devastating avalanche ravaged Gund Gul Sheikh village",
+        "quote": "Jammu and Kashmir chief minister Omar Abdullah was allegedly heckled by angry locals on Friday as they sought urgent evacuation and relief efforts after a devastating avalanche ravaged Gund Gul Sheikh village early this week in Bandipora's Gurez in Jammu and Kashmir."
+      },
+      {
+        "claim": "Rescue teams, including personnel from the National Disaster Response Force (NDRF), reached the Gurez helipad with relief material and have been mobilised to undertake immediate rescue and relief operations in the avalanche-hit region on Friday",
+        "quote": "Rescue teams, including personnel from the National Disaster Response Force (NDRF), reached the Gurez helipad with relief material and have been mobilised to undertake immediate rescue and relief operations in the avalanche-hit region on Friday."
+      },
+      {
+        "claim": "CM Omar Abdullah said that the National Disaster Response Force (NDRF) and Army personnel have been deployed for the rescue efforts in Gurez after the avalanche, which claimed at least 30 lives",
+        "quote": "CM Omar Abdullah said that the National Disaster Response Force (NDRF) and Army personnel have been deployed for the rescue efforts in Gurez after the avalanche, which claimed at least 30 lives."
+      },
+      {
+        "claim": "BJP's J&K spokesman Altaf Thakur said Bandipora Police arrested several party leaders and workers while they were on their way to the north Kashmir district to assess the situation in the aftermath of the tragedy",
+        "quote": "BJP's J&K spokesman Altaf Thakur said Bandipora Police arrested several party leaders and workers while they were on their way to the north Kashmir district to assess the situation in the aftermath of the tragedy."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 708 characters; it should be 20 to 400",
+        "quote not in article: “CM Omar Abdullah said that the National Disaster Response Force (NDRF) and Army ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

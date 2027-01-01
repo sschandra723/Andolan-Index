@@ -1,0 +1,62 @@
+{
+  "id": "5a815e4777",
+  "url": "https://www.greaterkashmir.com/kashmir/indian-army-intensifies-rescue-and-relief-operations-in-gurez-120-civilians-evacuated-amid-avalanche-crisis-12977113",
+  "title": "Indian Army intensifies rescue and relief operations in Gurez; 120 civilians evacuated amid avalanche crisis",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2203,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Indian Army intensified rescue operations in Gurez Valley after avalanches and heavy snowfall, evacuating 120 civilians including 70 from Gurez, 41 from Niru and nine from GG Sheikh village.",
+    "facts": [
+      {
+        "claim": "The Indian Army has intensified its rescue, evacuation and relief operations",
+        "quote": "In a massive humanitarian response to multiple avalanche incidents and heavy snowfall in Gurez Valley, the Indian Army has intensified its rescue, evacuation and assistance to affected communities amid extremely challenging weather conditions."
+      },
+      {
+        "claim": "120 civilians were evacuated today",
+        "quote": "As part of the ongoing operations, 120 civilians were evacuated today, including 70 from Gurez, 41 from Niru and nine from GG Sheikh village."
+      },
+      {
+        "claim": "Evacuees from GG Sheikh village were shifted to 92 Base Hospital",
+        "quote": "The evacuees from GG Sheikh village were shifted to 92 Base Hospital for necessary medical attention and assistance."
+      },
+      {
+        "claim": "Mobile communication services have been restored at Niru",
+        "quote": "Mobile communication services have been restored at Niru, providing much-needed connectivity to the local population."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “In a massive humanitarian response to multiple avalanche incidents and heavy sno”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

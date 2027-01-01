@@ -1,0 +1,54 @@
+{
+  "id": "5f497b4af3",
+  "url": "https://www.etvbharat.com/en/state/tamil-nadu-clash-among-inmates-at-palayamkottai-central-prison-over-tea-cases-registered-against-12-enn26123104373",
+  "title": "Tamil Nadu: Clash Among Inmates At Palayamkottai Central Prison Over Drinking Tea; Cases Registered Against 12",
+  "outlet": "ETV Bharat",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Bing News: protest Tamil Nadu",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Tamil Nadu"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2239,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "tn-sanitation-workers-2026",
+    "new_movement": null,
+    "summary": "Inmates at Palayamkottai Central Prison in Tirunelveli district clashed over drinking tea, leading to a case against 12 prisoners under two sections of the law.",
+    "facts": [
+      {
+        "claim": "Inmates at Palayamkottai Central Prison in Tirunelveli district clashed over drinking tea",
+        "quote": "Tirunelveli: A dispute over drinking tea escalated into a physical altercation among inmates at Palayamkottai Central Prison in Tirunelveli district, prompting prison authorities to register a case against 12 prisoners."
+      },
+      {
+        "claim": "A case has been registered against 12 prisoners under two sections of the law",
+        "quote": "A case has been registered against all 12 inmates at Perumalpuram police station under two sections in connection with the incident."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

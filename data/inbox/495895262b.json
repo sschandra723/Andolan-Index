@@ -1,0 +1,55 @@
+{
+  "id": "495895262b",
+  "url": "https://www.thehindu.com/news/national/ugc-equity-rules-reservation-debates-gain-momentum-in-up-as-assembly-election-approaches/article71880526.ece",
+  "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
+  "outlet": "The Hindu",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "The Hindu",
+  "suggested_movement": "ugc-equity-rules-2026",
+  "score": 2.0,
+  "matched": [
+    "=UGC",
+    "equity regulations"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3417,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "up-lawyers-protection-act-2026",
+    "new_movement": null,
+    "summary": "Upper-caste groups in Uttar Pradesh protested against UGC equity regulations on December 31, demanding withdrawal of the rules and welfare boards for unreserved sections, clashing with police at a Lucknow crossing.",
+    "facts": [
+      {
+        "claim": "Upper-caste groups in Uttar Pradesh protested against UGC equity regulations on December 31",
+        "quote": "On December 31, several upper-caste groups, including Brahmin social organisations, held a large protest in Lucknow demanding the complete withdrawal of the UGC equity regulations and the establishment of a welfare board for unreserved sections."
+      },
+      {
+        "claim": "The protesters clashed with police at the 1090 crossing",
+        "quote": "The protesters clashed with the police at the 1090 crossing, broke through barricades and attempted to march towards the Chief Minister’s residence."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "2/2",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
+}

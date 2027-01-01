@@ -1,0 +1,51 @@
+{
+  "id": "1277c41628",
+  "url": "https://www.greaterkashmir.com/videos/minamarg-avalanche-victims-family-protests-delay-in-airlifting-body-from-kargil-12976001",
+  "title": "Minamarg avalanche victim’s family protests delay in airlifting body from Kargil",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Kargil"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The family of a Minamarg avalanche victim in Kargil has protested the delay in airlifting the body from the mountainous region.",
+    "facts": [
+      {
+        "claim": "Minamarg avalanche victim’s family protests delay in airlifting body from Kargil",
+        "quote": "Minamarg avalanche victim’s family protests delay in airlifting body from Kargil"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

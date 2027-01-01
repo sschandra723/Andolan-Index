@@ -1,0 +1,51 @@
+{
+  "id": "4ab85f5eb7",
+  "url": "https://theprint.in/politics/youth-congresss-protest-playbook-faces-scrutiny-after-controversy-over-remarks-on-assams-chutia-community/3139997/",
+  "title": "Youth Congress’s protest playbook faces scrutiny after controversy over remarks on Assam’s Chutia community",
+  "outlet": "ThePrint",
+  "published": "2026-12-30",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "ThePrint",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Youth Congress"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Youth Congress's protest tactics are under review following disputes over comments about Assam's Chutia community.",
+    "facts": [
+      {
+        "claim": "Youth Congress's protest tactics",
+        "quote": "Youth Congress’s protest playbook faces scrutiny after controversy over remarks on Assam’s Chutia community"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "45d362d92d",
+  "url": "https://www.hindustantimes.com/india-news/cpim-opposes-hike-in-court-fees-stamp-duty-backs-advocates-agitation-101798790376958.html",
+  "title": "CPI(M) opposes hike in court fees, stamp duty; backs advocates' agitation",
+  "outlet": "Hindustan Times",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3420,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "delhi-lawyers-challan-protest-2026",
+    "new_movement": null,
+    "summary": "CPI(M) opposes Himachal Pradesh's court fee and stamp duty hikes, backing lawyers' agitation against financial barriers to justice.",
+    "facts": [
+      {
+        "claim": "CPI(M) opposes the Himachal Pradesh government's decision to increase court fees and stamp duty",
+        "quote": "CPI(M) opposes hike in court fees, stamp duty; backs advocates' agitation"
+      },
+      {
+        "claim": "CPI(M) supports lawyers' agitation against court fee and stamp duty hikes",
+        "quote": "Extending support to the ongoing agitation by advocates and bar associations across Himachal Pradesh against these decisions"
+      },
+      {
+        "claim": "Court fees increased from ₹20 to ₹100 and ₹98 to ₹200 in different cases",
+        "quote": "According to the notification issued by the state Revenue Department on December 22 under Section 42 of the Act, court fees have been increased from ₹20 to ₹100 and ₹98 to ₹200 in different cases."
+      },
+      {
+        "claim": "CPI(M) opposes Centre's notification for traffic challan disputes to executive authorities",
+        "quote": "He also opposed the Centre's notification dated January 20, 2026, concerning the mechanism for disposal of objections relating to traffic challans through executive authorities."
+      },
+      {
+        "claim": "CPI(M) opposes mandatory 50% pre-deposit for traffic challans",
+        "quote": "He further objected to the mandatory requirement of depositing 50 per cent of the challan amount before approaching the competent court, saying it created an additional financial barrier for citizens seeking judicial redressal."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "1 outlet in the last 48 hours; court order reported."
+  }
+}

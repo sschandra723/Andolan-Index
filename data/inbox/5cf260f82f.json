@@ -1,0 +1,64 @@
+{
+  "id": "5cf260f82f",
+  "url": "https://www.greaterkashmir.com/kashmir/gaibana-nimaz-e-janazah-for-gurez-avalanche-victims-offered-at-jama-masjid-mirwaiz-seeks-probe-12975536",
+  "title": "Gaibana Nimaz-e-Janazah for Gurez avalanche victims offered at Jama Masjid; Mirwaiz seeks probe",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4384,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Mirwaiz called for accountability after 65 people died in a Gurez avalanche, citing delayed warnings and inadequate disaster response despite local warnings about the risk.",
+    "facts": [
+      {
+        "claim": "65 people feared dead",
+        "quote": "with over 65 people feared dead, buried alive under snow"
+      },
+      {
+        "claim": "local warnings about avalanche risk",
+        "quote": "the local population had warned the authorities of precisely such a catastrophe some time ago"
+      },
+      {
+        "claim": "Abdul Rahim Lone's warnings",
+        "quote": "Abdul Rahim Lone, former Sarpanch of Buglinder Panchayat, had publicly warned of the impending danger"
+      },
+      {
+        "claim": "delayed installation of avalanche barriers",
+        "quote": "installation remained stalled over issues of forest land jurisdiction"
+      },
+      {
+        "claim": "authorities unaware for nearly three days",
+        "quote": "authorities remained unaware of this tragedy for nearly three days"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

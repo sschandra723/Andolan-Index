@@ -1,0 +1,56 @@
+{
+  "id": "12aac19e87",
+  "url": "https://www.thehindu.com/news/national/karnataka/theatreperson-prasanna-stages-hunger-protest-for-gram-swaraj-seeks-gandhi-mission/article71879857.ece",
+  "title": "Theatreperson Prasanna stages hunger protest for Gram Swaraj, seeks ‘Gandhi Mission’",
+  "outlet": "The Hindu",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2298,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Theatre personality Prasanna staged a one-day fast on January 1, 2027, urging Karnataka's government to establish a 'Gandhi Mission' for Gram Swaraj, threatening an indefinite hunger protest on Martyrs' Day if demands were unmet.",
+    "facts": [
+      {
+        "claim": "Theatre personality Prasanna staged a one-day fast on January 1, 2027",
+        "quote": "Theatre personality Prasanna, who is also the founder of Charaka – Women’s Multipurpose Industrial Cooperative Society, observed a one-day symbolic fast on Friday (January 1, 2027), New Year’s Day"
+      },
+      {
+        "claim": "urging the State Government to set up a 'Gandhi Mission'",
+        "quote": "urging the State Government to set up a 'Gandhi Mission' and implement, on a war footing, all schemes aimed at achieving Mahatma Gandhi’s vision of Gram Swaraj"
+      },
+      {
+        "claim": "threatening an indefinite hunger protest on Martyrs' Day",
+        "quote": "He also warned of an indefinite hunger protest from January 30, the day Mahatma Gandhi was assassinated which is observed as Martyrs’ Day, if the State Government did not respond to the demands"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Prasanna, a theatre personality and founder of Charaka, is demanding Karnataka's government establish a 'Gandhi Mission' to implement Gram Swaraj schemes, threatening an indefinite hunger protest on Martyrs' Day if unmet.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

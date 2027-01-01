@@ -12,5 +12,62 @@
   "matched": [
     "drought relief"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4150,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Karnataka Congress plans statewide protests over Centre's drought relief, demanding full ₹22,400 crore from Union government after Centre deducts ₹1,195 crore from Karnataka's SDRF for drought assistance. The dispute involves 226 drought-hit taluks with estimated losses of ₹62,481.88 crore. Congress accuses Centre of inadequate relief and financial juggling, while BJP and JD(S) welcome the assistance.",
+    "facts": [
+      {
+        "claim": "Karnataka Congress plans statewide protests",
+        "quote": "The Karnataka Congress will hold protests in three districts next month against what it describes as the Centre's inadequate drought relief and will demand that the Union government release the full ₹2.24 lakh crore sought by the state."
+      },
+      {
+        "claim": "Centre deducted ₹1,195 crore from Karnataka's SDRF",
+        "quote": "The dispute centres on the Centre's decision to deduct ₹1,195 crore available in Karnataka's State Disaster Response Fund (SDRF) from the ₹3,957 crore assessed as eligible drought assistance."
+      },
+      {
+        "claim": "State demands ₹22,400 crore in relief",
+        "quote": "The Congress has accused the Centre of discriminating against Karnataka by releasing a net ₹2,762 crore under the National Disaster Response Fund (NDRF), barely a fraction of the state's demand."
+      },
+      {
+        "claim": "226 taluks declared drought-hit",
+        "quote": "226 of the state's 240 taluks had been declared drought-hit, with estimated agricultural and related losses of ₹62,481.88 crore."
+      },
+      {
+        "claim": "State paid ₹2,125.95 crore to farmers",
+        "quote": "AICC general secretary and Karnataka in-charge Randeep Singh Surjewala said the state had paid ₹2,125.95 crore from its own resources to more than 42.51 lakh farmers."
+      },
+      {
+        "claim": "BJP and JD(S) welcome Centre's assistance",
+        "quote": "The BJP and JD(S) welcomed the Centre's assistance. Union minister and JD(S) leader H D Kumaraswamy thanked Modi for approving the funds, while Karnataka BJP president B Y Vijayendra said the allocation reflected the Union government's commitment to farmers."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 404 characters; it should be 20 to 400",
+        "quote not in article: “The Karnataka Congress will hold protests in three districts next month against ”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

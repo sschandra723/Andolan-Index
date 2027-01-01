@@ -1,0 +1,64 @@
+{
+  "id": "512e07ae1c",
+  "url": "https://www.greaterkashmir.com/opinion/nothing-is-permanent-nothing-is-without-purpose-12974099",
+  "title": "Nothing is permanent, nothing is without purpose",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses the transient nature of life and the purpose behind existence, drawing parallels from natural phenomena and Islamic teachings. It emphasizes that while everything in this world is temporary, it serves a purpose and points to a deeper truth about accountability and the Hereafter (Akhirah). The article uses examples from the Qur'an, such as the lifecycle of a seed, the renewal of nature, and the concept of resurrection, to argue that death and renewal are part of a larger, ordered system designed by Allah. It also highlights the moral implications of this understanding, urging people to live with purpose, justice, and awareness of the Hereafter, rather than being consumed by the temporary nature of worldly possessions and achievements.",
+    "facts": [
+      {
+        "claim": "The article states that the universe is not random matter, nor is human life an accident, according to the Qur'an.",
+        "quote": "In the Qur’an, the universe is not random matter, nor is human life an accident. Everything around us is a sign (Ayah) designed to awaken reflection."
+      },
+      {
+        "claim": "The Qur'an compares worldly life to lush vegetation after rainfall that soon turns yellow, dries, and scatters.",
+        "quote": "The Qur’an draws this exact parallel, comparing worldly life to lush vegetation after rainfall that soon turns yellow, dries, and scatters (Surah Al-Hadid, 57:20)."
+      },
+      {
+        "claim": "The article mentions that the Qur'an states Allah created death and life to test which of us is best in deeds.",
+        "quote": "The Qur’an states that Allah created death and life to test which of us is best in deeds (Surah Al-Mulk, 67:2)."
+      },
+      {
+        "claim": "The Prophet Muhammad (peace be upon him) said: 'Be in this world as though you were a stranger or a traveller along a path.'",
+        "quote": "The Prophet Muhammad (peace be upon him) captured this mindset timelessly: 'Be in this world as though you were a stranger or a traveller along a path' (Sahih al-Bukhari, 6416)."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "2/4",
+      "names_checked": true,
+      "problems": [
+        "summary is 765 characters; it should be 20 to 400",
+        "quote not in article: “The Qur’an states that Allah created death and life to test which of us is best ”",
+        "quote not in article: “The Prophet Muhammad (peace be upon him) captured this mindset timelessly: 'Be i”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

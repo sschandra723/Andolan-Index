@@ -1,0 +1,68 @@
+{
+  "id": "b09e4cd50c",
+  "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+  "title": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
+  "outlet": "The Hindu",
+  "published": "2026-12-31",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2782,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Dhaka police halted an Islamist party march toward India's mission in Dhaka protesting New Delhi's alleged interference in Bangladesh's politics.",
+    "facts": [
+      {
+        "claim": "Dhaka police intercepted the Islami Andolan Bangladesh march",
+        "quote": "Dhaka Metropolitan Police said they intercepted the Islami Andolan Bangladesh (IAB) march towards the Indian mission in the Baridhara diplomatic enclave at Malibagh, a few kilometres ahead of the high commission."
+      },
+      {
+        "claim": "The march was organized by the IAB to protest New Delhi's alleged conspiracies against Bangladesh",
+        "quote": "According to the organisers, the planned siege was aimed at protesting New Delhi’s alleged “conspiracies” against Bangladesh."
+      },
+      {
+        "claim": "Ousted Prime Minister Sheikh Hasina attempted to return to Bangladesh but was barred from crossing the border",
+        "quote": "Ousted Prime Minister Sheikh Hasina, living in India since fleeing Bangladesh in August 2024, attempted to return home on Monday (December 28, 2026) but could not cross the border checkpoint as Bangladeshi authorities barred her entry."
+      },
+      {
+        "claim": "The march followed a sit-in at Dhaka's central Paltan intersection",
+        "quote": "The march followed a mass gathering and sit-in that began around 11 a.m. (local time) at Dhaka’s central Paltan intersection, where party leaders addressed activists before assembling at the north gate of the Baitul Mukarram National Mosque to set off toward the mission."
+      },
+      {
+        "claim": "IAB accused India of sheltering a banned political party and allowing its leader to travel to the border",
+        "quote": "Mr. Rahman accused India of sheltering a “mafia criminal network” and providing state protocol to Hasina, alleging New Delhi allowed her to travel to the border and hold a press conference in a bid to destabilise Bangladesh."
+      },
+      {
+        "claim": "India asked Bangladesh to control forces attempting to vitiate relations between the two countries",
+        "quote": "India on Tuesday (December 29, 2026) asked Bangladesh to control the forces attempting to vitiate the atmosphere between the two countries."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

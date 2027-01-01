@@ -1,0 +1,65 @@
+{
+  "id": "4b0f9e9a48",
+  "url": "https://www.hindustantimes.com/cities/lucknow-news/protest-over-ugc-equity-regulations-puts-brakes-on-traffic-in-lucknow-101798743618829.html",
+  "title": "Protest over UGC equity regulations puts brakes on traffic in Lucknow",
+  "outlet": "Hindustan Times",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Hindustan Times",
+  "suggested_movement": "ugc-equity-rules-2026",
+  "score": 2.0,
+  "matched": [
+    "=UGC",
+    "equity regulations"
+  ],
+  "alternatives": [
+    "up-nhm-staff-2026"
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1898,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "ugc-equity-rules-2026",
+    "new_movement": null,
+    "summary": "Protesters from Rajput Karni Sena and Swarn Morcha disrupted traffic in Lucknow for two hours by demanding withdrawal of UGC equity regulations, causing congestion on major roads including Gomti Nagar, Hazratganj and Lohia Path.",
+    "facts": [
+      {
+        "claim": "Protesters from Rajput Karni Sena and Swarn Morcha disrupted traffic in Lucknow for two hours by demanding withdrawal of UGC equity regulations",
+        "quote": "A protest by members of the Rajput Karni Sena and Swarn Morcha against the University Grants Commission’s equity regulations brought traffic to a near standstill across parts of Lucknow on Thursday, with long queues of vehicles reported in Gomti Nagar, Hazratganj and along Lohia Path during peak hours."
+      },
+      {
+        "claim": "The protest caused congestion on major roads including Gomti Nagar, Hazratganj and Lohia Path",
+        "quote": "Commuters faced considerable inconvenience as vehicles moved at a snail’s pace, particularly around Gomti Nagar, Hazratganj and Lohia Path."
+      },
+      {
+        "claim": "The protest lasted nearly two hours",
+        "quote": "The protest continued for nearly two hours, affecting traffic during the busy afternoon hours."
+      },
+      {
+        "claim": "Around 1,500 protesters gathered at 1090 Chauraha",
+        "quote": "Around 1,500 protesters gathered at 1090 Chauraha in the afternoon, demanding withdrawal of the regulations."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "The protest was against the University Grants Commission's equity regulations that universities must set up committees to handle discrimination complaints, which some groups claimed could be misused.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a262e8ee81",
+  "url": "https://www.greaterkashmir.com/opinion/a-traditionalist-appraisal-12974094",
+  "title": "A Traditionalist Appraisal",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Meta"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses a traditionalist appraisal of Indian philosophy, highlighting Daya Krishna's contributions to the debate on the meaning and scope of philosophy. It emphasizes a perennialist approach to philosophy and comparative religion, arguing that all major traditions share common metaphysical principles. The author critiques the Western tradition for 'oblivion of true metaphysics' and advocates for a unified understanding of philosophy that transcends dualistic binaries. The piece connects philosophical inquiry to the meaning of life, preparation for death, and eternal concerns, stressing that clarity on these issues is foundational for a culture and civilization.",
+    "facts": [
+      {
+        "claim": "Daya Krishna is an important contributor to the debate on the meaning and scope of philosophy and framing of Indian philosophy",
+        "quote": "Apropos recent debates on Indian philosophy, I wish to draw attention to one of the important contributors to the debate on the meaning and scope of philosophy and framing of Indian philosophy, Daya Krishna."
+      },
+      {
+        "claim": "Perennialist approach to philosophy unifies diverse traditions",
+        "quote": "Perennialists reread entire philosophical/metaphysical tradition, especially the Western tradition which they accuse of unforgivable sin of oblivion of true metaphysics and thus philosophy proper."
+      },
+      {
+        "claim": "All major traditions share common metaphysical principles",
+        "quote": "All traditions teach the doctrine of two selves, one lower and the other higher divine one. All traditions are for self transcendence."
+      },
+      {
+        "claim": "Perennialist approach critiques modern Western civilization",
+        "quote": "It sees modern Western civilization as an anomaly in human history, as something built on sand (Gandhi, Guenon and Eliot all made similar diagnosis of modernity)"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "summary is 683 characters; it should be 20 to 400",
+        "quote not in article: “It sees modern Western civilization as an anomaly in human history, as something”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

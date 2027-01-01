@@ -1,0 +1,68 @@
+{
+  "id": "0e9f87f0b9",
+  "url": "https://www.greaterkashmir.com/opinion/woods-are-dark-and-deep-12974076",
+  "title": "Woods are dark and deep",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "delimitation"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kashmir was once promised autonomy up to the sky (constitutional limits) but lost statehood in 2019. The article discusses the political and social challenges in Kashmir post-2019, including the impact of downgrading J&K to a union territory, community divisions, youth alienation, and the lack of political engagement. The Supreme Court has approved the central government's actions but left the constitutional validity of downgrading J&K open to debate. The article highlights the ongoing crisis of trust in the constitutional framework and the need for addressing youth alienation and community reconciliation.",
+    "facts": [
+      {
+        "claim": "Kashmir was promised autonomy up to the sky (constitutional limits) by former Prime Minister Narsimha Rao in 1995",
+        "quote": "Kashmir was once promised autonomy up to the sky, that sky is the limit for autonomy within the constitution but no secession. This was the announcement by former Prime Minister Narsimha Rao in 1995 while on tour to Burkina Faso, a west African country."
+      },
+      {
+        "claim": "Jammu and Kashmir was downgraded to a union territory on 5th August, 2019",
+        "quote": "However, the sky came crashing down on autonomy on 5th August, 2019 when not only article 370 for Jammu and Kashmir was hollowed out and article 35-A rendered inoperative, the state was also downgraded to the status of a union territory."
+      },
+      {
+        "claim": "The Supreme Court approved the central government's actions but left the constitutional validity of downgrading J&K open to debate",
+        "quote": "The Supreme Court put a stamp of approval on what the central government and the parliament had unilaterally done to the 69 year old constitutional guarantees to Jammu & Kashmir without the consent of its elected government or legislature."
+      },
+      {
+        "claim": "Kashmiri Pandits have not reconciled to return permanently to Kashmir",
+        "quote": "Kashmiri Pandits who had to migrate from Kashmir due to onset of militancy and the accompanying violence in 1989-90 and following years are still not reconciled to return permanently except to segregated secured areas."
+      },
+      {
+        "claim": "There is a 33.5% drop in college enrolment in J&K",
+        "quote": "The latest statistics about 33.5 % drop in college enrolment in J&K is a matter of worry."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": true,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.85,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 613 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; court order reported."
+  }
+}

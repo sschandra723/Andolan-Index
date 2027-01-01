@@ -10,5 +10,67 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1223,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "ABVP activists attempted to protest in front of Shivamogga district minister's office by reciting Vande Mataram, claiming the minister threatened legal action against singing the full six-stanza version of the national song.",
+    "facts": [
+      {
+        "claim": "Shivamogga Police took ABVP activists into custody as they attempted to recite the full version of Vande Mataram",
+        "quote": "Shivamogga Police took activists of the Akhil Bharatiya Vidyarthi Parishad (ABVP) into custody as they attempted to recite the full version of the national song, Vande Mataram, in front of the office of the district in-charge Minister, Madhu Bangarappa, in the city on Thursday."
+      },
+      {
+        "claim": "The ABVP activists planned the protest to condemn the recent statement by Minister Shivaraj Tangadagi, who had warned of legal action against singing the full six-stanza version of Vande Mataram",
+        "quote": "The ABVP activists had planned the protest to condemn the recent statement by Minister Shivaraj Tangadagi, who had warned of legal action against singing the full six-stanza version of Vande Mataram."
+      },
+      {
+        "claim": "The city police stopped the activists from entering the building on Nehru Road, where the Minister’s office is located",
+        "quote": "The city police stopped the activists from entering the building on Nehru Road, where the Minister’s office is located."
+      },
+      {
+        "claim": "The police maintained that they were not stopping the protesters from singing the song, but said they would not be allowed to gather in front of the Minister’s office",
+        "quote": "The police maintained that they were not stopping the protesters from singing the song, but said they would not be allowed to gather in front of the Minister’s office."
+      },
+      {
+        "claim": "This led to a heated exchange of arguments between the police and the activists",
+        "quote": "This led to a heated exchange of arguments between the police and the activists."
+      },
+      {
+        "claim": "The protesters also raised slogans against the police",
+        "quote": "The protesters also raised slogans against the police."
+      },
+      {
+        "claim": "As the protesters tried to enter the premises, the police took them into custody",
+        "quote": "As the protesters tried to enter the premises, the police took them into custody."
+      },
+      {
+        "claim": "ABVP convener Ravi Iroji, organising secretary Aditya Shetty and others were present",
+        "quote": "ABVP convener Ravi Iroji, organising secretary Aditya Shetty and others were present."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "This protest relates to the Karnataka government's stance on the national song, which has been a point of contention in the state. The ABVP is a student organization that has been active in Karnataka's political landscape.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

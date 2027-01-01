@@ -1,0 +1,67 @@
+{
+  "id": "9668d7da55",
+  "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
+  "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+  "outlet": "The Hindu",
+  "published": "2027-01-01",
+  "collected": "2027-01-01",
+  "expires": "2027-01-31",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3640,
+    "fetch_note": null,
+    "drafted": "2027-01-01",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Families of Indians reportedly recruited into Russia's military protest at Delhi's Ramlila Maidan demanding safe return and accountability for overseas employment scams.",
+    "facts": [
+      {
+        "claim": "Families of Indians who travelled to Russia for employment have gathered at Ramlila Maidan in New Delhi to demand urgent government intervention and the safe return of those trapped in the Russian military",
+        "quote": "With their loved ones either missing or caught up in the Russia-Ukraine war, family members of Indians who travelled to Russia for employment have gathered at Ramlila Maidan in New Delhi to demand urgent government intervention and the safe return of those trapped in the Russian military."
+      },
+      {
+        "claim": "The three-day protest, scheduled from January 1 to 3, has brought together families from different parts of the country, including parents, wives and children, who are seeking information about the whereabouts of their relatives and pressing the Centre to secure their release from the Russian armed forces",
+        "quote": "The three-day protest, scheduled from January 1 to : 3, has brought together families from different parts of the country, including parents, wives and children, who are seeking information about the whereabouts of their relatives and pressing the Centre to secure their release from the Russian armed forces."
+      },
+      {
+        "claim": "The Ministry of External Affairs (MEA) reported that 325 Indian nationals were believed to have joined the Russian armed forces, with 140 discharged following India’s intervention, 63 deaths, and 122 remaining",
+        "quote": "MEA spokesperson Randhir Jaiswal said that 325 Indian nationals were believed to have joined the Russian armed forces. Of these, 140 had been discharged following India’s intervention, while 63 had died. The government was continuing to follow up with Russian authorities regarding the whereabouts of the remaining 122 Indians."
+      },
+      {
+        "claim": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, that those deployed in combat zones be immediately withdrawn, and that families be provided regular and transparent information about their whereabouts",
+        "quote": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, that those deployed in combat zones be immediately withdrawn, and that families be provided regular and transparent information about their whereabouts."
+      },
+      {
+        "claim": "The MEA warned that several individuals had paid substantial amounts to agents in India before travelling to Russia on tourist or work visas for unverified employment opportunities",
+        "quote": "In its latest warning, the MEA said several individuals had paid substantial amounts to agents in India before travelling to Russia on tourist or work visas for unverified employment opportunities."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "4/5",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The three-day protest, scheduled from January 1 to : 3, has brought together fam”",
+        "name “Families of Indians” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
+}

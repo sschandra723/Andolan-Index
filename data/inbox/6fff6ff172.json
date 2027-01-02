@@ -12,5 +12,39 @@
   "matched": [
     "Tamil Nadu"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 259,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "karnataka-drought-relief-2026",
+    "new_movement": null,
+    "summary": "Kannada Sene president Manjunath accused Karnataka state government of breaching its commitment by releasing over 63 tmc ft of water to Tamil Nadu, warning that continued releases would lead to drought conditions in Karnataka.",
+    "facts": [
+      {
+        "claim": "Kannada Sene president Manjunath expressed outrage, stating that the state government has gone back on its word and has committed serious injustice to the people of Karnataka by releasing more than 63 tmc ft of water to Tamil Nadu.",
+        "quote": "Kannada Sene president Manjunath expressed outrage, stating that the state government has gone back on its word and has committed serious injustice to the people of Karnataka by releasing more than 63 tmc ft of water to Tamil Nadu."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Karnataka government has been releasing water to Tamil Nadu under the Cauvery water sharing agreement, which has led to drought conditions in Karnataka.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "1/1",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

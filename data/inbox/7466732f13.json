@@ -1,0 +1,49 @@
+{
+  "id": "7466732f13",
+  "url": "https://timesofindia.indiatimes.com/india/shia-community-stages-protest-in-jammu-against-us-strikes-on-iran/articleshow/137243895.cms",
+  "title": "Shia community stages protest in Jammu against US strikes on Iran",
+  "outlet": "Times of India",
+  "published": "2027-01-02",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "Times of India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Shia community in Jammu staged a protest against US airstrikes on Iran, as reported in the headline.",
+    "facts": [
+      {
+        "claim": "Shia community in Jammu staged a protest",
+        "quote": "Shia community stages protest in Jammu against US strikes on Iran"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

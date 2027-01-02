@@ -1,0 +1,71 @@
+{
+  "id": "c92f09c075",
+  "url": "https://www.thehindu.com/news/national/more-families-join-delhi-protest-over-young-indian-men-missing-in-russia-demand-meeting-with-pm-modi-jaishankar/article71883323.ece",
+  "title": "More families join Delhi protest over young Indian men missing in Russia; demand meeting with PM Modi, Jaishankar",
+  "outlet": "The Hindu",
+  "published": "2027-01-02",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "The Hindu",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Families from across India have been protesting at Delhi's Ramlila Maidan for two consecutive days, demanding answers about their relatives who were promised civilian jobs in Russia but allegedly ended up in military service. The families claim they have been unable to get concrete information from Indian or Russian authorities after repeated attempts to approach government departments and officials. They are seeking a meeting with External Affairs Minister S. Jaishankar or Prime Minister Narendra Modi to explain their cases and get a time-bound response on the whereabouts of their missing relatives. The protest has grown from 43 families on Friday to around 50 on Saturday, with more families expected to join. The families allege that their relatives were recruited through agents on social media platforms like Telegram and Facebook, promised civilian jobs, but were coerced into military service or detained. The MEA reported that 122 Indians remain with Russian forces, with 325 having joined the Russian Army so far, 140 having returned to India, and 63 having died.",
+    "facts": [
+      {
+        "claim": "Families have been protesting at Delhi's Ramlila Maidan for two consecutive days",
+        "quote": "For a second consecutive day, families from across the country gathered at Delhi’s Ramlila Maidan on Saturday (January 2, 2027), seeking answers about their relatives who travelled to Russia for promised civilian jobs but allegedly ended up in military service."
+      },
+      {
+        "claim": "The protest has grown from 43 families on Friday to around 50 on Saturday",
+        "quote": "The gathering grew from 43 families on Friday (January 1, 2027) to around 50 on Saturday, with fresh protesters from Jammu and Kashmir, Punjab, Himachal Pradesh, Surat and Panipat joining."
+      },
+      {
+        "claim": "Families are seeking a meeting with External Affairs Minister S. Jaishankar or Prime Minister Narendra Modi",
+        "quote": "The families said their primary demand was a meeting with External Affairs Minister S. Jaishankar or Prime Minister Narendra Modi, so they could explain their cases directly and seek a time-bound response on the whereabouts of their relatives."
+      },
+      {
+        "claim": "Families have sent representations to at least 34 officials, including the President, but received little beyond acknowledgements",
+        "quote": "Aashi Dubey, who travelled from Chhattisgarh, whose brother Vineet Kumar Dubey, has allegedly been detained in Russia since October 7, arrived in Delhi earlier in December. According to the documents seen by The Hindu, she has sent representations to at least 34 officials, including the President, but was yet to receive a substantive response."
+      },
+      {
+        "claim": "The MEA reported that 325 Indians had joined the Russian Army, with 140 returning to India and 63 dying",
+        "quote": "At a media briefing on December 22, 2026, MEA spokesperson Randhir Jaiswal said 325 Indian nationals had joined the Russian Army so far. Of these, 140 had returned to India following the government’s intervention, while 63 had died."
+      },
+      {
+        "claim": "The MEA reported that 122 Indians remain with Russian forces",
+        "quote": "The government was in touch with Russian authorities to ascertain the whereabouts of the remaining 122 Indians."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "summary is 1080 characters; it should be 20 to 400",
+        "quote not in article: “The government was in touch with Russian authorities to ascertain the whereabout”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

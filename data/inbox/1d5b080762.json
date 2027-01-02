@@ -10,5 +10,67 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1944,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "The Jammu and Kashmir government ordered an inquiry into alleged delays in constructing snow protection pit plates at GG Sheikh village after an avalanche killed dozens, with the Forest Department appointing an inquiry officer and attaching the Bandipora DFO.",
+    "facts": [
+      {
+        "claim": "The Jammu and Kashmir Government has ordered an inquiry into the alleged delay in construction of pit plates at GG Sheikh village in Tulail area of Bandipora district, which was struck by a devastating avalanche, leaving dozens dead.",
+        "quote": "The Jammu and Kashmir Government has ordered an inquiry into the alleged delay in construction of pit plates at GG Sheikh village in Tulail area of Bandipora district, which was struck by a devastating avalanche, leaving dozens dead."
+      },
+      {
+        "claim": "The Forest, Ecology and Environment Department has appointed Irfan Rasool Wani, IFS (AGMUT: 2: 2006), Chief Conservator of Forests, Kashmir, as the Inquiry Officer to examine the circumstances surrounding the alleged delay and the avalanche incident.",
+        "quote": "The Forest, Ecology and Environment Department has appointed Irfan Rasool Wani, IFS (AGMUT: 2006), Chief Conservator of Forests, Kashmir, as the Inquiry Officer to examine the circumstances surrounding the alleged delay and the avalanche incident."
+      },
+      {
+        "claim": "As per Government Order No. 03-JK(FST) of 2027, the officer has been asked to examine all relevant facts, submit findings and recommendations, and fix responsibility.",
+        "quote": "As per Government Order No. 03-JK(FST) of 2027, the officer has been asked to examine all relevant facts, submit findings and recommendations, and fix responsibility."
+      },
+      {
+        "claim": "While the initial order had stipulated a 15-day deadline for submission of the report, a corrigendum issued on Friday reduced the period to seven days.",
+        "quote": "While the initial order had stipulated a 15-day deadline for submission of the report, a corrigendum issued on Friday reduced the period to seven days."
+      },
+      {
+        "claim": "In a separate order, the department attached Waseem Farooq Mir, Divisional Forest Officer (DFO), Bandipora Forest Division, to the office of the Principal Chief Conservator of Forests/Head of Forest Force, J&K, with immediate effect in the interest of administration.",
+        "quote": "In a separate order, the department attached Waseem Farooq Mir, Divisional Forest Officer (DFO), Bandipora Forest Division, to the office of the Principal Chief Conservator of Forests/Head of Forest Force, J&K, with immediate effect in the interest of administration."
+      },
+      {
+        "claim": "The government assigned the charge of DFO Bandipora to Sana Fayaz, IFS, Assistant Conservator of Forests, presently posted in Sindh Forest Division.",
+        "quote": "The government assigned the charge of DFO Bandipora to Sana Fayaz, IFS, Assistant Conservator of Forests, presently posted in Sindh Forest Division."
+      },
+      {
+        "claim": "The probe comes after a video surfaced on social media showing villagers from the GG Sheikh village holding a protest to demand protective pit plates to protect them from snow avalanches.",
+        "quote": "The probe comes after a video surfaced on social media showing villagers from the GG Sheikh village holding a protest to demand protective pit plates to protect them from snow avalanches."
+      },
+      {
+        "claim": "According to villagers, the government had already allocated funds for the protective pit plates, and the Roads and Buildings (R&B) Division had floated a tender in August 2026. However, construction never began because the slope was classified as forest land and lacked a No Objection Certificate (NOC) from the J&K Forest Department.",
+        "quote": "According to villagers, the government had already allocated funds for the protective pit plates, and the Roads and Buildings (R&B) Division had floated a tender in August 2026. However, construction never began because the slope was classified as forest land and lacked a No Objection Certificate (NOC) from the J&K Forest Department."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
 }

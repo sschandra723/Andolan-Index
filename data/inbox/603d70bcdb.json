@@ -1,0 +1,70 @@
+{
+  "id": "603d70bcdb",
+  "url": "https://www.tribuneindia.com/news/bathinda/left-wing-outfits-in-fazilka-protest-against-us-policies-towards-cuba/",
+  "title": "Left-wing outfits in Fazilka protest against US policies towards Cuba",
+  "outlet": "The Tribune",
+  "published": "2027-01-01",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "Bing News: protest India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1563,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Left-wing groups in Fazilka protested against US policies targeting Cuba, calling it a violation of international law and sovereignty.",
+    "facts": [
+      {
+        "claim": "Various left-wing, public and democratic organisations staged a protest outside the Deputy Commissioner’s office in Fazilka",
+        "quote": "Various left-wing, public and democratic organisations on Friday staged a protest outside the Deputy Commissioner’s office in Fazilka"
+      },
+      {
+        "claim": "They described US military aggression towards Cuba under the Trump administration as a direct attack on Cuba’s independence and sovereignty",
+        "quote": "They expressed solidarity with the people of Cuba and condemned the US government’s policies."
+      },
+      {
+        "claim": "They alleged US action against Cuba was a violation of international law and the United Nations Charter",
+        "quote": "Addressing the gathering, Dheeraj Fazilka of the PSU, Sukhchain Singh Chak Saidoke of the Kirti Kisan Union and Mahinder Korianwali of the DTF alleged that US action against Cuba, under what they termed false pretexts, was a direct attack on the country’s independence and sovereignty."
+      },
+      {
+        "claim": "They accused the US of seeking control over Cuba’s natural resources, including cobalt reserves",
+        "quote": "They alleged that the US was seeking control over Cuba’s natural resources, including its substantial cobalt reserves, which are used in batteries, electric vehicles and military equipment."
+      },
+      {
+        "claim": "They accused Washington of pursuing the interests of major American corporations at the expense of other countries",
+        "quote": "They accused Washington of pursuing the interests of major American corporations at the expense of other countries."
+      },
+      {
+        "claim": "They alleged US President Donald Trump’s policies were aimed at establishing American dominance over countries in the Western Hemisphere",
+        "quote": "Shubeg Singh Jhangar Bhaini of the CPI, Davinder Singh Chak Punnawali of the IFTU and Kamaljit Muhar Khiva of the Naujawan Bharat Sabha alleged that US President Donald Trump’s policies were aimed at establishing American dominance over countries in the Western Hemisphere and installing governments favourable to Washington."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Left-wing groups in Fazilka protested against US policies targeting Cuba, calling it a violation of international law and sovereignty.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “They expressed solidarity with the people of Cuba and condemned the US governmen”"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

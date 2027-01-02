@@ -1,0 +1,77 @@
+{
+  "id": "bf0a25e188",
+  "url": "https://www.greaterkashmir.com/opinion/not-much-expected-to-change-12977302",
+  "title": "Not much expected to change",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-02",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Ladakh"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5487,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article discusses the ongoing climate crisis and its impact on various regions, particularly highlighting extreme weather events in 2026-2027. It emphasizes the need for global consensus on climate change mitigation and adaptation, but criticizes the United States under former President Donald Trump for reneging on climate commitments. The article notes that Trump's stance on climate change as a 'hoax' and his focus on hydrocarbons have exacerbated the crisis. It also mentions the role of the Indian government in promoting renewable energy under Prime Minister Modi, while stressing the importance of public awareness and global cooperation to address anthropogenic climate change. The article concludes that 2027 is likely to see increased climate impacts due to the El Nino phenomenon, and the international community must prioritize climate action to avoid catastrophic consequences.",
+    "facts": [
+      {
+        "claim": "Fiji is facing an unprecedented drought due to the strongest El Nino in seventy-five years",
+        "quote": "Fiji, the largest country among the island countries of the South Pacific, is facing an unprecedented and devastating drought brought about by the strongest El Nino in seventy five years."
+      },
+      {
+        "claim": "Jammu and Kashmir and Ladakh are experiencing high snow levels causing distress",
+        "quote": "Jammu and Kashmir as well as Ladakh are currently confronting extraordinarily high degrees of snow which is causing great distress to normal life."
+      },
+      {
+        "claim": "In August 2025, Nepal faced a massive avalanche that killed around 6,000 people",
+        "quote": "In August last year Nepal faced a terrible avalanche caused by a massive break in ice and rock along a mountainside which crashed into a narrow valley. That led to floods and mud slides that caused the death of around six thousand people and the loss of great property."
+      },
+      {
+        "claim": "The US under Donald Trump reneged on climate change commitments",
+        "quote": "The advanced world reneged on all its pledges on climate change. It used different forms to do so in these three and a half decades and now its old commitment has been so abandoned that it is seldom even recalled."
+      },
+      {
+        "claim": "Trump considered climate change a 'hoax' and focused on hydrocarbons",
+        "quote": "For Trump the very idea of anthropogenic climate change is a hoax. He is a believer in energy from hydrocarbons."
+      },
+      {
+        "claim": "The Indian government is promoting renewable energy under Prime Minister Modi",
+        "quote": "Here the Modi government’s emphasis on this form of energy is to be commended."
+      },
+      {
+        "claim": "2027 is likely to see increased climate impacts due to El Nino",
+        "quote": "The world is not fully prepared to deal with these but 2027 is likely to bring them in greater measure because the impact of El Nino will not go away before the early summer in the Northern Hemisphere this year."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.85,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/7",
+      "names_checked": true,
+      "problems": [
+        "summary is 896 characters; it should be 20 to 400",
+        "name “Prime Minister Modi” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

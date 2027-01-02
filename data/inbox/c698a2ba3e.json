@@ -10,5 +10,69 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3351,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "assam-land-revenue-protests-2026",
+    "new_movement": null,
+    "summary": "The Khasi Students' Union (KSU) threatens fresh protests in Meghalaya over the government's failure to release the Fact Finding Committee report on Shree Cement Ltd.'s Daistong project public hearing.",
+    "facts": [
+      {
+        "claim": "KSU threatens fresh protests in Meghalaya",
+        "quote": "The Khasi Students’ Union (KSU) has threatened fresh protests in Meghalaya in the New Year 2027 over the government's failure to release the Fact Finding Committee (FFC) report on the disputed July 31, 2026, public hearing for Shree Cement Ltd.'s proposed project at Daistong in East Jaiñtia Hills."
+      },
+      {
+        "claim": "KSU president Raymond Kharjana questioned the committee's findings",
+        "quote": "Raymond Kharjana said the union had been waiting since December 18 for the committee's findings but had not received a copy of the report."
+      },
+      {
+        "claim": "KSU demands public disclosure of the FFC report",
+        "quote": "The KSU has expressed dissatisfaction over the Meghalaya government's continued failure to make the inquiry report public."
+      },
+      {
+        "claim": "KSU questions the credibility of the inquiry",
+        "quote": "He questioned the credibility of the inquiry, particularly its reported conclusion that the public hearing was conducted without bias or obstruction against people opposing the proposed cement project."
+      },
+      {
+        "claim": "KSU calls the committee a 'Fake Finding Committee'",
+        "quote": "Describing the committee as a \"Fake Finding Committee\", Kharjana alleged that its findings did not reflect what happened during the public hearing."
+      },
+      {
+        "claim": "KSU demands government explain the basis of the committee's conclusions",
+        "quote": "The union has maintained that the government must explain the basis of the committee's conclusions instead of expecting people to accept them without question."
+      },
+      {
+        "claim": "KSU states people witnessed the events during the public hearing",
+        "quote": "Questioning the reported findings, Kharj: The people are no longer naive. We have seen and witnessed what happened on that day."
+      },
+      {
+        "claim": "KSU reiterates demand for Inner Line Permit implementation",
+        "quote": "Apart from the Daistong issue, Kharjana reiterated the union's demand for the implementation of the Inner Line Permit (ILP) in Meghalaya."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "7/8",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “Questioning the reported findings, Kharj: The people are no longer naive. We hav”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
 }

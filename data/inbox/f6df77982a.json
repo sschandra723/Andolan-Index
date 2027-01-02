@@ -10,5 +10,73 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "At least nine Indian banks reported cybersecurity incidents in December 2026, including suspicious activity in cloud infrastructure, unauthorized transactions, and suspected breaches of customer credentials. The incidents affected digital banking services, with some banks temporarily suspending services to mitigate risks. The incidents were reported by Kotak Mahindra Bank, Bank of Maharashtra, Punjab & Sind Bank, Bank of India, CSB Bank, Karur Vysya Bank, Saraswat Co-operative Bank, Axis Bank, and Bandhan Bank. The banks stated that the incidents did not have material impacts on their operations or business continuity, though some customers experienced disruptions.",
+    "facts": [
+      {
+        "claim": "At least nine Indian banks reported cybersecurity incidents in December 2026",
+        "quote": "At least nine Indian banks have reported cybersecurity incidents in December 2026, ranging from suspicious activity and attempted cyberattacks to unauthorised transactions and suspected breaches of customer credentials."
+      },
+      {
+        "claim": "Kotak Mahindra Bank detected suspicious activity in parts of its cloud infrastructure on December 14",
+        "quote": "Kotak Mahindra Bank detected suspicious activity in parts of its cloud infrastructure on December 14. Following the incident, the lender announced on its X account that it had temporarily suspended some of its digital services."
+      },
+      {
+        "claim": "Bank of Maharashtra reported a cybersecurity incident after fraudsters allegedly siphoned off ₹92.54 crore through 1,113 unauthorised transactions across 57 banks between December 14 and 17",
+        "quote": "Bank of Maharashtra reported a cybersecurity incident after fraudsters allegedly siphoned off ₹92.54 crore through 1,113 unauthorised transactions across 57 banks between December 14 and 17, earlier HT reported."
+      },
+      {
+        "claim": "Punjab & Sind Bank reported an attempted cybersecurity incident on December 22 with no financial loss to the bank or its customers",
+        "quote": "Punjab & Sind Bank reported an attempted cybersecurity incident on December 22. Its preliminary assessment found no financial loss to the bank or its customers."
+      },
+      {
+        "claim": "Bank of India reported a suspected compromise of customer credentials and unauthorised access attempts involving its mobile banking services on December 24",
+        "quote": "Bank of India reported a suspected compromise of customer credentials and unauthorised access attempts involving its mobile banking services on December 24."
+      },
+      {
+        "claim": "CSB Bank reported unauthorised transactions in certain customer accounts following a suspected cyber incident on December 24",
+        "quote": "CSB Bank reported unauthorised transactions in certain customer accounts following a suspected cyber incident on December 24."
+      },
+      {
+        "claim": "Karur Vysya Bank detected suspicious activity targeting its DLite mobile banking application on December 26",
+        "quote": "Karur Vysya Bank detected suspicious activity targeting its DLite mobile banking application on December 26."
+      },
+      {
+        "claim": "Saraswat Co-operative Bank reported a cybersecurity incident on December 27 and temporarily suspended its digital banking channels and website",
+        "quote": "Saraswat Co-operative Bank reported a cybersecurity incident on December 27. Following the incident, the lender announced on its X account that it had temporarily suspended its digital banking channels and website."
+      },
+      {
+        "claim": "Bandhan Bank informed stock exchanges on December 28 that it had detected a cybersecurity incident",
+        "quote": "Bandhan Bank informed stock exchanges on December 28 that it had detected a cybersecurity incident."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.85,
+    "checks": {
+      "passed": false,
+      "quotes_found": "9/9",
+      "names_checked": true,
+      "problems": [
+        "summary is 673 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

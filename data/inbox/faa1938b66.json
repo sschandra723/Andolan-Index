@@ -10,5 +10,57 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 5786,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The article features reflections from young people in India on their aspirations and expectations for 2027, following a year of increased activism and protests in 2026. The writers express hope for informed action, breaking free from algorithmic influence, greater accountability, and meaningful change in society. They highlight the growing role of Gen Z in challenging norms, demanding accountability, and advocating for issues like AI ethics, education, and social justice. The piece emphasizes the transition from awareness to action, with a focus on how young people can use their voices to create lasting change beyond echo chambers and social media algorithms.",
+    "facts": [
+      {
+        "claim": "2026 saw many people finding their voice — from working professionals to students jumping on trends",
+        "quote": "Informed action\n2026 saw many people finding their voice — from working professionals to students jumping on trends. I think the challenge for the coming year, 2027, is for us to ensure that this growing awareness translates into informed action."
+      },
+      {
+        "claim": "Gen Z has shown that they are not lazy or uncooperative, but rather proactive in demanding change",
+        "quote": "I think 2026 has been a year where Gen Z really learned to voice their opinions and fight for the change they want to see. The Jantar Mantar protests, for instance. I don’t think anyone really expected Gen Z to come together and achieve what we did. There has been this whole narrative that Gen Z is lazy, uncooperative, politically unaware and unmotivated. But we have finally started showing people that we are not."
+      },
+      {
+        "claim": "Young people are concerned about AI's impact on creativity and critical thinking",
+        "quote": "I hope that with our new found voice we also think independently and turn our collective concerns into meaningful action and lasting change and we finally put our head out of the echo chambers llms (large language model) and algorithms often create which reinforce existing opinions and influence how young people perceive issues. I also hope we begin to reflect on how increasingly dependent we are becoming on AI."
+      },
+      {
+        "claim": "The youth want to see accountability in political and social systems",
+        "quote": "In 2027, there is still so much more for Gen Z to tackle. Not just in India, but worldwide. The world is genuinely going downhill and I really hope the youth can come together and achieve at least one big feat this year. Whether it is questioning the way we work, rethinking the role technology and AI play in our lives, or even witnessing a few political shake-ups, I want to see things move and I want to see accountability."
+      },
+      {
+        "claim": "Young people aspire to create meaningful change through education and advocacy",
+        "quote": "One thing I particularly hope for in 2027 is a generation that doesn’t simply raise questions but actively participates in finding solutions. Whether it is through education, social initiatives, art or conversations, young people should be given the space to influence and advocate decisions that shape their future."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": [
+        "summary is 667 characters; it should be 20 to 400"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

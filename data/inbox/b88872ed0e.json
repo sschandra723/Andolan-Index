@@ -1,0 +1,72 @@
+{
+  "id": "b88872ed0e",
+  "url": "https://www.hindustantimes.com/india-news/local-jammu-and-kashmir-villagers-continue-their-protests-101798856400766.html",
+  "title": "Local Jammu and Kashmir villagers continue their protests",
+  "outlet": "Hindustan Times",
+  "published": "2027-01-02",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "Hindustan Times",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Omar Abdullah"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2105,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "jk-statehood-2026",
+    "new_movement": null,
+    "summary": "Jammu and Kashmir villagers continue protesting for search and rescue operations after an avalanche in Gurez, demanding evacuation and relief despite authorities suspending efforts due to bad weather and mobile network outages.",
+    "facts": [
+      {
+        "claim": "villagers from avalanche-hit Gurez continue protesting",
+        "quote": "Protest outside the Bandipora deputy commissioner’s office in Jammu and Kashmir continued for the second day on Friday, with the villagers from avalanche-hit Gurez demanding large-scale search and rescue operations, evacuation of stranded residents and urgent transportation and relief even as authorities suspended search efforts due to bad weather."
+      },
+      {
+        "claim": "Chief Minister Omar Abdullah cited mobile network outage delaying response",
+        "quote": "Jammu and Kashmir chief minister Omar Abdullah lamented the breakdown in the mobile network that led to the delay and asserted that rescue operations are apace, adding that the communication channels are being restored."
+      },
+      {
+        "claim": "Residents accused government of leaving families in the dark",
+        "quote": "They accused the government, and the local administration in particular, of leaving families in the dark about the disaster."
+      },
+      {
+        "claim": "Villagers demanded coordinated rescue operation covering snowbound areas",
+        "quote": "Chief among their demands was a coordinated rescue operation covering not just Gund Gul Sheikh village but every snowbound area struck by slides."
+      },
+      {
+        "claim": "Residents expressed frustration about lack of information",
+        "quote": "‘We are poor people; nobody cares for us. Even after four days, we don’t have any information about our dear ones. Is this how the administration works?’ said Bashir Ahmad, a resident of Tulail."
+      },
+      {
+        "claim": "Residents claimed officers were stationed in Bandipora or Srinagar",
+        "quote": "The officers who are supposed to remain in Tulail and other parts of Gurez are either stationed in Bandipora or Srinagar. Had the administration shown alertness, the tragedy could have been averted."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Villagers in avalanche-hit Gurez are protesting for search and rescue operations after a snowslide disaster, demanding evacuation and relief despite authorities suspending efforts due to bad weather and communication issues.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "5/6",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “‘We are poor people; nobody cares for us. Even after four days, we don’t have an”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "2 outlets in the last 48 hours."
+  }
+}

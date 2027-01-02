@@ -10,5 +10,67 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 4265,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": false,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Kashmir's winter tourism strategy should focus on post-snowfall experiences when roads are clear and services functional, rather than snowfall itself, to balance tourism with public safety.",
+    "facts": [
+      {
+        "claim": "Kashmir’s winter tourism needs a subtle but significant change in perspective",
+        "quote": "Kashmir’s winter tourism needs a subtle but significant change in perspective."
+      },
+      {
+        "claim": "Snowfall is a magnificent natural spectacle but heavy snowfall can bring disruption",
+        "quote": "Snowfall is a magnificent natural spectacle, but heavy snowfall can also bring considerable disruption."
+      },
+      {
+        "claim": "Tourists can find themselves stranded while administration focuses on rescue and restoration",
+        "quote": "Tourists can find themselves stranded, while the administration is compelled to divert its entire attention toward rescue, evacuation and restoration operations."
+      },
+      {
+        "claim": "After snow clearance, Kashmir transforms into a winter paradise with white mountains and forests",
+        "quote": "The Valley transforms into an extraordinary winter paradise. Mountains, forests, meadows and settlements acquire an immaculate white appearance."
+      },
+      {
+        "claim": "Kash: The proposed approach would be to establish a clearly defined post-snowfall tourism window",
+        "quote": "The proposed approach would be to establish a clearly defined post-snowfall tourism window."
+      },
+      {
+        "claim": "Sonamarg presents an opportunity for high-value, low-volume winter tourism with helicopter connectivity",
+        "quote": "Sonamarg, in particular, presents an extraordinary opportunity. Its snow-covered mountains and pristine surroundings can offer an unforgettable winter experience once access and essential services are secured."
+      },
+      {
+        "claim": "Hotels and resorts could participate through voluntary winter-weather assurance arrangements",
+        "quote": "Hotels and resorts could participate through voluntary winter-weather assurance arrangements, including support for tourists whose departures are delayed by unforeseen weather disruptions."
+      },
+      {
+        "claim": "Kashmir must move beyond treating snowfall as the culmination of a tourism event",
+        "quote": "Kashmir must also move beyond the conventional practice of treating snowfall as the culmination of a tourism event."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "8/8",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

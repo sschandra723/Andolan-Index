@@ -10,5 +10,55 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3206,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "gig-workers-strike-2025",
+    "new_movement": null,
+    "summary": "Gurugram resident Raj Saini Bisarwal started a decade-long community tree-planting initiative after fixing a pothole in 2016, which evolved into a city-wide effort to green areas and improve parks.",
+    "facts": [
+      {
+        "claim": "Gurugram resident Raj Saini Bisarwal turned a pothole protest into a decade-long community effort to plant trees and revitalize parks",
+        "quote": "Gurugram resident Raj Saini Bisarwal turned a pothole protest into a decade-long community effort to plant trees and revitalize parks."
+      },
+      {
+        "claim": "For 40-year-old Raj Saini Bisarwal, his efforts to make Gurugram a green city began a decade ago when he fixed a large pothole outside a government college near New Railway Road",
+        "quote": "For 40-year-old Raj Saini Bisarwal, his efforts to make Gurugram a green city began a decade ago when he fixed a large pothole outside a government college near New Railway Road."
+      },
+      {
+        "claim": "In 2 as an attempt to highlight poor road conditions soon turned into a passion for plantation",
+        "quote": "What began as an attempt to highlight poor road conditions soon turned into a passion for plantation."
+      },
+      {
+        "claim": "In 2017, we planted 600 saplings along New Railway Road",
+        "quote": "In 2017, we planted 600 saplings along New Railway Road."
+      },
+      {
+        "claim": "In 2019, he and other residents took part in plantation drives between Atul Kataria Chowk and Bhagat Singh Chowk on Sheetla Mata Road. The group planted around 1,000 saplings, of which nearly 600 are still standing",
+        "quote": "In 2019, he and other residents took part in plantation drives between Atul Kataria Chowk and Bhagat Singh Chowk on Sheetla Mata Road. The group planted around 1,000 saplings, of which nearly 600 are still standing, according to him."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": true,
+      "quotes_found": "5/5",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 5,
+    "importance_reason": "New city reported."
+  }
 }

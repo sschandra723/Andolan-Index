@@ -10,5 +10,44 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": "HTTPError: HTTP Error 403: Forbidden",
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Hundreds of protesters marched towards the Indian High Commission in Dhaka, Bangladesh, with police deployed to prevent the demonstration.",
+    "facts": [
+      {
+        "claim": "Hundreds of protesters marched towards the Indian High Commission in Dhaka",
+        "quote": "Hundreds march towards Indian High Commission in Dhaka"
+      },
+      {
+        "claim": "police deployed to stop protesters",
+        "quote": "police deployed to stop protesters"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

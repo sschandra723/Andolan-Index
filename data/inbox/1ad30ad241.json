@@ -12,5 +12,101 @@
   "matched": [
     "Vande Mataram"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2597,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "nagaland-vande-mataram-2026",
+    "new_movement": null,
+    "summary": "BJP members protested in Belagavi against Minister Shivaraj Tangadagi for threatening legal action against those singing longer versions of Vande Mataram, with ABVP activists demanding his withdrawal of the statement and apology.",
+    "facts": [
+      {
+        "claim": "BJP members staged a protest in Belagavi on Thursday against Minister Shivaraj Tangadagi for his statement that anyone singing a longer version of Vande Mataram will face legal action",
+        "quote": "BJP members staged a protest in Belagavi on Thursday against Minister Shivaraj Tangadagi for his statement that anyone singing a longer version of Vande Mataram will face legal action."
+      },
+      {
+        "claim": "Some party workers gathered outside the Congress office and began singing Vande Mataram in full",
+        "quote": "Some party workers gathered outside the Congress office and began singing Vande Mataram in full."
+      },
+      {
+        "claim": "Some others blocked the road at Kittur Channamma Circle for some time and tried to burn the Minister in an effigy",
+        "quote": "Some others blocked the road at Kittur Channamma Circle for some time and tried to burn the Minister in an effigy."
+      },
+      {
+        "claim": "The police stopped them",
+        "quote": "The police stopped them."
+      },
+      {
+        "claim": "When the protestors tried to barge into the Congress office, the police took them into custody",
+        "quote": "When the protestors tried to barge into the Congress office, the police took them into custody."
+      },
+      {
+        "claim": "It is highly condemnable that the police arrested our workers who were only making an attempt to sing Vande Mataram in full",
+        "quote": "It is highly condemnable that the police arrested our workers who were only making an attempt to sing Vande Mataram in full."
+      },
+      {
+        "claim": "The police also obstructed the singing of Vande Mataram a song that inspired our freedom movement",
+        "quote": "The police also obstructed the singing of Vande Mataram a song that inspired our freedom movement."
+      },
+      {
+        "claim": "The people will teach them a lesson",
+        "quote": "The people will teach them a lesson."
+      },
+      {
+        "claim": "The Bharatiya Janata Party will intensify its struggle against the police action and the decision of the State government to initiate action against those who sing Vande Mataram in full",
+        "quote": "The Bharatiya Janata Party will intensify its struggle against the police action and the decision of the State government to initiate action against those who sing Vande Mataram in full."
+      },
+      {
+        "claim": "ABVP activists demanded that the Minister immediately withdraw his statement and offer a public apology",
+        "quote": "ABVP activists demanded that the Minister immediately withdraw his statement and offer a public apology."
+      },
+      {
+        "claim": "Vande Mataram is not merely a song. It inspired India’s freedom struggle and stands as a symbol of patriotism for crores of Indians",
+        "quote": "Vande Mataram is not merely a song. It inspired India’s freedom struggle and stands as a symbol of patriotism for crores of Indians."
+      },
+      {
+        "claim": "The threat to register cases against those who sing such a patriotic song has hurt national sentiments",
+        "quote": "The threat to register cases against those who sing such a patriotic song has hurt national sentiments."
+      },
+      {
+        "claim": "It is the ABVP that once accepted the challenge to hoist the Tricolour at Lal Chowk in Kashmir",
+        "quote": "It is the ABVP that once accepted the challenge to hoist the Tricolour at Lal Chowk in Kashmir."
+      },
+      {
+        "claim": "It is not an organization that will bow down to such statement from a Minister",
+        "quote": "It is not an organization that will bow down to such statement from a Minister."
+      },
+      {
+        "claim": "We will sing the entire Vande Mataram song right in front of the Deputy Commissioner’s office in all districts",
+        "quote": "We will sing the entire Vande Mataram song right in front of the Deputy Commissioner’s office in all districts."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "10/15",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The people will teach them a lesson.”",
+        "quote not in article: “The Bharatiya Janata Party will intensify its struggle against the police action”",
+        "quote not in article: “ABVP activists demanded that the Minister immediately withdraw his statement and”",
+        "quote not in article: “The threat to register cases against those who sing such a patriotic song has hu”",
+        "quote not in article: “We will sing the entire Vande Mataram song right in front of the Deputy Commissi”"
+      ]
+    },
+    "importance": 5,
+    "importance_reason": "New city reported."
+  }
 }

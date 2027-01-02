@@ -1,0 +1,101 @@
+{
+  "id": "07a1f36502",
+  "url": "https://www.greaterkashmir.com/kashmir/cm-omar-visits-bandipora-faces-angry-residents-12977946",
+  "title": "CM Omar visits Bandipora, faces angry residents",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-02",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 1.0,
+  "matched": [
+    "Omar Abdullah"
+  ],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Chief Minister Omar Abdullah visited Bandipora on Friday amid concerns over avalanches in Gurez, where residents protested delayed disaster response. Families of victims and residents of Gurez demanded urgent rescue operations. CM Omar acknowledged a failed avalanche-mitigation project clearance and ordered an inquiry. He coordinated with the Union Home Minister to deploy military and disaster relief teams, including Indian Army, NDRF, and Air Force, to evacuate people from snowbound areas. The CM also received condolences from Prime Minister Modi and emphasized prioritizing safety and relief efforts.",
+    "facts": [
+      {
+        "claim": "CM Omar Abdullah visited Bandipora on Friday amid mounting concern over the devastating avalanches in Gurez",
+        "quote": "Bandipora, Jan 1: Chief Minister Omar Abdullah visited Bandipora on Friday amid mounting concern over the devastating avalanches in Gurez, as residents protested the administration's delayed response to the disaster."
+      },
+      {
+        "claim": "Residents of Gurez gathered to express anger over the delay in establishing communication with affected villages and confirming the extent of casualties",
+        "quote": "At the Mini Secretariat in Bandipora, residents of Gurez gathered to express anger over the delay in establishing communication with affected villages and confirming the extent of casualties."
+      },
+      {
+        "claim": "Families of victims and residents of GundGul Sheikh also appealed to the Chief Minister, Deputy Commissioner, and other senior officials for urgent intervention and rescue of people feared trapped in snowbound areas",
+        "quote": "Families of victims and residents of GundGul Sheikh also appealed to the Chief Minister, Deputy Commissioner, and other senior officials for urgent intervention and rescue of people feared trapped in snowbound areas."
+      },
+      {
+        "claim": "CM Omar disclosed that a proposed avalanche-mitigation project at G G Sheikh had failed to receive clearance from the Forest Department despite the district administration flagging it before winter",
+        "quote": "During his interaction with reporters, Abdullah disclosed that a proposed avalanche-mitigation project at G G Sheikh had failed to receive clearance from the Forest Department despite the district administration flagging it before winter."
+      },
+      {
+        "claim": "An inquiry had been ordered into the matter and the concerned DFO was being attached",
+        "quote": "He said an inquiry had been ordered into the matter and the concerned DFO was being attached."
+      },
+      {
+        "claim": "CM Omar reached Bandipora to personally oversee the ongoing rescue, evacuation, and relief operations following the devastating avalanches in Tulail Valley of Gurez",
+        "quote": "An official spokesman said that CM Omar reached Bandipora to personally oversee the ongoing rescue, evacuation, and relief operations following the devastating avalanches in Tulail Valley of Gurez."
+      },
+      {
+        "claim": "The CM met the families of those who lost their lives or sustained injuries in the tragedy at G G Sheikh village",
+        "quote": "The spokesman said that the CM met the families of those who lost their lives or sustained injuries in the tragedy at G G Sheikh village."
+      },
+      {
+        "claim": "CM Omar said the government was leaving no stone unturned to expedite rescue, evacuation and relief operations in the affected areas",
+        "quote": "CM Omar said the government was leaving no stone unturned to expedite rescue, evacuation and relief operations in the affected areas."
+      },
+      {
+        "claim": "To deal with the emerging situation, the CM met Home Minister Amit Shah in New Delhi on Thursday and requested the mobilisation of the Indian Army, Indian Air Force, and NDRF to undertake rescue and relief efforts",
+        "quote": "To deal with the emerging situation, the CM met Home Minister Amit Shah in New Delhi on Thursday and requested the mobilisation of the Indian Army, Indian Air Force, and NDRF to undertake rescue and relief efforts."
+      },
+      {
+        "claim": "The CM apprised the Union Home Minister of the grave situation in Gurez, particularly at G G Sheikh village, as well as the situation in Minamarg on December 31",
+        "quote": "Recognising the need for additional resources to reinforce the ongoing operations, the CM apprised the Union Home Minister of the grave situation in Gurez, particularly at G G Sheikh village, as well as the situation in Minamarg on December 31."
+      },
+      {
+        "claim": "Immediate action was initiated to access the affected areas and evacuate people from vulnerable areas of Tulail who are being airlifted by Indian Air Force helicopters to Srinagar",
+        "quote": "Acting swiftly on CM’s request, immediate action was initiated to access the affected areas and evacuate people from vulnerable areas of Tulail who are being airlifted by Indian Air Force helicopters to Srinagar, where arrangements have been made for their safe accommodation and necessary assistance."
+      },
+      {
+        "claim": "Indian Army rescue columns along with specialised Avalanche Rescue Teams & Medical Emergency Teams were mobilized to undertake immediate rescue & relief operations",
+        "quote": "Indian Army rescue columns along with specialised Avalanche Rescue Teams & Medical Emergency Teams were mobilized to undertake immediate rescue & relief operations."
+      },
+      {
+        "claim": "The CM also received a telephone call from Prime Minister Narendra Modi",
+        "quote": "The Chief Minister also received a telephone call from Prime Minister NarendraModi, during which he briefed him on the latest situation in Gurez and the efforts underway on the ground."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": true,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "13/13",
+      "names_checked": true,
+      "problems": [
+        "summary is 608 characters; it should be 20 to 400",
+        "name “Prime Minister Modi” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; injuries reported."
+  }
+}

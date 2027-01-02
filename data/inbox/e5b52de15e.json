@@ -10,5 +10,59 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1123,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Left parties and progressive groups protested in Mysuru against alleged US military attack on Cuba, accusing US administration of violating Cuban sovereignty.",
+    "facts": [
+      {
+        "claim": "Left parties and progressive organisations staged a protest at Gandhi Square in Mysuru on Friday",
+        "quote": "Left parties and progressive organisations staged a protest at Gandhi Square in Mysuru on Friday, condemning the alleged US military attack on Cuba and accusing the U.S. administration of violating the sovereignty of the socialist nation."
+      },
+      {
+        "claim": "The protesters alleged that U.S. military aircraft had attacked Havana, the Cuban capital, on December 28",
+        "quote": "In a statement, the protesters alleged that U.S. military aircraft had attacked Havana, the Cuban capital, on December 28, and condemned the alleged action."
+      },
+      {
+        "claim": "The protest was organised by activists of the CPI, CPI(M), CPI(ML) Liberation and SUCI(C), along with members of farmers’, Dalit and workers’ organisations",
+        "quote": "The protest was organised by activists of the CPI, CPI(M), CPI(ML) Liberation and SUCI(C), along with members of farmers’, Dalit and workers’ organisations."
+      },
+      {
+        "claim": "Recalling Cuba’s revolutionary history, the protesters said the Cuban Revolution, led by Fidel Castro, culminated in the overthrow of the Batista government on January 1, 1959, and the establishment of a socialist government",
+        "quote": "Recalling Cuba’s revolutionary history, the protesters said the Cuban Revolution, led by Fidel Castro, culminated in the overthrow of the Batista government on January 1, 1959, and the establishment of a socialist government."
+      },
+      {
+        "claim": "They also highlighted Cuba’s achievements in healthcare and education, particularly its humanitarian contribution during the COVID-19 pandemic, when it sent medical teams to countries in Europe and South America",
+        "quote": "They also highlighted Cuba’s achievements in healthcare and education, particularly its humanitarian contribution during the COVID-19 pandemic, when it sent medical teams to countries in Europe and South America."
+      },
+      {
+        "claim": "The organisations demanded an end to what they termed US alleged aggression against Cuba",
+        "quote": "The organisations demanded an end to what they termed US alleged aggression against Cuba."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Left parties and progressive groups in India protested against alleged US military attack on Cuba, accusing US administration of violating Cuban sovereignty.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

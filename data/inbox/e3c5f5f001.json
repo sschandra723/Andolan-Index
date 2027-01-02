@@ -14,5 +14,76 @@
   ],
   "alternatives": [
     "ladakh-statehood"
-  ]
+  ],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 6000,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Gurez avalanche in North Kashmir's Bandipora district on December 27, 2026, buried Gund Gul Sheikh village (Tulail) under snow, killing 36 people and leaving 25 missing. Despite advance warnings from the IMD and DGRE, and a November 26 protest demanding protective barriers (pile plates), villagers were not evacuated. The MLA initially mistakenly claimed the village was hit by an avalanche but later clarified it was at risk. Residents allege that evacuation efforts prioritized less vulnerable areas, and remote villages lack reliable communication systems. A social worker described how avalanches damaged Hussangam village, prompting fears for relatives in Tulail, but rescue teams were delayed due to communication failures. Experts highlight gaps in disaster preparedness, including the absence of protective barriers and communication infrastructure.",
+    "facts": [
+      {
+        "claim": "The avalanche buried Gund Gul Sheikh village on December 27, 2026.",
+        "quote": "Gund Gul Sheikh was buried the following day [after December 26 avalanches]."
+      },
+      {
+        "claim": "Residents had warned authorities about the risk of avalanches in November 2026.",
+        "quote": "On November 26, villagers staged a protest demanding protective embankments."
+      },
+      {
+        "claim": "The IMD and DGRE issued warnings of heavy snowfall and avalanches in December 2026.",
+        "quote": "The IMD and DGRE issued warnings of very heavy snowfall and avalanches between December 25 and 27."
+      },
+      {
+        "claim": "The MLA initially claimed the village was hit by an avalanche but later clarified it was at risk.",
+        "quote": "MLA Nazir Ahmad Khan Gurezi initially mentioned casualties in Gund Gul Sheikh but later clarified he had not said an avalanche had struck the village."
+      },
+      {
+        "claim": "The village had 67 households and 479 residents.",
+        "quote": "Gund Gul Sheikh has 67 households and 479 residents."
+      },
+      {
+        "claim": "A child was rescued alive after the avalanche.",
+        "quote": "A child was rescued alive."
+      },
+      {
+        "claim": "Snow accumulation reached nearly 15 feet in Gund Gul Sheikh.",
+        "quote": "Snow accumulation had reached around 13 feet in surrounding villages and nearly 15 feet in Gund Gul Sheikh."
+      },
+      {
+        "claim": "Residents of Hussangam village tried to reach Tulail but were delayed by communication failures.",
+        "quote": "Residents first attempted to reach the settlement on a snow-clearing machine but had to turn back."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": true,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/8",
+      "names_checked": true,
+      "problems": [
+        "summary is 862 characters; it should be 20 to 400",
+        "quote not in article: “Gund Gul Sheikh was buried the following day [after December 26 avalanches].”",
+        "quote not in article: “On November 26, villagers staged a protest demanding protective embankments.”",
+        "quote not in article: “The IMD and DGRE issued warnings of very heavy snowfall and avalanches between D”",
+        "quote not in article: “MLA Nazir Ahmad Khan Gurezi initially mentioned casualties in Gund Gul Sheikh bu”",
+        "quote not in article: “Gund Gul Sheikh has 67 households and 479 residents.”",
+        "number 2026 in the summary does not appear in the article",
+        "name “The Gurez” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 30,
+    "importance_reason": "A movement not tracked yet; deaths reported."
+  }
 }

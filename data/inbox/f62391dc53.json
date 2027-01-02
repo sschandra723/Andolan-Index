@@ -10,5 +10,122 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2849,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "assam-transport-strike-2026",
+    "new_movement": null,
+    "summary": "Left trade unions and CITU called a transport strike across West Bengal to protest a truck driver's encounter death, with clashes at Rampurhat and Malda's English Bazaar, and police deployed to control the situation.",
+    "facts": [
+      {
+        "claim": "Clashes erupted at Rampurhat in Birbhum district in West Bengal on Tuesday (December 29, 2026) between the Centre of Indian Trade Unions (CITU) and Bharatiya Janata Party workers at a chakka jam (transport strike) protest",
+        "quote": "Clashes erupted at Rampurhat in Birbhum district in West Bengal on Tuesday (December 29, 2026) between the Centre of Indian Trade Unions (CITU) and Bharatiya Janata Party workers at a chakka jam (transport strike) protest called by the Left trade and worker unions."
+      },
+      {
+        "claim": "Several workers from both CITU and BJP were left injured at Rampurhat, one CITU worker sustained a major head injury",
+        "quote": "Several workers from both CITU and BJP were left injured at Rampurhat, one CITU worker sustained a major head injury."
+      },
+      {
+        "claim": "CITU workers also scuffled with the police at Malda’s English Bazaar where the Left trade union had tried to block the roads as part of the strike",
+        "quote": "CITU workers also scuffled with the police at Malda’s English Bazaar where the Left trade union had tried to block the roads as part of the strike."
+      },
+      {
+        "claim": "The statewide “hands off steering” strike was called to protest the encounter of truck driver Rubel Sheikh on December 25",
+        "quote": "The statewide “hands off steering” strike was called to protest the encounter of truck driver Rubel Sheikh on December 25."
+      },
+      {
+        "claim": "Sheikh was the prime accused in a road accident on December 23 which killed three people, including two minors",
+        "quote": "Sheikh was the prime accused in a road accident on December 23 which killed three people, including two minors."
+      },
+      {
+        "claim": "His was the seventh encounter death in West Bengal since the BJP came to power in the State on May 4",
+        "quote": "His was the seventh encounter death in West Bengal since the BJP came to power in the State on May : 4"
+      },
+      {
+        "claim": "Police, central forces, and rapid action forces were seen on the road across the State to control any escalating situation",
+        "quote": "Police, central forces, and rapid action forces were seen on the road across the State to control any escalating situation."
+      },
+      {
+        "claim": "In some places BJP workers were also seen on the road to counter the Left party protests",
+        "quote": "In some places BJP workers were also seen on the road to counter the Left party protests."
+      },
+      {
+        "claim": "We are not forcing anyone, drivers across the State have themselves decided to protest against the encounter and asked for safety measures to protect them",
+        "quote": "We are not forcing anyone, drivers across the State have themselves decided to protest against the encounter and asked for safety measures to protect them,"
+      },
+      {
+        "claim": "Along with the Left party unions, the Indian National Trade Union Congress (INTUC) also joined the protests in various districts across the State",
+        "quote": "Along with the Left party unions, the Indian National Trade Union Congress (INTUC) also joined the protests in various districts across the State."
+      },
+      {
+        "claim": "Protests were seen across places like Cooch Behar, Malda, Birbhum, Nadia, Durgapur, Behrampur and other places",
+        "quote": "Protests were seen across places like Cooch Behar, Malda, Birbhum, Nadia, Durgapur, Behrampur and other places."
+      },
+      {
+        "claim": "Private buses and trucks were fewer in number on the roads; however, the government deployed extra State-run buses on the road to help commuters",
+        "quote": "Private buses and trucks were fewer in number on the roads; however, the government deployed extra State-run buses on the road to help commuters."
+      },
+      {
+        "claim": "However, no major impact of the strike was felt in Kolkata",
+        "quote": "However, no major impact of the strike was felt in Kolkata."
+      },
+      {
+        "claim": "Reacting to the transport strike, Minister Dilip Ghosh said that some people are taking “advantage” of the situation to create “unrest”",
+        "quote": "Reacting to the transport strike, Minister Dilip Ghosh said that some people are taking “advantage” of the situation to create “unrest”."
+      },
+      {
+        "claim": "On Monday (December 28), the Left party unions staged a protest in Kolkata and attempted to walk to the Transport department office to file a deputation. Most of them were detained from the spot",
+        "quote": "On Monday (December 28), the Left party unions staged a protest in Kolkata and attempted to walk to the Transport department office to file a deputation. Most of them were detained from the spot."
+      },
+      {
+        "claim": "Ask them (protestors) to come, we will meet on the road. The Gita Path (chanting) people and police will be there together on the road",
+        "quote": "Ask them (protestors) to come, we will meet on the road. The Gita Path (chanting) people and police will be there together on the road,"
+      },
+      {
+        "claim": "Chief Minister Suvendu Adhikari had said on Monday (December 28)",
+        "quote": "Chief Minister Suvendu Adhikari had said on Monday (December 28)"
+      },
+      {
+        "claim": "On Sunday (December 27) he had also dared the Left unions to try and implement the strike and warned of strict police action",
+        "quote": "On Sunday (December 27) he had also dared the Left unions to try and implement the strike and warned of strict police action."
+      },
+      {
+        "claim": "This comment from Mr Adhikari came in relation to the scheduled Gita Path (chanting) scheduled in Kolkata on Tuesday (December 29), which thousands attended",
+        "quote": "This comment from Mr Adhikari came in relation to the scheduled Gita Path (chanting) scheduled in Kolkata on Tuesday (December 29), which thousands attended."
+      },
+      {
+        "claim": "Mr Adhikari also reiterated that Sheikh’s truck was speeding and that the accident was his fault",
+        "quote": "Mr Adhikari also reiterated that Sheikh’s truck was speeding and that the accident was his fault."
+      },
+      {
+        "claim": "However, the family members of Sheikh have claimed that he was tortured in police custody and framed and murdered",
+        "quote": "However, the family members of Sheikh have claimed that he was tortured in police custody and framed and murdered."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": true,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "19/21",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “His was the seventh encounter death in West Bengal since the BJP came to power i”",
+        "quote not in article: “Chief Minister Suvendu Adhikari had said on Monday (December 28)”"
+      ]
+    },
+    "importance": 5,
+    "importance_reason": "Injuries reported."
+  }
 }

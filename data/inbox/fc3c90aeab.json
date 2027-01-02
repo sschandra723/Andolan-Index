@@ -10,5 +10,53 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3542,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Trade unions and BJP workers clashed in West Bengal during a transport strike protesting a truck driver's alleged police killing, part of a series of deaths in gunfights since the BJP government took power in May.",
+    "facts": [
+      {
+        "claim": "clashes broke out in West Bengal’s Birbhum district between trade union and BJP workers",
+        "quote": "Several persons were injured after clashes broke out in West Bengal’s Birbhum district between trade union and Bharatiya Janata Party workers on Tuesday during a transport strike called to protest against the killing of a truck driver in an alleged gunfight with the police, The Hindu reported."
+      },
+      {
+        "claim": "The strike was called by the Centre of Indian Trade Unions and other Left-affiliated trade and workers’ unions",
+        "quote": "The strike was called by the Centre of Indian Trade Unions and other Left-affiliated trade and workers’ unions."
+      },
+      {
+        "claim": "The clashes erupted in Rampurhat, while a scuffle was reported between the police and Centre of Indian Trade Unions workers in English Bazaar in Malda district",
+        "quote": "The clashes erupted in Rampurhat, while a: a scuffle was reported between the police and Centre of Indian Trade Unions workers in English Bazaar in Malda district."
+      },
+      {
+        "claim": "This was the seventh such death in an alleged gunfight with the police in the state since the BJP government came to power in May",
+        "quote": "This was the seventh such death in an alleged gunfight with the police in the state since the BJP government came to power in May."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": true
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "3/4",
+      "names_checked": true,
+      "problems": [
+        "quote not in article: “The clashes erupted in Rampurhat, while a: a scuffle was reported between the po”"
+      ]
+    },
+    "importance": 20,
+    "importance_reason": "A movement not tracked yet; new city reported."
+  }
 }

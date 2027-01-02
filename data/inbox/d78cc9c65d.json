@@ -10,5 +10,51 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2955,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "siang-dam-protests",
+    "new_movement": null,
+    "summary": "Residents from avalanche-hit Gurez staged protests in Bandipora demanding search and rescue, evacuation of stranded residents, and urgent relief as authorities suspended search efforts due to bad weather.",
+    "facts": [
+      {
+        "claim": "Villagers from avalanche-hit Gurez staged a protest outside Bandipora deputy commissioner Indu Kanwal Chib’s office",
+        "quote": "Villagers from avalanche-hit Gurez staged a protest outside Bandipora deputy commissioner Indu Kanwal Chib’s office on Friday, demanding large-scale search and rescue operations, evacuation of stranded residents, and urgent transportation and relief even as authorities suspended search efforts due to bad weather."
+      },
+      {
+        "claim": "Police used mild force to disperse the demonstrators",
+        "quote": "Police used mild force to disperse the demonstrators, who placed a series of demands before the authorities."
+      },
+      {
+        "claim": "The deputy commissioner pledged full government assistance",
+        "quote": "The deputy commissioner later met the protesters to pacify them and pledged full government assistance."
+      },
+      {
+        "claim": "Since Saturday, avalanches have killed 42 people and left 25 to 28 missing",
+        "quote": "Since Saturday, avalanches have killed 42 people and left 25 to 28 missing, with GG Sheikh cut off from the rest of the district for three days."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "4/4",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

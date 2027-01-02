@@ -10,5 +10,75 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 3150,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "karnataka-anganwadi-protest-2026",
+    "new_movement": null,
+    "summary": "Parents and students in Hubballi protested against closing local government schools under Karnataka's KPS-MAGNET scheme, which they say shifts education to corporate-run vocational training.",
+    "facts": [
+      {
+        "claim": "Parents and students from Kamplikoppa village in Hubballi taluk staged a protest on December 30",
+        "quote": "Some parents and students from Kamplikoppa village in Hubballi taluk of Dharwad district staged a protest on December 30 against the closure of the local government school under the Karnataka Public School MAGNET scheme."
+      },
+      {
+        "claim": "The protestors gathered outside a temple and raised slogans like ‘save rural schools’, Abandon the ADB loan agreement;, and ‘We do not want KPS’",
+        "quote": "The protestors gathered outside a temple and raised slogans like ‘save rural schools’, Abandon the ADB loan agreement;, and ‘We do not want KPS’."
+      },
+      {
+        "claim": "AIDSO district President Sindhu Kaudi said the government of Karnataka was implementing the ‘KPS Magnet’ project by securing a conditional loan from the Asian Development Bank (ADB)",
+        "quote": "AIDSO district President Sindhu Kaudi said the government of Karnataka was implementing the ‘KPS Magnet’ project by securing a conditional loan from the Asian Development Bank (ADB)."
+      },
+      {
+        "claim": "Under this scheme, over 600 government schools in the district are being shut down",
+        "quote": "Under this pretext, the government is moving to close down all the surrounding schools. It has been explicitly stated that KPS schools must generate their own revenue and that these are not government schools. Instead, these schools are being handed over — or ‘adopted’ — by corporate entities. Under this scheme, over 600 government schools in the district are being shut down."
+      },
+      {
+        "claim": "In KPS schools, vocational education will be made mandatory starting from the 6th grade",
+        "quote": "In KPS schools, vocational education will be made mandatory starting from the 6th grade."
+      },
+      {
+        "claim": "A curriculum is being developed to teach various skills, including plumbing, cement work, electrical work, cotton ginning, and areca nut husking",
+        "quote": "A curriculum is being developed to teach various skills, including plumbing, cement work, electrical work, cotton ginning, and areca nut husking."
+      },
+      {
+        "claim": "Corporate entities that ‘adopt’ these schools will determine this curriculum",
+        "quote": "Corporate entities that ‘adopt’ these schools will determine this curriculum."
+      },
+      {
+        "claim": "Yallappa Hubballi, president of the local School Development and Monitoring Committee (SDMC), said that it was only because there is a government school in their village that their children were able to receive education",
+        "quote": "Yallappa Hubballi, president of the local School Development and Monitoring Committee (SDMC), said that it was only because there is a government school in our village that our children were able to receive education."
+      },
+      {
+        "claim": "At a time when people are grappling with the distress of a drought, the move by both the Congress and BJP governments to close down government schools, which serve as a pillar for our children’s future, is highly condemnable",
+        "quote": "At a time when people are grappling with the distress of a drought, the move by both the Congress and BJP governments to close down government schools, which serve as a pillar for our children’s future, is highly condemnable."
+      },
+      {
+        "claim": "For us, a government school is not merely a centre for learning. It represents the hope for our children’s future and stands as a symbol of our village’s very existence",
+        "quote": "For us, a government school is not merely a centre for learning. It represents the hope for our children’s future and stands as a symbol of our village’s very existence."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "10/10",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 0,
+    "importance_reason": "No special signals."
+  }
 }

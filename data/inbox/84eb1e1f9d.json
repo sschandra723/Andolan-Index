@@ -1,0 +1,70 @@
+{
+  "id": "84eb1e1f9d",
+  "url": "https://www.greaterkashmir.com/srinagar/power-engineers-body-seeks-revocation-of-kupwara-executive-engineers-suspension-12978107",
+  "title": "Power engineers’ body seeks revocation of Kupwara executive engineer’s suspension",
+  "outlet": "Greater Kashmir",
+  "published": "2027-01-02",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "Greater Kashmir",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 1670,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "The Jammu and Kashmir Power Employees and Engineers Coordination Committee (JKPEECC) demanded immediate revocation of Executive Engineer Er. Mohammad Shafi Wani's suspension, citing his round-the-clock efforts to restore electricity after heavy snowfall in Kupwara.",
+    "facts": [
+      {
+        "claim": "The Jammu and Kashmir Power Employees and Engineers Coordination Committee (JKPEECC) has demanded the immediate revocation of the suspension order issued against Er. Mohammad Shafi Wani, Executive Engineer, Electric Distribution Division (EDD), Kupwara.",
+        "quote": "The Jammu and Kashmir Power Employees and Engineers Coordination Committee (JKPEECC) has demanded the immediate revocation of the suspension order issued against Er. Mohammad Shafi Wani, Executive Engineer, Electric Distribution Division (EDD), Kupwara."
+      },
+      {
+        "claim": "The committee expressed serious concern over the suspension, stating that the Executive Engineer and his field staff had been working round the clock to restore electricity in the district following the recent heavy snowfall.",
+        "quote": "The committee said the restoration efforts were being carried out under extremely challenging conditions, citing difficult geographical terrain, extensive damage to power infrastructure and an acute shortage of manpower in the division."
+      },
+      {
+        "claim": "It appealed to the Government and the Power Development Department to intervene immediately and revoke the suspension order, stating that the action could adversely affect the morale of engineers and field staff engaged in restoring essential services.",
+        "quote": "It appealed to the Government and the Power Development Department to intervene immediately and revoke the suspension order, stating that the action could adversely affect the morale of engineers and field staff engaged in restoring essential services."
+      },
+      {
+        "claim": "The committee said it had deliberately refrained from announcing any protest programme despite strong resentment among employees, keeping in view the possibility of another spell of snowfall and the hardships that any disruption of essential power services could cause to the public.",
+        "quote": "The committee said it had deliberately refrained from announcing any protest programme despite strong resentment among employees, keeping in view the possibility of another spell of snowfall and the hardships that any disruption of essential power services could cause to the public."
+      },
+      {
+        "claim": "However, it cautioned that the restraint shown by power employees and engineers should not be construed as weakness, urging the Government to resolve the matter without further delay to prevent any escalation.",
+        "quote": "However, it cautioned that the restraint shown by power employees and engineers should not be construed as weakness, urging the Government to resolve the matter without further delay to prevent any escalation."
+      },
+      {
+        "claim": "Reiterating its position, the JKPEECC said engineers working under extremely challenging conditions deserved institutional support and appreciation rather than punitive action.",
+        "quote": "Reiterating its position, the JKPEECC said engineers working under extremely challenging conditions deserved institutional support and appreciation rather than punitive action."
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": false,
+      "quotes_found": "6/6",
+      "names_checked": true,
+      "problems": [
+        "name “Executive Engineer Er” in the summary does not appear in the article"
+      ]
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
+}

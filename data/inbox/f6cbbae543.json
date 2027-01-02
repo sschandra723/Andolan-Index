@@ -10,5 +10,47 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 275,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "Protests broke out across India following reports of US military strikes on Cuba, with demonstrators condemning Washington's action and expressing solidarity with the Cuban people.",
+    "facts": [
+      {
+        "claim": "Protests broke out across India following reports of US military strikes on Cuba",
+        "quote": "Protests break out across India following reports of US military strikes on Cuba"
+      },
+      {
+        "claim": "demonstrators condemning Washington's action",
+        "quote": "demonstrators condemning Washington's action"
+      },
+      {
+        "claim": "expressing solidarity with the Cuban people",
+        "quote": "expressing solidarity with the Cuban people"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": "Protests in India following US military strikes on Cuba, with demonstrators condemning Washington's action and expressing solidarity with the Cuban people.",
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "3/3",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

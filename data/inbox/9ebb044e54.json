@@ -10,5 +10,111 @@
   "suggested_movement": null,
   "score": 0,
   "matched": [],
-  "alternatives": []
+  "alternatives": [],
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 2873,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "new",
+    "new_movement": null,
+    "summary": "SP chief Akhilesh Yadav formed a 7-member panel to investigate arrests of protesters after Muzaffarnagar toll plaza violence on December 27, following demands for toll tax exemptions and removal of an unauthorised toll booth.",
+    "facts": [
+      {
+        "claim": "SP chief Akhilesh Yadav forms 7-member panel to probe arrests after Muzaffarnagar toll plaza violence",
+        "quote": "SP chief Akhilesh Yadav forms 7-member panel to probe arrests after Muzaffarnagar toll plaza violence"
+      },
+      {
+        "claim": "The SP delegation will visit Saharanpur and Muzaffarnagar on January 1 to meet the families of Kartikeya Rana and other protesters arrested after the toll plaza violence",
+        "quote": "The SP delegation will visit Saharanpur and Muzaffarnagar on January 1 to meet the families of Kartikeya Rana and other protesters arrested after the toll plaza violence"
+      },
+      {
+        "claim": "The Samajwadi Party (SP) has formed a seven-member delegation to visit Uttar Pradesh’s Saharanpur and Muzaffarnagar on January : 1 to investigate the arrest of party leader Kartikeya Rana and other protesters following the December 27 violence at Rohana Toll Plaza in Muzaffarnagar",
+        "quote": "The Samajwadi Party (SP) has formed a seven-member delegation to visit Uttar Pradesh’s Saharanpur and Muzaffarnagar on January 1 to investigate the arrest of party leader Kartikeya Rana and other protesters following the December 27 violence at Rohana Toll Plaza in Muzaffarnagar"
+      },
+      {
+        "claim": "The delegation was constituted on the directives of SP national president Akhilesh Yadav",
+        "quote": "The delegation was constituted on the directives of SP national president Akhilesh Yadav"
+      },
+      {
+        "claim": "According to an office memorandum issued by party state president Shyamlal Pal on December 30, the committee will meet the families of those arrested to gather details about the incident",
+        "quote": "According to an office memorandum issued by party state president Shyamlal Pal on December 30, the committee will meet the families of those arrested to gather details about the incident"
+      },
+      {
+        "claim": "The members will also meet Kartikeya Rana, a former national secretary of the SP Yuvjan Sabha and the party’s 2022 Assembly candidate, along with other protesters lodged in jail",
+        "quote": "The members will also meet Kartikeya Rana, a former national secretary of the SP Yuvjan Sabha and the party’s 2022 Assembly candidate, along with other protesters lodged in jail"
+      },
+      {
+        "claim": "The arrests followed a protest led by Rana on December 27 at the Rohana Kalan Toll Plaza on the Muzaffarnagar-Saharanpur State Highway",
+        "quote": "The arrests followed a protest led by Rana on December 27 at the Rohana Kalan Toll Plaza on the Muzaffarnagar-Saharanpur State Highway"
+      },
+      {
+        "claim": "Local residents and SP workers had gathered to demand toll tax exemptions for commuters from Deoband and the removal of an allegedly unauthorised additional toll booth",
+        "quote": "Local residents and SP workers had gathered to demand toll tax exemptions for commuters from Deoband and the removal of an allegedly unauthorised additional toll booth"
+      },
+      {
+        "claim": "According to police, talks with toll plaza manager Vinod Kumar Sharma failed, following which protesters allegedly vandalised the plaza",
+        "quote": "According to police, talks with toll plaza manager Vinod Kumar Sharma failed, following which protesters allegedly vandalised the plaza"
+      },
+      {
+        "claim": "A tractor was allegedly used to ram and uproot a toll booth",
+        "quote": "A tractor was allegedly used to ram and uproot a toll booth"
+      },
+      {
+        "claim": "Following complaints from the toll manager and local police, Muzaffarnagar’s Nagar Kotwali police registered two First Information Reports (FIRs), naming 15 to 16 people and 40 to 50 unidentified persons",
+        "quote": "Following complaints from the toll manager and local police, Muzaffarnagar’s Nagar Kotwali police registered two First Information Reports (FIRs), naming 15 to 16 people and 40 to 50 unidentified persons"
+      },
+      {
+        "claim": "The charges include rioting, looting, vandalism and attempting to run over police personnel with a tractor",
+        "quote": "The charges include rioting, looting, vandalism and attempting to run over police personnel with a tractor"
+      },
+      {
+        "claim": "Police arrested 14 people within 12 hours of the incident",
+        "quote": "Police arrested 14 people within 12 hours of the incident"
+      },
+      {
+        "claim": "Rana was arrested near Sambhal-Amroha while he was travelling to Lucknow",
+        "quote": "Rana was arrested near Sambhal-Amroha while he was travelling to Lucknow"
+      },
+      {
+        "claim": "The inquiry committee was formed after Rana’s mother, Meena Singh, and wife, Nitisha Rana, met Akhilesh Yadav and MP Dimple Yadav in Lucknow on Wednesday to apprise them of the situation",
+        "quote": "The inquiry committee was formed after Rana’s mother, Meena Singh, and wife, Nitisha Rana, met Akhilesh Yadav and MP Dimple Yadav in Lucknow on Wednesday to apprise them of the situation"
+      },
+      {
+        "claim": "Nitisha Rana has raised concerns over her husband’s safety and questioned the circumstances surrounding his arrest",
+        "quote": "Nitisha Rana has raised concerns over her husband’s safety and questioned the circumstances surrounding his arrest"
+      },
+      {
+        "claim": "The SP has condemned the police action, alleging that protesters were assaulted and tortured and implicated in fabricated cases",
+        "quote": "The SP has condemned the police action, alleging that protesters were assaulted and tortured and implicated in fabricated cases"
+      },
+      {
+        "claim": "The incident has also drawn the attention of farmer unions, with Bharatiya Kisan Union (Tikait) spokesperson Rakesh Tikait speaking out against the police action",
+        "quote": "The incident has also drawn the attention of farmer unions, with Bharatiya Kisan Union (Tikait) spokesperson Rakesh Tikait speaking out against the police action"
+      },
+      {
+        "claim": "The committee tasked with preparing a report for the party’s state headquarters comprises MPs Harendra Malik and Iqra Hasan; MLAs Om Prakash Singh and Atul Pradhan; Saharanpur district president Chaudhary Abdul Wahid; Muzaffarnagar district president Zia Chaudhary; and Meerut district president Karmaveer Singh Gumi",
+        "quote": "The committee tasked with preparing a report for the party’s state headquarters comprises MPs Harendra Malik and Iqra Hasan; MLAs Om Prakash Singh and Atul Pradhan; Saharanpur district president Chaudhary Abdul Wahid; Muzaffarnagar district president Zia Chaudhary; and Meerut district president Karmaveer Singh Gumi"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.95,
+    "checks": {
+      "passed": true,
+      "quotes_found": "19/19",
+      "names_checked": true,
+      "problems": []
+    },
+    "importance": 15,
+    "importance_reason": "A movement not tracked yet."
+  }
 }

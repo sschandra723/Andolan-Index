@@ -1,0 +1,54 @@
+{
+  "id": "ffc13300a0",
+  "url": "https://theprint.in/india/cpim-opposes-hike-in-court-fees-stamp-duty-backs-advocates-agitation/3141744/",
+  "title": "CPI(M) opposes hike in court fees, stamp duty; backs advocates’ agitation",
+  "outlet": "The Print",
+  "published": "2027-01-01",
+  "collected": "2027-01-02",
+  "expires": "2027-02-01",
+  "feed": "Bing News: agitation India",
+  "suggested_movement": null,
+  "score": 0,
+  "matched": [],
+  "alternatives": [],
+  "duplicate_of": "45d362d92d",
+  "ai": {
+    "model": "ollama:qwen3:4b",
+    "read_chars": 0,
+    "fetch_note": null,
+    "drafted": "2027-01-02",
+    "is_protest_in_india": true,
+    "movement": "delhi-lawyers-challan-protest-2026",
+    "new_movement": null,
+    "summary": "CPI(M) supports Delhi lawyers' agitation against government's traffic challan system, which transfers contested cases to authorities named by the government.",
+    "facts": [
+      {
+        "claim": "CPI(M) opposes hike in court fees, stamp duty",
+        "quote": "CPI(M) opposes hike in court fees, stamp duty"
+      },
+      {
+        "claim": "backs advocates’ agitation",
+        "quote": "backs advocates’ agitation"
+      }
+    ],
+    "signals": {
+      "detentions": false,
+      "deaths": false,
+      "injuries": false,
+      "internet_shutdown": false,
+      "court_order": false,
+      "new_city": false
+    },
+    "background_note": null,
+    "confidence": 0.9,
+    "checks": {
+      "passed": false,
+      "quotes_found": "0/0",
+      "problems": [
+        "no article text, so nothing could be checked"
+      ]
+    },
+    "importance": 10,
+    "importance_reason": "1 outlet in the last 48 hours."
+  }
+}
